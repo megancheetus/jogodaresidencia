@@ -1,6 +1,6 @@
 // Menus e carregamento dos temas. Os jogos ficam em ./modos/
 import { h, tela, escolha, novaSessao, lerRecorde, estrelas, pendentes, icone } from "./nucleo.js";
-import { cadastrar, entrar, sair, retomarSessao, usuarioAtual, ultimoNome } from "./dados.js";
+import { cadastrar, entrar, sair, retomarSessao, usuarioAtual, ultimoNome, novidadesLidas, marcarNovidadesLidas } from "./dados.js";
 import resumo from "./modos/resumo.js";
 import classificar from "./modos/classificar.js";
 import quiz from "./modos/quiz.js";
@@ -14,6 +14,7 @@ const TECLAS = "123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 let temas = [];
 let areas = []; // [{pasta, nome, icone, temas}] — cada pasta de temas/ é uma grande área
 let avisos = [];
+let novidades = []; // temas/novidades.json, da mais recente para a mais antiga
 
 // ------------------------------------------------------------ carregar
 
@@ -30,7 +31,7 @@ async function listarPasta(url) {
   return [...doc.querySelectorAll("a")].map((a) => decodeURIComponent(a.getAttribute("href") || ""));
 }
 
-const RESERVADOS = ["index.json", "areas.json"];
+const RESERVADOS = ["index.json", "areas.json", "novidades.json"];
 
 /**
  * Lista os temas: "area/arquivo.json" para os que estão numa pasta de área,
@@ -113,6 +114,13 @@ async function carregarTemas() {
   }
   areas = (await carregarAreas(arquivos)).map((a) => ({ ...a, temas: temas.filter((t) => t.pasta === a.pasta) }));
   for (const t of temas) t.area = areas.find((a) => a.pasta === t.pasta);
+  try {
+    const lista = await buscar("../temas/novidades.json");
+    novidades = Array.isArray(lista) ? lista.filter((n) => n?.titulo)
+      .sort((a, b) => String(b.data || "").localeCompare(String(a.data || ""))) : [];
+  } catch (e) {
+    avisos.push(`Erro no arquivo novidades.json: ${e.message}`);
+  }
 }
 
 // ------------------------------------------------------------ menus
@@ -208,8 +216,78 @@ function menuTemas() {
       };
     }),
     rodape,
-    extra: cardRevisao(),
+    extra: juntarExtras(cardNovidades(), cardRevisao()),
   });
+}
+
+/** Vários blocos "extra" (cards) acima da lista do menu, cada um com suas teclas. */
+function juntarExtras(...extras) {
+  const presentes = extras.filter(Boolean);
+  return {
+    el: h("div", { class: "cards-inicio" }, ...presentes.map((x) => x.el)),
+    opcoes: presentes.flatMap((x) => x.opcoes),
+  };
+}
+
+// ------------------------------------------------------------ novidades
+
+/** Chave de um aviso (fica salva na conta quando ele é marcado como lido). */
+const idNovidade = (n) => n.id || `${n.data || ""}|${n.titulo}`;
+
+function formatarData(data) {
+  const [a, m, d] = String(data || "").split("-");
+  return d ? `${d}/${m}/${a}` : "";
+}
+
+/**
+ * Card de avisos (temas novos e mudanças na plataforma). Mostra só os que a
+ * pessoa ainda não marcou como lidos; quando não sobra nenhum, o card some.
+ */
+function cardNovidades() {
+  const lidas = novidadesLidas();
+  const pendentesNv = novidades.filter((n) => !lidas.has(idNovidade(n)));
+  if (!pendentesNv.length) return null;
+
+  const contador = h("span", { class: "cn-contador" });
+  const todas = h("button", { type: "button", class: "nv-todas", title: "Marcar todos os avisos como lidos" },
+    icone("certo"), "Marcar todas como lidas");
+  const lista = h("ul", { class: "nv-lista" });
+  const card = h("section", { class: "card-novidades", "aria-live": "polite" },
+    h("h2", {}, h("span", { class: "cn-icone" }, icone("sino")), "Novidades", contador, todas),
+    lista);
+
+  const restantes = () => lista.querySelectorAll(".novidade:not(.saindo)").length;
+  const atualizar = () => {
+    const n = restantes();
+    contador.textContent = `${n} nova${n > 1 ? "s" : ""}`;
+    todas.hidden = n < 2;
+  };
+  /** Tira os itens da tela com uma animação curta; sem itens, tira o card. */
+  const remover = (itens) => {
+    marcarNovidadesLidas(itens.map((li) => li.dataset.id));
+    for (const li of itens) li.classList.add("saindo");
+    const alvo = restantes() ? itens : [card];
+    if (alvo[0] === card) card.classList.add("saindo");
+    setTimeout(() => alvo.forEach((el) => el.remove()), 220);
+    atualizar();
+  };
+
+  for (const n of pendentesNv) {
+    const area = n.area != null ? areas.find((a) => a.pasta === n.area) : null;
+    const li = h("li", { class: "novidade", "data-id": idNovidade(n) },
+      h("div", { class: "nv-corpo" },
+        h("div", { class: "nv-topo" },
+          area ? h("span", { class: "nv-area" }, icone(area.icone), area.nome) : null,
+          n.data ? h("time", { class: "nv-data", datetime: n.data }, formatarData(n.data)) : null),
+        h("p", { class: "nv-titulo" }, n.titulo),
+        n.texto ? h("p", { class: "nv-texto" }, n.texto) : null),
+      h("button", { type: "button", class: "nv-check", title: "Marcar como lida", "aria-label": `Marcar como lida: ${n.titulo}`,
+        onclick: () => remover([li]) }, icone("certo")));
+    lista.append(li);
+  }
+  todas.addEventListener("click", () => remover([...lista.querySelectorAll(".novidade:not(.saindo)")]));
+  atualizar();
+  return { el: card, opcoes: [] };
 }
 
 const contarQuestoes = (t) => t.blocos.reduce((s, b) => s + b.itens.length + b.quiz.length, 0);

@@ -2,7 +2,7 @@
 // (No computador o servidor local lista a pasta sozinho, então isto não é necessário lá.)
 import { readdirSync, writeFileSync } from "node:fs";
 
-const RESERVADOS = ["index.json", "areas.json"];
+const RESERVADOS = ["index.json", "areas.json", "novidades.json"];
 const lista = [];
 for (const item of readdirSync("temas", { withFileTypes: true })) {
   if (item.isFile() && item.name.endsWith(".json") && !RESERVADOS.includes(item.name)) lista.push(item.name);

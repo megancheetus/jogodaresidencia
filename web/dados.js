@@ -5,7 +5,7 @@
 
 const CHAVE_TOKEN = "jr:token";
 let usuario = null;
-let cache = { recordes: {}, erros: {} };
+let cache = { recordes: {}, erros: {}, lidas: new Set() };
 let fila = Promise.resolve();
 
 async function api(metodo, caminho, corpo) {
@@ -41,6 +41,7 @@ async function iniciarSessao({ token, usuario: u }) {
 
 async function carregar(u) {
   cache = await api("GET", "/eu/progresso");
+  cache.lidas = new Set(cache.lidas || []);
   usuario = u;
 }
 
@@ -67,7 +68,7 @@ export async function sair() {
   await api("POST", "/sair").catch(() => {});
   localStorage.removeItem(CHAVE_TOKEN);
   usuario = null;
-  cache = { recordes: {}, erros: {} };
+  cache = { recordes: {}, erros: {}, lidas: new Set() };
 }
 
 // ------------------------------------------------------------ leitura e gravação
@@ -91,6 +92,14 @@ export function gravarErro(chave, acertos) {
   if (acertos == null) delete cache.erros[chave];
   else cache.erros[chave] = acertos;
   enviar("/erros", { chave, acertos });
+}
+
+/** Avisos de novidades que o usuário já marcou como lidos (Set de chaves). */
+export const novidadesLidas = () => cache.lidas;
+
+export function marcarNovidadesLidas(chaves) {
+  for (const c of chaves) cache.lidas.add(c);
+  enviar("/lidas", { chaves });
 }
 
 function avisarFalha(e) {

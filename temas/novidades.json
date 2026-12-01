@@ -1,0 +1,25 @@
+[
+  {
+    "data": "2026-12-01",
+    "titulo": "Contas com senha",
+    "texto": "Agora cada pessoa entra com nome de usuário e senha, e o progresso fica salvo na conta, em qualquer aparelho."
+  },
+  {
+    "data": "2026-12-01",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Neoplasias GI (Parte 1)",
+    "texto": "11 blocos com resumo, classificar e quiz."
+  },
+  {
+    "data": "2026-12-01",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Vesícula e Vias Biliares",
+    "texto": "7 blocos, com destaque para o que mais cai na SES-PE."
+  },
+  {
+    "data": "2026-12-01",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: REMIT - Resposta Endócrino-Metabólica ao Trauma",
+    "texto": "5 blocos sobre as fases ebb e flow."
+  }
+]

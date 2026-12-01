@@ -8,10 +8,11 @@ Rotas (tudo em JSON). As de /api/eu exigem "Authorization: Bearer <token>":
   POST /api/entrar   {nome, senha}  -> {token, usuario: {id, nome}}
   POST /api/sair                    -> {ok}   (encerra a sessão deste aparelho)
   GET  /api/eu                      -> {id, nome}
-  GET  /api/eu/progresso            -> {recordes: {chave: {pontos, pct}}, erros: {chave: acertos}}
+  GET  /api/eu/progresso            -> {recordes: {chave: {pontos, pct}}, erros: {chave: acertos}, lidas: [chave]}
   POST /api/eu/recordes {chave, pontos, pct}   (fica com o maior)
   POST /api/eu/erros    {chave, acertos}       (acertos null = remove)
   POST /api/eu/importar {recordes, erros}
+  POST /api/eu/lidas    {chaves: [...]}        (avisos de novidades marcados como lidos)
 """
 import hashlib
 import hmac
@@ -37,6 +38,12 @@ CREATE TABLE IF NOT EXISTS erros (
     usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
     chave      TEXT NOT NULL,
     acertos    INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (usuario_id, chave)
+);
+CREATE TABLE IF NOT EXISTS novidades_lidas (
+    usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+    chave      TEXT NOT NULL,
+    lida_em    TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
     PRIMARY KEY (usuario_id, chave)
 );
 CREATE TABLE IF NOT EXISTS meta (
@@ -208,7 +215,17 @@ def rotear(con, metodo, caminho, corpo, token=None):
             }
             erros = {r["chave"]: r["acertos"]
                      for r in con.execute("SELECT chave, acertos FROM erros WHERE usuario_id = ?", (uid,))}
-            return 200, {"recordes": recordes, "erros": erros}
+            lidas = [r["chave"] for r in
+                     con.execute("SELECT chave FROM novidades_lidas WHERE usuario_id = ?", (uid,))]
+            return 200, {"recordes": recordes, "erros": erros, "lidas": lidas}
+
+        if acao == "lidas" and metodo == "POST":
+            chaves = corpo.get("chaves")
+            if not isinstance(chaves, list) or not chaves or len(chaves) > 200:
+                raise ErroApi(400, "Campo 'chaves' deve ser uma lista de 1 a 200 itens.")
+            executar_lote(con, [("INSERT OR IGNORE INTO novidades_lidas (usuario_id, chave) VALUES (?, ?)",
+                                 (uid, texto(c, "chaves", 300))) for c in chaves])
+            return 200, {"ok": True}
 
         if acao == "recordes" and metodo == "POST":
             con.execute(SQL_RECORDE, (uid, texto(corpo.get("chave"), "chave", 500),
