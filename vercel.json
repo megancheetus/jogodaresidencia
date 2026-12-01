@@ -1,5 +1,18 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "redirects": [{ "source": "/", "destination": "/web/", "permanent": false }],
-  "rewrites": [{ "source": "/api/:caminho*", "destination": "/api/index" }]
+  "buildCommand": "node gerar_indice_temas.mjs",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/web/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/:caminho*",
+      "destination": "/api/index"
+    }
+  ]
 }

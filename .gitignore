@@ -11,3 +11,6 @@ _backup_*/
 # Gerados
 __pycache__/
 .vercel/
+
+# Gerado na Vercel a cada publicação
+temas/index.json

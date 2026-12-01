@@ -5,4 +5,5 @@
 !/temas
 !/api
 !/vercel.json
+!/gerar_indice_temas.mjs
 /api/__pycache__
