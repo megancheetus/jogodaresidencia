@@ -1,0 +1,13 @@
+# Segredos e dados locais
+.env*
+dados*.db
+recordes.json
+erros.json
+
+# Material de estudo e backups (ficam só neste computador)
+PDF's/
+_backup_*/
+
+# Gerados
+__pycache__/
+.vercel/

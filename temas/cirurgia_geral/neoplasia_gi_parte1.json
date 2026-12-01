@@ -1,0 +1,1714 @@
+{
+  "titulo": "Neoplasias GI (Parte 1) - Cirurgia Geral (SES-PE)",
+  "blocos": [
+    {
+      "titulo": "★ Câncer de esôfago: epidermoide x adenocarcinoma (caiu 3x SES-PE)",
+      "categorias": {
+        "E": "Carcinoma EPIDERMOIDE (escamoso)",
+        "A": "ADENOCARCINOMA"
+      },
+      "itens": [
+        {
+          "texto": "Acomete mais o terço médio do esôfago",
+          "cat": "E",
+          "dica": "Epitélio escamoso; o terço médio fica colado à traqueia e ao brônquio esquerdo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Acomete mais o terço distal do esôfago",
+          "cat": "A",
+          "dica": "Nasce do Barrett, perto da transição com o estômago.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Etilismo e tabagismo como fatores principais",
+          "cat": "E",
+          "dica": "No adenocarcinoma o tabagismo também pesa, mas o fator principal é refluxo/Barrett.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Esôfago de Barrett (principal fator de risco)",
+          "cat": "A",
+          "dica": "Metaplasia intestinal → displasia → adenocarcinoma.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "texto": "Doença do refluxo gastroesofágico",
+          "cat": "A",
+          "dica": "Refluxo crônico → Barrett → adenocarcinoma.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Obesidade",
+          "cat": "A",
+          "dica": "Sobe junto com obesidade e refluxo nos países ricos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Acalasia / megaesôfago",
+          "cat": "E",
+          "dica": "O megaesôfago é fator de risco para câncer de esôfago, sobretudo o epidermoide.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20) | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Estenose cáustica (ingestão de soda cáustica)",
+          "cat": "E",
+          "dica": "Lesão crônica do epitélio escamoso.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Síndrome de Plummer-Vinson",
+          "cat": "E",
+          "dica": "Fator de risco clássico do escamoso.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1"
+        },
+        {
+          "texto": "Tilose palmoplantar",
+          "cat": "E",
+          "dica": "Síndrome genética com hiperqueratose de palmas e plantas; risco altíssimo de câncer.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1"
+        },
+        {
+          "texto": "Bebidas muito quentes (chimarrão)",
+          "cat": "E",
+          "dica": "No Brasil o epidermoide segue relevante: álcool, tabaco e chimarrão muito quente.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "HPV",
+          "cat": "E",
+          "dica": "Armadilha 2023 Q26: o HPV aparecia ligado ao adenocarcinoma, mas se associa ao epidermoide.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20) | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "texto": "Mais frequente em negros",
+          "cat": "E",
+          "dica": "Epidermoide: mais em negros; adenocarcinoma: mais em brancos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Mais frequente em brancos",
+          "cat": "A",
+          "dica": "Epidermoide: mais em negros; adenocarcinoma: mais em brancos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Incidência em QUEDA nos países ricos",
+          "cat": "E",
+          "dica": "A queda do fumo explica a curva descendente.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Incidência em ASCENSÃO contínua",
+          "cat": "A",
+          "dica": "Acompanha a obesidade e o refluxo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Ainda é o tipo mais incidente no Brasil",
+          "cat": "E",
+          "dica": "Nos países desenvolvidos já não é o mais comum; no Brasil ainda supera o adenocarcinoma.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1"
+        },
+        {
+          "texto": "É o que mais forma fístula com a via aérea",
+          "cat": "E",
+          "dica": "Terço médio, em contato íntimo com a traqueia e o brônquio principal esquerdo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o melhor exame para estadiar T e N no câncer de esôfago?",
+          "opcoes": [
+            "Ultrassonografia endoscópica",
+            "Tomografia de tórax e abdome",
+            "PET-CT",
+            "Esofagograma baritado"
+          ],
+          "correta": 0,
+          "explicacao": "A USG endoscópica é o melhor exame para profundidade (T) e linfonodos (N) e ainda permite biópsia. A TC avalia invasão de estruturas e metástases; o PET é excelente para metástase a distância.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "Qual exame fecha o diagnóstico de câncer de esôfago?",
+          "opcoes": [
+            "Endoscopia digestiva alta com biópsia",
+            "Esofagograma baritado",
+            "Tomografia de tórax",
+            "Radiografia de tórax"
+          ],
+          "correta": 0,
+          "explicacao": "O esofagograma mostra falha de enchimento, mas é a EDA com biópsia que confirma e define o tipo histológico, antes de qualquer decisão sobre cirurgia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "Quando a broncoscopia está indicada no estadiamento do câncer de esôfago?",
+          "opcoes": [
+            "Tumor de terço médio com queixa de broncoaspiração (suspeita de fístula)",
+            "Todo adenocarcinoma distal",
+            "Tumor da junção esofagogástrica",
+            "Somente quando há metástase hepática"
+          ],
+          "correta": 0,
+          "explicacao": "No epidermoide de terço médio, a broncoscopia mostra a comunicação com a via aérea.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "A disfagia do câncer de esôfago costuma aparecer quando o tumor ocupa:",
+          "opcoes": [
+            "Mais de 60% do lúmen",
+            "Cerca de 10% do lúmen",
+            "Cerca de 25% do lúmen",
+            "Apenas na obstrução total"
+          ],
+          "correta": 0,
+          "explicacao": "Por isso a disfagia é progressiva e rápida, com diagnóstico tardio. Disfagia de evolução lenta faz pensar em acalasia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1"
+        },
+        {
+          "pergunta": "A classificação de Siewert se aplica a qual tumor?",
+          "opcoes": [
+            "Adenocarcinoma da transição esofagogástrica",
+            "Carcinoma epidermoide de esôfago médio",
+            "Qualquer tumor de esôfago",
+            "GIST da cárdia"
+          ],
+          "correta": 0,
+          "explicacao": "Siewert vale só para o adenocarcinoma da transição: I esôfago distal (Barrett), II cárdia, III abaixo da junção.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "pergunta": "Esôfago de Barrett SEM displasia: qual o seguimento?",
+          "opcoes": [
+            "Endoscopia a cada 3 a 5 anos",
+            "Esofagectomia profilática",
+            "Ressecção endoscópica imediata",
+            "Nenhum seguimento"
+          ],
+          "correta": 0,
+          "explicacao": "Sem displasia: endoscopia a cada 3 a 5 anos. Com displasia de alto grau ou carcinoma in situ: ressecção endoscópica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "No protocolo de Seattle para biópsia do Barrett, como se coletam as amostras?",
+          "opcoes": [
+            "Toda lesão visível e os quatro quadrantes a cada 2 cm",
+            "Somente a lesão mais suspeita",
+            "Quatro quadrantes a cada 5 cm",
+            "Escovado citológico, sem biópsia"
+          ],
+          "correta": 0,
+          "explicacao": "Seattle: biópsia de toda lesão visível e dos quatro quadrantes a cada 2 cm.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "Sobrevida em 5 anos no câncer de esôfago estágio 1 e estágio 4, respectivamente:",
+          "opcoes": [
+            "60% e 4%",
+            "90% e 40%",
+            "30% e 1%",
+            "75% e 25%"
+          ],
+          "correta": 0,
+          "explicacao": "Doença agressiva e letal: 60% de sobrevida em 5 anos no estágio 1 e apenas 4% no estágio 4.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Câncer de esôfago: ressecável (T4a) ou não (T4b/M1)?",
+      "categorias": {
+        "S": "RESSECÁVEL (T4a: sai em bloco)",
+        "N": "IRRESSECÁVEL (T4b ou M1)"
+      },
+      "itens": [
+        {
+          "texto": "Invasão da pleura",
+          "cat": "S",
+          "dica": "Sai em bloco: pleura, pericárdio, ázigos, diafragma, peritônio (T4a).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Invasão do pericárdio",
+          "cat": "S",
+          "dica": "Armadilha 2024 Q38: o pericárdio era o único achado que NÃO impedia a ressecção (T4a).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20) | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "texto": "Invasão da veia ázigos",
+          "cat": "S",
+          "dica": "Estrutura ressecável em bloco com o esôfago: T4a.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Invasão do diafragma",
+          "cat": "S",
+          "dica": "Estrutura ressecável em bloco com o esôfago: T4a.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Invasão do peritônio",
+          "cat": "S",
+          "dica": "Listado entre as estruturas T4a ressecáveis.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Invasão da aorta",
+          "cat": "N",
+          "dica": "Estrutura vital: T4b, não sai.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Invasão de corpo vertebral",
+          "cat": "N",
+          "dica": "Estrutura vital: T4b, não sai.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Invasão da traqueia ou do brônquio",
+          "cat": "N",
+          "dica": "Estrutura vital: T4b, não sai.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Fístula esofagorrespiratória (tosse a cada deglutição)",
+          "cat": "N",
+          "dica": "Fístula com a via aérea é T4b: o tratamento deixa de ser curativo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "texto": "Rouquidão por invasão do nervo laríngeo recorrente",
+          "cat": "N",
+          "dica": "A clínica traduz a irressecabilidade: doença avançada.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "texto": "Linfonodo de Virchow",
+          "cat": "N",
+          "dica": "Virchow é doença a distância.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "texto": "Disseminação pleural",
+          "cat": "N",
+          "dica": "Metástase (M1): não ressecável.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20) | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "texto": "Metástase a distância",
+          "cat": "N",
+          "dica": "M1: o objetivo passa a ser paliação.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Idoso desnutrido com câncer de esôfago e tosse a cada deglutição (fístula esofagorrespiratória). Conduta:",
+          "opcoes": [
+            "Prótese metálica autoexpansível recoberta por endoscopia",
+            "Quimiorradioterapia neoadjuvante e esofagectomia",
+            "Esofagectomia com anastomose intratorácica",
+            "Observação"
+          ],
+          "correta": 0,
+          "explicacao": "2022 Q37: a fístula é T4b. A prótese recoberta devolve a deglutição e fecha a comunicação com baixa morbidade; cirurgia no desnutrido com aspiração traria deiscência e mediastinite.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "Câncer de esôfago localmente avançado e ressecável (T3/T4a ou N+), sem metástase. Conduta:",
+          "opcoes": [
+            "Quimiorradioterapia neoadjuvante seguida de esofagectomia",
+            "Esofagectomia isolada imediata",
+            "Ressecção endoscópica",
+            "Prótese paliativa"
+          ],
+          "correta": 0,
+          "explicacao": "Estratégia multimodal: QRT neoadjuvante seguida de cirurgia (conceito clássico do CROSS).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "Lesão muito inicial e superficial do esôfago (T1 bem selecionado). O que considerar?",
+          "opcoes": [
+            "Ressecção endoscópica",
+            "Quimiorradioterapia exclusiva",
+            "Prótese esofágica",
+            "Quimiorradioterapia neoadjuvante obrigatória"
+          ],
+          "correta": 0,
+          "explicacao": "Lesões muito iniciais e bem selecionadas podem ser tratadas por ressecção endoscópica (ou esofagectomia).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        },
+        {
+          "pergunta": "A quimiorradioterapia neoadjuvante tem benefício mais bem estabelecido em:",
+          "opcoes": [
+            "Tumores T3/T4 ou com linfonodos positivos",
+            "Todo tumor T1a",
+            "Tumores T1b/T2 sem linfonodos",
+            "Somente na doença metastática"
+          ],
+          "correta": 0,
+          "explicacao": "Em T1b/T2 o benefício ainda não está estabelecido; a indicação clássica é T3/T4 ou N+.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        },
+        {
+          "pergunta": "Câncer de esôfago com invasão de estrutura vital ou metástase. Qual o objetivo do tratamento?",
+          "opcoes": [
+            "Paliação: aliviar a disfagia, nutrir e controlar sintomas",
+            "Cura com esofagectomia ampliada",
+            "Ressecção endoscópica",
+            "Quimiorradioterapia neoadjuvante e cirurgia"
+          ],
+          "correta": 0,
+          "explicacao": "Invasão de estrutura vital (T4b) ou metástase muda o objetivo para paliação (prótese, radioterapia ou braquiterapia).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        }
+      ]
+    },
+    {
+      "titulo": "Esofagectomia: qual técnica?",
+      "categorias": {
+        "I": "IVOR LEWIS (abdome + tórax, anastomose no tórax)",
+        "M": "McKEOWN (3 campos, anastomose cervical)",
+        "T": "TRANS-HIATAL (sem toracotomia)"
+      },
+      "itens": [
+        {
+          "texto": "Laparotomia + toracotomia direita, sem incisão cervical",
+          "cat": "I",
+          "dica": "Ivor Lewis = transtorácica com anastomose intratorácica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Anastomose intratorácica",
+          "cat": "I",
+          "dica": "Menor taxa de deiscência, mas se vazar a fístula é mediastinal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Se a anastomose vazar: fístula mediastinal de altíssima mortalidade",
+          "cat": "I",
+          "dica": "Anastomose no tórax: vaza menos, mas vazamento é muito grave.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        },
+        {
+          "texto": "Melhor dissecção linfonodal e menor chance de vazamento",
+          "cat": "I",
+          "dica": "Vantagens da esofagectomia transtorácica (Ivor Lewis).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        },
+        {
+          "texto": "Incisões cervical, torácica e abdominal",
+          "cat": "M",
+          "dica": "Esofagectomia em 3 campos com anastomose no pescoço.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Tumor torácico acima da veia ázigos",
+          "cat": "M",
+          "dica": "Anastomose cervical, via de McKeown.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Só incisões cervical e abdominal, sem abrir o tórax",
+          "cat": "T",
+          "dica": "A trans-hiatal evita a toracotomia e anastomosa no pescoço.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Dissecção mediastinal praticamente às cegas",
+          "cat": "T",
+          "dica": "Por isso há pior dissecção linfonodal e mais risco de sangramento.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Pior dissecção linfonodal e maior risco de sangramento",
+          "cat": "T",
+          "dica": "Consequência da dissecção mediastinal às cegas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a grande vantagem da anastomose cervical em relação à intratorácica?",
+          "opcoes": [
+            "Menor gravidade clínica se ocorrer fístula",
+            "Menor taxa de fístula",
+            "Melhor dissecção linfonodal",
+            "Dispensa a laparotomia"
+          ],
+          "correta": 0,
+          "explicacao": "A cervical vaza MAIS, mas a fístula cervical tem baixa mortalidade; a intratorácica vaza menos, mas a fístula mediastinal tem altíssima mortalidade.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        },
+        {
+          "pergunta": "Órgão mais usado para a reconstrução após esofagectomia:",
+          "opcoes": [
+            "Estômago (tubo gástrico)",
+            "Cólon",
+            "Jejuno",
+            "Íleo"
+          ],
+          "correta": 0,
+          "explicacao": "O estômago é o mais usado; o cólon é alternativa.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        },
+        {
+          "pergunta": "Paciente ainda potencialmente curável precisa de ostomia alimentar. Qual a preferência?",
+          "opcoes": [
+            "Jejunostomia",
+            "Gastrostomia",
+            "Esofagostomia cervical",
+            "Nenhuma: só nutrição parenteral"
+          ],
+          "correta": 0,
+          "explicacao": "A jejunostomia preserva o estômago para a futura reconstrução.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        },
+        {
+          "pergunta": "Margem de segurança recomendada na esofagectomia:",
+          "opcoes": [
+            "8 cm",
+            "2 cm",
+            "5 mm",
+            "15 cm"
+          ],
+          "correta": 0,
+          "explicacao": "Margem de 8 cm, porque o esôfago não tem serosa.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 2"
+        },
+        {
+          "pergunta": "Qual estrutura separa o terço médio do inferior do esôfago e orienta a via da esofagectomia?",
+          "opcoes": [
+            "Arco da veia ázigos",
+            "Arco da aorta",
+            "Brônquio fonte esquerdo",
+            "Veia cava superior"
+          ],
+          "correta": 0,
+          "explicacao": "Acima da ázigos: anastomose cervical (McKeown). Abaixo: Ivor Lewis ou trans-hiatal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "Opções de tratamento paliativo no câncer de esôfago avançado:",
+          "opcoes": [
+            "Prótese esofágica, ostomias e, em casos selecionados, esofagectomia",
+            "Linfadenectomia D2",
+            "Ressecção endoscópica",
+            "Apenas observação"
+          ],
+          "correta": 0,
+          "explicacao": "A paliação busca qualidade de vida: prótese, ostomias e esofagectomia paliativa; também radioterapia ou braquiterapia para a disfagia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 4 (rodapé 21)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Câncer gástrico: Lauren intestinal x difuso (caiu 3x SES-PE)",
+      "categorias": {
+        "I": "Tipo INTESTINAL",
+        "D": "Tipo DIFUSO"
+      },
+      "itens": [
+        {
+          "texto": "Forma glândulas",
+          "cat": "I",
+          "dica": "O intestinal tem padrão glandular e forma massa vegetante ou ulcerada.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Células em anel de sinete",
+          "cat": "D",
+          "dica": "Células soltas, sem formar glândula, infiltrando a parede.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Segue a cascata de Correa",
+          "cat": "I",
+          "dica": "Gastrite crônica → atrofia → metaplasia intestinal → displasia → carcinoma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Perda da E-caderina (gene CDH1)",
+          "cat": "D",
+          "dica": "Armadilha 2024.2 Q25: defeito de E-caderina NÃO se encontra no intestinal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Acúmulo de mutações, incluindo APC",
+          "cat": "I",
+          "dica": "Via molecular do intestinal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Associação com tipo sanguíneo A",
+          "cat": "D",
+          "dica": "Armadilha 2023.2 Q28: tipo sanguíneo A é do difuso.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Homem mais velho",
+          "cat": "I",
+          "dica": "Exposição ambiental prolongada explica o perfil.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Mulher mais jovem",
+          "cat": "D",
+          "dica": "Perfil do difuso; em história familiar marcante, pense em CDH1.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Predomina no antro (distal)",
+          "cat": "I",
+          "dica": "O difuso aparece no corpo ou em qualquer região.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Linite plástica (estômago rígido, em couro)",
+          "cat": "D",
+          "dica": "Forma extrema do difuso infiltrativo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Disseminação hematogênica para o fígado",
+          "cat": "I",
+          "dica": "O intestinal vai ao fígado pelo sangue.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Disseminação transmural e peritoneal (carcinomatose precoce)",
+          "cat": "D",
+          "dica": "O difuso se espalha por contiguidade e pelo peritônio.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Melhor prognóstico",
+          "cat": "I",
+          "dica": "O intestinal forma massa e é mais fácil de ver na endoscopia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Pior prognóstico",
+          "cat": "D",
+          "dica": "Cresce infiltrativo, pouco visível na mucosa, e é diagnosticado mais tarde.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Bem diferenciado",
+          "cat": "I",
+          "dica": "O difuso é indiferenciado.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Indiferenciado",
+          "cat": "D",
+          "dica": "O intestinal é bem diferenciado.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "O tipo mais comum",
+          "cat": "I",
+          "dica": "Segundo o resumo, o intestinal é o mais comum.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Instabilidade de microssatélites",
+          "cat": "I",
+          "dica": "Uma das vias moleculares do intestinal, em tumores distais de idosos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Atrofia da mucosa vizinha",
+          "cat": "I",
+          "dica": "No difuso, a mucosa vizinha pode ser normal (2024 Q25).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Alvo da erradicação do H. pylori e da vigilância da metaplasia",
+          "cat": "I",
+          "dica": "Passa por lesões precursoras visíveis; é o que a prevenção alcança.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Câncer gástrico difuso hereditário",
+          "cat": "D",
+          "dica": "Mutação germinativa de CDH1.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na classificação de Lauren, qual item NÃO se encontra no tipo intestinal?",
+          "opcoes": [
+            "Defeito de E-caderina",
+            "Atrofia gástrica",
+            "Metaplasia intestinal",
+            "Associação com H. pylori"
+          ],
+          "correta": 0,
+          "explicacao": "2024.2 Q25: a perda de E-caderina (CDH1) é o mecanismo do difuso.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "pergunta": "O tipo sanguíneo A se associa a qual tipo de Lauren?",
+          "opcoes": [
+            "Difuso",
+            "Intestinal",
+            "Aos dois igualmente",
+            "A nenhum"
+          ],
+          "correta": 0,
+          "explicacao": "2023.2 Q28: tipo sanguíneo A, CDH1, paciente jovem, sexo feminino e anel de sinete são do difuso.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "pergunta": "Paciente com mutação germinativa de CDH1. Conduta classicamente indicada:",
+          "opcoes": [
+            "Gastrectomia total profilática antes dos 30 anos",
+            "Endoscopia a cada 5 anos",
+            "Só erradicar o H. pylori",
+            "Gastrectomia subtotal aos 60 anos"
+          ],
+          "correta": 0,
+          "explicacao": "Altíssima chance de câncer gástrico: candidatos à gastrectomia total profilática antes dos 30 anos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "pergunta": "Qual a ordem da cascata de Correa?",
+          "opcoes": [
+            "Gastrite crônica → atrofia → metaplasia intestinal → displasia → carcinoma",
+            "Metaplasia → gastrite → displasia → atrofia → carcinoma",
+            "Displasia → atrofia → gastrite → carcinoma",
+            "Gastrite → displasia → metaplasia → carcinoma"
+          ],
+          "correta": 0,
+          "explicacao": "É a sequência do tipo intestinal, muitas vezes iniciada pelo H. pylori.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "pergunta": "Em 2024 Q25, pedia-se o que NÃO se relaciona ao tipo difuso. A frase 'ausência de mutação de APC', em relação ao difuso, é:",
+          "opcoes": [
+            "Verdadeira: APC é marca do intestinal, então o difuso não a tem",
+            "Falsa: APC é a marca do difuso",
+            "Irrelevante: APC não existe no estômago",
+            "Marca do linfoma MALT"
+          ],
+          "correta": 0,
+          "explicacao": "Armadilha da dupla negação: negar uma marca do outro tipo é afirmação verdadeira.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "pergunta": "Estômago rígido e pouco distensível na endoscopia, com biópsias superficiais negativas. Interpretação:",
+          "opcoes": [
+            "Não afasta linite plástica: o difuso infiltra abaixo da mucosa",
+            "Afasta neoplasia",
+            "Confirma gastrite atrófica",
+            "Confirma GIST"
+          ],
+          "correta": 0,
+          "explicacao": "Na linite plástica a mucosa pode parecer pouco alterada e biópsias superficiais podem vir negativas (2024.2 Q25).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "pergunta": "Qual destes NÃO é fator de risco para câncer gástrico?",
+          "opcoes": [
+            "Dieta rica em frutas e vegetais frescos",
+            "Alimentos em conserva e defumados",
+            "Doença de Ménétrier",
+            "Gastrectomia parcial prévia"
+          ],
+          "correta": 0,
+          "explicacao": "Fatores de risco: conservas, sal e defumados, história familiar, Ménétrier, gastrite atrófica por H. pylori, tabagismo e gastrectomia parcial.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "pergunta": "Qual afirmação sobre a disseminação nos tipos de Lauren está correta?",
+          "opcoes": [
+            "Intestinal: hematogênica (fígado); difuso: transmural, peritoneal e linfática",
+            "Intestinal: peritoneal; difuso: hematogênica",
+            "Os dois: só linfática",
+            "O difuso nunca causa carcinomatose"
+          ],
+          "correta": 0,
+          "explicacao": "O intestinal vai ao fígado pelo sangue; o difuso se espalha por contiguidade e peritônio, daí a carcinomatose mais precoce.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        }
+      ]
+    },
+    {
+      "titulo": "Borrmann e câncer gástrico precoce",
+      "categorias": {
+        "1": "Borrmann I – vegetante/polipoide",
+        "2": "Borrmann II – ulcerado, bordos elevados",
+        "3": "Borrmann III – ulcerado e infiltrativo",
+        "4": "Borrmann IV – infiltrativo difuso",
+        "5": "Borrmann V – não classificável"
+      },
+      "itens": [
+        {
+          "texto": "Lesão vegetante, polipoide, crescendo para a luz",
+          "cat": "1",
+          "dica": "Classificação macroscópica, vista na endoscopia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Úlcera com bordos elevados e bem delimitados",
+          "cat": "2",
+          "dica": "Ulceração, mas com bordos elevados.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Úlcera que infiltra os planos da parede gástrica",
+          "cat": "3",
+          "dica": "Ulcerado e com infiltração da parede.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Tumor infiltrativo que pode tomar todo o estômago",
+          "cat": "4",
+          "dica": "Pode acometer toda a cavidade gástrica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Linite plástica: estômago perde a distensibilidade",
+          "cat": "4",
+          "dica": "Borrmann IV; histologicamente costuma ser o Lauren difuso.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Neoplasia que não se encaixa em nenhum dos tipos anteriores",
+          "cat": "5",
+          "dica": "Alguns autores usam o tipo V para o que não se classifica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Definição de câncer gástrico precoce (Sociedade Japonesa):",
+          "opcoes": [
+            "Invade no máximo mucosa e submucosa, independentemente de linfonodos",
+            "Restrito à mucosa e sem linfonodos",
+            "Menor que 2 cm, em qualquer profundidade",
+            "Qualquer tumor sem metástase a distância"
+          ],
+          "correta": 0,
+          "explicacao": "O que define é a profundidade (até a submucosa), não os linfonodos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "pergunta": "Qual achado CONTRAINDICA a ressecção endoscópica do câncer gástrico precoce?",
+          "opcoes": [
+            "Histologia indiferenciada",
+            "Lesão limitada à mucosa",
+            "Ausência de ulceração",
+            "Tamanho menor que 2 cm"
+          ],
+          "correta": 0,
+          "explicacao": "Critérios: mucosa, não ulcerado, < 2 cm, sem invasão linfática, bem diferenciado. Basta um faltar para virar gastrectomia com linfadenectomia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "pergunta": "Após ressecção endoscópica curativa de câncer gástrico precoce, como se segue o paciente?",
+          "opcoes": [
+            "Endoscopia de vigilância, pelo risco de lesão metacrônica",
+            "Gastrectomia complementar obrigatória",
+            "Alta sem seguimento",
+            "Quimioterapia adjuvante"
+          ],
+          "correta": 0,
+          "explicacao": "Ressecção em bloco com margens livres já é curativa (2022 Q34); o estômago tratado segue em vigilância endoscópica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "pergunta": "Atualmente, a localização dos tumores gástricos tende a ser:",
+          "opcoes": [
+            "Cada vez mais proximal (corpo, cárdia e fundo)",
+            "Cada vez mais distal (antro)",
+            "Exclusivamente no piloro",
+            "Restrita à pequena curvatura"
+          ],
+          "correta": 0,
+          "explicacao": "Os tumores estão cada vez mais proximais.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "pergunta": "Distribuição histológica das neoplasias gástricas:",
+          "opcoes": [
+            "Adenocarcinoma 95%, linfoma 3%, GIST 1%",
+            "Linfoma 50%, adenocarcinoma 40%",
+            "GIST 30%, adenocarcinoma 60%",
+            "Adenocarcinoma 70%, carcinoide 25%"
+          ],
+          "correta": 0,
+          "explicacao": "O adenocarcinoma domina (95%), seguido de linfoma (3%) e GIST (1%).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "pergunta": "Linite plástica corresponde a qual Borrmann e qual Lauren?",
+          "opcoes": [
+            "Borrmann IV e tipo difuso",
+            "Borrmann I e tipo intestinal",
+            "Borrmann II e tipo intestinal",
+            "Borrmann III e tipo misto"
+          ],
+          "correta": 0,
+          "explicacao": "Infiltrativo difuso (Borrmann IV), forma extrema do difuso de Lauren.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Câncer gástrico: disseminação e estadiamento (caiu 2x SES-PE)",
+      "categorias": {
+        "P": "Via PERITONEAL",
+        "L": "Via LINFÁTICA",
+        "H": "Via HEMATOGÊNICA"
+      },
+      "itens": [
+        {
+          "texto": "Prateleira de Blumer (toque retal)",
+          "cat": "P",
+          "dica": "Carcinomatose acumulada no fundo de saco: estádio IV (2024.2 Q26).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "texto": "Nódulo de Virchow (supraclavicular esquerdo)",
+          "cat": "L",
+          "dica": "Disseminação linfática pelo ducto torácico.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "texto": "Linfonodo de Irish (axila esquerda)",
+          "cat": "L",
+          "dica": "Disseminação linfática.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "texto": "Nódulo da Irmã Maria José (umbigo)",
+          "cat": "P",
+          "dica": "Peritoneal, pelo ligamento redondo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "texto": "Tumor de Krukenberg (ovário, em geral bilateral)",
+          "cat": "P",
+          "dica": "Implante celômico das células que 'caem' na cavidade (o Sprint cita via peritoneal ou linfática).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "texto": "Metástase hepática do tipo intestinal",
+          "cat": "H",
+          "dica": "O intestinal vai ao fígado pelo sangue.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        },
+        {
+          "texto": "Conglomerado linfonodal da pequena curvatura",
+          "cat": "L",
+          "dica": "Primeira cadeia a crescer no estômago (2023 Q22).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "texto": "Carcinomatose precoce do tipo difuso",
+          "cat": "P",
+          "dica": "O difuso se espalha por contiguidade e pelo peritônio.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 5 (rodapé 22)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Prateleira de Blumer no pré-operatório de câncer gástrico significa:",
+          "opcoes": [
+            "Carcinomatose peritoneal: estádio IV, sem ressecção curativa",
+            "Doença local: gastrectomia com D2",
+            "Linfonodo regional: só neoadjuvância",
+            "Achado benigno do toque retal"
+          ],
+          "correta": 0,
+          "explicacao": "2024.2 Q26: a prateleira significa doença metastática e fim da intenção curativa; cirurgia só para paliar obstrução ou sangramento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "pergunta": "Linfonodo perigástrico suspeito na TC de estadiamento de câncer gástrico:",
+          "opcoes": [
+            "Não contraindica a cirurgia; reforça linfadenectomia e tratamento perioperatório",
+            "Contraindica a ressecção",
+            "Indica só quimioterapia paliativa",
+            "Indica ressecção endoscópica"
+          ],
+          "correta": 0,
+          "explicacao": "2023 Q22: linfonodo regional estadia a doença como regional. Metástase hepática ou ascite é que mudariam o objetivo para paliação.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "pergunta": "Para que serve a videolaparoscopia de estadiamento no câncer gástrico avançado?",
+          "opcoes": [
+            "Achar carcinomatose ou implantes que a TC não mostra",
+            "Substituir a endoscopia na biópsia",
+            "Avaliar o T por ultrassom",
+            "Ressecar o tumor primário"
+          ],
+          "correta": 0,
+          "explicacao": "Implantes pequenos escapam da TC; a laparoscopia evita uma laparotomia inútil.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "pergunta": "Qual o melhor exame para avaliar T e N no câncer gástrico?",
+          "opcoes": [
+            "USG endoscópico",
+            "TC de tórax e abdome",
+            "Radiografia contrastada",
+            "CA 19-9"
+          ],
+          "correta": 0,
+          "explicacao": "USG endoscópico para T e N; TC para metástase a distância, ascite e conglomerado linfonodal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a primeira cadeia linfonodal a crescer no câncer gástrico (achado da TC em 2023 Q22)?",
+          "opcoes": [
+            "Pequena curvatura",
+            "Hilo esplênico",
+            "Para-aórtica",
+            "Mesentérica inferior"
+          ],
+          "correta": 0,
+          "explicacao": "O conglomerado da pequena curvatura era o achado real; lobo caudado, fundo e recessos estavam livres.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "pergunta": "Quem confirma a malignidade de um linfonodo suspeito na TC?",
+          "opcoes": [
+            "O exame anatomopatológico",
+            "A própria TC",
+            "O CEA",
+            "O exame físico"
+          ],
+          "correta": 0,
+          "explicacao": "A TC sugere; o anatomopatológico confirma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer gástrico: qual tratamento?",
+      "categorias": {
+        "E": "Ressecção ENDOSCÓPICA",
+        "P": "Gastrectomia PARCIAL + linfadenectomia",
+        "T": "Gastrectomia TOTAL + linfadenectomia",
+        "X": "Sem cirurgia curativa (paliação)"
+      },
+      "itens": [
+        {
+          "texto": "Restrito à mucosa, não ulcerado, < 2 cm, bem diferenciado e sem invasão linfática",
+          "cat": "E",
+          "dica": "Critérios da ressecção endoscópica do câncer precoce.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "texto": "Adenocarcinoma bem diferenciado, distal",
+          "cat": "P",
+          "dica": "Gastrectomia parcial exige margem de 5 a 6 cm.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4"
+        },
+        {
+          "texto": "Tumor proximal (corpo, fundo, cárdia)",
+          "cat": "T",
+          "dica": "Proximais vão para gastrectomia total.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4"
+        },
+        {
+          "texto": "Tumor indiferenciado ou mal diferenciado",
+          "cat": "T",
+          "dica": "Indiferenciados vão para gastrectomia total.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 4"
+        },
+        {
+          "texto": "Mutação germinativa de CDH1 (profilaxia)",
+          "cat": "T",
+          "dica": "Gastrectomia total profilática antes dos 30 anos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 3"
+        },
+        {
+          "texto": "Siewert III (subcárdico)",
+          "cat": "T",
+          "dica": "Gastrectomia total com esôfago distal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Prateleira de Blumer",
+          "cat": "X",
+          "dica": "Carcinomatose: estádio IV; cirurgia só para paliar.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 8 (rodapé 25)"
+        },
+        {
+          "texto": "Metástase hepática, mesmo única",
+          "cat": "X",
+          "dica": "Estádio IV: quimioterapia paliativa; não se importa a lógica do colorretal (2026 Q21).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Câncer gástrico ressecável, T2 ou mais, ou com linfonodo positivo. Tratamento:",
+          "opcoes": [
+            "Quimioterapia perioperatória (FLOT) + gastrectomia com linfadenectomia",
+            "Gastrectomia isolada, sem quimioterapia",
+            "Ressecção endoscópica",
+            "Quimioterapia paliativa exclusiva"
+          ],
+          "correta": 0,
+          "explicacao": "T2+ ou N+ ressecável recebe tratamento perioperatório (FLOT: antes e depois da cirurgia).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "Adenocarcinoma gástrico com metástase hepática única. Conduta:",
+          "opcoes": [
+            "Quimioterapia paliativa (estádio IV)",
+            "Gastrectomia + hepatectomia curativa, como no colorretal",
+            "Neoadjuvância e ressecção",
+            "Ressecção endoscópica"
+          ],
+          "correta": 0,
+          "explicacao": "2026 Q21: metástase hepática no estômago e na junção não admite plano curativo; chamar a QT de neoadjuvância seria contradição.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "Qual a linfadenectomia padrão no Brasil na gastrectomia por adenocarcinoma?",
+          "opcoes": [
+            "D2",
+            "D0",
+            "D1",
+            "D4"
+          ],
+          "correta": 0,
+          "explicacao": "D1, D2, D3 indicam quantas cadeias são ressecadas; a D2 é a padrão no Brasil.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "pergunta": "Úlcera gástrica na cárdia (localização atípica). Conduta:",
+          "opcoes": [
+            "Tratar como câncer até prova em contrário: biópsias múltiplas de bordas e fundo",
+            "IBP e alta",
+            "Gastrectomia imediata sem biópsia",
+            "Erradicar H. pylori, sem reavaliar"
+          ],
+          "correta": 0,
+          "explicacao": "2023.2 Q23: úlcera benigna mora na pequena curvatura, incisura, antro e bulbo; fora disso, a suspeita de neoplasia sobe.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "pergunta": "Por que toda úlcera gástrica é biopsiada e reavaliada depois do tratamento?",
+          "opcoes": [
+            "Porque o câncer não cicatriza com IBP",
+            "Porque o IBP pode causar câncer",
+            "Para dosar gastrina",
+            "Para pesquisar GIST"
+          ],
+          "correta": 0,
+          "explicacao": "A reavaliação flagra a lesão maligna que persiste apesar do tratamento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Junção esofagogástrica: Siewert (caiu 3x SES-PE)",
+      "categorias": {
+        "1": "Siewert I",
+        "2": "Siewert II",
+        "3": "Siewert III"
+      },
+      "itens": [
+        {
+          "texto": "Epicentro entre 1 e 5 cm ACIMA da JEG",
+          "cat": "1",
+          "dica": "A referência é o epicentro do tumor.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Epicentro entre 1 cm acima e 2 cm abaixo da JEG",
+          "cat": "2",
+          "dica": "Cárdia verdadeira.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Epicentro entre 2 e 5 cm ABAIXO da JEG",
+          "cat": "3",
+          "dica": "Subcárdico, já no estômago.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Esôfago distal, em geral sobre Barrett",
+          "cat": "1",
+          "dica": "Comporta-se como esôfago.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Cárdia verdadeira, junto à linha Z",
+          "cat": "2",
+          "dica": "Comportamento misto.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Subcárdico: drena e se dissemina como câncer gástrico",
+          "cat": "3",
+          "dica": "Comporta-se como estômago.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Tratado com esofagectomia",
+          "cat": "1",
+          "dica": "Siewert I puxa para o esôfago.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Gastrectomia total com ressecção do esôfago distal",
+          "cat": "3",
+          "dica": "Siewert III puxa para o estômago.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Zona de decisão: depende da extensão para cima e para baixo",
+          "cat": "2",
+          "dica": "Escolha entre esofagectomia e gastrectomia ampliada.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "Esofagectomia com ressecção do fundo/gastrectomia proximal",
+          "cat": "2",
+          "dica": "Doença dos dois lados: margem nos dois órgãos (2026.2 Q38).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "texto": "O tipo que NÃO indica esofagectomia",
+          "cat": "3",
+          "dica": "2024.2 Q24: o tipo III pedia gastrectomia total.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tumor com epicentro junto à linha Z, invadindo o esôfago distal e o fundo gástrico. Cirurgia:",
+          "opcoes": [
+            "Esofagectomia (trans-hiatal ou transtorácica) com ressecção do fundo gástrico e linfadenectomia",
+            "Gastrectomia total isolada",
+            "Esofagectomia sem tocar o estômago",
+            "Ressecção endoscópica"
+          ],
+          "correta": 0,
+          "explicacao": "2026.2 Q38: Siewert II com doença dos dois lados exige margem nos dois órgãos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "Qual tipo de Siewert NÃO indica esofagectomia?",
+          "opcoes": [
+            "Tipo III",
+            "Tipo I",
+            "Tipo II",
+            "Todos indicam"
+          ],
+          "correta": 0,
+          "explicacao": "2024.2 Q24: o tipo III se trata com gastrectomia total e ressecção do esôfago distal pela via abdominal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "Tumor Siewert II com metástase hepática. Conduta:",
+          "opcoes": [
+            "Quimioterapia paliativa",
+            "Neoadjuvância seguida de esofagectomia",
+            "Ressecção em bloco da JEG e do fígado",
+            "Esofagectomia curativa direta"
+          ],
+          "correta": 0,
+          "explicacao": "2026 Q21: M1 é estádio IV e retira a intenção curativa.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "Qual a referência para classificar um tumor pela classificação de Siewert?",
+          "opcoes": [
+            "O epicentro do tumor em relação à JEG",
+            "A borda proximal do tumor",
+            "O tamanho total do tumor",
+            "A presença de Barrett"
+          ],
+          "correta": 0,
+          "explicacao": "Siewert classifica pelo epicentro.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "Siewert III com invasão do baço e linfonodos positivos, ressecável. Conduta:",
+          "opcoes": [
+            "Tratamento perioperatório e ressecção em bloco",
+            "Paliação exclusiva",
+            "Ressecção endoscópica",
+            "Radioterapia exclusiva"
+          ],
+          "correta": 0,
+          "explicacao": "T4b ressecável e N+: neoadjuvância/perioperatório e ressecção em bloco.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        },
+        {
+          "pergunta": "O adenocarcinoma da junção esofagogástrica nasce do mesmo terreno de:",
+          "opcoes": [
+            "Refluxo, Barrett e obesidade",
+            "Álcool e tabaco apenas",
+            "HPV",
+            "Acalasia chagásica"
+          ],
+          "correta": 0,
+          "explicacao": "É o tipo histológico que sobe nos países ricos, enquanto o epidermoide cai.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 7 (rodapé 24)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ GIST x adenocarcinoma gástrico (caiu 3x SES-PE)",
+      "categorias": {
+        "G": "GIST",
+        "A": "ADENOCARCINOMA gástrico"
+      },
+      "itens": [
+        {
+          "texto": "Origem nas células intersticiais de Cajal (camada muscular)",
+          "cat": "G",
+          "dica": "Células marca-passo da motilidade.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Origem na mucosa",
+          "cat": "A",
+          "dica": "Lesão mucosa, com biópsia diagnóstica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "CD117 (c-KIT) e DOG1",
+          "cat": "G",
+          "dica": "Viu CD117, c-KIT ou DOG1: GIST.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "HER2",
+          "cat": "A",
+          "dica": "Marcador do adenocarcinoma gástrico avançado (armadilha 2024.2 Q37).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Massa subepitelial umbilicada, com mucosa íntegra por cima",
+          "cat": "G",
+          "dica": "A umbilicação é uma ulceração no topo, e é ela que sangra.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Lesão mucosa ulcerada",
+          "cat": "A",
+          "dica": "Aspecto endoscópico do adenocarcinoma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Biópsia endoscópica comum frequentemente inespecífica",
+          "cat": "G",
+          "dica": "A biópsia comum só alcança a mucosa (2025 Q34).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Disseminação hematogênica para fígado e peritônio, raramente linfonodo",
+          "cat": "G",
+          "dica": "Por isso não se faz linfadenectomia de rotina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Disseminação linfática",
+          "cat": "A",
+          "dica": "Exige linfadenectomia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Linfadenectomia D2 obrigatória",
+          "cat": "A",
+          "dica": "Armadilha 2026 Q34: pedir linfadenectomia no GIST confunde com adenocarcinoma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Ressecção com margem livre e cápsula íntegra (em cunha)",
+          "cat": "G",
+          "dica": "Preserva o estômago; sem romper o tumor.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Responde ao imatinibe",
+          "cat": "G",
+          "dica": "Inibidor de tirosina-quinase, para tumores que expressam KIT.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Quimioterapia e radioterapia convencionais não funcionam",
+          "cat": "G",
+          "dica": "O tratamento sistêmico é o imatinibe.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Risco definido por tamanho e índice mitótico",
+          "cat": "G",
+          "dica": "Também localização e ruptura; decide o imatinibe adjuvante.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "texto": "Mutação ativadora de KIT ou PDGFRA",
+          "cat": "G",
+          "dica": "A maioria tem mutação de KIT; parte, de PDGFRA (2024.2 Q37).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual exame confirma o GIST e escolhe o tratamento?",
+          "opcoes": [
+            "Imuno-histoquímica com CD117 (c-KIT)",
+            "Cromogranina",
+            "HER2",
+            "CK7 e CK19"
+          ],
+          "correta": 0,
+          "explicacao": "2024.2 Q37: o tumor que expressa KIT responde ao imatinibe. Cromogranina (neuroendócrino), CK7 (colangiocarcinoma) e HER2 (adenocarcinoma) são de outros tumores.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "pergunta": "Lesão subepitelial gástrica umbilicada com biópsia comum normal. Como obter amostra adequada?",
+          "opcoes": [
+            "Ecoendoscopia com punção",
+            "Repetir biópsia superficial e tranquilizar",
+            "Dispensar biópsia e observar",
+            "Gastrectomia total imediata"
+          ],
+          "correta": 0,
+          "explicacao": "2025 Q34: mucosa normal na biópsia significa que o tumor não foi alcançado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "pergunta": "GIST gástrico localizado. Cirurgia padrão:",
+          "opcoes": [
+            "Ressecção com margens livres e cápsula íntegra, sem linfadenectomia",
+            "Gastrectomia total com D2",
+            "Linfadenectomia D3",
+            "Enucleação com abertura da cápsula"
+          ],
+          "correta": 0,
+          "explicacao": "2026 Q34: cunha ou gastrectomia parcial costuma bastar; GIST raramente vai a linfonodos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "pergunta": "GIST com sangramento refratário ao tratamento endoscópico, ressangramento em < 48 h e TC sem outras lesões:",
+          "opcoes": [
+            "Cirurgia: diagnóstica, terapêutica e hemostática",
+            "Imatinibe e observação",
+            "Nova endoscopia em 1 mês",
+            "Quimioterapia convencional"
+          ],
+          "correta": 0,
+          "explicacao": "2025 Q34 e 2026 Q34: a operação resolve as três coisas ao mesmo tempo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "pergunta": "Quando o C-KIT vem negativo ou fraco, qual marcador se pesquisa?",
+          "opcoes": [
+            "DOG1",
+            "CEA",
+            "Alfafetoproteína",
+            "Cromogranina"
+          ],
+          "correta": 0,
+          "explicacao": "DOG1 é o marcador complementar do GIST.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "pergunta": "Indicações do imatinibe no GIST:",
+          "opcoes": [
+            "Tumor de alto risco (adjuvante), metastático ou irressecável",
+            "Todo GIST após ressecção, sem olhar o risco",
+            "Somente GIST menor que 2 cm",
+            "Nunca: GIST não responde a drogas"
+          ],
+          "correta": 0,
+          "explicacao": "O laudo define o risco; neoadjuvante para tumor localmente avançado ou ressecção mutilante.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "pergunta": "Quais dados do laudo definem o risco de recidiva do GIST?",
+          "opcoes": [
+            "Tamanho, localização, índice mitótico e ruptura",
+            "Apenas linfonodos comprometidos",
+            "CEA e CA 19-9",
+            "Tipo sanguíneo"
+          ],
+          "correta": 0,
+          "explicacao": "Todo GIST tem potencial maligno; esses dados decidem o imatinibe adjuvante.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        },
+        {
+          "pergunta": "Diferencial de sangramento gástrico: vaso exposto, sem massa, tratado com sutura ou ressecção do vaso.",
+          "opcoes": [
+            "Lesão de Dieulafoy",
+            "GIST",
+            "Adenocarcinoma polipoide",
+            "Linfoma MALT"
+          ],
+          "correta": 0,
+          "explicacao": "Dieulafoy é vaso exposto sem massa; o adenocarcinoma polipoide é lesão mucosa com biópsia positiva.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 6 (rodapé 23)"
+        }
+      ]
+    },
+    {
+      "titulo": "Linfoma gástrico",
+      "categorias": {
+        "D": "Linfoma DIFUSO de grandes células B",
+        "M": "Linfoma MALT"
+      },
+      "itens": [
+        {
+          "texto": "O linfoma gástrico mais comum",
+          "cat": "D",
+          "dica": "Difuso de grandes células B, seguido pelo MALT.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Pior prognóstico",
+          "cat": "D",
+          "dica": "O difuso de grandes células B é o mais comum e o de pior prognóstico.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Associado ao H. pylori",
+          "cat": "M",
+          "dica": "O MALT tem associação com H. pylori.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Pode regredir só com a erradicação do H. pylori (até 75%)",
+          "cat": "M",
+          "dica": "Tratar o H. pylori erradica a lesão em até 75%.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Sítio extranodal mais acometido pelos linfomas:",
+          "opcoes": [
+            "Estômago",
+            "Intestino delgado",
+            "Fígado",
+            "Pele"
+          ],
+          "correta": 0,
+          "explicacao": "Quando o linfoma acomete sítio extranodal, o mais comum é o estômago.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "pergunta": "Tratamento do linfoma gástrico:",
+          "opcoes": [
+            "Quimioterapia (R-CHOP ou CHOP), com cirurgia reservada",
+            "Gastrectomia total com D2 como primeira linha",
+            "Somente radioterapia",
+            "Somente observação"
+          ],
+          "correta": 0,
+          "explicacao": "Tratamento multimodal com quimioterapia, com ou sem cirurgia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "pergunta": "Papel atual da cirurgia no linfoma gástrico:",
+          "opcoes": [
+            "Recorrência sintomática, falha de tratamento e complicações (sangramento, obstrução, perfuração)",
+            "Tratamento de primeira linha",
+            "Estadiamento obrigatório",
+            "Nenhum, em nenhuma situação"
+          ],
+          "correta": 0,
+          "explicacao": "A cirurgia ficou reservada a essas situações.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "pergunta": "Linfoma MALT gástrico com H. pylori positivo. Primeira medida:",
+          "opcoes": [
+            "Erradicar o H. pylori",
+            "Gastrectomia total",
+            "Radioterapia",
+            "Esofagectomia"
+          ],
+          "correta": 0,
+          "explicacao": "A erradicação do H. pylori elimina a lesão em até 75% dos casos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Tumores neuroendócrinos pancreáticos",
+      "categorias": {
+        "V": "VIPoma",
+        "I": "Insulinoma",
+        "G": "Glucagonoma",
+        "S": "Somatostatinoma"
+      },
+      "itens": [
+        {
+          "texto": "Diarreia secretória volumosa (cólera pancreática)",
+          "cat": "V",
+          "dica": "Excesso de VIP (peptídeo intestinal vasoativo).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Diarreia com hipocalemia, acidose metabólica e hipocloridria",
+          "cat": "V",
+          "dica": "Síndrome da cólera pancreática.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        },
+        {
+          "texto": "Corpo e cauda, maioria maligna, com diarreia aquosa",
+          "cat": "V",
+          "dica": "VIPoma: corpo e cauda; maioria maligno.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Tríade de Whipple",
+          "cat": "I",
+          "dica": "Sintomas de hipoglicemia + glicemia baixa + reversão com glicose.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Peptídeo C e pró-insulina elevados na hipoglicemia",
+          "cat": "I",
+          "dica": "Hipoglicemia real, por produção endógena.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Maioria benigna",
+          "cat": "I",
+          "dica": "Os outros TNE da lista são majoritariamente malignos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Enucleação em lesão pequena longe do ducto",
+          "cat": "I",
+          "dica": "Enucleação fica para lesões pequenas, sobretudo insulinomas.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "texto": "4 D: diabetes, dermatite, TVP e depressão",
+          "cat": "G",
+          "dica": "Também perda de peso e deficiência vitamínica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Hiperglicemia, malignidade em 50-80%",
+          "cat": "G",
+          "dica": "Excesso de glucagon.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Esteatorreia, diabetes, hipocloridria e colelitíase",
+          "cat": "S",
+          "dica": "A somatostatina inibe vários hormônios.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Inibe insulina, glucagon, gastrina, VIP, CCK e secretina",
+          "cat": "S",
+          "dica": "Hormônio regulador negativo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "texto": "Maligno em 90% dos casos",
+          "cat": "S",
+          "dica": "O mais maligno da lista.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que compõe a tríade de Whipple?",
+          "opcoes": [
+            "Sintomas de hipoglicemia, glicemia baixa e melhora com glicose",
+            "Diarreia, hipocalemia e acloridria",
+            "Diabetes, dermatite e TVP",
+            "Esteatorreia, diabetes e colelitíase"
+          ],
+          "correta": 0,
+          "explicacao": "É a tríade do insulinoma.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "pergunta": "Hipoglicemia com peptídeo C e pró-insulina elevados sugere:",
+          "opcoes": [
+            "Insulinoma (produção endógena)",
+            "Uso de insulina exógena",
+            "Glucagonoma",
+            "Somatostatinoma"
+          ],
+          "correta": 0,
+          "explicacao": "Peptídeo C e pró-insulina altos indicam hipoglicemia real por insulina endógena.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "pergunta": "Tumor neuroendócrino pancreático não funcionante de 3,8 cm em corpo/cauda. Conduta:",
+          "opcoes": [
+            "Ressecção: pancreatectomia distal, com ou sem esplenectomia",
+            "Observação",
+            "Enucleação",
+            "Análogo de somatostatina isolado"
+          ],
+          "correta": 0,
+          "explicacao": "2024 Q30: sem síndrome hormonal, quem decide é o tamanho; 3,8 cm está muito acima da faixa de observação.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "pergunta": "Qual o primeiro passo diante de um tumor neuroendócrino pancreático?",
+          "opcoes": [
+            "Definir se é funcionante",
+            "Duodenopancreatectomia imediata",
+            "Dosar CA 19-9",
+            "Biópsia hepática"
+          ],
+          "correta": 0,
+          "explicacao": "Sem hipoglicemia, diarreia aquosa, úlceras ou outra síndrome, é não funcionante, e o tamanho decide a cirurgia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "pergunta": "TNE na cabeça do pâncreas com indicação de ressecção. Operação:",
+          "opcoes": [
+            "Duodenopancreatectomia",
+            "Pancreatectomia distal",
+            "Gastrectomia total",
+            "Colecistectomia"
+          ],
+          "correta": 0,
+          "explicacao": "A localização escolhe a operação: cabeça → duodenopancreatectomia; corpo e cauda → pancreatectomia distal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 10 (rodapé 27)"
+        },
+        {
+          "pergunta": "Qual destes TNE pancreáticos tem a maior taxa de malignidade?",
+          "opcoes": [
+            "Somatostatinoma",
+            "Insulinoma",
+            "Glucagonoma",
+            "VIPoma"
+          ],
+          "correta": 0,
+          "explicacao": "Somatostatinoma: 90% malignos. Glucagonoma 50-80%; VIPoma maioria maligna; insulinoma maioria benigna.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 6"
+        },
+        {
+          "pergunta": "Diarreia aquosa volumosa, hipocalemia e hipocloridria (cólera pancreática) são causadas por:",
+          "opcoes": [
+            "VIPoma",
+            "Insulinoma",
+            "Somatostatinoma",
+            "Glucagonoma"
+          ],
+          "correta": 0,
+          "explicacao": "Excesso de VIP.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO' · pág. 5"
+        }
+      ]
+    }
+  ]
+}

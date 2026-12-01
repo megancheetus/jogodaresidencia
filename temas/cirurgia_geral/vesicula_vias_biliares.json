@@ -1,0 +1,1027 @@
+{
+  "titulo": "Vesícula e Vias Biliares - Cirurgia Geral (SES-PE)",
+  "blocos": [
+    {
+      "titulo": "★ Colelitíase assintomática: opera ou observa? (caiu 3x SES-PE)",
+      "categorias": {
+        "O": "OPERA (exceção clara)",
+        "P": "PESA a favor de operar",
+        "N": "NÃO opera (observar)"
+      },
+      "itens": [
+        {
+          "texto": "Doença hemolítica (falciforme, esferocitose)",
+          "cat": "O",
+          "dica": "Cálculos pigmentares, pequenos e múltiplos, que migram: colecistite, coledocolitíase e pancreatite.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241) | PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Cálculo acima de 2,5 a 3 cm",
+          "cat": "O",
+          "dica": "Cálculo volumoso fica na vesícula e se associa a câncer de vesícula.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Vesícula em porcelana",
+          "cat": "O",
+          "dica": "Parede calcificada = risco de neoplasia.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241) | PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Pólipo associado ao cálculo",
+          "cat": "O",
+          "dica": "Potencial de malignização.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241) | PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Microlitíase / microcálculos",
+          "cat": "O",
+          "dica": "Atravessa o cístico, obstrui a papila de forma transitória e causa pancreatite. Os DOIS extremos de tamanho contam.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241) | PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Anomalia congênita (ex.: vesícula duplicada)",
+          "cat": "O",
+          "dica": "Exceção que indica cirurgia.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Transplante programado",
+          "cat": "O",
+          "dica": "Complicação grave sob imunossupressão: opera ANTES.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "texto": "Paciente com lesão medular",
+          "cat": "O",
+          "dica": "Listado entre as indicações no assintomático (resumo aprofundado).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Esferocitose com indicação de esplenectomia e vesícula litiásica",
+          "cat": "O",
+          "dica": "Vesícula sai no MESMO tempo, por laparoscopia (2026 Q23). Tirar o baço não dissolve cálculos já formados.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "texto": "Complicação prévia (pancreatite ou colecistite)",
+          "cat": "O",
+          "dica": "Pegadinha: já NÃO é assintomático. Opera.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "texto": "Ancestralidade de alto risco para câncer de vesícula",
+          "cat": "P",
+          "dica": "Incidência elevada de câncer de vesícula: pesa na decisão.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241)"
+        },
+        {
+          "texto": "Trabalho embarcado, expedições ou moradia remota",
+          "cat": "P",
+          "dica": "Sem acesso a cirurgia na complicação: a ocupação entra na decisão (2022 Q21).",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 2 (rodapé 242)"
+        },
+        {
+          "texto": "Paciente jovem com alguma exceção presente",
+          "cat": "P",
+          "dica": "A idade sozinha não indica, mas décadas pela frente reforçam a balança quando há exceção.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "texto": "Cálculo de 8 mm em jovem sem doença",
+          "cat": "N",
+          "dica": "Nenhuma exceção: conduta expectante.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "texto": "Cálculo de 2 cm, sem outra exceção",
+          "cat": "N",
+          "dica": "Número perto do corte (2026.2 Q22): a exceção é ACIMA de 2,5 a 3 cm.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 2 (rodapé 20)"
+        },
+        {
+          "texto": "Achado de colelitíase no intraoperatório de outra cirurgia (sem exceção)",
+          "cat": "N",
+          "dica": "Armadilha 2026.2 Q22: oportunidade cirúrgica NÃO é indicação. Cavidade aberta não muda o risco da doença.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 2 (rodapé 20)"
+        },
+        {
+          "texto": "Idoso frágil assintomático",
+          "cat": "N",
+          "dica": "Idade e expectativa de vida pesam: o idoso frágil enfraquece a indicação.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241)"
+        },
+        {
+          "texto": "Homem de 25 anos, cálculos no USG, sem cólica, sem fatores de risco",
+          "cat": "N",
+          "dica": "Regra = expectante. A maioria nunca terá sintoma, e a cólica biliar avisa antes da complicação.",
+          "fonte": "PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241) | PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a conduta REGRA na colelitíase assintomática?",
+          "opcoes": [
+            "Expectante (observar)",
+            "Colecistectomia eletiva para todos",
+            "Ácido ursodesoxicólico",
+            "Colecistectomia de urgência"
+          ],
+          "correta": 0,
+          "explicacao": "Regra = expectante: a maioria nunca terá sintoma, e operar todos exporia muitos pacientes a lesão de via biliar, sangramento e infecção.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241)"
+        },
+        {
+          "pergunta": "Em 2022 Q21, qual alternativa estava ERRADA sobre colelitíase assintomática?",
+          "opcoes": [
+            "Ocupação, ancestralidade e tamanho do cálculo não influenciam a decisão",
+            "Trabalho remoto pesa a favor de operar",
+            "Microcálculos pesam a favor de operar",
+            "A conduta regra é expectante"
+          ],
+          "correta": 0,
+          "explicacao": "Armadilha: negar o peso de uma exceção. Alternativa que diz que uma exceção não influencia está errada.",
+          "fonte": "PDF 1 'Vesícula específico ses pe 1' · pág. 2 (rodapé 242) | PDF 2 'Vesícula específico ses pe  2' · pág. 2 (rodapé 20)"
+        },
+        {
+          "pergunta": "A partir de qual tamanho o cálculo vira exceção que indica cirurgia no assintomático?",
+          "opcoes": [
+            "Acima de 2,5 a 3 cm",
+            "Acima de 1 cm",
+            "Acima de 2 cm",
+            "Acima de 5 cm"
+          ],
+          "correta": 0,
+          "explicacao": "Acima de 2,5 a 3 cm (risco de câncer). Em 2026.2 Q22, o cálculo de 2 cm ficava de fora.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) e pág. 2 | PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "pergunta": "Por que microcálculos pesam a favor da colecistectomia?",
+          "opcoes": [
+            "Atravessam o cístico e causam pancreatite biliar",
+            "Associam-se a câncer de vesícula",
+            "Calcificam a parede",
+            "Causam íleo biliar"
+          ],
+          "correta": 0,
+          "explicacao": "O cálculo minúsculo obstrui a papila de forma transitória e causa pancreatite. Armadilha: achar que só cálculo grande importa.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19) | PDF 1 'Vesícula específico ses pe 1' · pág. 1 (rodapé 241)"
+        },
+        {
+          "pergunta": "Paciente com esferocitose, indicação de esplenectomia e vesícula com cálculos. Conduta?",
+          "opcoes": [
+            "Esplenectomia + colecistectomia no mesmo tempo, por laparoscopia",
+            "Só esplenectomia, pois ela dissolve os cálculos",
+            "Esplenectomia e observar a vesícula",
+            "Colecistectomia só se houver sintoma"
+          ],
+          "correta": 0,
+          "explicacao": "2026 Q23: uma anestesia, uma internação. Retirar o baço interrompe a hemólise, mas não dissolve os cálculos existentes.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "pergunta": "No caso de esferocitose pré-operatório, qual a função da colangiorressonância?",
+          "opcoes": [
+            "Afastar cálculo no colédoco",
+            "Definir a indicação de colecistectomia",
+            "Avaliar o baço",
+            "Diagnosticar a hemólise"
+          ],
+          "correta": 0,
+          "explicacao": "Ela serve para afastar coledocolitíase; não muda a indicação.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "pergunta": "Doente hemolítico com bilirrubina alta, predomínio INDIRETO e GGT sem padrão colestático. Interpretação?",
+          "opcoes": [
+            "Hemólise, não obstrução",
+            "Coledocolitíase",
+            "Colangite",
+            "Síndrome de Mirizzi"
+          ],
+          "correta": 0,
+          "explicacao": "Leia a fração: indireta + GGT normal = hemólise.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        },
+        {
+          "pergunta": "Quando existe exceção no assintomático, a colecistectomia deve ser:",
+          "opcoes": [
+            "Eletiva, programada",
+            "De urgência",
+            "Só após o primeiro episódio de cólica",
+            "Aberta obrigatoriamente"
+          ],
+          "correta": 0,
+          "explicacao": "O objetivo é prevenir a complicação, não tratá-la.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 2 (rodapé 20)"
+        },
+        {
+          "pergunta": "No falcêmico, por que o diagnóstico de doença biliar costuma atrasar?",
+          "opcoes": [
+            "A dor da crise vaso-oclusiva abdominal se confunde com dor biliar",
+            "O USG não vê cálculos pigmentados",
+            "Não há icterícia",
+            "Os cálculos são radiopacos"
+          ],
+          "correta": 0,
+          "explicacao": "2026.2 Q22: crise vaso-oclusiva abdominal imita dor biliar.",
+          "fonte": "PDF 2 'Vesícula específico ses pe  2' · pág. 1 (rodapé 19)"
+        }
+      ]
+    },
+    {
+      "titulo": "Tipos de cálculo biliar",
+      "categorias": {
+        "C": "Colesterol",
+        "P": "Pigmentado PRETO",
+        "B": "Pigmentado CASTANHO (brown)"
+      },
+      "itens": [
+        {
+          "texto": "Os mais comuns (~75%)",
+          "cat": "C",
+          "dica": "Colesterol ~75%, pigmentados ~25%.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 2"
+        },
+        {
+          "texto": "Amarelados e geralmente radiotransparentes",
+          "cat": "C",
+          "dica": "Não aparecem bem no RX simples.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 2"
+        },
+        {
+          "texto": "Supersaturação da bile + estase vesicular",
+          "cat": "C",
+          "dica": "Menos sais biliares e fosfolipídeos (micelas) + hipomotilidade.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 2"
+        },
+        {
+          "texto": "Associado a obesidade, sexo feminino e multiparidade",
+          "cat": "C",
+          "dica": "Fatores de risco clássicos da colelitíase.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Associado a hemólise crônica",
+          "cat": "P",
+          "dica": "Mais bilirrubina não conjugada no pool biliar.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        },
+        {
+          "texto": "Bilirrubinato de cálcio, múltiplos, geralmente < 1 cm, formados na vesícula",
+          "cat": "P",
+          "dica": "Preto = vesícula + hemólise.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        },
+        {
+          "texto": "Formados tipicamente no colédoco",
+          "cat": "B",
+          "dica": "Castanho = colédoco / áreas de estase.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        },
+        {
+          "texto": "Relação com infecção crônica da bile (E. coli)",
+          "cat": "B",
+          "dica": "Bactérias desconjugam a bilirrubina.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        },
+        {
+          "texto": "Associado a parasitose biliar (Ascaris)",
+          "cat": "B",
+          "dica": "Regiões endêmicas: estase + infecção.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        },
+        {
+          "texto": "Composição em camadas, mais colesterol que o preto",
+          "cat": "B",
+          "dica": "Bilirrubinato de cálcio alternando com colesterol.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente com anemia falciforme tem cálculos múltiplos e pequenos na vesícula. Tipo mais provável?",
+          "opcoes": [
+            "Pigmentado preto",
+            "Colesterol",
+            "Pigmentado castanho",
+            "Misto de oxalato"
+          ],
+          "correta": 0,
+          "explicacao": "Hemólise crônica → bilirrubinato de cálcio → pigmentado preto, na vesícula.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        },
+        {
+          "pergunta": "Cálculo primário de colédoco associado a infecção biliar e Ascaris. Tipo?",
+          "opcoes": [
+            "Pigmentado castanho",
+            "Pigmentado preto",
+            "Colesterol",
+            "Carbonato de cálcio"
+          ],
+          "correta": 0,
+          "explicacao": "Castanho: colédoco, infecção (E. coli), parasitose.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Qual doença litiásica?",
+      "categorias": {
+        "L": "Colelitíase (cólica biliar)",
+        "E": "Colecistite aguda",
+        "D": "Coledocolitíase",
+        "A": "Colangite"
+      },
+      "itens": [
+        {
+          "texto": "Cálculo na vesícula biliar",
+          "cat": "L",
+          "dica": "Colelitíase = cálculo na vesícula.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Dor em HCD/epigástrio de até 6 horas",
+          "cat": "L",
+          "dica": "Cólica biliar dura até ~6h.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        },
+        {
+          "texto": "Cálculo impactado no cístico/infundíbulo com inflamação",
+          "cat": "E",
+          "dica": "Colecistite.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 5 e 6"
+        },
+        {
+          "texto": "Dor > 6h + febre + sinal de Murphy",
+          "cat": "E",
+          "dica": "Passou de 6h: pense em complicação inflamatória.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "texto": "Cálculo que não se move com a mudança de decúbito no USG",
+          "cat": "E",
+          "dica": "Cálculo impactado = provável colecistite aguda.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3"
+        },
+        {
+          "texto": "Colestase intermitente (flutuante), colúria, acolia, icterícia",
+          "cat": "D",
+          "dica": "Coledocolitíase.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Primária só se surgir > 2 anos após colecistectomia",
+          "cat": "D",
+          "dica": "Primária 10%, secundária (da vesícula) 90%.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Tríade de Charcot: dor em HCD + febre + icterícia",
+          "cat": "A",
+          "dica": "Colangite = obstrução + infecção.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Pêntade de Reynolds: Charcot + hipotensão + confusão mental",
+          "cat": "A",
+          "dica": "Colangite grave: descompressão em até 24h.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Obstrução da via biliar + infecção (geralmente E. coli)",
+          "cat": "A",
+          "dica": "Principal causa: coledocolitíase.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o exame de escolha para diagnóstico de colelitíase?",
+          "opcoes": [
+            "Ultrassonografia",
+            "CPRE",
+            "Tomografia",
+            "Colangiorressonância"
+          ],
+          "correta": 0,
+          "explicacao": "USG: acessível, não invasivo, barato, avalia bem vesícula e vias proximais.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 3 e 5"
+        },
+        {
+          "pergunta": "Principal complicação da CPRE?",
+          "opcoes": [
+            "Pancreatite aguda",
+            "Perfuração duodenal",
+            "Sangramento",
+            "Colangite"
+          ],
+          "correta": 0,
+          "explicacao": "Pancreatite em ~10%. CPRE é padrão-ouro (diagnóstico e terapêutico), mas invasiva.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 4"
+        },
+        {
+          "pergunta": "Imagem de colangiografia em que aparece um endoscópio. Qual exame?",
+          "opcoes": [
+            "CPRE",
+            "Colangiografia intraoperatória",
+            "Colangiorressonância",
+            "Colangiografia transparieto-hepática"
+          ],
+          "correta": 0,
+          "explicacao": "Endoscópio na imagem = CPRE. Pinça de Backhaus = colangiografia intraoperatória.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 4 (endoscópio) e 5 (Backhaus)"
+        },
+        {
+          "pergunta": "Exame que usa a própria bile como contraste, sem gadolínio:",
+          "opcoes": [
+            "Colangiorressonância",
+            "CPRE",
+            "TC com contraste",
+            "Colangiografia intraoperatória"
+          ],
+          "correta": 0,
+          "explicacao": "Colangio-RM: excelente para vias biliares, não invasiva.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 4"
+        },
+        {
+          "pergunta": "Vesícula palpável e INDOLOR em paciente ictérico sugere:",
+          "opcoes": [
+            "Neoplasia periampular (Courvoisier-Terrier)",
+            "Colecistite aguda",
+            "Coledocolitíase",
+            "Colangiocarcinoma proximal"
+          ],
+          "correta": 0,
+          "explicacao": "Obstrução lenta e progressiva distal. Icterícia + vesícula MURCHA = obstrução antes do cístico (colangiocarcinoma proximal).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 2"
+        },
+        {
+          "pergunta": "O que compõe a Tríade de Charcot?",
+          "opcoes": [
+            "Dor em hipocôndrio direito + febre + icterícia",
+            "Aerobilia + cálculo ectópico + obstrução intestinal",
+            "Dor + febre + sinal de Murphy",
+            "Icterícia + vesícula palpável indolor + emagrecimento"
+          ],
+          "correta": 0,
+          "explicacao": "Charcot = dor em HCD + febre + icterícia → colangite. Somando hipotensão + confusão mental vira a Pêntade de Reynolds (colangite grave).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "pergunta": "Paciente com dor em HCD, febre e icterícia. A Tríade de Charcot indica qual diagnóstico?",
+          "opcoes": [
+            "Colangite aguda",
+            "Colecistite aguda",
+            "Coledocolitíase não complicada",
+            "Íleo biliar"
+          ],
+          "correta": 0,
+          "explicacao": "Charcot = colangite (obstrução da via biliar + infecção, geralmente E. coli; principal causa: coledocolitíase).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "pergunta": "Colangite apenas com Tríade de Charcot, estável. Conduta?",
+          "opcoes": [
+            "Antibiótico + descompressão eletiva",
+            "Descompressão imediata < 24h",
+            "Colecistectomia de urgência",
+            "Só antibiótico, sem drenagem"
+          ],
+          "correta": 0,
+          "explicacao": "Com Pêntade de Reynolds: antibiótico + descompressão imediata (até 24h).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8"
+        },
+        {
+          "pergunta": "Método preferencial de descompressão da via biliar na colangite?",
+          "opcoes": [
+            "CPRE",
+            "Drenagem percutânea trans-hepática",
+            "Cirurgia aberta",
+            "Colecistostomia"
+          ],
+          "correta": 0,
+          "explicacao": "CPRE (papilotomia, retirada de cálculo, prótese). Se falhar ou indisponível: drenagem percutânea; cirurgia em casos selecionados.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Preditores de coledocolitíase",
+      "categorias": {
+        "M": "MUITO FORTE (CPRE direto)",
+        "F": "FORTE (CPRM ou USE)",
+        "D": "MODERADO (estratificar)"
+      },
+      "itens": [
+        {
+          "texto": "Cálculo visualizado no colédoco ao USG",
+          "cat": "M",
+          "dica": "Muito forte → CPRE terapêutica.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Colangite clínica",
+          "cat": "M",
+          "dica": "Muito forte.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Bilirrubina total > 4 mg/dL",
+          "cat": "M",
+          "dica": "Muito forte.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Colédoco dilatado > 6 mm",
+          "cat": "F",
+          "dica": "Forte → colangio-RM ou USG endoscópico.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Bilirrubina total entre 1,8 e 4 mg/dL",
+          "cat": "F",
+          "dica": "Forte.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "FA e GGT alteradas ou transaminases alteradas",
+          "cat": "D",
+          "dica": "Moderado.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Idade > 55 anos",
+          "cat": "D",
+          "dica": "Moderado.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "texto": "Pancreatite aguda biliar",
+          "cat": "D",
+          "dica": "Moderado.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Principal exame confirmatório de coledocolitíase em paciente de risco intermediário?",
+          "opcoes": [
+            "Colangiorressonância",
+            "CPRE",
+            "USG abdominal",
+            "TC"
+          ],
+          "correta": 0,
+          "explicacao": "CPRM: não invasiva, alta sensibilidade. CPRE fica reservada para tratamento.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "pergunta": "Sensibilidade aproximada do USG abdominal para coledocolitíase?",
+          "opcoes": [
+            "~60%",
+            "~95%",
+            "~30%",
+            "~80%"
+          ],
+          "correta": 0,
+          "explicacao": "USG é o exame inicial, mas com sensibilidade de ~60%.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        },
+        {
+          "pergunta": "Qual NÃO é indicação de derivação biliodigestiva na coledocolitíase?",
+          "opcoes": [
+            "Cálculo único de 5 mm em colédoco fino",
+            "Colédoco > 1,6-2 cm",
+            "Mais de 6 cálculos",
+            "Coledocolitíase primária"
+          ],
+          "correta": 0,
+          "explicacao": "Derivação: colédoco muito dilatado, > 6 cálculos, intra-hepáticos, primária, falha da endoscopia.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Colecistite: gravidade (Tóquio) e conduta",
+      "categorias": {
+        "1": "Grau I - Leve",
+        "2": "Grau II - Moderada",
+        "3": "Grau III - Grave"
+      },
+      "itens": [
+        {
+          "texto": "Sem disfunção orgânica e sem sinais de doença avançada",
+          "cat": "1",
+          "dica": "Leve.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "texto": "Leucocitose ≥ 18.000",
+          "cat": "2",
+          "dica": "Moderada.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "texto": "Massa palpável / plastrão em QSD",
+          "cat": "2",
+          "dica": "Moderada.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "texto": "Duração > 72 horas",
+          "cat": "2",
+          "dica": "Moderada.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "texto": "Complicação local: empiema, abscesso perivesicular, bilioma",
+          "cat": "2",
+          "dica": "Moderada.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "texto": "Disfunção renal no contexto séptico biliar",
+          "cat": "3",
+          "dica": "Grave = disfunção orgânica.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "texto": "Choque / alteração neurológica / insuficiência respiratória",
+          "cat": "3",
+          "dica": "Grave = disfunção orgânica.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6 e 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Timing mais cobrado da colecistectomia na colecistite aguda?",
+          "opcoes": [
+            "Precoce (48-72h), videolaparoscópica",
+            "Após 4-6 semanas sempre",
+            "Só após 7 dias de antibiótico",
+            "Somente se perfurar"
+          ],
+          "correta": 0,
+          "explicacao": "Tão cedo quanto possível, se o paciente estiver compensado. Estratégia tardia/intervalada: 4-6 semanas.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "pergunta": "Quais são os 3 critérios da Visão Crítica de Segurança (Strasberg) na colecistectomia laparoscópica?",
+          "opcoes": [
+            "Triângulo hepatocístico limpo de gordura e tecido fibroso + terço inferior da vesícula separado do leito hepático + apenas 2 estruturas entrando na vesícula",
+            "Identificar o colédoco + clipar a artéria hepática + colangiografia de rotina",
+            "Ver o ducto hepático comum + o duodeno + o pâncreas",
+            "Abrir a vesícula + retirar os cálculos + drenar o leito"
+          ],
+          "correta": 0,
+          "explicacao": "Visão crítica de segurança: 1) triângulo hepatocístico (de Calot) dissecado; 2) terço inferior da vesícula descolado da placa cística; 3) só DUAS estruturas (ducto cístico e artéria cística) entrando na vesícula. Só então se clipa e secciona.",
+          "fonte": "Fora do material (conhecimento médico geral) - conferir em outra fonte"
+        },
+        {
+          "pergunta": "Qual o principal objetivo da Visão Crítica de Segurança na colecistectomia?",
+          "opcoes": [
+            "Prevenir lesão iatrogênica da via biliar (confundir o colédoco com o cístico)",
+            "Reduzir o tempo cirúrgico",
+            "Evitar a perda de cálculos na cavidade",
+            "Diagnosticar câncer de vesícula"
+          ],
+          "correta": 0,
+          "explicacao": "A causa clássica da lesão de via biliar é a identificação errada do colédoco como cístico. A visão crítica confirma a anatomia antes de clipar.",
+          "fonte": "Fora do material (conhecimento médico geral) - conferir em outra fonte"
+        },
+        {
+          "pergunta": "Durante a colecistectomia, a Visão Crítica de Segurança NÃO é obtida por inflamação intensa. Conduta mais adequada?",
+          "opcoes": [
+            "Estratégia de resgate: colangiografia intraoperatória, colecistectomia subtotal ou conversão",
+            "Clipar a estrutura mais provável e seguir",
+            "Seccionar todas as estruturas do triângulo",
+            "Encerrar sem fazer nada e dar alta"
+          ],
+          "correta": 0,
+          "explicacao": "Sem a visão crítica, não se clipa nada. Opções: colangiografia, técnica fundo-primeiro, colecistectomia subtotal, conversão, ou colecistostomia/Torek se não houver segurança.",
+          "fonte": "Fora do material (conhecimento médico geral) - conferir em outra fonte (Torek e colecistostomia: PDF 3 'Vesícula 3 aprofundado' · pág. 6)"
+        },
+        {
+          "pergunta": "Limites do triângulo hepatocístico, dissecado na Visão Crítica de Segurança:",
+          "opcoes": [
+            "Ducto cístico, ducto hepático comum e borda inferior do fígado",
+            "Colédoco, duodeno e pâncreas",
+            "Artéria hepática própria, veia porta e colédoco",
+            "Ducto cístico, colédoco e duodeno"
+          ],
+          "correta": 0,
+          "explicacao": "Triângulo hepatocístico: cístico + hepático comum + borda hepática. No triângulo de Calot original, o limite superior era a artéria cística. A artéria cística passa por dentro dele.",
+          "fonte": "Fora do material (conhecimento médico geral) - conferir em outra fonte (o nome 'Triângulo de Calot' aparece na figura da PDF 3 'Vesícula 3 aprofundado' · pág. 1)"
+        },
+        {
+          "pergunta": "Colecistite em paciente instável na UTI, sem condição cirúrgica. Conduta?",
+          "opcoes": [
+            "Colecistostomia percutânea",
+            "Colecistectomia de emergência",
+            "Cirurgia de Torek",
+            "Só observar"
+          ],
+          "correta": 0,
+          "explicacao": "Colecistostomia percutânea = ponte em paciente grave ou de alto risco.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "pergunta": "Quando falta margem de segurança na colecistectomia: abrir a vesícula, retirar os cálculos, cauterizar e drenar. Nome?",
+          "opcoes": [
+            "Cirurgia de Torek",
+            "Colecistostomia",
+            "Derivação biliodigestiva",
+            "Enterolitotomia"
+          ],
+          "correta": 0,
+          "explicacao": "Cirurgia de Torek.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "pergunta": "Indicação de colecistectomia de EMERGÊNCIA:",
+          "opcoes": [
+            "Necrose, abscesso de vesícula ou colecistite enfisematosa",
+            "Cólica biliar recorrente",
+            "Cálculo de 3 cm",
+            "Pólipo de 1 cm"
+          ],
+          "correta": 0,
+          "explicacao": "Sinais de necrose, abscesso ou colecistite enfisematosa.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        },
+        {
+          "pergunta": "Cobertura antibiótica na colecistite aguda:",
+          "opcoes": [
+            "Gram-negativos, Gram-positivos e anaeróbios",
+            "Só Gram-positivos",
+            "Só anaeróbios",
+            "Antifúngico"
+          ],
+          "correta": 0,
+          "explicacao": "Suporte + antibiótico de amplo espectro + tratamento definitivo (colecistectomia).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Síndrome de Mirizzi e íleo biliar",
+      "categorias": {
+        "1": "Tipo I",
+        "2": "Tipo II",
+        "3": "Tipo III",
+        "4": "Tipo IV",
+        "5": "Tipo V"
+      },
+      "itens": [
+        {
+          "texto": "Compressão extrínseca do ducto hepático, SEM fístula",
+          "cat": "1",
+          "dica": "Colecistectomia simples (muitas vezes subtotal).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8 (figura na pág. 9)"
+        },
+        {
+          "texto": "Fístula comprometendo até 1/3 da circunferência",
+          "cat": "2",
+          "dica": "Colecistectomia + sutura e/ou coledocoplastia.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8 (figura na pág. 9)"
+        },
+        {
+          "texto": "Fístula comprometendo até 2/3 da circunferência",
+          "cat": "3",
+          "dica": "Colecistectomia + coledocoplastia.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8 (figura na pág. 9)"
+        },
+        {
+          "texto": "Destruição de TODA a circunferência do ducto",
+          "cat": "4",
+          "dica": "Colecistectomia + derivação biliodigestiva (hepaticojejuno em Y-de-Roux).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8 (figura na pág. 9)"
+        },
+        {
+          "texto": "Fístula bilioentérica (ex.: colecistoduodenal)",
+          "cat": "5",
+          "dica": "V-A sem íleo biliar; V-B com íleo biliar.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8 (figura na pág. 9)"
+        },
+        {
+          "texto": "Fístula bilioentérica COM íleo biliar",
+          "cat": "5",
+          "dica": "Tipo V-B.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 8 e 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tríade de Rigler (íleo biliar):",
+          "opcoes": [
+            "Aerobilia + cálculo ectópico + obstrução intestinal",
+            "Dor + febre + icterícia",
+            "Charcot + hipotensão + confusão",
+            "Icterícia + vesícula palpável + emagrecimento"
+          ],
+          "correta": 0,
+          "explicacao": "Em prova: aerobilia + obstrução intestinal = íleo biliar. Melhor exame: TC.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "pergunta": "Idosa com vômitos e distensão. TC: ar nas vias biliares, alças de delgado distendidas com níveis hidroaéreos e imagem calcificada na fossa ilíaca direita. Diagnóstico e nome do achado?",
+          "opcoes": [
+            "Íleo biliar - Tríade de Rigler",
+            "Colangite - Tríade de Charcot",
+            "Síndrome de Bouveret - Tríade de Rigler",
+            "Síndrome de Mirizzi tipo I"
+          ],
+          "correta": 0,
+          "explicacao": "Aerobilia + obstrução intestinal + cálculo ectópico = Tríade de Rigler → íleo biliar (impactação no íleo terminal, perto da FID).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "pergunta": "O que é a Síndrome de Bouveret?",
+          "opcoes": [
+            "Obstrução da saída gástrica por cálculo biliar impactado no duodeno/piloro, via fístula bilioentérica",
+            "Compressão extrínseca do ducto hepático por cálculo no infundíbulo",
+            "Obstrução do íleo terminal por cálculo biliar",
+            "Cálculo primário de colédoco após colecistectomia"
+          ],
+          "correta": 0,
+          "explicacao": "Bouveret é uma variante rara do íleo biliar: o cálculo passa pela fístula colecistoduodenal e impacta no duodeno/piloro, causando obstrução ALTA (vômitos, estase gástrica). Não confundir com Mirizzi (compressão do ducto hepático).",
+          "fonte": "Fora do material (conhecimento médico geral) - conferir em outra fonte"
+        },
+        {
+          "pergunta": "Qual a diferença entre íleo biliar clássico e Síndrome de Bouveret?",
+          "opcoes": [
+            "Local da impactação: íleo terminal (obstrução baixa) x duodeno/piloro (obstrução alta)",
+            "Bouveret não tem fístula bilioentérica",
+            "Íleo biliar ocorre só em jovens",
+            "Bouveret é causada por pólipo"
+          ],
+          "correta": 0,
+          "explicacao": "Os dois têm fístula bilioentérica e cálculo migrado. No Bouveret, a impactação é proximal (saída gástrica), e a endoscopia pode tentar retirar o cálculo antes da cirurgia.",
+          "fonte": "Fora do material (conhecimento médico geral) - conferir em outra fonte (íleo biliar clássico: PDF 3 'Vesícula 3 aprofundado' · pág. 9)"
+        },
+        {
+          "pergunta": "Local mais comum de impactação do cálculo no íleo biliar:",
+          "opcoes": [
+            "Íleo terminal / válvula ileocecal",
+            "Duodeno",
+            "Jejuno proximal",
+            "Sigmoide"
+          ],
+          "correta": 0,
+          "explicacao": "Segmento de menor calibre → obstrução intestinal baixa.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "pergunta": "Primeiro passo no tratamento do íleo biliar:",
+          "opcoes": [
+            "Enterolitotomia (retirar o cálculo)",
+            "Colecistectomia + fechamento da fístula no mesmo ato sempre",
+            "CPRE",
+            "Tratamento conservador"
+          ],
+          "correta": 0,
+          "explicacao": "Prioridade é resolver a obstrução. A correção definitiva costuma ser em 2 tempos (idosos/frágeis).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "pergunta": "Fístula mais frequente no íleo biliar:",
+          "opcoes": [
+            "Colecistoduodenal",
+            "Colecistocólica",
+            "Coledocoduodenal",
+            "Colecistogástrica"
+          ],
+          "correta": 0,
+          "explicacao": "Cálculo volumoso erode a parede e migra pela fístula colecistoduodenal.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Pólipos, anatomia e fisiologia",
+      "categorias": {
+        "S": "Pólipo: OPERA",
+        "N": "Pólipo: NÃO opera (seguir)"
+      },
+      "itens": [
+        {
+          "texto": "Pólipo maior que 1 cm",
+          "cat": "S",
+          "dica": "Indicação de colecistectomia.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "texto": "Pólipo > 6 mm em paciente > 50-60 anos",
+          "cat": "S",
+          "dica": "Fator de risco para malignidade.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "texto": "Pólipo > 6 mm com colangite esclerosante primária",
+          "cat": "S",
+          "dica": "Fator de risco para malignidade.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "texto": "Pólipo > 6 mm em paciente de origem indígena",
+          "cat": "S",
+          "dica": "Fator de risco para malignidade.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "texto": "Pólipo associado a litíase biliar",
+          "cat": "S",
+          "dica": "Opera.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "texto": "Pólipo com crescimento em USG seriado",
+          "cat": "S",
+          "dica": "Opera.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9"
+        },
+        {
+          "texto": "Pólipo de 5 mm, estável, em jovem sem fatores de risco",
+          "cat": "N",
+          "dica": "Seguimento com USG.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 9 (por exclusão: não preenche nenhum critério)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "De qual artéria se origina a artéria cística, na maioria das vezes?",
+          "opcoes": [
+            "Hepática direita",
+            "Hepática esquerda",
+            "Gastroduodenal",
+            "Mesentérica superior"
+          ],
+          "correta": 0,
+          "explicacao": "Tronco celíaco → hepática comum → hepática própria → hepática direita → cística.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 1 e 2"
+        },
+        {
+          "pergunta": "Hormônio que contrai a vesícula e relaxa o esfíncter de Oddi:",
+          "opcoes": [
+            "Colecistoquinina",
+            "Secretina",
+            "Gastrina",
+            "Somatostatina"
+          ],
+          "correta": 0,
+          "explicacao": "CCK. Os sais biliares são reabsorvidos no íleo terminal (circulação êntero-hepática).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 2"
+        },
+        {
+          "pergunta": "Onde a junção biliopancreática desemboca?",
+          "opcoes": [
+            "Papila maior, 2ª porção do duodeno",
+            "1ª porção do duodeno",
+            "3ª porção do duodeno",
+            "Jejuno proximal"
+          ],
+          "correta": 0,
+          "explicacao": "Colédoco + Wirsung → ampola de Vater → papila maior (2ª porção).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 1"
+        },
+        {
+          "pergunta": "Quanto de bile o fígado produz por dia?",
+          "opcoes": [
+            "~800 mL",
+            "~200 mL",
+            "~2 L",
+            "~50 mL"
+          ],
+          "correta": 0,
+          "explicacao": "~800 mL/dia, armazenada na vesícula.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 2"
+        },
+        {
+          "pergunta": "Sinal de Murphy é:",
+          "opcoes": [
+            "Parada súbita da inspiração à compressão do ponto cístico",
+            "Vesícula palpável indolor",
+            "Dor à descompressão em FID",
+            "Equimose periumbilical"
+          ],
+          "correta": 0,
+          "explicacao": "Sinal de inflamação da vesícula (colecistite).",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 2"
+        },
+        {
+          "pergunta": "Fatores de risco de colelitíase, EXCETO:",
+          "opcoes": [
+            "Sexo masculino",
+            "Obesidade",
+            "Multiparidade",
+            "Idade"
+          ],
+          "correta": 0,
+          "explicacao": "Sexo FEMININO é fator de risco. Prevalência de 15-20%; ~80% assintomáticos.",
+          "fonte": "PDF 3 'Vesícula 3 aprofundado' · pág. 5"
+        }
+      ]
+    }
+  ]
+}

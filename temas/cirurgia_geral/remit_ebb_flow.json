@@ -1,0 +1,369 @@
+{
+  "titulo": "REMIT - Resposta Endócrino-Metabólica ao Trauma",
+  "blocos": [
+    {
+      "titulo": "Fases EBB x FLOW",
+      "categorias": {
+        "E": "EBB (1ª fase)",
+        "F": "FLOW (2ª fase)"
+      },
+      "itens": [
+        {"texto": "Hipodinâmica", "cat": "E", "dica": "EBB = tudo 'para baixo': o organismo desacelera."},
+        {"texto": "Hipometabólica", "cat": "E", "dica": "EBB reduz o metabolismo para poupar energia."},
+        {"texto": "Primeiras ~24 horas após o trauma", "cat": "E", "dica": "EBB é a fase inicial e curta (horas até ~24-48h)."},
+        {"texto": "Cursa com choque e hipoperfusão tecidual", "cat": "E", "dica": "EBB: hipovolemia -> choque -> hipoperfusão."},
+        {"texto": "Redução do metabolismo e do consumo de O2", "cat": "E", "dica": "EBB: VO2 diminuído."},
+        {"texto": "Hipovolemia", "cat": "E", "dica": "EBB é a fase da perda volêmica / choque."},
+        {"texto": "Diminuição do débito cardíaco", "cat": "E", "dica": "EBB: DC baixo (hipodinâmica)."},
+        {"texto": "Aumento da resistência vascular periférica (vasoconstrição)", "cat": "E", "dica": "EBB: vasoconstrição compensatória -> RVP aumentada."},
+        {"texto": "Diminuição da temperatura corporal", "cat": "E", "dica": "EBB: hipotermia (metabolismo baixo)."},
+        {"texto": "Diminuição da insulina", "cat": "E", "dica": "EBB: insulina BAIXA. (No FLOW ela sobe, mas há resistência.)"},
+        {"texto": "Nome em inglês significa 'refluxo / maré vazante'", "cat": "E", "dica": "Ebb = maré baixando = tudo diminui."},
+        {"texto": "Prioridade terapêutica: reposição volêmica e restaurar perfusão", "cat": "E", "dica": "EBB = fase do choque -> ressuscitar."},
+
+        {"texto": "Hiperdinâmica", "cat": "F", "dica": "FLOW = tudo 'para cima': o organismo acelera."},
+        {"texto": "Hipermetabólica", "cat": "F", "dica": "FLOW: metabolismo e gasto energético aumentados."},
+        {"texto": "Inicia após a ressuscitação e dura dias a semanas", "cat": "F", "dica": "FLOW vem depois do EBB e é mais longa."},
+        {"texto": "Aumento do débito cardíaco", "cat": "F", "dica": "FLOW: DC alto (hiperdinâmica)."},
+        {"texto": "Diminuição da resistência vascular periférica (vasodilatação)", "cat": "F", "dica": "FLOW: vasodilatação -> RVP diminuída (oposto do EBB)."},
+        {"texto": "Aumento da temperatura corporal", "cat": "F", "dica": "FLOW: hipertermia (metabolismo alto)."},
+        {"texto": "Aumento do consumo de O2", "cat": "F", "dica": "FLOW: VO2 elevado."},
+        {"texto": "Insulina aumentada, porém com resistência periférica à insulina", "cat": "F", "dica": "FLOW: insulina alta + resistência -> hiperglicemia."},
+        {"texto": "Catabolismo proteico e balanço nitrogenado negativo", "cat": "F", "dica": "FLOW (subfase catabólica): perda de massa muscular."},
+        {"texto": "Lipólise e gliconeogênese aumentadas", "cat": "F", "dica": "FLOW: mobilização de substratos para o hipermetabolismo."},
+        {"texto": "Subdivide-se em fase catabólica e fase anabólica", "cat": "F", "dica": "FLOW = catabólica (dias) -> anabólica (semanas, recuperação)."},
+        {"texto": "Na fase anabólica tardia o balanço nitrogenado volta a ficar positivo", "cat": "F", "dica": "Anabolismo tardio (fim do FLOW) = recuperação, balanço positivo."},
+        {"texto": "Nome em inglês significa 'fluxo / maré cheia'", "cat": "F", "dica": "Flow = maré subindo = tudo aumenta."}
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente nas primeiras horas após politrauma, hipotenso, frio, com extremidades vasoconstritas. Em qual fase da REMIT está?",
+          "opcoes": ["EBB", "FLOW - fase catabólica", "FLOW - fase anabólica", "Nenhuma"],
+          "correta": 0,
+          "explicacao": "Choque, hipotermia e vasoconstrição (RVP alta) nas primeiras horas = EBB."
+        },
+        {
+          "pergunta": "Qual o comportamento da RESISTÊNCIA VASCULAR PERIFÉRICA na fase EBB?",
+          "opcoes": ["Aumentada", "Diminuída", "Inalterada", "Oscila"],
+          "correta": 0,
+          "explicacao": "EBB: vasoconstrição compensatória -> RVP aumentada. No FLOW ela cai (vasodilatação)."
+        },
+        {
+          "pergunta": "Como está a INSULINA na fase EBB?",
+          "opcoes": ["Diminuída", "Aumentada com resistência", "Normal", "Aumentada sem resistência"],
+          "correta": 0,
+          "explicacao": "EBB: insulina baixa. FLOW: insulina alta, mas com resistência periférica."
+        },
+        {
+          "pergunta": "Qual par de características define a fase FLOW?",
+          "opcoes": ["Hiperdinâmica e hipermetabólica", "Hipodinâmica e hipometabólica", "Hipodinâmica e hipermetabólica", "Hiperdinâmica e hipometabólica"],
+          "correta": 0,
+          "explicacao": "FLOW = HIPER/HIPER. EBB = HIPO/HIPO."
+        },
+        {
+          "pergunta": "Qual achado é típico da fase FLOW?",
+          "opcoes": ["Balanço nitrogenado negativo", "Diminuição do débito cardíaco", "Hipotermia", "Redução do consumo de O2"],
+          "correta": 0,
+          "explicacao": "Catabolismo proteico com balanço nitrogenado negativo é marca do FLOW (subfase catabólica)."
+        },
+        {
+          "pergunta": "Duração aproximada da fase EBB:",
+          "opcoes": ["Primeiras ~24 horas", "3 a 10 dias", "Semanas a meses", "Somente os primeiros 10 minutos"],
+          "correta": 0,
+          "explicacao": "EBB é curta (primeiras ~24h, podendo chegar a 48h). FLOW dura dias a semanas."
+        },
+        {
+          "pergunta": "Como está o DÉBITO CARDÍACO na fase FLOW?",
+          "opcoes": ["Aumentado", "Diminuído", "Inalterado", "Zero"],
+          "correta": 0,
+          "explicacao": "FLOW é hiperdinâmica: DC aumentado. EBB: DC diminuído."
+        },
+        {
+          "pergunta": "Em quais subfases a fase FLOW se divide?",
+          "opcoes": ["Catabólica e anabólica", "Hipodinâmica e hiperdinâmica", "Aguda e crônica", "Ebb e refluxo"],
+          "correta": 0,
+          "explicacao": "FLOW: catabólica (dias) seguida de anabólica (semanas, recuperação)."
+        },
+        {
+          "pergunta": "Qual destas NÃO é característica da fase EBB?",
+          "opcoes": ["Aumento da temperatura", "Hipovolemia", "Redução do metabolismo", "Aumento da RVP"],
+          "correta": 0,
+          "explicacao": "EBB cursa com DIMINUIÇÃO da temperatura. Aumento da temperatura é do FLOW."
+        }
+      ]
+    },
+
+    {
+      "titulo": "Qual é o hormônio?",
+      "categorias": {
+        "1": "Cortisol",
+        "2": "Glucagon",
+        "3": "ADH",
+        "4": "Aldosterona",
+        "5": "Catecolaminas",
+        "6": "Insulina"
+      },
+      "itens": [
+        {"texto": "O grande hormônio do estresse, um dos primeiros a aumentar na REMIT", "cat": "1", "dica": "Cortisol = hormônio do estresse (eixo hipotálamo-hipófise-adrenal)."},
+        {"texto": "Estimula a síntese hepática de proteínas de fase aguda", "cat": "1", "dica": "Cortisol: proteínas de fase aguda no fígado."},
+        {"texto": "Inibe a síntese proteica (bloqueia o anabolismo)", "cat": "1", "dica": "Cortisol é catabólico: bloqueia o anabolismo."},
+        {"texto": "Liberado pelo eixo hipotálamo-hipófise-adrenal; estimula a gliconeogênese", "cat": "1", "dica": "EHHA -> cortisol -> gliconeogênese."},
+
+        {"texto": "O grande hormônio antagônico da insulina", "cat": "2", "dica": "Glucagon = o 'anti-insulina' por excelência."},
+        {"texto": "Hormônio pancreático que estimula glicogenólise e gliconeogênese, com atividade lipolítica", "cat": "2", "dica": "Glucagon: glicogenólise + gliconeogênese + lipólise."},
+
+        {"texto": "Produz a oligúria esperada no pós-trauma", "cat": "3", "dica": "ADH = antidiurético -> oligúria esperada."},
+        {"texto": "Promove reabsorção de ÁGUA LIVRE", "cat": "3", "dica": "ADH age na água livre; aldosterona retém sódio (e água junto)."},
+        {"texto": "Combate a hipovolemia do trauma retendo água livre", "cat": "3", "dica": "ADH: retenção hídrica para combater a hipovolemia."},
+
+        {"texto": "Retém sódio (e água, consequentemente)", "cat": "4", "dica": "Aldosterona (SRAA): retém Na+ e a água vai junto."},
+        {"texto": "Excreta K+ e H+ em troca do sódio", "cat": "4", "dica": "Aldosterona troca Na+ por K+ e H+."},
+        {"texto": "Pode levar à alcalose metabólica", "cat": "4", "dica": "Aldosterona excreta H+ -> alcalose metabólica."},
+        {"texto": "Liberada pelo SRAA quando cai a perfusão renal", "cat": "4", "dica": "Perfusão renal baixa -> renina -> angiotensina -> aldosterona."},
+
+        {"texto": "Vasoconstrição periférica com centralização do sangue para órgãos vitais", "cat": "5", "dica": "Catecolaminas (simpático): centralização."},
+        {"texto": "Aumentam FC, PA e débito cardíaco", "cat": "5", "dica": "Catecolaminas: resposta cardiovascular do simpático."},
+        {"texto": "Broncodilatação e aumento da frequência respiratória", "cat": "5", "dica": "Catecolaminas: efeito beta-2 nos brônquios."},
+        {"texto": "Hipotonia / atonia intestinal", "cat": "5", "dica": "Catecolaminas: simpático 'desliga' o intestino."},
+        {"texto": "Liberadas pelo sistema nervoso simpático", "cat": "5", "dica": "Simpático -> adrenalina e noradrenalina."},
+
+        {"texto": "O ÚNICO hormônio que cai na REMIT", "cat": "6", "dica": "Insulina é anabólica, e o trauma é catabólico."},
+        {"texto": "Principal hormônio anabólico", "cat": "6", "dica": "Insulina = anabolismo; por isso cai no estresse."}
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o ÚNICO hormônio que DIMINUI durante a REMIT?",
+          "opcoes": ["Insulina", "Cortisol", "Glucagon", "ADH"],
+          "correta": 0,
+          "explicacao": "Insulina, hormônio anabólico, é o único que cai. Os demais (contrainsulínicos) aumentam."
+        },
+        {
+          "pergunta": "Qual hormônio é considerado o 'grande hormônio do estresse' e um dos primeiros a aumentar?",
+          "opcoes": ["Cortisol", "Glucagon", "Aldosterona", "GH"],
+          "correta": 0,
+          "explicacao": "Cortisol: gliconeogênese, proteínas de fase aguda, inibe a síntese proteica."
+        },
+        {
+          "pergunta": "A oligúria no pós-operatório imediato/pós-trauma é esperada principalmente pela ação do:",
+          "opcoes": ["ADH", "Glucagon", "Cortisol", "Insulina"],
+          "correta": 0,
+          "explicacao": "ADH reabsorve água livre -> oligúria esperada, combatendo a hipovolemia."
+        },
+        {
+          "pergunta": "A aldosterona retém sódio e excreta K+ e H+. Qual distúrbio ácido-base ela pode causar?",
+          "opcoes": ["Alcalose metabólica", "Acidose metabólica", "Acidose respiratória", "Alcalose respiratória"],
+          "correta": 0,
+          "explicacao": "Perder H+ na urina -> alcalose metabólica."
+        },
+        {
+          "pergunta": "O íleo (hipotonia/atonia intestinal) no trauma é efeito de qual grupo hormonal?",
+          "opcoes": ["Catecolaminas", "ADH", "Aldosterona", "Insulina"],
+          "correta": 0,
+          "explicacao": "Catecolaminas (simpático): atonia intestinal, broncodilatação, taquicardia, vasoconstrição."
+        },
+        {
+          "pergunta": "Mnemônico 'Como aumentar a glicose?' (hormônios contrainsulínicos, segundo o resumo):",
+          "opcoes": ["Cortisol/Catecolaminas, ADH/Aldosterona, Glucagon/GH", "Insulina/GH, Cortisol/ADH, Glucagon/T3", "Insulina/Glucagon, ADH/T4, Cortisol/PTH", "Somente glucagon e insulina"],
+          "correta": 0,
+          "explicacao": "CO-CA, A-A, G-G: Cortisol/Catecolaminas; ADH/Aldosterona; Glucagon/GH."
+        },
+        {
+          "pergunta": "A síntese hepática de proteínas de fase aguda na REMIT é estimulada principalmente pelo:",
+          "opcoes": ["Cortisol", "ADH", "Aldosterona", "Insulina"],
+          "correta": 0,
+          "explicacao": "Cortisol (junto com as citocinas) estimula as proteínas de fase aguda."
+        },
+        {
+          "pergunta": "Quais são os 3 sistemas ativados pelo estresse, hipovolemia e injúria local na REMIT?",
+          "opcoes": ["SRAA, simpático e eixo hipotálamo-hipófise-adrenal", "Parassimpático, tireoide e pâncreas exócrino", "SRAA, parassimpático e paratireoide", "Somente o simpático"],
+          "correta": 0,
+          "explicacao": "SRAA (aldosterona), simpático (catecolaminas) e EHHA (cortisol, ADH, GH), mediados por citocinas."
+        }
+      ]
+    },
+
+    {
+      "titulo": "Vias de produção de energia",
+      "categorias": {
+        "R": "Glicogenólise (via rápida)",
+        "G": "Gliconeogênese",
+        "P": "Proteólise",
+        "L": "Lipólise"
+      },
+      "itens": [
+        {"texto": "Via RÁPIDA de produção de glicose", "cat": "R", "dica": "Glicogenólise = quebra do glicogênio estocado = rápida."},
+        {"texto": "Ativada assim que se inicia o estresse", "cat": "R", "dica": "Glicogenólise é a primeira resposta."},
+        {"texto": "Pode ser hepática ou muscular", "cat": "R", "dica": "Glicogenólise: estoques de glicogênio do fígado e músculo."},
+        {"texto": "Dura em torno de 24-48h (até acabar o estoque)", "cat": "R", "dica": "Glicogênio acaba em ~24-48h."},
+
+        {"texto": "Assume quando acaba o estoque de glicogênio", "cat": "G", "dica": "Sem glicogênio -> fabricar glicose nova = gliconeogênese."},
+        {"texto": "Inicia cerca de 1h após o trauma", "cat": "G", "dica": "Gliconeogênese começa cedo (~1h), em paralelo à glicogenólise."},
+        {"texto": "Produz glicose a partir de glicerol e aminoácidos", "cat": "G", "dica": "Glicerol (lipólise) + AA (proteólise) = glicose nova."},
+
+        {"texto": "Músculos (proteínas) -> aminoácidos + corpos nitrogenados", "cat": "P", "dica": "Proteólise = quebra de proteína muscular."},
+        {"texto": "Responsável pelo balanço nitrogenado negativo", "cat": "P", "dica": "Quebrar proteína -> aumenta a perda de nitrogênio."},
+        {"texto": "Fornece aminoácidos para a gliconeogênese", "cat": "P", "dica": "AA da proteólise viram glicose no fígado."},
+
+        {"texto": "Lipídios -> glicerol + ácidos graxos", "cat": "L", "dica": "Lipólise = quebra da gordura."},
+        {"texto": "Fornece glicerol para a gliconeogênese", "cat": "L", "dica": "Glicerol da lipólise vira glicose."}
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a via mais RÁPIDA de produção de glicose no trauma?",
+          "opcoes": ["Glicogenólise", "Gliconeogênese", "Proteólise", "Cetogênese"],
+          "correta": 0,
+          "explicacao": "Glicogenólise: ativa assim que começa o estresse, hepática ou muscular, dura ~24-48h."
+        },
+        {
+          "pergunta": "Quanto tempo dura, em média, o estoque de glicogênio no trauma?",
+          "opcoes": ["24-48h", "1-2h", "7-10 dias", "Semanas"],
+          "correta": 0,
+          "explicacao": "A glicogenólise dura em torno de 24-48h, até acabar o estoque."
+        },
+        {
+          "pergunta": "Quando se inicia a gliconeogênese após o trauma?",
+          "opcoes": ["Cerca de 1h após", "Após 48h", "Após 7 dias", "Somente na fase anabólica"],
+          "correta": 0,
+          "explicacao": "A gliconeogênese começa ~1h após o trauma, usando glicerol e aminoácidos."
+        },
+        {
+          "pergunta": "Quais são os substratos da gliconeogênese citados no resumo?",
+          "opcoes": ["Glicerol e aminoácidos", "Ácidos graxos e glicogênio", "Corpos cetônicos e ureia", "Glicogênio e lactose"],
+          "correta": 0,
+          "explicacao": "Glicerol (da lipólise) + aminoácidos (da proteólise) = glicose."
+        },
+        {
+          "pergunta": "Por que o balanço nitrogenado fica NEGATIVO na injúria?",
+          "opcoes": ["O corpo perde mais nitrogênio do que produz/incorpora, por quebra de proteínas", "Por excesso de ingestão proteica", "Por aumento da síntese proteica", "Pela ação anabólica da insulina"],
+          "correta": 0,
+          "explicacao": "Proteólise muscular -> AA + corpos nitrogenados -> perda de nitrogênio. Só fica positivo no anabolismo tardio."
+        },
+        {
+          "pergunta": "A lipólise quebra lipídios em:",
+          "opcoes": ["Glicerol + ácidos graxos", "Aminoácidos + corpos nitrogenados", "Glicose + glicogênio", "Ureia + amônia"],
+          "correta": 0,
+          "explicacao": "Lipólise: lipídios -> glicerol + ácidos graxos."
+        }
+      ]
+    },
+
+    {
+      "titulo": "Sobe ou desce na REMIT?",
+      "categorias": {
+        "S": "AUMENTA ↑",
+        "D": "DIMINUI ↓"
+      },
+      "itens": [
+        {"texto": "Cortisol", "cat": "S", "dica": "Contrainsulínico: sobe."},
+        {"texto": "Glucagon", "cat": "S", "dica": "Contrainsulínico: sobe."},
+        {"texto": "Aldosterona", "cat": "S", "dica": "SRAA ativado: sobe."},
+        {"texto": "ADH", "cat": "S", "dica": "Sobe e causa a oligúria esperada."},
+        {"texto": "Catecolaminas", "cat": "S", "dica": "Simpático ativado: sobe."},
+        {"texto": "GH", "cat": "S", "dica": "Contrainsulínico (eixo hipotálamo-hipófise): sobe."},
+        {"texto": "Insulina", "cat": "D", "dica": "O ÚNICO hormônio que cai!"},
+        {"texto": "Glicemia", "cat": "S", "dica": "Hormônios contrainsulínicos -> hiperglicemia."},
+        {"texto": "Débito urinário (diurese)", "cat": "D", "dica": "ADH + aldosterona -> oligúria."},
+        {"texto": "Excreção urinária de sódio", "cat": "D", "dica": "Aldosterona retém sódio."},
+        {"texto": "Excreção urinária de K+ e H+", "cat": "S", "dica": "Aldosterona troca Na+ por K+ e H+."},
+        {"texto": "Motilidade intestinal", "cat": "D", "dica": "Catecolaminas -> hipotonia/atonia intestinal."},
+        {"texto": "Frequência respiratória", "cat": "S", "dica": "Catecolaminas -> taquipneia e broncodilatação."},
+        {"texto": "Síntese proteica", "cat": "D", "dica": "Cortisol bloqueia o anabolismo."},
+        {"texto": "Proteínas de fase aguda", "cat": "S", "dica": "Cortisol/citocinas estimulam o fígado."},
+        {"texto": "Perda de nitrogênio (balanço nitrogenado)", "cat": "S", "dica": "Perda aumenta -> balanço NEGATIVO."},
+        {"texto": "Glicogenólise, gliconeogênese e lipólise", "cat": "S", "dica": "Tudo para gerar glicose/energia."}
+      ],
+      "quiz": []
+    },
+
+    {
+      "titulo": "Citocinas e fase aguda",
+      "categorias": {
+        "I": "Interleucina/citocina PRÓ-inflamatória",
+        "A": "Interleucina ANTI-inflamatória",
+        "L": "Efeito LOCAL das citocinas",
+        "S": "Efeito SISTÊMICO das citocinas",
+        "P": "Proteína de fase aguda POSITIVA (↑)",
+        "N": "Proteína de fase aguda NEGATIVA (↓)"
+      },
+      "itens": [
+        {"texto": "IL-1", "cat": "I", "dica": "Pró-inflamatórias: IL-1, IL-2, IL-6 e TNF-alfa."},
+        {"texto": "IL-2", "cat": "I", "dica": "Pró-inflamatórias: IL-1, IL-2, IL-6 e TNF-alfa."},
+        {"texto": "IL-6", "cat": "I", "dica": "Pró-inflamatórias: IL-1, IL-2, IL-6 e TNF-alfa."},
+        {"texto": "TNF-alfa", "cat": "I", "dica": "Pró-inflamatórias: IL-1, IL-2, IL-6 e TNF-alfa."},
+        {"texto": "IL-4", "cat": "A", "dica": "As 'únicas' anti-inflamatórias (segundo o resumo): IL-4 e IL-10."},
+        {"texto": "IL-10", "cat": "A", "dica": "As 'únicas' anti-inflamatórias (segundo o resumo): IL-4 e IL-10."},
+
+        {"texto": "Isquemia", "cat": "L", "dica": "Locais: isquemia, necrose, cicatrização."},
+        {"texto": "Necrose", "cat": "L", "dica": "Locais: isquemia, necrose, cicatrização."},
+        {"texto": "Cicatrização", "cat": "L", "dica": "Locais: isquemia, necrose, cicatrização."},
+
+        {"texto": "Febre", "cat": "S", "dica": "Sistêmico. Pode ocorrer em cirurgia de grande porte SEM infecção!"},
+        {"texto": "Taquicardia", "cat": "S", "dica": "Sistêmicos: febre, taquicardia, hipotensão, neutrofilia, falência de múltiplos órgãos."},
+        {"texto": "Hipotensão", "cat": "S", "dica": "Sistêmicos: febre, taquicardia, hipotensão, neutrofilia, falência de múltiplos órgãos."},
+        {"texto": "Neutrofilia", "cat": "S", "dica": "Sistêmicos: febre, taquicardia, hipotensão, neutrofilia, falência de múltiplos órgãos."},
+        {"texto": "Falência de múltiplos órgãos (resposta desenfreada)", "cat": "S", "dica": "Quando o corpo não consegue controlar a resposta inflamatória."},
+
+        {"texto": "PCR (proteína C reativa)", "cat": "P", "dica": "Positivas: PCR, fibrinogênio, ferritina, ceruloplasmina, haptoglobina, amiloide A."},
+        {"texto": "Fibrinogênio", "cat": "P", "dica": "Positivas: PCR, fibrinogênio, ferritina, ceruloplasmina, haptoglobina, amiloide A."},
+        {"texto": "Ferritina", "cat": "P", "dica": "Ferritina SOBE (positiva). Não confunda com TRANSFERRINA, que CAI."},
+        {"texto": "Ceruloplasmina", "cat": "P", "dica": "Positivas: PCR, fibrinogênio, ferritina, ceruloplasmina, haptoglobina, amiloide A."},
+        {"texto": "Haptoglobina", "cat": "P", "dica": "Positivas: PCR, fibrinogênio, ferritina, ceruloplasmina, haptoglobina, amiloide A."},
+        {"texto": "Amiloide sérico A", "cat": "P", "dica": "Positivas: PCR, fibrinogênio, ferritina, ceruloplasmina, haptoglobina, amiloide A."},
+
+        {"texto": "Antitrombina", "cat": "N", "dica": "ANTI-TRANS-AL: ANTItrombina, TRANSferrina, ALbumina caem."},
+        {"texto": "Transferrina", "cat": "N", "dica": "ANTI-TRANS-AL: TRANSferrina cai (a ferritina é que sobe)."},
+        {"texto": "Albumina", "cat": "N", "dica": "ANTI-TRANS-AL: ALbumina cai na inflamação."}
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais são as interleucinas ANTI-inflamatórias citadas no resumo?",
+          "opcoes": ["IL-4 e IL-10", "IL-1 e IL-6", "IL-2 e TNF-alfa", "IL-6 e IL-10"],
+          "correta": 0,
+          "explicacao": "IL-4 e IL-10 são anti-inflamatórias; IL-1, IL-2, IL-6 e TNF-alfa são pró-inflamatórias."
+        },
+        {
+          "pergunta": "Paciente no 1º dia pós-operatório de cirurgia de grande porte apresenta febre. Qual a interpretação correta?",
+          "opcoes": ["Pode ser resposta inflamatória (citocinas), sem que haja infecção", "Indica obrigatoriamente infecção do sítio cirúrgico", "Indica deiscência de anastomose", "É efeito colateral exclusivo da anestesia"],
+          "correta": 0,
+          "explicacao": "As citocinas (IL-1, IL-6, TNF) causam febre sistêmica; em cirurgias de grande porte ela pode ocorrer sem infecção."
+        },
+        {
+          "pergunta": "As interleucinas podem levar à produção de caspases. Qual a função delas?",
+          "opcoes": ["Promover morte celular (apoptose)", "Estimular a cicatrização", "Inibir a febre", "Aumentar a síntese de albumina"],
+          "correta": 0,
+          "explicacao": "Caspases são enzimas que promovem apoptose."
+        },
+        {
+          "pergunta": "Qual destas é uma proteína de fase aguda NEGATIVA?",
+          "opcoes": ["Transferrina", "Ferritina", "PCR", "Fibrinogênio"],
+          "correta": 0,
+          "explicacao": "ANTI-TRANS-AL: antitrombina, transferrina e albumina CAEM. Ferritina, PCR e fibrinogênio SOBEM."
+        },
+        {
+          "pergunta": "O mnemônico ANTI-TRANS-AL representa:",
+          "opcoes": ["Antitrombina, transferrina, albumina", "Antitripsina, transaminases, aldosterona", "Anticorpos, transferrina, alfa-fetoproteína", "Antitrombina, transcobalamina, amilase"],
+          "correta": 0,
+          "explicacao": "São as proteínas de fase aguda negativas: diminuem na inflamação."
+        },
+        {
+          "pergunta": "Qual destas NÃO é uma proteína de fase aguda positiva?",
+          "opcoes": ["Albumina", "Haptoglobina", "Ceruloplasmina", "Amiloide sérico A"],
+          "correta": 0,
+          "explicacao": "Albumina é negativa (cai). Haptoglobina, ceruloplasmina e amiloide A sobem."
+        },
+        {
+          "pergunta": "Qual destes é um efeito LOCAL (e não sistêmico) das citocinas?",
+          "opcoes": ["Cicatrização", "Febre", "Neutrofilia", "Hipotensão"],
+          "correta": 0,
+          "explicacao": "Locais: isquemia, necrose e cicatrização. Sistêmicos: febre, taquicardia, hipotensão, neutrofilia, falência de múltiplos órgãos."
+        },
+        {
+          "pergunta": "Quando a resposta das citocinas é desenfreada e o corpo não consegue controlá-la, pode ocorrer:",
+          "opcoes": ["Falência de múltiplos órgãos", "Hipotermia protetora", "Aumento da albumina", "Bradicardia"],
+          "correta": 0,
+          "explicacao": "Resposta inflamatória sistêmica descontrolada -> disfunção/falência de múltiplos órgãos."
+        }
+      ]
+    }
+  ]
+}

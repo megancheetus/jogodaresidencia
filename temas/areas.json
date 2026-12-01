@@ -1,0 +1,7 @@
+[
+  {"pasta": "cirurgia_geral",          "nome": "Cirurgia Geral",            "icone": "tesoura"},
+  {"pasta": "clinica_medica",          "nome": "Clínica Médica",            "icone": "estetoscopio"},
+  {"pasta": "ginecologia_obstetricia", "nome": "Ginecologia e Obstetrícia", "icone": "feminino"},
+  {"pasta": "pediatria",               "nome": "Pediatria",                 "icone": "bebe"},
+  {"pasta": "saude_coletiva",          "nome": "Saúde Coletiva",            "icone": "pessoas"}
+]

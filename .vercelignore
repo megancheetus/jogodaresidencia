@@ -1,0 +1,8 @@
+# Só o jogo vai para a internet: páginas (web/), temas e a API.
+# PDFs, banco local, backups e scripts ficam só neste computador.
+/*
+!/web
+!/temas
+!/api
+!/vercel.json
+/api/__pycache__
