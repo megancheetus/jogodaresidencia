@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from _logica import ErroApi, ler_corpo, responder_json, rotear  # noqa: E402
+from _logica import ErroApi, ler_corpo, responder_json, rotear, token_do_cabecalho  # noqa: E402
 from _turso import ConexaoTurso  # noqa: E402
 
 
@@ -21,7 +21,7 @@ class handler(BaseHTTPRequestHandler):
         try:
             corpo = ler_corpo(metodo, int(self.headers.get("Content-Length") or 0), self.rfile.read)
             caminho = urlsplit(self.path).path.rstrip("/")
-            status, dados = rotear(ConexaoTurso(), metodo, caminho, corpo)
+            status, dados = rotear(ConexaoTurso(), metodo, caminho, corpo, token_do_cabecalho(self.headers.get("Authorization")))
         except ErroApi as e:
             status, dados = e.status, {"erro": str(e)}
         except Exception as e:  # noqa: BLE001 - qualquer falha vira resposta legível

@@ -1,6 +1,6 @@
 // Menus e carregamento dos temas. Os jogos ficam em ./modos/
 import { h, tela, escolha, novaSessao, lerRecorde, estrelas, pendentes, icone } from "./nucleo.js";
-import { listarUsuarios, criarUsuario, entrar, importar, usuarioAtual, ultimoUsuario } from "./dados.js";
+import { cadastrar, entrar, sair, retomarSessao, usuarioAtual, ultimoNome } from "./dados.js";
 import resumo from "./modos/resumo.js";
 import classificar from "./modos/classificar.js";
 import quiz from "./modos/quiz.js";
@@ -14,8 +14,6 @@ const TECLAS = "123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 let temas = [];
 let areas = []; // [{pasta, nome, icone, temas}] — cada pasta de temas/ é uma grande área
 let avisos = [];
-let migrado = true; // o progresso antigo (navegador/terminal) já foi para algum usuário?
-let avisoMigracao = null;
 
 // ------------------------------------------------------------ carregar
 
@@ -117,42 +115,6 @@ async function carregarTemas() {
   for (const t of temas) t.area = areas.find((a) => a.pasta === t.pasta);
 }
 
-/** Lê um JSON local; devolve null se não existir. */
-async function talvez(url) {
-  try {
-    return await buscar(url);
-  } catch {
-    return null;
-  }
-}
-
-/**
- * Na primeira entrada depois da atualização, leva para o usuário o progresso
- * antigo: o que estava salvo no navegador e o do jogo de terminal.
- */
-async function migrarProgressoAntigo() {
-  const lerLocal = (k) => {
-    try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; }
-  };
-  const recordes = {};
-  for (const fonte of [await talvez("../recordes.json"), lerLocal("jr:recordes")]) {
-    for (const [k, v] of Object.entries(fonte || {})) {
-      const a = typeof recordes[k] === "number" ? { pontos: recordes[k] } : recordes[k];
-      const b = typeof v === "number" ? { pontos: v } : v;
-      if (!a) { recordes[k] = b; continue; }
-      const m = { pontos: Math.max(a.pontos, b.pontos) };
-      if (a.pct != null || b.pct != null) m.pct = Math.max(a.pct ?? 0, b.pct ?? 0);
-      recordes[k] = m;
-    }
-  }
-  // a lista do navegador é mais recente que a do terminal: ela tem prioridade
-  const erros = { ...(await talvez("../erros.json")), ...lerLocal("jr:erros") };
-  const r = await importar({ recordes, erros }, true);
-  migrado = true;
-  if (r.recordes || r.erros)
-    avisoMigracao = `Seu progresso anterior foi trazido para este usuário: ${r.recordes} recorde${r.recordes === 1 ? "" : "s"} e ${r.erros} ${r.erros === 1 ? "item" : "itens"} na lista de erros.`;
-}
-
 // ------------------------------------------------------------ menus
 
 /**
@@ -222,16 +184,12 @@ function menuTemas() {
   const rodape = h("footer", { class: "rodape" },
     ...avisos.map((a) => h("p", { class: "aviso entrou" }, a)),
     h("p", { class: "atalhos" }, icone("teclado"), "Números e letras escolhem · Enter continua · Esc volta"));
-  if (avisoMigracao) {
-    rodape.prepend(h("p", { class: "aviso dominado" }, avisoMigracao));
-    avisoMigracao = null;
-  }
   menu({
     rotulo: "Painel de estudos",
     titulo: `Olá, ${usuarioAtual().nome.split(" ")[0]}`,
     sub: "Escolha uma grande área ou retome o que precisa de revisão.",
-    voltar: telaUsuarios,
-    rotuloVoltar: "Trocar usuário",
+    voltar: sairDaConta,
+    rotuloVoltar: "Sair",
     iconeVoltar: "sair",
     grade: true,
     tituloLista: "Grandes áreas",
@@ -383,81 +341,97 @@ function menuBloco(bloco, voltar) {
   menu({ rotulo: tema?.curto, titulo: bloco.nomeCurto, sub: "Escolha como quer estudar", voltar, itens, grade: true });
 }
 
-// ------------------------------------------------------------ usuários
+// ------------------------------------------------------------ conta
 
-async function telaUsuarios() {
+/** Formulário de conta: campos + botão principal + link para a outra tela. */
+function formConta({ titulo, sub, campos, rotuloBotao, enviar, outra }) {
   novaSessao();
-  let lista;
-  try {
-    ({ usuarios: lista, migrado } = await listarUsuarios());
-  } catch (e) {
-    return erroServidor(e);
-  }
-  if (!lista.length) return telaNovoUsuario(false);
-  const ultimo = ultimoUsuario();
-  lista.sort((a, b) => (b.id === ultimo) - (a.id === ultimo)); // o último a jogar vem primeiro
-  menu({
-    rotulo: "Jogo da Residência",
-    titulo: "Quem está estudando?",
-    sub: "Cada usuário tem seus próprios recordes e lista de erros.",
-    itens: [
-      ...lista.map((u) => ({
-        nome: u.nome,
-        icone: "usuario",
-        desc: u.id === ultimo ? "Último a jogar" : null,
-        acao: () => entrarComo(u),
-      })),
-      { nome: "Novo usuário", icone: "mais", classe: "especial", acao: () => telaNovoUsuario(true) },
-    ],
-  });
-}
-
-function telaNovoUsuario(temVoltar) {
-  novaSessao();
-  const main = tela({
-    titulo: temVoltar ? "Novo usuário" : "Bem-vindo ao Jogo da Residência",
-    sub: temVoltar ? null : "Crie seu usuário para começar. Seus recordes e erros ficam salvos nele.",
-    voltar: temVoltar ? telaUsuarios : null,
-  });
-  const campo = h("input", { class: "campo", maxlength: 30, placeholder: "Seu nome", autocomplete: "off", "aria-label": "Nome" });
-  const erro = h("p", { class: "aviso entrou" });
-  const botao = h("button", { class: "principal", type: "submit" }, "Criar e jogar");
-  main.append(h("form", {
+  const main = tela({ rotulo: "Jogo da Residência", titulo, sub });
+  const erro = h("p", { class: "aviso entrou", role: "alert" });
+  const botao = h("button", { class: "principal", type: "submit" }, rotuloBotao);
+  const form = h("form", {
     class: "form-usuario",
     onsubmit: async (e) => {
       e.preventDefault();
-      if (!campo.value.trim()) {
-        erro.textContent = "Digite um nome.";
+      erro.textContent = "";
+      const valores = campos.map((c) => c.value);
+      const problema = enviar.validar(valores);
+      if (problema) {
+        erro.textContent = problema;
         return;
       }
       botao.disabled = true;
+      botao.textContent = "Aguarde…";
       try {
-        await entrarComo(await criarUsuario(campo.value.trim()));
+        await enviar.acao(valores);
       } catch (err) {
-        erro.textContent = err.message;
+        erro.textContent = err.status ? err.message : `Não consegui falar com o servidor (${err.message}).`;
         botao.disabled = false;
+        botao.textContent = rotuloBotao;
+        return;
       }
+      menuTemas();
     },
-  }, campo, botao, erro));
-  campo.focus();
+  }, ...campos, botao, erro,
+  h("p", { class: "troca-conta" }, outra.texto, " ",
+    h("button", { type: "button", class: "link", onclick: outra.acao }, outra.link)));
+  main.append(form);
+  (campos.find((c) => !c.value) || campos[0]).focus();
 }
 
-async function entrarComo(u) {
-  novaSessao();
-  try {
-    await entrar(u);
-    if (!migrado) await migrarProgressoAntigo();
-  } catch (e) {
-    return erroServidor(e);
-  }
-  menuTemas();
+const campoNome = (valor = "") => h("input", {
+  class: "campo", name: "nome", maxlength: 30, placeholder: "Nome de usuário", value: valor,
+  autocomplete: "username", autocapitalize: "words", "aria-label": "Nome de usuário",
+});
+const campoSenha = (placeholder, autocomplete) => h("input", {
+  class: "campo", type: "password", maxlength: 200, placeholder, autocomplete, "aria-label": placeholder,
+});
+
+function telaEntrar() {
+  formConta({
+    titulo: "Entrar",
+    sub: "Entre com seu nome de usuário e senha para continuar de onde parou.",
+    campos: [campoNome(ultimoNome()), campoSenha("Senha", "current-password")],
+    rotuloBotao: "Entrar",
+    enviar: {
+      validar: ([nome, senha]) => (!nome.trim() ? "Digite seu nome de usuário." : !senha ? "Digite sua senha." : null),
+      acao: ([nome, senha]) => entrar(nome.trim(), senha),
+    },
+    outra: { texto: "Ainda não tem conta?", link: "Criar conta", acao: telaCadastro },
+  });
+}
+
+function telaCadastro() {
+  formConta({
+    titulo: "Criar conta",
+    sub: "Escolha um nome de usuário e uma senha. Seus recordes e sua lista de erros ficam salvos na sua conta.",
+    campos: [campoNome(), campoSenha("Senha (mínimo 6 caracteres)", "new-password"),
+      campoSenha("Repita a senha", "new-password")],
+    rotuloBotao: "Criar conta e jogar",
+    enviar: {
+      validar: ([nome, senha, repetida]) => {
+        if (!nome.trim()) return "Escolha um nome de usuário.";
+        if (senha.length < 6) return "A senha precisa ter pelo menos 6 caracteres.";
+        if (senha !== repetida) return "As duas senhas não são iguais.";
+        return null;
+      },
+      acao: ([nome, senha]) => cadastrar(nome.trim(), senha),
+    },
+    outra: { texto: "Já tem conta?", link: "Entrar", acao: telaEntrar },
+  });
+}
+
+async function sairDaConta() {
+  if (!confirm("Sair da sua conta neste aparelho?")) return;
+  await sair();
+  telaEntrar();
 }
 
 function erroServidor(e) {
   const main = tela({ titulo: "Jogo da Residência" });
   main.append(h("div", { class: "feedback erro" },
     h("div", { class: "fb-titulo" }, "Não consegui falar com o servidor do jogo."),
-    h("p", {}, "Abra o jogo pelo JOGAR.bat e deixe a janela do servidor aberta enquanto joga."),
+    h("p", {}, "Verifique sua internet e recarregue a página. No computador, abra o jogo pelo JOGAR.bat."),
     h("p", { class: "fonte" }, String(e.message || e))));
 }
 
@@ -479,7 +453,12 @@ async function iniciar() {
     main.append(h("p", { class: "vazio" }, "Nenhum tema encontrado na pasta temas/."));
     return;
   }
-  telaUsuarios();
+  try {
+    if (await retomarSessao()) return menuTemas();
+  } catch (e) {
+    return erroServidor(e);
+  }
+  telaEntrar();
 }
 
 iniciar();

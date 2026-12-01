@@ -3,21 +3,26 @@
 `con` pode ser uma conexão sqlite3 ou uma ConexaoTurso (api/_turso.py):
 as duas têm execute(), linhas acessíveis por nome e o atributo IntegrityError.
 
-Rotas (tudo em JSON):
-  GET  /api/usuarios                      -> {usuarios: [{id, nome}], migrado}
-  POST /api/usuarios            {nome}    -> {id, nome}
-  GET  /api/usuarios/<id>/progresso       -> {recordes: {chave: {pontos, pct}}, erros: {chave: acertos}}
-  POST /api/usuarios/<id>/recordes {chave, pontos, pct}   (fica com o maior)
-  POST /api/usuarios/<id>/erros    {chave, acertos}       (acertos null = remove)
-  POST /api/usuarios/<id>/importar {recordes, erros, marcarMigrado}
+Rotas (tudo em JSON). As de /api/eu exigem "Authorization: Bearer <token>":
+  POST /api/cadastro {nome, senha}  -> {token, usuario: {id, nome}}
+  POST /api/entrar   {nome, senha}  -> {token, usuario: {id, nome}}
+  POST /api/sair                    -> {ok}   (encerra a sessão deste aparelho)
+  GET  /api/eu                      -> {id, nome}
+  GET  /api/eu/progresso            -> {recordes: {chave: {pontos, pct}}, erros: {chave: acertos}}
+  POST /api/eu/recordes {chave, pontos, pct}   (fica com o maior)
+  POST /api/eu/erros    {chave, acertos}       (acertos null = remove)
+  POST /api/eu/importar {recordes, erros}
 """
+import hashlib
+import hmac
 import json
-import re
+import secrets
 
 ESQUEMA = """
 CREATE TABLE IF NOT EXISTS usuarios (
     id        INTEGER PRIMARY KEY,
     nome      TEXT NOT NULL UNIQUE COLLATE NOCASE,
+    senha     TEXT,
     criado_em TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
 );
 CREATE TABLE IF NOT EXISTS recordes (
@@ -38,7 +43,20 @@ CREATE TABLE IF NOT EXISTS meta (
     chave TEXT PRIMARY KEY,
     valor TEXT
 );
+CREATE TABLE IF NOT EXISTS sessoes (
+    token_hash TEXT PRIMARY KEY,
+    usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+    criado_em  TEXT NOT NULL DEFAULT (datetime('now')),
+    expira_em  TEXT NOT NULL
+);
 """
+
+
+def preparar_banco(con):
+    """Cria as tabelas e aplica mudanças em bancos antigos (pode rodar várias vezes)."""
+    con.executescript(ESQUEMA)
+    if not con.execute("SELECT 1 FROM pragma_table_info('usuarios') WHERE name = 'senha'").fetchone():
+        con.execute("ALTER TABLE usuarios ADD COLUMN senha TEXT")
 
 # Guarda o maior recorde: pontos e aproveitamento são comparados separadamente.
 SQL_RECORDE = """
@@ -87,31 +105,101 @@ def executar_lote(con, comandos):
             con.execute(sql, params)
 
 
+# ------------------------------------------------------------ senhas e sessões
+
+ITERACOES = 200_000
+DIAS_SESSAO = 180
+
+
+def gerar_hash_senha(senha):
+    sal = secrets.token_bytes(16)
+    h = hashlib.pbkdf2_hmac("sha256", senha.encode("utf-8"), sal, ITERACOES)
+    return f"pbkdf2_sha256${ITERACOES}${sal.hex()}${h.hex()}"
+
+
+def conferir_senha(senha, guardada):
+    try:
+        _, iteracoes, sal, esperado = guardada.split("$")
+        h = hashlib.pbkdf2_hmac("sha256", senha.encode("utf-8"), bytes.fromhex(sal), int(iteracoes))
+    except (AttributeError, ValueError):
+        return False
+    return hmac.compare_digest(h.hex(), esperado)
+
+
+def _hash_token(token):
+    return hashlib.sha256(token.encode("utf-8")).hexdigest()
+
+
+def nova_sessao(con, uid):
+    token = secrets.token_urlsafe(32)
+    con.execute("INSERT INTO sessoes (token_hash, usuario_id, expira_em) VALUES (?, ?, datetime('now', ?))",
+                (_hash_token(token), uid, f"+{DIAS_SESSAO} days"))
+    return token
+
+
+def usuario_da_sessao(con, token):
+    if not token:
+        raise ErroApi(401, "Entre na sua conta para continuar.")
+    u = con.execute("SELECT u.id, u.nome FROM sessoes s JOIN usuarios u ON u.id = s.usuario_id "
+                    "WHERE s.token_hash = ? AND s.expira_em > datetime('now')", (_hash_token(token),)).fetchone()
+    if not u:
+        raise ErroApi(401, "Sua sessão expirou. Entre de novo.")
+    return u["id"], u["nome"]
+
+
+def validar_senha(senha):
+    if not isinstance(senha, str) or len(senha) < 6:
+        raise ErroApi(400, "A senha precisa ter pelo menos 6 caracteres.")
+    if len(senha) > 200:
+        raise ErroApi(400, "Senha muito longa.")
+    return senha
+
+
+def limpar_nome(valor):
+    return " ".join(texto(valor, "nome", 30).split())
+
+
+def token_do_cabecalho(valor):
+    if valor and valor.startswith("Bearer "):
+        return valor[7:].strip() or None
+    return None
+
+
 # ------------------------------------------------------------ rotas
 
-ROTA_USUARIO = re.compile(r"^/api/usuarios/(\d+)/(progresso|recordes|erros|importar)$")
+def rotear(con, metodo, caminho, corpo, token=None):
+    if metodo == "POST" and caminho == "/api/cadastro":
+        nome = limpar_nome(corpo.get("nome"))
+        senha = gerar_hash_senha(validar_senha(corpo.get("senha")))
+        try:
+            cur = con.execute("INSERT INTO usuarios (nome, senha) VALUES (?, ?)", (nome, senha))
+        except con.IntegrityError:
+            raise ErroApi(409, "Já existe um usuário com esse nome. Escolha outro.")
+        uid = cur.lastrowid
+        return 201, {"token": nova_sessao(con, uid), "usuario": {"id": uid, "nome": nome}}
 
+    if metodo == "POST" and caminho == "/api/entrar":
+        nome = limpar_nome(corpo.get("nome"))
+        senha = corpo.get("senha") if isinstance(corpo.get("senha"), str) else ""
+        u = con.execute("SELECT id, nome, senha FROM usuarios WHERE nome = ?", (nome,)).fetchone()
+        if u and u["senha"] is None:
+            raise ErroApi(403, "Este usuário ainda não tem senha. Peça ao administrador para definir uma.")
+        if not u or not conferir_senha(senha, u["senha"]):
+            raise ErroApi(401, "Nome ou senha incorretos.")
+        con.execute("DELETE FROM sessoes WHERE expira_em <= datetime('now')")
+        return 200, {"token": nova_sessao(con, u["id"]), "usuario": {"id": u["id"], "nome": u["nome"]}}
 
-def rotear(con, metodo, caminho, corpo):
-    if caminho == "/api/usuarios":
-        if metodo == "GET":
-            usuarios = [{"id": r["id"], "nome": r["nome"]}
-                        for r in con.execute("SELECT id, nome FROM usuarios ORDER BY nome")]
-            migrado = con.execute("SELECT 1 FROM meta WHERE chave = 'migrado'").fetchone() is not None
-            return 200, {"usuarios": usuarios, "migrado": migrado}
-        if metodo == "POST":
-            nome = " ".join(texto(corpo.get("nome"), "nome", 30).split())
-            try:
-                cur = con.execute("INSERT INTO usuarios (nome) VALUES (?)", (nome,))
-            except con.IntegrityError:
-                raise ErroApi(409, "Já existe um usuário com esse nome.")
-            return 201, {"id": cur.lastrowid, "nome": nome}
+    if metodo == "POST" and caminho == "/api/sair":
+        if token:
+            con.execute("DELETE FROM sessoes WHERE token_hash = ?", (_hash_token(token),))
+        return 200, {"ok": True}
 
-    m = ROTA_USUARIO.match(caminho)
-    if m:
-        uid, acao = int(m[1]), m[2]
-        if not con.execute("SELECT 1 FROM usuarios WHERE id = ?", (uid,)).fetchone():
-            raise ErroApi(404, "Usuário não encontrado.")
+    if caminho == "/api/eu" or caminho.startswith("/api/eu/"):
+        uid, nome = usuario_da_sessao(con, token)
+        acao = caminho[len("/api/eu/"):] if caminho != "/api/eu" else ""
+
+        if acao == "" and metodo == "GET":
+            return 200, {"id": uid, "nome": nome}
 
         if acao == "progresso" and metodo == "GET":
             recordes = {
@@ -154,8 +242,6 @@ def rotear(con, metodo, caminho, corpo):
             for chave, acertos in erros.items():  # não sobrescreve o que já existe
                 comandos.append(("INSERT OR IGNORE INTO erros (usuario_id, chave, acertos) VALUES (?, ?, ?)",
                                  (uid, texto(chave, "chave", 1000), inteiro(acertos, "acertos"))))
-            if corpo.get("marcarMigrado"):
-                comandos.append(("INSERT OR REPLACE INTO meta (chave, valor) VALUES ('migrado', ?)", (str(uid),)))
             executar_lote(con, comandos)
             return 200, {"recordes": len(recordes), "erros": len(erros)}
 

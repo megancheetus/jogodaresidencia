@@ -20,7 +20,7 @@ from urllib.parse import unquote, urlsplit
 
 PASTA = Path(__file__).resolve().parent
 sys.path.insert(0, str(PASTA / "api"))
-from _logica import ESQUEMA, ErroApi, ler_corpo, responder_json, rotear  # noqa: E402
+from _logica import ErroApi, ler_corpo, preparar_banco, responder_json, rotear, token_do_cabecalho  # noqa: E402
 
 BANCO = PASTA / "dados.db"
 # Opções: --porta 8800 (outra porta, ex.: para testes), --sem-navegador
@@ -44,7 +44,7 @@ def conectar():
 
 def criar_banco():
     with closing(conectar()) as con:
-        con.executescript(ESQUEMA)
+        preparar_banco(con)
 
 
 # ------------------------------------------------------------ servidor HTTP
@@ -99,7 +99,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         try:
             corpo = ler_corpo(metodo, int(self.headers.get("Content-Length") or 0), self.rfile.read)
             with closing(conectar()) as con, con:
-                status, dados = rotear(con, metodo, urlsplit(self.path).path, corpo)
+                status, dados = rotear(con, metodo, urlsplit(self.path).path, corpo,
+                                      token_do_cabecalho(self.headers.get("Authorization")))
         except ErroApi as e:
             status, dados = e.status, {"erro": str(e)}
         except Exception as e:  # noqa: BLE001 - qualquer falha vira resposta legível

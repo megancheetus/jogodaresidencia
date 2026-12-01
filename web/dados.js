@@ -1,45 +1,73 @@
 // Onde o progresso é guardado: conversa com a API do servidor (/api/...).
 // O jogo lê tudo de uma cópia em memória (rápido) e cada mudança é enviada
 // ao servidor em segundo plano, na ordem em que aconteceu.
-// Para publicar online, só a API muda de lugar; este arquivo continua igual.
+// Cada aparelho guarda um "token" de sessão (localStorage) depois do login.
 
+const CHAVE_TOKEN = "jr:token";
 let usuario = null;
 let cache = { recordes: {}, erros: {} };
 let fila = Promise.resolve();
 
 async function api(metodo, caminho, corpo) {
+  const headers = {};
+  if (corpo) headers["Content-Type"] = "application/json";
+  const token = localStorage.getItem(CHAVE_TOKEN);
+  if (token) headers.Authorization = `Bearer ${token}`;
   const r = await fetch(`/api${caminho}`, {
     method: metodo,
-    headers: corpo ? { "Content-Type": "application/json" } : undefined,
+    headers,
     body: corpo ? JSON.stringify(corpo) : undefined,
     cache: "no-store",
   });
   const dados = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(dados.erro || `Erro ${r.status}`);
+  if (!r.ok) {
+    const e = new Error(dados.erro || `Erro ${r.status}`);
+    e.status = r.status;
+    throw e;
+  }
   return dados;
 }
 
-// ------------------------------------------------------------ usuários
+// ------------------------------------------------------------ conta
 
-/** {usuarios: [{id, nome}], migrado} */
-export const listarUsuarios = () => api("GET", "/usuarios");
-export const criarUsuario = (nome) => api("POST", "/usuarios", { nome });
 export const usuarioAtual = () => usuario;
-export const ultimoUsuario = () => Number(localStorage.getItem("jr:ultimo-usuario")) || null;
+export const ultimoNome = () => localStorage.getItem("jr:ultimo-nome") || "";
 
-/** Carrega o progresso do usuário e passa a salvar nele. */
-export async function entrar(u) {
-  await fila; // termina de salvar o que estiver pendente do usuário anterior
-  cache = await api("GET", `/usuarios/${u.id}/progresso`);
-  usuario = u;
-  localStorage.setItem("jr:ultimo-usuario", u.id);
+async function iniciarSessao({ token, usuario: u }) {
+  localStorage.setItem(CHAVE_TOKEN, token);
+  localStorage.setItem("jr:ultimo-nome", u.nome);
+  await carregar(u);
 }
 
-/** Junta progresso de fora (navegador / jogo de terminal) no usuário atual. */
-export async function importar({ recordes, erros }, marcarMigrado) {
-  const r = await api("POST", `/usuarios/${usuario.id}/importar`, { recordes, erros, marcarMigrado });
-  await entrar(usuario);
-  return r;
+async function carregar(u) {
+  cache = await api("GET", "/eu/progresso");
+  usuario = u;
+}
+
+export const cadastrar = async (nome, senha) => iniciarSessao(await api("POST", "/cadastro", { nome, senha }));
+export const entrar = async (nome, senha) => iniciarSessao(await api("POST", "/entrar", { nome, senha }));
+
+/** Se este aparelho já tem uma sessão válida, entra direto. Devolve true se entrou. */
+export async function retomarSessao() {
+  if (!localStorage.getItem(CHAVE_TOKEN)) return false;
+  try {
+    await carregar(await api("GET", "/eu"));
+    return true;
+  } catch (e) {
+    if (e.status === 401) {
+      localStorage.removeItem(CHAVE_TOKEN);
+      return false;
+    }
+    throw e;
+  }
+}
+
+export async function sair() {
+  await fila; // termina de salvar o que estiver pendente
+  await api("POST", "/sair").catch(() => {});
+  localStorage.removeItem(CHAVE_TOKEN);
+  usuario = null;
+  cache = { recordes: {}, erros: {} };
 }
 
 // ------------------------------------------------------------ leitura e gravação
@@ -48,9 +76,8 @@ export const recordes = () => cache.recordes;
 export const erros = () => cache.erros;
 
 function enviar(caminho, corpo) {
-  const id = usuario.id;
   fila = fila
-    .then(() => api("POST", `/usuarios/${id}${caminho}`, corpo))
+    .then(() => api("POST", `/eu${caminho}`, corpo))
     .catch((e) => avisarFalha(e));
 }
 
@@ -73,7 +100,7 @@ function avisarFalha(e) {
     t.id = "toast";
     document.body.append(t);
   }
-  t.textContent = `Não consegui salvar o progresso (${e.message}). O servidor está aberto?`;
+  t.textContent = `Não consegui salvar o progresso (${e.message}). Verifique a internet ou entre de novo.`;
   t.classList.add("visivel");
   clearTimeout(t._timer);
   t._timer = setTimeout(() => t.classList.remove("visivel"), 6000);

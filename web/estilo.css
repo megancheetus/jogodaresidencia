@@ -537,6 +537,20 @@ button > kbd:last-child { margin-left: 10px; }
 .campo::placeholder { color: var(--apagado); }
 .campo:focus { outline: none; border-color: var(--roxo); box-shadow: 0 0 0 4px rgb(124 92 255 / .18); }
 .form-usuario .aviso:empty { display: none; }
+.troca-conta { margin: 4px 0 0; color: var(--suave); font-size: .92rem; text-align: center; }
+button.link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--roxo-claro);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+button.link:hover:not(:disabled) { background: none; color: var(--texto); }
 
 #toast {
   position: fixed;

@@ -14,11 +14,11 @@ from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent
 sys.path.insert(0, str(PASTA / "api"))
-from _logica import ESQUEMA  # noqa: E402
+from _logica import preparar_banco  # noqa: E402
 from _turso import ConexaoTurso  # noqa: E402
 
 TABELAS = {  # na ordem certa por causa das chaves estrangeiras
-    "usuarios": ("id", "nome", "criado_em"),
+    "usuarios": ("id", "nome", "senha", "criado_em"),
     "recordes": ("usuario_id", "chave", "pontos", "pct", "atualizado_em"),
     "erros": ("usuario_id", "chave", "acertos"),
     "meta": ("chave", "valor"),
@@ -27,13 +27,15 @@ TABELAS = {  # na ordem certa por causa das chaves estrangeiras
 
 def main():
     turso = ConexaoTurso()
-    turso.executescript(ESQUEMA)
+    preparar_banco(turso)
     existentes = turso.execute("SELECT COUNT(*) AS n FROM usuarios").fetchone()["n"]
     if existentes and "--substituir" not in sys.argv:
         sys.exit(f"O Turso já tem {existentes} usuário(s). Use --substituir para apagar e copiar de novo.")
 
     local = sqlite3.connect(f"file:{PASTA / 'dados.db'}?mode=ro", uri=True)
-    comandos = [(f"DELETE FROM {t}", ()) for t in reversed(TABELAS)]
+    if not local.execute("SELECT 1 FROM pragma_table_info('usuarios') WHERE name = 'senha'").fetchone():
+        sys.exit("Abra o jogo local (JOGAR.bat) uma vez antes, para o dados.db ganhar a coluna de senha.")
+    comandos = [(f"DELETE FROM {t}", ()) for t in ("sessoes", *reversed(TABELAS))]
     for tabela, colunas in TABELAS.items():
         lista = ", ".join(colunas)
         marcas = ", ".join("?" * len(colunas))
