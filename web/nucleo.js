@@ -141,9 +141,9 @@ export function estrelas(pct, extra = "") {
 
 /** Identificador fixo de um item ou pergunta (igual ao do jogo de terminal). */
 export function idObj(obj) {
-  return "pergunta" in obj
-    ? `${obj._bloco}|q|${obj.pergunta}`
-    : `${obj._bloco}|c|${obj.texto}`;
+  if ("pergunta" in obj) return `${obj._bloco}|q|${obj.pergunta}`;
+  if ("palavra" in obj) return `${obj._bloco}|f|${obj.palavra}`;
+  return `${obj._bloco}|c|${obj.texto}`;
 }
 
 /** Atualiza a lista de erros. Devolve 'entrou', 'progresso', 'dominado' ou null. */
@@ -177,7 +177,7 @@ export function avisoLista(status, obj) {
 export function pendentes(blocos) {
   const err = erros();
   return blocos.flatMap((b) =>
-    [...b.itens, ...b.quiz].filter((o) => idObj(o) in err).map((obj) => ({ bloco: b, obj })));
+    [...b.itens, ...b.quiz, ...(b.forca || [])].filter((o) => idObj(o) in err).map((obj) => ({ bloco: b, obj })));
 }
 
 // ------------------------------------------------------------ peças de jogo

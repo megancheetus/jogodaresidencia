@@ -1,0 +1,334 @@
+{
+  "titulo": "Vitalidade Fetal e Restrição de Crescimento - Obstetrícia (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "★ Feto pequeno: PIG x restrição de crescimento (caiu 4x SES-PE)",
+      "categorias": {
+        "P": "PIG (pequeno constitucional)",
+        "R": "RESTRIÇÃO de crescimento (CIUR)"
+      },
+      "itens": [
+        {"texto": "Peso fetal estimado entre os percentis 3 e 10 com Doppler normal", "cat": "P", "dica": "Pequeno não é sinônimo de restrito: com Doppler normal, é só pequeno.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Peso fetal estimado abaixo do percentil 3, mesmo com Doppler normal", "cat": "R", "dica": "Abaixo de p3 basta por si só, independe do Doppler.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Peso fetal estimado entre os percentis 3 e 10 com Doppler alterado", "cat": "R", "dica": "O Doppler alterado transforma o pequeno em restrito.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Circunferência abdominal abaixo do percentil 3", "cat": "R", "dica": "A CA vale como o peso: abaixo de p3 já é restrição.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Feto que atingiu o potencial genético, só que esse potencial é menor", "cat": "P", "dica": "É o feto constitucionalmente pequeno.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Feto que não atingiu o próprio potencial genético por sofrimento crônico", "cat": "R", "dica": "Insuficiência placentária impediu o crescimento esperado.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Pais de baixa estatura, gestação de risco habitual e Doppler normal", "cat": "P", "dica": "Causa mais provável: potencial genético (SES-PE 2024 Q49).", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Primigesta de 35 anos com feto entre p3 e p10 e Doppler normal", "cat": "P", "dica": "Armadilha 2024.2 Q49: idade e primiparidade não definem restrição.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "33 semanas, CA entre p3 e p10, ACM no p3 e umbilical no p95", "cat": "R", "dica": "SES-PE 2026.2 Q49: Doppler alterado, restrição tardia.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Interrupção entre 37 e 40 semanas, vigilância a cada 2 semanas", "cat": "P", "dica": "Conduta do IP da umbilical normal, sem restrição.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Vigilância completa: Doppler, CTG, perfil biofísico e crescimento", "cat": "R", "dica": "SES-PE 2026 Q49: um exame isolado era a alternativa errada.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"}
+      ],
+      "quiz": [
+        {"pergunta": "Pela classificação atual, qual feto é PIG (e não restrito)?", "opcoes": ["Peso entre p3 e p10 com Doppler normal", "Peso abaixo de p3 com Doppler normal", "Peso entre p3 e p10 com umbilical acima de p95", "Peso entre p3 e p10 com ACM abaixo de p5"], "correta": 0, "explicacao": "PIG = peso entre p3 e p10 com Doppler normal. CIUR = peso < p3 (qualquer Doppler) ou p3-p10 com Doppler alterado.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "Gestante de risco habitual, feto entre p3 e p10, Doppler normal. Qual a causa mais provável do feto pequeno?", "opcoes": ["Potencial genético (pais de baixa estatura)", "Insuficiência placentária", "Hipertensão materna", "Tabagismo"], "correta": 0, "explicacao": "SES-PE 2024 Q49: com Doppler normal o feto é constitucionalmente pequeno. Hipertensão, tabagismo e insuficiência placentária deixariam marca no Doppler.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "Qual o papel da altura uterina abaixo do esperado na avaliação do feto pequeno?", "opcoes": ["Rastreamento: levanta a suspeita e indica ultrassom", "Confirma a restrição de crescimento", "Classifica o feto como PIG", "Indica interrupção da gestação"], "correta": 0, "explicacao": "A altura uterina é rastreamento (SES-PE 2024.2 e 2026 Q49). Quem classifica é o peso estimado junto do Doppler.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "Qual o marcador biométrico mais sensível de restrição de crescimento?", "opcoes": ["Circunferência abdominal", "Comprimento do fêmur", "Diâmetro biparietal", "Circunferência cefálica"], "correta": 0, "explicacao": "A CA é a mais sensível porque o fígado perde a reserva de glicogênio quando falta aporte placentário (SES-PE 2026.2 Q49).", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "35 semanas, CA entre p3 e p10, ACM no p3 e umbilical no p80. Qual a conduta?", "opcoes": ["Expectante com vigilância completa e resolução programada no termo", "Cesárea imediata", "Vigilância apenas com cardiotocografia semanal", "Alta com ultrassom em 4 semanas"], "correta": 0, "explicacao": "SES-PE 2026 Q49: restrição tardia. Vigilância completa (Doppler, CTG, perfil biofísico e crescimento) e resolução programada no termo conforme evolução. Vigilância por um exame só era a errada.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "Em uma primigesta, qual destes NÃO pode ser causa da restrição atual (armadilha SES-PE 2024 Q49)?", "opcoes": ["Restrição de crescimento em gestação anterior", "Hipertensão arterial", "Tabagismo", "Trombofilia"], "correta": 0, "explicacao": "O antecedente impossível: primigesta não tem gestação anterior.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"}
+      ],
+      "forca": [
+        {"palavra": "Potencial genético", "dica": "Causa mais provável do feto pequeno com Doppler normal", "explicacao": "Pais de baixa estatura geram fetos menores, sem doença.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"palavra": "Circunferência abdominal", "dica": "Medida biométrica mais sensível de restrição", "explicacao": "O fígado perde a reserva de glicogênio sem aporte placentário.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"palavra": "Glicogênio", "dica": "Reserva hepática que falta ao feto restrito", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"palavra": "Altura uterina", "dica": "Medida de rastreamento que levanta a suspeita, mas não classifica", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"}
+      ]
+    },
+    {
+      "titulo": "★ Restrição precoce x tardia (caiu 2x SES-PE)",
+      "categorias": {
+        "P": "PRECOCE (antes de 32 semanas)",
+        "T": "TARDIA (32 semanas ou mais)"
+      },
+      "itens": [
+        {"texto": "Cerca de 30% dos casos", "cat": "P", "dica": "É a forma menos frequente.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Cerca de 70% dos casos", "cat": "T", "dica": "É a forma mais frequente.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Associada a hipertensão em 70% dos casos", "cat": "P", "dica": "Má placentação da pré-eclâmpsia.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Associada a hipertensão em só 18% dos casos", "cat": "T", "dica": "Bem menos ligada à hipertensão.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "O Doppler da artéria umbilical domina o quadro", "cat": "P", "dica": "Alterações precoces do Doppler umbilical.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Umbilical muitas vezes normal; alteração típica na cerebral média", "cat": "T", "dica": "ACM dilatada: centralização.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Pior prognóstico, alta morbimortalidade e alta taxa de prematuridade", "cat": "P", "dica": "Risco de prematuridade e de óbito intrauterino.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Baixa morbimortalidade", "cat": "T", "dica": "Melhor prognóstico.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "O grande problema é o manejo", "cat": "P", "dica": "Equilibrar prematuridade x óbito fetal.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "O grande problema é o diagnóstico", "cat": "T", "dica": "Instala-se tarde e as alterações são discretas.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Peso fetal nem sempre reduzido; cai a velocidade de crescimento", "cat": "T", "dica": "O peso pode ainda estar acima de p10.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"texto": "Peso fetal estimado reduzido com alterações precoces do Doppler", "cat": "P", "dica": "Insulto grave e cedo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual idade gestacional separa a restrição de crescimento precoce da tardia?", "opcoes": ["32 semanas", "28 semanas", "34 semanas", "37 semanas"], "correta": 0, "explicacao": "Abaixo de 32 semanas é precoce (pior prognóstico, umbilical domina); a partir de 32 é tardia (mais frequente, ACM alterada).", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "Na restrição tardia, qual vaso tipicamente se altera?", "opcoes": ["Artéria cerebral média", "Ducto venoso", "Artéria umbilical com diástole reversa", "Veia umbilical"], "correta": 0, "explicacao": "Na tardia a umbilical muitas vezes é normal e a ACM se dilata (centralização, queda da relação cerebroplacentária).", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "O que é a relação cerebroplacentária?", "opcoes": ["Índice da ACM dividido pelo da artéria umbilical", "Índice da umbilical dividido pelo da uterina", "Índice do ducto venoso dividido pelo da ACM", "Peso fetal dividido pelo peso placentário"], "correta": 0, "explicacao": "Cérebro dilatado (IP da ACM baixo) e placenta resistente (IP umbilical alto) reduzem a relação: é a centralização.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "Qual característica pertence à restrição PRECOCE?", "opcoes": ["Associação com hipertensão em cerca de 70%", "Corresponde a 70% dos casos", "Baixa morbimortalidade", "Problema principal é o diagnóstico"], "correta": 0, "explicacao": "A precoce é 30% dos casos, ligada à hipertensão/pré-eclâmpsia em 70%, com alta morbimortalidade; o problema é o manejo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"pergunta": "Na hipoxemia progressiva, qual a ordem de alteração dos exames?", "opcoes": ["Doppler primeiro; CTG e perfil biofísico depois", "CTG primeiro; Doppler depois", "Perfil biofísico primeiro; Doppler por último", "Todos se alteram ao mesmo tempo"], "correta": 0, "explicacao": "O Doppler mostra a tendência e altera primeiro; CTG e PBF alteram quando o feto já descompensa. Por isso a vigilância usa as duas camadas.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"}
+      ],
+      "forca": [
+        {"palavra": "Centralização", "dica": "Redistribuição do fluxo para cérebro, coração e suprarrenais", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"palavra": "Cerebroplacentária", "dica": "Relação que divide o índice da ACM pelo da umbilical", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"palavra": "Pré-eclâmpsia", "dica": "Doença cuja má placentação está por trás da restrição precoce", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"}
+      ]
+    },
+    {
+      "titulo": "Classificação clássica e causas da restrição",
+      "categorias": {
+        "I": "Tipo I (simétrico)",
+        "II": "Tipo II (assimétrico)",
+        "III": "Tipo III (assimétrico precoce, misto)"
+      },
+      "itens": [
+        {"texto": "Insulto antes de 16 semanas, na fase de hiperplasia celular", "cat": "I", "dica": "Muito precoce: o feto é atingido por inteiro.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Medidas antropométricas proporcionais", "cat": "I", "dica": "Tudo pequeno por igual.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "5 a 10% dos casos", "cat": "I", "dica": "A forma rara.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Anomalias congênitas, TORCHS e drogas", "cat": "I", "dica": "Causas que atingem o feto desde cedo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Insulto tardio, na fase de hipertrofia celular", "cat": "II", "dica": "Fase em que o feto acumula glicogênio e gordura.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Abdome não cresce, mas fêmur e cabeça crescem normalmente", "cat": "II", "dica": "Cabeça relativamente grande para o abdome.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "70 a 80% dos casos, por insuficiência placentária (hipertensão)", "cat": "II", "dica": "A forma mais comum.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Feto alongado e emagrecido", "cat": "II", "dica": "Falta reserva, não comprimento.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Insulto entre 16 e 32 semanas", "cat": "III", "dica": "Fase intermediária.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Mistura características dos outros dois tipos; diagnóstico difícil", "cat": "III", "dica": "Parece assimétrico, mas começou cedo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"texto": "Muitas vezes pede cariótipo e morfológico de alta qualidade", "cat": "III", "dica": "Precisa de investigação genética.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual o grupo de causas mais comum da restrição de crescimento?", "opcoes": ["Maternas, com a insuficiência placentária à frente", "Fetais (malformações)", "Placentárias (inserção velamentosa)", "Infecções congênitas"], "correta": 0, "explicacao": "Causas maternas: 30-40% (protótipo: gestante hipertensa com insuficiência placentária). Depois vêm as fetais (malformações 20%, infecções 5-10%) e, por último, as placentárias.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"pergunta": "Qual destas é uma causa PLACENTÁRIA de restrição?", "opcoes": ["Inserção velamentosa do cordão", "Trissomia do 18", "Síndrome antifosfolípide", "Citomegalovírus"], "correta": 0, "explicacao": "Placentárias: inserção velamentosa, placenta circunvalada, artéria umbilical única. SAAF é materna; trissomia e CMV são fetais.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"pergunta": "Feto com cabeça e fêmur normais, mas circunferência abdominal pequena. Qual o tipo de restrição?", "opcoes": ["Tipo II (assimétrico)", "Tipo I (simétrico)", "Tipo III", "Não é restrição"], "correta": 0, "explicacao": "No tipo II a insuficiência placentária atinge a fase hipertrófica: falta glicogênio hepático e o abdome não cresce.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"pergunta": "Qual o tipo de restrição mais associado a anomalias congênitas e TORCHS?", "opcoes": ["Tipo I (simétrico)", "Tipo II (assimétrico)", "Tipo III", "Restrição tardia"], "correta": 0, "explicacao": "Tipo I: insulto antes de 16 semanas, na fase de hiperplasia, atingindo o feto globalmente.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"}
+      ],
+      "forca": [
+        {"palavra": "Simétrico", "dica": "Tipo de restrição com medidas proporcionais", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"palavra": "Hiperplasia", "dica": "Fase celular atingida no insulto antes de 16 semanas", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"},
+        {"palavra": "Inserção velamentosa", "dica": "Alteração do cordão citada entre as causas placentárias", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 8"}
+      ]
+    },
+    {
+      "titulo": "★ Doppler: o que cada vaso mostra (caiu 3x SES-PE)",
+      "categorias": {
+        "UT": "Artéria UTERINA",
+        "UM": "Artéria UMBILICAL",
+        "CM": "Artéria CEREBRAL MÉDIA",
+        "DV": "DUCTO VENOSO"
+      },
+      "itens": [
+        {"texto": "Leva sangue das ilíacas para perfundir a placenta", "cat": "UT", "dica": "Lado materno da circulação.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"texto": "Incisura protodiastólica indica risco de pré-eclâmpsia e restrição", "cat": "UT", "dica": "Marcador de má placentação; indica AAS.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"texto": "Leva sangue do feto para ser oxigenado na placenta", "cat": "UM", "dica": "Circulação fetoplacentária.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"texto": "Dita as condutas na restrição de crescimento", "cat": "UM", "dica": "É o vaso que decide o manejo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"texto": "Pode evoluir com diástole zero e depois diástole reversa", "cat": "UM", "dica": "Resistência placentária cada vez maior.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"},
+        {"texto": "Irriga 70% do cérebro fetal", "cat": "CM", "dica": "Avalia o fluxo do SNC.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"texto": "Normal: baixo fluxo e ALTA resistência", "cat": "CM", "dica": "Ao contrário dos outros vasos.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"texto": "Preocupa a resistência BAIXA, IP abaixo do percentil 5", "cat": "CM", "dica": "Sinal de vasodilatação: centralização.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"texto": "Ajuda no diagnóstico e prognóstico, mas não indica conduta", "cat": "CM", "dica": "Quem indica a conduta é outro vaso.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"texto": "Vaso só da vida fetal que faz by-pass do fígado até o átrio direito", "cat": "DV", "dica": "Estuda o coração fetal.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"},
+        {"texto": "Curva com dois picos e um vale chamado onda A", "cat": "DV", "dica": "A onda A corresponde à contração atrial.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"},
+        {"texto": "Onda A zero ou reversa: iminência de colapso e óbito fetal", "cat": "DV", "dica": "Estágio IV: parto a partir da viabilidade.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"}
+      ],
+      "quiz": [
+        {"pergunta": "No Doppler, em qual vaso preocupa a resistência BAIXA (abaixo do p5)?", "opcoes": ["Artéria cerebral média", "Artéria umbilical", "Artéria uterina", "Todas as artérias"], "correta": 0, "explicacao": "Sentidos opostos (SES-PE 2024.2 Q49): nas uterinas e na umbilical preocupa resistência alta (> p95); na ACM, resistência baixa (< p5), sinal de vasodilatação cerebral.", "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 42)"},
+        {"pergunta": "Qual vaso dita a conduta na restrição de crescimento fetal?", "opcoes": ["Artéria umbilical", "Artéria cerebral média", "Artéria uterina", "Veia cava inferior"], "correta": 0, "explicacao": "A umbilical dita as condutas. A ACM auxilia diagnóstico e prognóstico, mas não indica conduta.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"pergunta": "O que significa a incisura protodiastólica na artéria uterina?", "opcoes": ["Resistência ao fluxo: risco de pré-eclâmpsia e restrição", "Centralização fetal", "Iminência de óbito fetal", "Achado normal no terceiro trimestre"], "correta": 0, "explicacao": "Indica má placentação, com risco de pré-eclâmpsia e restrição, e indica profilaxia com AAS.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"pergunta": "Na centralização fetal, o que acontece com a umbilical e a cerebral média?", "opcoes": ["Umbilical: fluxo cai e resistência sobe; ACM: fluxo sobe e resistência cai", "As duas com resistência alta", "As duas com resistência baixa", "Umbilical: resistência cai; ACM: resistência sobe"], "correta": 0, "explicacao": "A centralização inverte o normal: placenta resistente e cérebro dilatado, protegendo cérebro, coração e adrenais.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"pergunta": "Diástole zero ou reversa na umbilical. Qual vaso estudar em seguida?", "opcoes": ["Ducto venoso", "Artéria uterina", "Artéria cerebral média", "Nenhum, indicar parto imediato em qualquer idade"], "correta": 0, "explicacao": "Com diástole zero ou reversa, estuda-se o ducto venoso, que reflete a saúde cardíaca fetal; se alterado, parto a partir de 26 semanas.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"},
+        {"pergunta": "Por que rim e fígado não são poupados na centralização?", "opcoes": ["Porque na vida intrauterina a placenta faz a função deles", "Porque já recebem fluxo máximo", "Porque são irrigados pelo ducto venoso", "Porque são mais resistentes à hipóxia"], "correta": 0, "explicacao": "Na vida intrauterina a placenta funciona como rim e fígado; os órgãos nobres poupados são cérebro, coração e adrenais.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"}
+      ],
+      "forca": [
+        {"palavra": "Ducto venoso", "dica": "Vaso exclusivo da vida fetal que reflete a função cardíaca", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"},
+        {"palavra": "Onda A", "dica": "Vale da curva que corresponde à contração atrial", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"},
+        {"palavra": "Incisura protodiastólica", "dica": "Marcador de resistência na artéria uterina", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 10"},
+        {"palavra": "Diástole reversa", "dica": "Fluxo que volta em sentido oposto na umbilical", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"}
+      ]
+    },
+    {
+      "titulo": "Estágios do Doppler (Gratacós): vigilância e parto",
+      "categorias": {
+        "P": "PIG (umbilical normal)",
+        "E1": "Estágio I",
+        "E2": "Estágio II",
+        "E3": "Estágio III",
+        "E4": "Estágio IV"
+      },
+      "itens": [
+        {"texto": "Interrupção com 37 a 40 semanas e vigilância a cada 2 semanas", "cat": "P", "dica": "Sem restrição.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "PFE/CA < p3, ACM ou RCP < p5, uterina ou umbilical > p95", "cat": "E1", "dica": "Insuficiência placentária leve.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Interrupção com 37 semanas ou mais", "cat": "E1", "dica": "Alguns protocolos sugerem 36.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Perfil biofísico e Doppler semanais", "cat": "E1", "dica": "Vigilância do estágio mais leve.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Umbilical com diástole zero", "cat": "E2", "dica": "Insuficiência placentária grave.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Interrupção com 34 semanas ou mais", "cat": "E2", "dica": "Algumas fontes citam 32.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Vigilância diária ou a cada 2 a 3 dias (ducto venoso e umbilical)", "cat": "E2", "dica": "Vigilância apertada, mas ainda não a cada 24-48h.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Umbilical com diástole reversa ou ducto venoso > p95", "cat": "E3", "dica": "Baixa suspeita de acidose fetal.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Interrupção com 30 semanas ou mais", "cat": "E3", "dica": "Algumas fontes citam 32.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Vigilância do ducto venoso e umbilical a cada 24 a 48 horas", "cat": "E3", "dica": "Diástole reversa.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Ducto venoso com onda A zero ou reversa, ou STV < 3 ms", "cat": "E4", "dica": "Alta suspeita de acidose: iminência de óbito.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Interrupção a partir de 26 semanas, logo que houver viabilidade", "cat": "E4", "dica": "Estágio mais grave.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"texto": "Vigilância com ducto venoso e CTG a cada 12 horas", "cat": "E4", "dica": "Se ainda abaixo da viabilidade.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"}
+      ],
+      "quiz": [
+        {"pergunta": "Restrição com umbilical em diástole zero (estágio II). Quando interromper?", "opcoes": ["Com 34 semanas ou mais", "Com 37 semanas ou mais", "Com 30 semanas ou mais", "Com 26 semanas ou mais"], "correta": 0, "explicacao": "Estágio I: ≥ 37; II (diástole zero): ≥ 34 (ou 32); III (diástole reversa ou DV > p95): ≥ 30 (ou 32); IV (onda A zero/reversa): ≥ 26.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"pergunta": "Qual achado define o estágio IV?", "opcoes": ["Ducto venoso com onda A zero ou reversa", "Umbilical com diástole reversa", "Umbilical com diástole zero", "ACM abaixo do p5"], "correta": 0, "explicacao": "Estágio IV: DV com onda A zero ou reversa ou STV < 3 ms. Iminência de óbito: parto a partir de 26 semanas.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"pergunta": "Qual a via de parto a partir do estágio II (diástole zero ou reversa)?", "opcoes": ["Cesárea", "Indução com misoprostol", "Indução com ocitocina sem monitorização", "Parto vaginal operatório"], "correta": 0, "explicacao": "Diástole zero ou reversa = cesárea. PIG ou estágio I podem ser induzidos, com internação precoce e monitorização rigorosa.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 13"},
+        {"pergunta": "Na indução de feto PIG ou em estágio I, o que deve ser evitado?", "opcoes": ["Prostaglandinas (ex.: misoprostol)", "Internação precoce", "Monitorização da FCF", "Ocitocina"], "correta": 0, "explicacao": "A indução é permitida com internação precoce e monitorização rigorosa, mas as prostaglandinas são contraindicadas.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 13"},
+        {"pergunta": "Por que o Doppler é melhor que o perfil biofísico na vigilância do feto restrito?", "opcoes": ["Altera em sequência e antes do perfil biofísico", "É mais barato", "Não depende do operador", "Avalia o líquido amniótico"], "correta": 0, "explicacao": "O PBF só se altera depois de toda a sequência do Doppler (umbilical, ACM, diástole zero/reversa, ducto venoso).", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 11"}
+      ],
+      "forca": [
+        {"palavra": "Gratacós", "dica": "Nome da classificação em estágios do feto restrito pelo Doppler", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"},
+        {"palavra": "Cesárea", "dica": "Via de parto quando a umbilical tem diástole zero ou reversa", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 13"},
+        {"palavra": "Misoprostol", "dica": "Prostaglandina contraindicada na indução do feto restrito", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 13"},
+        {"palavra": "Viabilidade", "dica": "Limite (cerca de 26 semanas) para parto no estágio IV", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 12"}
+      ]
+    },
+    {
+      "titulo": "Sofrimento fetal agudo x crônico",
+      "categorias": {
+        "A": "Sofrimento fetal AGUDO",
+        "C": "Sofrimento fetal CRÔNICO"
+      },
+      "itens": [
+        {"texto": "Essencialmente relacionado ao trabalho de parto", "cat": "A", "dica": "Contrações reduzem o fluxo placentário.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"texto": "Vigiado com cardiotocografia e perfil biofísico", "cat": "A", "dica": "Métodos do quadro agudo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"texto": "Pós-datismo, sangramentos e redução da movimentação fetal", "cat": "A", "dica": "Boas indicações de CTG e PBF.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"texto": "Doenças vasculares que levam à insuficiência placentária", "cat": "C", "dica": "Instalação lenta.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"texto": "O Doppler é o exame de escolha", "cat": "C", "dica": "Avalia a circulação placentária ao longo do tempo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"texto": "Restrição de crescimento, hipertensão e DM com vasculopatia", "cat": "C", "dica": "Indicações clássicas do Doppler.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"texto": "Colagenoses, trombofilias, isoimunização, doença falciforme e gemelares", "cat": "C", "dica": "Outras indicações do Doppler.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual a primeira resposta fisiológica do feto ao sofrimento inicial?", "opcoes": ["Taquicardia fetal", "Bradicardia persistente", "Centralização", "Perda do tônus"], "correta": 0, "explicacao": "As catecolaminas causam primeiro taquicardia e depois centralização (vasoconstrição periférica poupando cérebro, coração e adrenais).", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"pergunta": "A bradicardia persistente no sofrimento fetal indica lesão de qual estrutura?", "opcoes": ["Bulbo (centro gerador da FC)", "Córtex cerebral", "Mesencéfalo", "Cerebelo"], "correta": 0, "explicacao": "A morte neuronal começa no mesencéfalo, telencéfalo e diencéfalo e progride ao tronco; ao atingir o bulbo surge bradicardia persistente.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"pergunta": "Quais órgãos o feto protege na centralização?", "opcoes": ["Cérebro, coração e adrenais", "Cérebro, rins e fígado", "Coração, pulmões e rins", "Fígado, intestino e adrenais"], "correta": 0, "explicacao": "Os órgãos nobres são cérebro, coração e adrenais; rim e fígado não, porque a placenta faz essa função.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"pergunta": "Qual o melhor exame para vigiar o sofrimento fetal crônico?", "opcoes": ["Doppler", "Cardiotocografia", "Perfil biofísico", "Ausculta intermitente"], "correta": 0, "explicacao": "No crônico (insuficiência placentária) o Doppler é o exame excelente; CTG e PBF são do quadro agudo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"}
+      ],
+      "forca": [
+        {"palavra": "Catecolaminas", "dica": "Liberadas pelo feto em sofrimento, causam taquicardia", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"palavra": "Bulbo", "dica": "Centro gerador da FC cuja lesão causa bradicardia persistente", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"},
+        {"palavra": "Adrenais", "dica": "Órgão nobre poupado na centralização, além de cérebro e coração", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 1"}
+      ]
+    },
+    {
+      "titulo": "Cardiotocografia: padrões de variabilidade",
+      "categorias": {
+        "R": "Variabilidade REDUZIDA ou ausente (≤ 5 bpm)",
+        "M": "Variabilidade MODERADA (6 a 25 bpm)",
+        "S": "Variabilidade ACENTUADA / saltatória (> 25 bpm)",
+        "N": "Padrão SINUSOIDAL"
+      },
+      "itens": [
+        {"texto": "Acidose fetal", "cat": "R", "dica": "Causa mais temida da variabilidade baixa.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Sono fetal", "cat": "R", "dica": "Difícil de separar da acidose.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Prematuro abaixo de 32 semanas (parassimpático imaturo)", "cat": "R", "dica": "Sistema autônomo ainda imaturo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Drogas, bradiarritmias e anomalias congênitas", "cat": "R", "dica": "Outras causas do traçado achatado.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Padrão normal, melhor preditor de bem-estar", "cat": "M", "dica": "É o primeiro parâmetro avaliado.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 2"},
+        {"texto": "Principal causa: movimentação fetal intensa", "cat": "S", "dica": "Tanta oscilação que some a linha de base.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Difícil identificar a linha de base do traçado", "cat": "S", "dica": "Oscila demais.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Ondas regulares de 2 a 5 ciclos por minuto, sem espículas", "cat": "N", "dica": "Traçado em ondas.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Anemia fetal grave", "cat": "N", "dica": "Relação muito clara com este padrão.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Isoimunização Rh, hemorragia fetomaterna e parvovírus B19", "cat": "N", "dica": "Todas causam anemia fetal.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"}
+      ],
+      "quiz": [
+        {"pergunta": "Quais os valores normais da cardiotocografia?", "opcoes": ["Linha de base 110-160 bpm e variabilidade 6-25 bpm", "Linha de base 120-180 bpm e variabilidade 0-5 bpm", "Linha de base 100-140 bpm e variabilidade > 25 bpm", "Linha de base 110-160 bpm e variabilidade > 25 bpm"], "correta": 0, "explicacao": "Padrão reativo: linha de base 110-160, variabilidade moderada (6-25), acelerações transitórias e ausência de desacelerações.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 2"},
+        {"pergunta": "O que define uma aceleração transitória em feto com 32 semanas ou mais?", "opcoes": ["Aumento ≥ 15 bpm durando ≥ 15 segundos", "Aumento ≥ 10 bpm durando ≥ 10 segundos", "Aumento ≥ 20 bpm durando ≥ 180 segundos", "Aumento ≥ 25 bpm durando ≥ 30 segundos"], "correta": 0, "explicacao": "≥ 15 bpm por ≥ 15 s a partir de 32 semanas; ≥ 10 bpm por ≥ 10 s abaixo de 32 semanas.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 2"},
+        {"pergunta": "Quais os melhores preditores de bem-estar fetal na CTG?", "opcoes": ["Variabilidade e aceleração transitória", "Linha de base e desacelerações", "Contrações e linha de base", "Movimentos e tônus"], "correta": 0, "explicacao": "Variabilidade e acelerações transitórias, principalmente a variabilidade.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 2"},
+        {"pergunta": "Variabilidade reduzida na CTG. Como diferenciar sono fetal de acidose?", "opcoes": ["Traçado longo ou estímulo vibroacústico", "Repetir em 1 semana", "Doppler da artéria uterina", "Dosar lactato materno"], "correta": 0, "explicacao": "O feto tem longos ciclos de sono-vigília: esperar o ciclo (traçado longo) ou estimular o polo cefálico e ver se a variabilidade volta.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"pergunta": "Padrão sinusoidal na CTG sugere principalmente:", "opcoes": ["Anemia fetal grave", "Sono fetal", "Movimentação fetal intensa", "Compressão do polo cefálico"], "correta": 0, "explicacao": "Ondas de 2-5 ciclos/min ligadas a anemia grave: isoimunização Rh, hemorragia fetomaterna, parvovírus B19.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"pergunta": "Por que a CTG tem alta taxa de falso-positivo?", "opcoes": ["Variabilidade intra e interobservador", "Usa só um transdutor", "Não mede a frequência cardíaca", "Só funciona após 37 semanas"], "correta": 0, "explicacao": "A variabilidade de interpretação entre e dentro dos observadores explica os falsos-positivos.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 2"}
+      ],
+      "forca": [
+        {"palavra": "Sinusoidal", "dica": "Padrão em ondas da CTG ligado a anemia fetal grave", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"palavra": "Variabilidade", "dica": "Primeiro parâmetro avaliado e melhor preditor da CTG", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 2"},
+        {"palavra": "Parvovírus", "dica": "Infecção fetal (B19) que causa anemia e traçado em ondas", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"palavra": "Vibroacústico", "dica": "Estímulo usado para separar sono fetal de acidose", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"}
+      ]
+    },
+    {
+      "titulo": "Cardiotocografia: desacelerações (DIP)",
+      "categorias": {
+        "D1": "DIP I (precoce / cefálico)",
+        "D2": "DIP II (tardio / placentário)",
+        "D3": "DIP III (variável / funicular)"
+      },
+      "itens": [
+        {"texto": "O nadir da desaceleração coincide com o pico da contração", "cat": "D1", "dica": "Espelho da contração.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3"},
+        {"texto": "Compressão do polo cefálico com reflexo vagal", "cat": "D1", "dica": "Cabeça no canal de parto.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Fisiológico", "cat": "D1", "dica": "Não indica sofrimento.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Forma em V, decalagem curta, sem taquicardia antes ou depois", "cat": "D1", "dica": "Reflexo neural rápido.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Desaceleração vem depois da contração, em geral > 30 s", "cat": "D2", "dica": "Nadir não coincide com o pico.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Compressão dos vasos intramiometriais", "cat": "D2", "dica": "O fluxo placentário não basta durante a contração.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Patológico: insuficiência placentária", "cat": "D2", "dica": "O feto reduz a FC para poupar o miocárdio.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Forma em U, decalagem maior, taquicardia antes e depois", "cat": "D2", "dica": "Adaptação vascular, mais lenta.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Compressão do cordão umbilical", "cat": "D3", "dica": "Daí o nome funicular.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"texto": "Forma, intensidade e duração mudam a cada desaceleração", "cat": "D3", "dica": "Depende do tempo de compressão.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"}
+      ],
+      "quiz": [
+        {"pergunta": "DIP em que o nadir coincide com o pico da contração. Qual o mecanismo?", "opcoes": ["Compressão do polo cefálico com reflexo vagal", "Compressão do cordão umbilical", "Insuficiência placentária", "Anemia fetal"], "correta": 0, "explicacao": "É o DIP I (precoce/cefálico), fisiológico.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 3-4"},
+        {"pergunta": "DIP em forma de U, que começa após a contração, com taquicardia antes e depois. Qual o tipo?", "opcoes": ["DIP II (tardio)", "DIP I (precoce)", "DIP III (variável)", "Aceleração transitória"], "correta": 0, "explicacao": "DIP II: compressão dos vasos intramiometriais na insuficiência placentária; adaptação vascular lenta, decalagem > 30 s.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"pergunta": "Qual a causa do DIP III (variável)?", "opcoes": ["Compressão do cordão umbilical", "Compressão do polo cefálico", "Hipotensão materna", "Sono fetal"], "correta": 0, "explicacao": "DIP funicular: forma, intensidade e duração variam conforme a compressão do cordão. Pode ser patológico.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"pergunta": "O que é a decalagem?", "opcoes": ["Tempo entre o pico da contração e o nadir da desaceleração", "Diferença entre linha de base e aceleração", "Duração total da contração", "Intervalo entre duas contrações"], "correta": 0, "explicacao": "Curta no DIP I (reflexo rápido), maior no DIP II (> 30 s).", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"}
+      ],
+      "forca": [
+        {"palavra": "Decalagem", "dica": "Tempo entre o pico da contração e o nadir da desaceleração", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"palavra": "Funicular", "dica": "Outro nome do DIP variável, ligado ao cordão", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"palavra": "Nervo vago", "dica": "Reflexo que desacelera a FC no DIP cefálico", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"},
+        {"palavra": "Intramiometriais", "dica": "Vasos comprimidos na contração que causam o DIP tardio", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 4"}
+      ]
+    },
+    {
+      "titulo": "Categorias da CTG e reanimação intraútero",
+      "categorias": {
+        "C1": "Categoria I",
+        "C2": "Categoria II",
+        "C3": "Categoria III"
+      },
+      "itens": [
+        {"texto": "Linha de base 110-160, variabilidade moderada, sem DIP tardio ou variável", "cat": "C1", "dica": "Exige todos os critérios normais.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Desaceleração precoce pode estar presente ou ausente", "cat": "C1", "dica": "O DIP I é fisiológico.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Conduta de rotina com ausculta intermitente", "cat": "C1", "dica": "Traçado tranquilizador.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Achados que não se enquadram nem na I nem na III", "cat": "C2", "dica": "A categoria intermediária, com muitas possibilidades.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Avaliar pela aceleração e variabilidade; se ausentes, reanimar", "cat": "C2", "dica": "Se presentes, seguir avaliando.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Variabilidade ausente com desacelerações tardias repetidas", "cat": "C3", "dica": "Basta um critério desta categoria.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Variabilidade ausente com desacelerações variáveis repetidas", "cat": "C3", "dica": "Basta um critério desta categoria.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Padrão sinusoidal", "cat": "C3", "dica": "Anemia fetal grave.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"texto": "Preparar o parto e reanimar; sem melhora, parto", "cat": "C3", "dica": "Traçado anormal.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual destas medidas NÃO faz parte da reanimação fetal intraútero?", "opcoes": ["Iniciar ocitocina para abreviar o parto", "Decúbito lateral esquerdo", "Oxigênio e hidratação materna", "Tocólise rápida com terbutalina"], "correta": 0, "explicacao": "Na reanimação: DLE (descomprime a cava), O2, hidratação, reposicionar a mãe, suspender ocitocina e prostaglandina e tocólise rápida com terbutalina SC.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"pergunta": "Quais achados da CTG indicam parto pela via mais rápida?", "opcoes": ["Variabilidade ausente com DIP II ou III repetidos, padrão sinusoidal ou alteração que persiste após reanimação", "Qualquer DIP I", "Variabilidade moderada com acelerações", "Taquicardia isolada de 165 bpm"], "correta": 0, "explicacao": "São os critérios da categoria III e a falha da reanimação intraútero.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"pergunta": "Para que serve o decúbito lateral esquerdo na reanimação intraútero?", "opcoes": ["Descomprimir a veia cava e melhorar o retorno venoso", "Descomprimir o cordão umbilical", "Reduzir as contrações", "Corrigir a hipoxemia"], "correta": 0, "explicacao": "O DLE melhora o retorno venoso; o O2 corrige hipoxemia; a hidratação, hipovolemia; verticalizar a mãe pode descomprimir o cordão.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"pergunta": "CTG categoria II sem aceleração e sem variabilidade. Qual a conduta?", "opcoes": ["Reanimação intraútero; sem melhora, parto", "Conduta de rotina", "Alta hospitalar", "Repetir em 24 horas"], "correta": 0, "explicacao": "Na categoria II avalia-se aceleração e variabilidade: presentes, continuar avaliando; ausentes, reanimar e, sem melhora, parto.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"}
+      ],
+      "forca": [
+        {"palavra": "Terbutalina", "dica": "Tocolítico subcutâneo usado na reanimação intraútero", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"palavra": "Decúbito lateral esquerdo", "dica": "Posição materna que descomprime a veia cava", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"},
+        {"palavra": "Ausculta intermitente", "dica": "Conduta de rotina na categoria I", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 5"}
+      ]
+    },
+    {
+      "titulo": "Líquido amniótico e perfil biofísico fetal",
+      "categorias": {
+        "O": "OLIGOÂMNIO (ILA < 5 ou MBV < 2)",
+        "P": "POLIDRÂMNIO (ILA > 24 ou MBV > 8)"
+      },
+      "itens": [
+        {"texto": "Insuficiência placentária (hipertensão)", "cat": "O", "dica": "Rim fetal menos perfundido produz menos urina.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"texto": "Agenesia renal e válvula de uretra posterior", "cat": "O", "dica": "Sem urina fetal, falta líquido.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"texto": "Amniorrexe", "cat": "O", "dica": "O líquido está saindo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"texto": "Infecções congênitas, tabagismo e drogas", "cat": "O", "dica": "Também restringem o crescimento.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"texto": "Distúrbios da deglutição fetal", "cat": "P", "dica": "O feto não engole o que urina.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"texto": "Malformações do sistema nervoso central", "cat": "P", "dica": "Prejudicam a deglutição.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"texto": "Diabetes", "cat": "P", "dica": "Poliúria fetal.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"texto": "Idiopático", "cat": "P", "dica": "Muitas vezes sem causa definida.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"}
+      ],
+      "quiz": [
+        {"pergunta": "A partir da queratinização da pele e do funcionamento renal, qual a principal fonte do líquido amniótico?", "opcoes": ["Urina fetal", "Transudato da pele fetal", "Fluido pulmonar", "Secreção do âmnio"], "correta": 0, "explicacao": "Antes de 10-11 semanas o LA é transudato; depois vem da urina fetal, que o feto deglute num ciclo.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"pergunta": "Qual parâmetro do perfil biofísico é o PRIMEIRO a se alterar na hipóxia?", "opcoes": ["Cardiotocografia", "Tônus fetal", "Movimentação fetal", "Volume de líquido amniótico"], "correta": 0, "explicacao": "Ordem: CTG (mais sensível) → movimentos respiratórios → movimentação → tônus (mais resistente, por último).", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6 e 9"},
+        {"pergunta": "Qual item do perfil biofísico é marcador CRÔNICO?", "opcoes": ["Volume de líquido amniótico", "Tônus fetal", "Movimento respiratório", "Cardiotocografia"], "correta": 0, "explicacao": "Os outros quatro são agudos. O PBF simplificado junta CTG (agudo) e volume de LA (crônico).", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"pergunta": "Perfil biofísico 6/10 com líquido normal. Qual a conduta?", "opcoes": ["Repetir em 6 a 24 h; se persistir ≤ 6, interromper", "Interrupção imediata", "Conduta conservadora habitual", "Interromper com 37 semanas"], "correta": 0, "explicacao": "8 ou 10 com LA normal: conservador. 8 por LA reduzido: interromper com 37 sem. 6 com LA normal: indeterminado, repetir. 6 com LA reduzido ou ≤ 4: interromper na viabilidade.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"},
+        {"pergunta": "Qual o critério de movimento respiratório normal no perfil biofísico?", "opcoes": ["≥ 1 episódio de ≥ 30 s em 30 min", "≥ 3 movimentos corporais em 30 min", "≥ 1 extensão/flexão de membro em 30 min", "Duas acelerações ≥ 15 bpm por ≥ 15 s"], "correta": 0, "explicacao": "Tônus: ≥ 1 extensão/flexão. Movimento: ≥ 3 movimentos. Respiração: ≥ 1 episódio ≥ 30 s. CTG: duas acelerações. LA: MBV ≥ 2 ou ILA ≥ 5.", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 7"}
+      ],
+      "forca": [
+        {"palavra": "Oligoâmnio", "dica": "ILA abaixo de 5 ou maior bolsão vertical abaixo de 2", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"palavra": "Tônus fetal", "dica": "Item do perfil biofísico mais resistente à hipóxia", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"palavra": "Urina fetal", "dica": "Principal fonte do líquido amniótico após o rim funcionar", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"},
+        {"palavra": "Agenesia renal", "dica": "Malformação que leva a oligoâmnio grave", "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO' · pág. 6"}
+      ]
+    }
+  ]
+}

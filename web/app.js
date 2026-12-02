@@ -5,10 +5,11 @@ import resumo from "./modos/resumo.js";
 import classificar from "./modos/classificar.js";
 import quiz from "./modos/quiz.js";
 import sobrevivencia from "./modos/sobrevivencia.js";
+import forca from "./modos/forca.js";
 import treino from "./modos/treino.js";
 
 // Para criar um jogo novo: crie um arquivo em modos/ e adicione aqui.
-const MODOS = [resumo, classificar, quiz, sobrevivencia];
+const MODOS = [resumo, classificar, quiz, sobrevivencia, forca];
 
 const TECLAS = "123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 let temas = [];
@@ -87,9 +88,13 @@ function montarTema(arquivo, t) {
     b.categorias ??= {};
     b.itens ??= [];
     b.quiz ??= [];
-    for (const o of [...b.itens, ...b.quiz]) o._bloco = b._chave;
+    b.forca = (b.forca || []).filter((f) => f?.palavra && f?.dica);
+    for (const o of [...b.itens, ...b.quiz, ...b.forca]) o._bloco = b._chave;
   });
-  return { titulo: t.titulo, curto, blocos, stem, pasta: arquivo.includes("/") ? arquivo.split("/")[0] : "" };
+  // "modos" (opcional): quais jogos aparecem no menu de cada bloco, ex. ["resumo", "classificar"].
+  // Sem o campo, aparecem todos os que o bloco tiver dados. O Quiz geral do tema não depende disso.
+  const modos = Array.isArray(t.modos) ? t.modos : null;
+  return { titulo: t.titulo, curto, blocos, stem, modos, pasta: arquivo.includes("/") ? arquivo.split("/")[0] : "" };
 }
 
 async function carregarTemas() {
@@ -290,7 +295,7 @@ function cardNovidades() {
   return { el: card, opcoes: [] };
 }
 
-const contarQuestoes = (t) => t.blocos.reduce((s, b) => s + b.itens.length + b.quiz.length, 0);
+const contarQuestoes = (t) => t.blocos.reduce((s, b) => s + b.itens.length + b.quiz.length + b.forca.length, 0);
 
 function menuArea(area) {
   const voltarAqui = () => menuArea(area);
@@ -381,7 +386,7 @@ function menuTema(tema) {
   }));
   const todas = blocos.flatMap((b) => b.quiz);
   if (todas.length) {
-    const geral = { titulo: `${tema.curto} › Quiz geral`, _chave: `${blocos[0]._chave}:geral`, quiz: todas, itens: [], categorias: {} };
+    const geral = { titulo: `${tema.curto} › Quiz geral`, _chave: `${blocos[0]._chave}:geral`, quiz: todas, itens: [], forca: [], categorias: {} };
     itens.push({
       nome: "Quiz geral",
       icone: "embaralhar",
@@ -407,7 +412,8 @@ function resumoBloco(b) {
 
 function menuBloco(bloco, voltar) {
   const voltarAqui = () => menuBloco(bloco, voltar);
-  const itens = MODOS.filter((m) => m.disponivel(bloco)).map((m) => ({
+  const tema = temas.find((t) => t.blocos.includes(bloco));
+  const itens = MODOS.filter((m) => m.disponivel(bloco) && (!tema?.modos || tema.modos.includes(m.id))).map((m) => ({
     nome: m.nome,
     icone: m.icone,
     desc: m.desc,
@@ -415,7 +421,6 @@ function menuBloco(bloco, voltar) {
     acao: () => jogar(m, { bloco, voltar: voltarAqui }),
   }));
   itens.push(itemTreino([bloco], voltarAqui, bloco.titulo));
-  const tema = temas.find((t) => t.blocos.includes(bloco));
   menu({ rotulo: tema?.curto, titulo: bloco.nomeCurto, sub: "Escolha como quer estudar", voltar, itens, grade: true });
 }
 

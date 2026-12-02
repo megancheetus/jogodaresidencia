@@ -1,6 +1,17 @@
 [
   {
     "data": "2026-12-01",
+    "area": "ginecologia_obstetricia",
+    "titulo": "Novo tema: Vitalidade Fetal e Restrição de Crescimento",
+    "texto": "10 blocos: CTG, perfil biofísico, Doppler e PIG x restrição, com resumo, classificar, sobrevivência, quiz geral e o novo jogo da forca."
+  },
+  {
+    "data": "2026-12-01",
+    "titulo": "Novo jogo: forca",
+    "texto": "Adivinhe o termo letra por letra a partir da dica. Os erros entram em Treinar meus erros."
+  },
+  {
+    "data": "2026-12-01",
     "titulo": "Contas com senha",
     "texto": "Agora cada pessoa entra com nome de usuário e senha, e o progresso fica salvo na conta, em qualquer aparelho."
   },

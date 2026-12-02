@@ -1,4 +1,5 @@
 import { h, embaralhar, placar, perguntarItem, perguntarQuiz, feedback, continuar, registrar, avisoLista, pendentes, ACERTOS_PARA_SAIR } from "../nucleo.js";
+import { jogarPalavra } from "./forca.js";
 
 // Repassa só o que você errou. Cada item sai da lista após acertar algumas vezes seguidas.
 // Diferente dos outros modos, recebe vários blocos (ctx.blocos): pode ser um bloco ou o tema inteiro.
@@ -18,12 +19,21 @@ export default {
 
     let acertos = 0, dominados = 0;
     for (const [i, { bloco, obj }] of lista.entries()) {
-      const main = ctx.tela("Treinar meus erros");
-      placar(main, { atual: i + 1, total: lista.length });
-      if (ctx.blocos.length > 1) main.append(h("p", { class: "origem" }, bloco.nomeCurto));
+      const novaTela = () => {
+        const m = ctx.tela("Treinar meus erros");
+        placar(m, { atual: i + 1, total: lista.length });
+        if (ctx.blocos.length > 1) m.append(h("p", { class: "origem" }, bloco.nomeCurto));
+        return m;
+      };
+      let main = novaTela();
 
       let ok, certa, dica, rotuloDica;
-      if ("pergunta" in obj) {
+      if ("palavra" in obj) {
+        ({ ok, main } = await jogarPalavra(novaTela, obj));
+        certa = obj.palavra;
+        dica = obj.explicacao;
+        rotuloDica = "Explicação";
+      } else if ("pergunta" in obj) {
         ({ ok, certa } = await perguntarQuiz(main, obj));
         dica = obj.explicacao;
         rotuloDica = "Explicação";
