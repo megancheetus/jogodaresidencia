@@ -1,0 +1,24 @@
+{
+  "titulo": "Regra da Poça - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "quiz", "forca"],
+  "blocos": [
+    {
+      "titulo": "Estimativa visual do sangramento: regra da poça",
+      "categorias": { "A": "500 mL", "B": "1.000 mL", "C": "1.500 mL" },
+      "itens": [
+        { "texto": "Poça de 50 cm", "cat": "A", "dica": "A menor poça da regra.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "texto": "Poça de 75 cm", "cat": "B", "dica": "A poça intermediária.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "texto": "Poça de 100 cm", "cat": "C", "dica": "A maior poça da regra.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" }
+      ],
+      "quiz": [
+        { "pergunta": "Pela regra da poça, uma poça de 50 cm corresponde a quanto sangue?", "opcoes": ["250 mL", "500 mL", "1.000 mL", "1.500 mL"], "correta": 1, "explicacao": "50 cm = 500 mL; 75 cm = 1.000 mL; 100 cm = 1.500 mL.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "pergunta": "Pela regra da poça, uma poça de 75 cm corresponde a quanto sangue?", "opcoes": ["750 mL", "500 mL", "1.500 mL", "1.000 mL"], "correta": 3, "explicacao": "75 cm = 1.000 mL. Decorou a regra da poça, não erra a estimativa visual.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "pergunta": "Pela regra da poça, uma poça de 100 cm corresponde a quanto sangue?", "opcoes": ["1.500 mL", "1.000 mL", "2.000 mL", "2.500 mL"], "correta": 0, "explicacao": "100 cm = 1.500 mL.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" }
+      ],
+      "forca": [
+        { "palavra": "Regra da poça", "dica": "Macete de estimativa visual: 50 cm = 500 mL", "explicacao": "50 cm = 500 mL; 75 cm = 1.000 mL; 100 cm = 1.500 mL.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "palavra": "Estimativa visual", "dica": "Tipo de avaliação do sangramento feita só olhando a poça", "explicacao": "A regra da poça serve para não errar essa estimativa.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" }
+      ]
+    }
+  ]
+}

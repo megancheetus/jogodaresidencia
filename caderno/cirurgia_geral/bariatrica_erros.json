@@ -1,0 +1,72 @@
+{
+  "titulo": "Cirurgia Bariátrica - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Indicações da bariátrica (Resolução CFM 2.429/2025)",
+      "categorias": { "S": "Autoriza a cirurgia com IMC 30 a 35", "N": "Não autoriza a cirurgia", "R": "Regras dos estratos de IMC" },
+      "itens": [
+        { "texto": "Diabetes mellitus tipo 2", "cat": "S", "dica": "Está na lista fechada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Apneia obstrutiva do sono grave", "cat": "S", "dica": "Foi o gabarito da questão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Osteoartrose grave", "cat": "S", "dica": "Está na lista fechada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "DHGNA com fibrose", "cat": "S", "dica": "Doença gordurosa hepática não alcoólica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Doença renal crônica precoce em diabéticos", "cat": "S", "dica": "Está na lista fechada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "DRGE com indicação cirúrgica", "cat": "S", "dica": "Está na lista fechada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Doença cardiovascular grave com lesão em órgão-alvo", "cat": "S", "dica": "Com lesão de órgão-alvo, entra.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Afecções com indicação de transplante", "cat": "S", "dica": "Está na lista fechada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Estigmatização social (IMC 30 a 35)", "cat": "N", "dica": "Fenômeno social não é comorbidade para o CFM.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Hipertensão leve, controlada com um remédio, sem lesão de órgão-alvo (IMC 31)", "cat": "N", "dica": "Segunda pegadinha mais comum.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "IMC 28 em diabético grave usando altas doses de insulina", "cat": "N", "dica": "Abaixo de 30, não se opera.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "IMC entre 35 e 40 sem nenhuma comorbidade", "cat": "N", "dica": "Sem doença associada, só a partir de 40.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Piso absoluto para qualquer indicação: IMC 30", "cat": "R", "dica": "Vale até para o diabético grave.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "IMC 30 a 35: lista fechada (taxativa) de doenças graves e refratárias", "cat": "R", "dica": "O \"clube VIP\", estrato mais cobrado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2 e 3" },
+        { "texto": "IMC 35 a 40: basta qualquer doença agravada pela obesidade", "cat": "R", "dica": "Regra mais frouxa.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Sem comorbidade: só com IMC maior ou igual a 40", "cat": "R", "dica": "Estrato que dispensa doença associada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" }
+      ],
+      "quiz": [
+        { "pergunta": "Paciente com IMC 32. Qual condição autoriza a cirurgia metabólica pela Resolução CFM 2.429/2025?", "opcoes": ["Estigmatização social com sofrimento importante", "Hipertensão controlada com um remédio", "Apneia obstrutiva do sono grave", "Dislipidemia leve"], "correta": 2, "explicacao": "No IMC 30 a 35 a lista é fechada: DM2, apneia grave, osteoartrose grave, DHGNA com fibrose, DRC precoce em diabéticos, DRGE cirúrgica, doença CV grave com lesão de órgão-alvo e afecções com indicação de transplante.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2 e 3" },
+        { "pergunta": "Paciente com IMC 37 e sem nenhuma comorbidade. Pode ser operado?", "opcoes": ["Não: sem doença associada, só com IMC de 40 ou mais", "Sim: IMC acima de 35 basta", "Sim, se houver estigmatização social", "Sim, com aprovação do comitê de ética"], "correta": 0, "explicacao": "No estrato 35 a 40 basta qualquer doença agravada pela obesidade, mas é preciso ter alguma. Sem comorbidade, só a partir de 40.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "Diabético grave, com altas doses de insulina e IMC 28. Qual a conduta pela resolução?", "opcoes": ["Cirurgia metabólica está indicada", "Pode operar se a DM2 for refratária", "Pode operar se houver lesão de órgão-alvo", "Não pode operar: o piso absoluto é IMC 30"], "correta": 3, "explicacao": "O piso absoluto para qualquer indicação no Brasil é IMC 30. Abaixo disso, não se opera.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "Paciente com IMC 31 e hipertensão controlada com um único remédio, sem lesão de órgão-alvo. Pode operar?", "opcoes": ["Sim, hipertensão é comorbidade", "Não: hipertensão leve isolada não está na lista do IMC 30 a 35", "Sim, se tiver mais de 40 anos", "Sim, se a pressão for difícil de controlar"], "correta": 1, "explicacao": "Doença cardiovascular só entra se for grave e com lesão de órgão-alvo. Hipertensão leve isolada não faz parte da lista fechada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "Por que a estigmatização social não autoriza a cirurgia com IMC 33?", "opcoes": ["Porque precisa de laudo psiquiátrico", "Porque só vale com IMC acima de 35", "Porque a lista do IMC 30 a 35 é taxativa e não a inclui", "Porque a resolução proíbe cirurgia por motivo psicológico em qualquer IMC"], "correta": 2, "explicacao": "Para o CFM, fenômenos sociais não configuram comorbidade. A lista do IMC 30 a 35 é fechada (taxativa).", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ],
+      "forca": [
+        { "palavra": "Taxativa", "dica": "Como é a lista de doenças do IMC 30 a 35: fechada", "explicacao": "Só as doenças listadas autorizam a cirurgia nesse estrato.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Apneia", "dica": "Distúrbio do sono que, grave, autoriza a cirurgia no IMC 30 a 35", "explicacao": "Foi o gabarito da questão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "palavra": "Osteoartrose", "dica": "Doença articular grave que entra na lista fechada", "explicacao": "Uma das 8 condições do IMC 30 a 35.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" }
+      ]
+    },
+    {
+      "titulo": "★ Fístula após cirurgia bariátrica (caiu 1x SES-PE)",
+      "categorias": { "S": "Sleeve", "B": "Bypass", "C": "Diagnóstico e conduta" },
+      "itens": [
+        { "texto": "Vaza no ângulo de His", "cat": "S", "dica": "Região menos vascularizada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Tubo de alta pressão: a fístula não fecha", "cat": "S", "dica": "\"Sleeve é balão: furou, não fecha.\"", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Vazamento mais grave e difícil de tratar (para a banca)", "cat": "S", "dica": "A comparação das taxas é polêmica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Estenose ou torção na incisura angular aumenta a pressão no tubo", "cat": "S", "dica": "Favorece a fístula perto do His.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Reforço da linha de grampos (buttress) reduz principalmente sangramento", "cat": "S", "dica": "Não há redução consistente de fístula.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Vaza mais na gastrojejunostomia", "cat": "B", "dica": "\"Bypass vaza na GJ.\"", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Bolsa de baixa pressão: fecha mais fácil", "cat": "B", "dica": "Contraste com o tubo do sleeve.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Taquicardia persistente acima de 120 bpm: fístula até prova em contrário", "cat": "C", "dica": "Sinal mais precoce e sensível, antes de febre ou dor.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Estável: TC com contraste oral (iodado hidrossolúvel) e venoso, o mais rápido possível", "cat": "C", "dica": "Mostra o vazamento e as coleções.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Bário é contraindicado: causa peritonite granulomatosa grave", "cat": "C", "dica": "O hidrossolúvel é absorvido pelo peritônio.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "TC negativa não exclui fístula", "cat": "C", "dica": "Suspeita alta: repetir ou operar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Instável ou com peritonite franca: reabordagem direta, sem imagem", "cat": "C", "dica": "Diagnóstico essencialmente clínico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Instável: lava, drena e via alimentar, sem reparo primário", "cat": "C", "dica": "\"LDV\". Não refazer a anastomose.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Estável: endoscopia (stent, clipe) e/ou drenagem percutânea", "cat": "C", "dica": "Tratamento menos invasivo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual é o sinal mais precoce e sensível de fístula no pós-operatório de bariátrica?", "opcoes": ["Febre alta", "Dor abdominal difusa", "Leucocitose", "Taquicardia persistente acima de 120 bpm"], "correta": 3, "explicacao": "FC acima de 120 = fístula até prova em contrário; costuma vir antes da febre ou da dor.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "Paciente estável com suspeita de fístula após sleeve. Qual exame e contraste?", "opcoes": ["Seriografia com bário", "TC com contraste oral iodado hidrossolúvel e venoso", "USG de abdome", "Nenhum: o diagnóstico é sempre clínico"], "correta": 1, "explicacao": "O hidrossolúvel, se vazar, é absorvido. O bário extravasado causa peritonite granulomatosa grave. A TC também mostra coleções e orienta o tratamento.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "Paciente instável, com peritonite franca, após sleeve. Qual a conduta?", "opcoes": ["Reabordagem: lavar, drenar e garantir via alimentar", "TC antes de qualquer decisão", "Reparo primário da fístula e refazer a linha de grampos", "Stent endoscópico isolado"], "correta": 0, "explicacao": "Instável não perde tempo com imagem. Conduta LDV (lava, drena, via alimentar), sem reparo primário nem refazer anastomose.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "Onde o sleeve costuma vazar e por quê?", "opcoes": ["Na gastrojejunostomia, por baixa pressão", "No piloro, por isquemia", "No ângulo de His, por menor vascularização e alta pressão no tubo", "Na incisura angular, por excesso de grampos"], "correta": 2, "explicacao": "O His é menos vascularizado, e o tubo tem alta pressão, sobretudo com estenose ou torção na incisura. O bypass vaza na GJ.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "O reforço da linha de grampos (buttress) no sleeve:", "opcoes": ["Evita a fístula", "Reduz principalmente sangramento, sem redução consistente de fístula", "Aumenta a taxa de fístula", "É obrigatório pela diretriz"], "correta": 1, "explicacao": "Dizer que o reforço \"evita\" a fístula está errado: o benefício principal é menos sangramento.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" }
+      ],
+      "forca": [
+        { "palavra": "Ângulo de His", "dica": "Local onde o sleeve costuma vazar", "explicacao": "Menos vascularizado e sob alta pressão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "palavra": "Taquicardia", "dica": "Sinal mais precoce de fístula no pós-operatório", "explicacao": "Acima de 120 bpm, persistente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "palavra": "Hidrossolúvel", "dica": "Tipo de contraste usado na suspeita de fístula, no lugar do bário", "explicacao": "Iodado, absorvido pelo peritônio se vazar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" }
+      ]
+    }
+  ]
+}

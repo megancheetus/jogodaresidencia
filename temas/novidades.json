@@ -1,5 +1,21 @@
 [
   {
+    "data": "2026-12-04",
+    "titulo": "Caderno de erros: Saúde Coletiva e Obstetrícia",
+    "texto": "Mortalidade infantil e seus componentes (Saúde Coletiva) e a regra da poça para estimar sangramento (Obstetrícia)."
+  },
+  {
+    "data": "2026-12-04",
+    "area": "cirurgia_geral",
+    "titulo": "Caderno de erros: Cirurgia",
+    "texto": "6 assuntos e 23 blocos: cirurgia pediátrica, pâncreas, vias biliares e fígado, bariátrica, cólon e reto, trauma e nutrição."
+  },
+  {
+    "data": "2026-12-04",
+    "titulo": "Nova página: Caderno de erros",
+    "texto": "Uma página só para os assuntos das questões que você errou, separados por grande área. Abra pelo card Caderno de erros na tela inicial."
+  },
+  {
     "data": "2026-12-03",
     "area": "pediatria",
     "titulo": "Novo tema: Diarreia e Desidratação",

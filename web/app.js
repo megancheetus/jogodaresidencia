@@ -12,8 +12,20 @@ import treino from "./modos/treino.js";
 const MODOS = [resumo, classificar, quiz, sobrevivencia, forca];
 
 const TECLAS = "123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-let temas = [];
-let areas = []; // [{pasta, nome, icone, temas}] — cada pasta de temas/ é uma grande área
+/**
+ * Duas coleções de conteúdo, cada uma com a sua página:
+ * - temas/   → página inicial (estudo dos temas gerais)
+ * - caderno/ → página "Caderno de erros" (assuntos que vieram das questões erradas)
+ * As duas usam o mesmo formato de JSON e as mesmas grandes áreas (temas/areas.json).
+ * prefixo: entra na chave do progresso, para um arquivo do caderno nunca dividir
+ * recordes e erros com um tema de mesmo nome.
+ */
+const COLECOES = {
+  temas: { id: "temas", raiz: "temas", nome: "Temas gerais", prefixo: "", temas: [], areas: [] },
+  caderno: { id: "caderno", raiz: "caderno", nome: "Caderno de erros", prefixo: "caderno/", temas: [], areas: [] },
+};
+const temasGerais = () => COLECOES.temas.temas;
+const todosOsTemas = () => [...COLECOES.temas.temas, ...COLECOES.caderno.temas];
 let avisos = [];
 let novidades = []; // temas/novidades.json, da mais recente para a mais antiga
 
@@ -35,50 +47,45 @@ async function listarPasta(url) {
 const RESERVADOS = ["index.json", "areas.json", "novidades.json"];
 
 /**
- * Lista os temas: "area/arquivo.json" para os que estão numa pasta de área,
- * "arquivo.json" para os soltos em temas/. Usa temas/index.json se existir.
+ * Lista os arquivos de uma coleção (temas/ ou caderno/): "area/arquivo.json" para os
+ * que estão numa pasta de área, "arquivo.json" para os soltos. Usa <raiz>/index.json se existir.
  */
-async function listarTemas() {
+async function listarArquivos(raiz) {
   try {
-    const lista = await buscar("../temas/index.json");
+    const lista = await buscar(`../${raiz}/index.json`);
     if (Array.isArray(lista)) return lista;
   } catch { /* sem índice: lê a listagem das pastas */ }
-  const raiz = await listarPasta("../temas/");
-  const soltos = raiz.filter((n) => n.endsWith(".json") && !RESERVADOS.includes(n));
-  const pastas = raiz.filter((n) => n.endsWith("/"));
+  const itens = await listarPasta(`../${raiz}/`).catch(() => []);
+  const soltos = itens.filter((n) => n.endsWith(".json") && !RESERVADOS.includes(n));
+  const pastas = itens.filter((n) => n.endsWith("/") && !n.startsWith("/") && !n.startsWith("."));
   const porPasta = await Promise.all(pastas.map(async (p) =>
-    (await listarPasta(`../temas/${encodeURIComponent(p.slice(0, -1))}/`))
+    (await listarPasta(`../${raiz}/${encodeURIComponent(p.slice(0, -1))}/`))
       .filter((n) => n.endsWith(".json"))
       .map((n) => `${p}${n}`)));
   return [...soltos, ...porPasta.flat()].sort();
 }
 
 /** Grandes áreas na ordem de temas/areas.json; pastas fora da lista entram no fim. */
-async function carregarAreas(arquivos) {
-  let definidas = [];
-  try {
-    definidas = (await buscar("../temas/areas.json")) || [];
-  } catch (e) {
-    avisos.push(`Erro no arquivo areas.json: ${e.message}`);
-  }
+function montarAreas(definidas, arquivos) {
   const lista = definidas.map((a) => ({ pasta: a.pasta, nome: a.nome, icone: a.icone || "camadas" }));
   for (const arq of arquivos) {
     const pasta = arq.includes("/") ? arq.split("/")[0] : "";
     if (lista.some((a) => a.pasta === pasta)) continue;
-    const nome = pasta ? pasta.replace(/[_-]+/g, " ").replace(/^./, (c) => c.toUpperCase()) : "Outros temas";
+    const nome = pasta ? pasta.replace(/[_-]+/g, " ").replace(/^./, (c) => c.toUpperCase()) : "Outros";
     lista.push({ pasta, nome, icone: "camadas" });
   }
   return lista;
 }
 
-function montarTema(arquivo, t) {
+function montarTema(arquivo, t, colecao) {
   // A chave do progresso usa só o nome do arquivo (sem a pasta da área):
   // mover um tema de área não apaga recordes nem a lista de erros.
+  // No caderno de erros a chave ganha o prefixo "caderno/".
   const stem = arquivo.split("/").pop().replace(/\.json$/, "");
   const blocos = t.blocos?.length ? t.blocos : [t];
   const curto = t.titulo.split(" - ")[0];
   blocos.forEach((b, i) => {
-    b._chave = `${stem}:${i}`;
+    b._chave = `${colecao.prefixo}${stem}:${i}`;
     // "★ Assunto (caiu 3x SES-PE)" → nome limpo + selo "Caiu 3x"
     const caiu = b.titulo.match(/\s*\(caiu (\d+)x[^)]*\)\s*$/i);
     b.caiu = caiu ? Number(caiu[1]) : b.titulo.trim().startsWith("★") ? 1 : 0;
@@ -94,31 +101,42 @@ function montarTema(arquivo, t) {
   // "modos" (opcional): quais jogos aparecem no menu de cada bloco, ex. ["resumo", "classificar"].
   // Sem o campo, aparecem todos os que o bloco tiver dados. O Quiz geral do tema não depende disso.
   const modos = Array.isArray(t.modos) ? t.modos : null;
-  return { titulo: t.titulo, curto, blocos, stem, modos, pasta: arquivo.includes("/") ? arquivo.split("/")[0] : "" };
+  return { titulo: t.titulo, curto, blocos, stem, modos, colecao, pasta: arquivo.includes("/") ? arquivo.split("/")[0] : "" };
+}
+
+async function carregarColecao(colecao, areasDefinidas) {
+  const arquivos = await listarArquivos(colecao.raiz);
+  const lidos = await Promise.all(arquivos.map(async (arq) => {
+    try {
+      const url = arq.split("/").map(encodeURIComponent).join("/");
+      return montarTema(arq, await buscar(`../${colecao.raiz}/${url}`), colecao);
+    } catch (e) {
+      avisos.push(`Erro no arquivo ${colecao.raiz}/${arq}: ${e.message}`);
+      return null;
+    }
+  }));
+  colecao.temas = lidos.filter(Boolean);
+  // dois arquivos com o mesmo nome em áreas diferentes dividiriam o mesmo progresso
+  const vistos = new Map();
+  for (const t of colecao.temas) {
+    if (vistos.has(t.stem))
+      avisos.push(`Há dois arquivos chamados "${t.stem}.json" em ${colecao.raiz}/ (${vistos.get(t.stem) || "raiz"} e ${t.pasta || "raiz"}). Renomeie um deles: eles dividem o mesmo progresso.`);
+    else vistos.set(t.stem, t.pasta);
+  }
+  colecao.areas = montarAreas(areasDefinidas, arquivos)
+    .map((a) => ({ ...a, colecao, temas: colecao.temas.filter((t) => t.pasta === a.pasta) }));
+  for (const t of colecao.temas) t.area = colecao.areas.find((a) => a.pasta === t.pasta);
 }
 
 async function carregarTemas() {
   avisos = [];
-  const arquivos = await listarTemas();
-  const lidos = await Promise.all(arquivos.map(async (arq) => {
-    try {
-      const url = arq.split("/").map(encodeURIComponent).join("/");
-      return montarTema(arq, await buscar(`../temas/${url}`));
-    } catch (e) {
-      avisos.push(`Erro no arquivo ${arq}: ${e.message}`);
-      return null;
-    }
-  }));
-  temas = lidos.filter(Boolean);
-  // dois arquivos com o mesmo nome em áreas diferentes dividiriam o mesmo progresso
-  const vistos = new Map();
-  for (const t of temas) {
-    if (vistos.has(t.stem))
-      avisos.push(`Há dois temas chamados "${t.stem}.json" (${vistos.get(t.stem) || "temas/"} e ${t.pasta || "temas/"}). Renomeie um deles: eles dividem o mesmo progresso.`);
-    else vistos.set(t.stem, t.pasta);
+  let areasDefinidas = [];
+  try {
+    areasDefinidas = (await buscar("../temas/areas.json")) || [];
+  } catch (e) {
+    avisos.push(`Erro no arquivo areas.json: ${e.message}`);
   }
-  areas = (await carregarAreas(arquivos)).map((a) => ({ ...a, temas: temas.filter((t) => t.pasta === a.pasta) }));
-  for (const t of temas) t.area = areas.find((a) => a.pasta === t.pasta);
+  await Promise.all(Object.values(COLECOES).map((c) => carregarColecao(c, areasDefinidas)));
   try {
     const lista = await buscar("../temas/novidades.json");
     novidades = Array.isArray(lista) ? lista.filter((n) => n?.titulo)
@@ -193,10 +211,40 @@ async function jogar(modo, { bloco, blocos = [bloco], voltar }) {
   voltar();
 }
 
-function menuTemas() {
-  const rodape = h("footer", { class: "rodape" },
+/** Cartões das grandes áreas de uma coleção (temas gerais ou caderno de erros). */
+function itensAreas(colecao) {
+  const vazio = colecao.id === "caderno" ? "Nenhum assunto ainda" : "Nenhum tema ainda";
+  const nomeTema = colecao.id === "caderno" ? ["assunto", "assuntos"] : ["tema", "temas"];
+  return colecao.areas.map((a) => {
+    const nQuestoes = a.temas.reduce((s, t) => s + contarQuestoes(t), 0);
+    const nErros = pendentes(a.temas.flatMap((t) => t.blocos)).length;
+    return {
+      nome: a.nome,
+      icone: a.icone,
+      desc: a.temas.length
+        ? [`${a.temas.length} ${nomeTema[a.temas.length > 1 ? 1 : 0]} · ${nQuestoes} questões`,
+           nErros ? `${nErros} erro${nErros > 1 ? "s" : ""} pendente${nErros > 1 ? "s" : ""}` : null].filter(Boolean).join(" · ")
+        : vazio,
+      classe: a.temas.length ? "" : "vazia",
+      acao: () => menuArea(a),
+    };
+  });
+}
+
+function rodapeInicio() {
+  return h("footer", { class: "rodape" },
     ...avisos.map((a) => h("p", { class: "aviso entrou" }, a)),
     h("p", { class: "atalhos" }, icone("teclado"), "Números e letras escolhem · Enter continua · Esc volta"));
+}
+
+/** Guarda a página atual no endereço (#caderno), para recarregar no mesmo lugar. */
+function marcarPagina(hash) {
+  if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
+}
+
+/** Página inicial: estudo dos temas gerais. */
+function menuTemas() {
+  marcarPagina("");
   menu({
     rotulo: "Painel de estudos",
     titulo: `Olá, ${usuarioAtual().nome.split(" ")[0]}`,
@@ -206,23 +254,50 @@ function menuTemas() {
     iconeVoltar: "sair",
     grade: true,
     tituloLista: "Grandes áreas",
-    itens: areas.map((a) => {
-      const nQuestoes = a.temas.reduce((s, t) => s + contarQuestoes(t), 0);
-      const nErros = pendentes(a.temas.flatMap((t) => t.blocos)).length;
-      return {
-        nome: a.nome,
-        icone: a.icone,
-        desc: a.temas.length
-          ? [`${a.temas.length} tema${a.temas.length > 1 ? "s" : ""} · ${nQuestoes} questões`,
-             nErros ? `${nErros} erro${nErros > 1 ? "s" : ""} pendente${nErros > 1 ? "s" : ""}` : null].filter(Boolean).join(" · ")
-          : "Nenhum tema ainda",
-        classe: a.temas.length ? "" : "vazia",
-        acao: () => menuArea(a),
-      };
-    }),
-    rodape,
-    extra: juntarExtras(cardNovidades(), cardRevisao()),
+    itens: itensAreas(COLECOES.temas),
+    rodape: rodapeInicio(),
+    extra: juntarExtras(cardNovidades(), cardCaderno(), cardRevisao(COLECOES.temas)),
   });
+}
+
+/** Página do caderno de erros: assuntos das questões erradas, nas mesmas grandes áreas. */
+function menuCaderno() {
+  marcarPagina("#caderno");
+  const c = COLECOES.caderno;
+  menu({
+    rotulo: "Caderno de erros",
+    titulo: "Caderno de erros",
+    sub: c.temas.length
+      ? "Os assuntos das questões que você errou, separados por grande área."
+      : "Os assuntos das questões que você errou vão aparecer aqui, separados por grande área.",
+    voltar: menuTemas,
+    rotuloVoltar: "Início",
+    grade: true,
+    tituloLista: "Grandes áreas",
+    itens: itensAreas(c),
+    rodape: rodapeInicio(),
+    extra: c.temas.length ? juntarExtras(cardRevisao(c)) : null,
+  });
+}
+
+/** Card da página inicial que leva ao caderno de erros. */
+function cardCaderno() {
+  const c = COLECOES.caderno;
+  const nQuestoes = c.temas.reduce((s, t) => s + contarQuestoes(t), 0);
+  const nErros = pendentes(c.temas.flatMap((t) => t.blocos)).length;
+  const desc = c.temas.length
+    ? [`${c.temas.length} assunto${c.temas.length > 1 ? "s" : ""} · ${nQuestoes} questões`,
+       nErros ? `${nErros} erro${nErros > 1 ? "s" : ""} pendente${nErros > 1 ? "s" : ""}` : null].filter(Boolean).join(" · ")
+    : "Ainda sem assuntos. Eles entram aqui a partir do seu caderno de erros.";
+  const tecla = "K";
+  const el = h("button", { class: "item-caderno" },
+    h("span", { class: "cc-icone" }, icone("caderno")),
+    h("span", { class: "im-texto" },
+      h("span", { class: "im-nome" }, "Caderno de erros"),
+      h("span", { class: "im-desc" }, desc)),
+    h("span", { class: "cc-seta" }, icone("seta")),
+    h("kbd", {}, tecla));
+  return { el: h("section", { class: "card-caderno" }, el), opcoes: [{ teclas: [tecla], el, valor: menuCaderno }] };
 }
 
 /** Vários blocos "extra" (cards) acima da lista do menu, cada um com suas teclas. */
@@ -278,7 +353,7 @@ function cardNovidades() {
   };
 
   for (const n of pendentesNv) {
-    const area = n.area != null ? areas.find((a) => a.pasta === n.area) : null;
+    const area = n.area != null ? COLECOES.temas.areas.find((a) => a.pasta === n.area) : null;
     const li = h("li", { class: "novidade", "data-id": idNovidade(n) },
       h("div", { class: "nv-corpo" },
         h("div", { class: "nv-topo" },
@@ -297,24 +372,29 @@ function cardNovidades() {
 
 const contarQuestoes = (t) => t.blocos.reduce((s, b) => s + b.itens.length + b.quiz.length + b.forca.length, 0);
 
+/** Página de onde a coleção começa: inicial (temas) ou caderno de erros. */
+const inicioDa = (colecao) => (colecao.id === "caderno" ? menuCaderno : menuTemas);
+
 function menuArea(area) {
   const voltarAqui = () => menuArea(area);
   const itens = area.temas.map((t) => ({
     nome: t.curto,
-    icone: "camadas",
+    icone: area.colecao.id === "caderno" ? "caderno" : "camadas",
     desc: `${t.blocos.length} bloco${t.blocos.length > 1 ? "s" : ""} · ${contarQuestoes(t)} questões`,
     acao: () => menuTema(t),
   }));
   if (area.temas.length) itens.push(itemTreino(area.temas.flatMap((t) => t.blocos), voltarAqui, area.nome));
   menu({
-    rotulo: "Grande área",
+    rotulo: area.colecao.id === "caderno" ? "Caderno de erros" : "Grande área",
     titulo: area.nome,
-    sub: area.temas.length ? "Escolha um tema" : null,
-    voltar: menuTemas,
+    sub: area.temas.length ? (area.colecao.id === "caderno" ? "Escolha um assunto" : "Escolha um tema") : null,
+    voltar: inicioDa(area.colecao),
     grade: true,
     itens,
     rodape: area.temas.length ? null : h("p", { class: "vazio" },
-      `Nenhum tema nesta área ainda. Coloque os arquivos .json na pasta temas/${area.pasta || ""}.`),
+      area.colecao.id === "caderno"
+        ? "Nenhum assunto do caderno de erros nesta área ainda."
+        : `Nenhum tema nesta área ainda. Coloque os arquivos .json na pasta temas/${area.pasta || ""}.`),
   });
 }
 
@@ -324,9 +404,9 @@ const LIMITE_FRACO = 70;  // aproveitamento abaixo disso (menos de ★★☆) pe
 const MAX_REVISAO = 5;    // quantos blocos aparecem no card
 
 /** Blocos com erros pendentes ou aproveitamento baixo, do mais urgente ao menos. */
-function blocosParaRevisar() {
+function blocosParaRevisar(colecao) {
   const lista = [];
-  for (const tema of temas) {
+  for (const tema of colecao.temas) {
     for (const bloco of tema.blocos) {
       const nErros = pendentes([bloco]).length;
       const fracos = [["Classificar", "classificar"], ["Quiz", "quiz"]]
@@ -339,13 +419,13 @@ function blocosParaRevisar() {
   return lista.sort((a, b) => b.nErros - a.nErros || a.pior - b.pior);
 }
 
-function cardRevisao() {
-  const todos = blocosParaRevisar();
+function cardRevisao(colecao) {
+  const todos = blocosParaRevisar(colecao);
   const lista = todos.slice(0, MAX_REVISAO);
   const card = h("section", { class: "card-revisao" },
     h("h2", {}, h("span", { class: "cr-icone" }, icone("revisar")), "Precisa de revisão"));
   if (!lista.length) {
-    card.append(h("p", { class: "cr-vazio" }, temas.some((t) => t.blocos.some((b) => lerRecorde(`${b._chave}:classificar`) || lerRecorde(`${b._chave}:quiz`)))
+    card.append(h("p", { class: "cr-vazio" }, colecao.temas.some((t) => t.blocos.some((b) => lerRecorde(`${b._chave}:classificar`) || lerRecorde(`${b._chave}:quiz`)))
       ? "Nada pendente. Tudo em dia!"
       : "Jogue alguns blocos: o que precisar de revisão aparece aqui."));
     return { el: card, opcoes: [] };
@@ -366,7 +446,7 @@ function cardRevisao() {
         r.nErros ? h("span", { class: "cr-selo", title: "Erros pendentes" }, r.nErros) : null),
       h("kbd", {}, tecla));
     card.append(el);
-    return { teclas: [tecla], el, valor: () => menuBloco(r.bloco, menuTemas) };
+    return { teclas: [tecla], el, valor: () => menuBloco(r.bloco, inicioDa(colecao)) };
   });
   if (todos.length > lista.length)
     card.append(h("p", { class: "cr-vazio" }, `+ ${todos.length - lista.length} outro${todos.length - lista.length > 1 ? "s" : ""} bloco${todos.length - lista.length > 1 ? "s" : ""} para revisar`));
@@ -412,7 +492,7 @@ function resumoBloco(b) {
 
 function menuBloco(bloco, voltar) {
   const voltarAqui = () => menuBloco(bloco, voltar);
-  const tema = temas.find((t) => t.blocos.includes(bloco));
+  const tema = todosOsTemas().find((t) => t.blocos.includes(bloco));
   const itens = MODOS.filter((m) => m.disponivel(bloco) && (!tema?.modos || tema.modos.includes(m.id))).map((m) => ({
     nome: m.nome,
     icone: m.icone,
@@ -531,13 +611,13 @@ async function iniciar() {
       h("p", { class: "fonte" }, String(e))));
     return;
   }
-  if (!temas.length) {
+  if (!temasGerais().length) {
     const main = tela({ titulo: "Jogo da Residência" });
     main.append(h("p", { class: "vazio" }, "Nenhum tema encontrado na pasta temas/."));
     return;
   }
   try {
-    if (await retomarSessao()) return menuTemas();
+    if (await retomarSessao()) return location.hash === "#caderno" ? menuCaderno() : menuTemas();
   } catch (e) {
     return erroServidor(e);
   }

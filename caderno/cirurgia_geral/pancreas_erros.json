@@ -1,0 +1,129 @@
+{
+  "titulo": "Pâncreas - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Cistos pancreáticos: IPMN x NCM x tumor de Frantz",
+      "categorias": { "I": "IPMN (neoplasia mucinosa papilar intraductal)", "M": "NCM (neoplasia cística mucinosa)", "F": "Tumor de Frantz (sólido-pseudopapilar)" },
+      "itens": [
+        { "texto": "Mucina drenando pela papila (\"olho de peixe\") com ducto principal dilatado", "cat": "I", "dica": "Selo patognomônico do IPMN.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Comunica-se com o sistema ductal (ramos secundários são os mais frequentes)", "cat": "I", "dica": "A comunicação é pré-requisito.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Idosos (acima de 60 anos); cabeça do pâncreas quando envolve o ducto principal", "cat": "I", "dica": "\"Homem de 70 anos + mucina\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Surtos de pancreatite aguda sem causa biliar aparente", "cat": "I", "dica": "O muco espesso obstrui o fluxo das enzimas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Lesão idêntica pode surgir nos ductos biliares (IPNB)", "cat": "I", "dica": "Não é exclusiva do pâncreas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Ecoendoscopia é padrão-ouro para estadiamento local e critérios de alto risco", "cat": "I", "dica": "Vê nódulos murais e permite punção (CEA, amilase, citologia).", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Quase 100% em mulheres; estroma ovariano na biópsia", "cat": "M", "dica": "Achado patognomônico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Mulheres de 40 a 50 anos", "cat": "M", "dica": "Não confundir com a faixa do Frantz (20 a 30).", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Predomina no corpo e na cauda do pâncreas", "cat": "M", "dica": "Não habita a cabeça nem o uncinado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Não se comunica com o ducto pancreático principal", "cat": "M", "dica": "Ao contrário do IPMN.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Pancreatectomia corpocaudal com preservação esplênica (Warshaw ou Kimura), por via minimamente invasiva", "cat": "M", "dica": "Conduta padrão-ouro quando não há sinais de invasão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Mulheres jovens (20 a 30 anos)", "cat": "F", "dica": "O cursinho errou ao dizer 40-50 anos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "texto": "Massa grande, mais comum no corpo/cauda, sem mucina no ducto", "cat": "F", "dica": "Estereótipo de prova.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Mutação do gene CTNNB1 com acúmulo nuclear de beta-catenina", "cat": "F", "dica": "Assinatura imuno-histoquímica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "CEA e CA 19-9 negativos", "cat": "F", "dica": "Não produz muco nem vem dos ductos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Comportamento indolente: pancreatectomia corpocaudal, nunca quase total", "cat": "F", "dica": "Ressecção extrema causa diabetes 3c e insuficiência exócrina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" }
+      ],
+      "quiz": [
+        { "pergunta": "Homem de 70 anos com ducto pancreático principal dilatado e mucina drenando pela papila na endoscopia. Qual o diagnóstico?", "opcoes": ["Tumor de Frantz", "Neoplasia cística mucinosa", "Pseudocisto pancreático", "IPMN"], "correta": 3, "explicacao": "Mucina pela papila (\"olho de peixe\") + ducto principal dilatado é o selo do IPMN. \"Homem de 70 anos + mucina\" descarta o Frantz na primeira leitura.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "pergunta": "Mulher de 25 anos com massa grande na cauda do pâncreas, sem mucina no ducto e CEA/CA 19-9 negativos. Qual o diagnóstico?", "opcoes": ["Tumor de Frantz", "IPMN de ducto principal", "Adenocarcinoma ductal", "Neoplasia cística mucinosa"], "correta": 0, "explicacao": "Frantz: mulheres jovens (20 a 30 anos), massa grande em corpo/cauda, sem muco; marcadores negativos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "pergunta": "Sobre a neoplasia cística mucinosa, qual afirmação está INCORRETA?", "opcoes": ["Tem estroma ovariano na biópsia", "Não se comunica com o ducto principal", "Predomina na cabeça e no processo uncinado", "Pode ser operada com preservação esplênica por via minimamente invasiva"], "correta": 2, "explicacao": "A NCM predomina em corpo e cauda. Quem gosta da cabeça e do uncinado é o IPMN de ducto principal e o adenocarcinoma ductal. A preservação esplênica (Warshaw ou Kimura) é conduta correta.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "pergunta": "Tumor de Frantz no corpo do pâncreas, sem sinais de malignidade. Qual a conduta?", "opcoes": ["Pancreatectomia quase total", "Pancreatectomia corpocaudal, com ou sem preservação esplênica", "Duodenopancreatectomia", "Apenas acompanhamento com imagem"], "correta": 1, "explicacao": "Tumor indolente e de excelente prognóstico: corpocaudal. A quase total é mutilante (diabetes 3c, insuficiência exócrina) e não se oferece para lesão de baixo grau.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "pergunta": "No IPMN, qual exame é padrão-ouro para o estadiamento local, vê nódulos murais e permite punção do líquido?", "opcoes": ["Ressonância magnética", "Tomografia de abdome", "PET-CT", "Ecoendoscopia"], "correta": 3, "explicacao": "A ecoendoscopia vê espessamentos e nódulos murais e permite punção por agulha fina para CEA, amilase e citologia no mesmo procedimento.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "pergunta": "Quais são as duas lesões pancreáticas mais associadas ao sexo feminino?", "opcoes": ["IPMN e adenocarcinoma ductal", "Neoplasia cística mucinosa e tumor de Frantz", "Insulinoma e gastrinoma", "Pseudocisto e IPMN"], "correta": 1, "explicacao": "NCM e tumor sólido-pseudopapilar (Frantz) têm forte preponderância feminina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" }
+      ],
+      "forca": [
+        { "palavra": "Olho de peixe", "dica": "Apelido da mucina saindo pela papila no IPMN", "explicacao": "Selo patognomônico do IPMN.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "palavra": "Estroma ovariano", "dica": "Achado patognomônico da biópsia da NCM", "explicacao": "Quase 100% dos casos em mulheres.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "palavra": "Frantz", "dica": "Nome do tumor sólido-pseudopapilar das mulheres jovens", "explicacao": "20 a 30 anos, corpo/cauda, sem mucina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "palavra": "Ecoendoscopia", "dica": "Exame que vê nódulos murais e punciona o cisto", "explicacao": "Padrão-ouro para estadiamento local do IPMN.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" }
+      ]
+    },
+    {
+      "titulo": "Líquido do cisto e coleções da pancreatite (Atlanta)",
+      "categorias": { "L": "O que o líquido do cisto revela", "P": "Pseudocisto", "N": "Pancreatite necrosante" },
+      "itens": [
+        { "texto": "Amilase alta: contato com o suco pancreático (IPMN ou pseudocisto)", "cat": "L", "dica": "Comunica-se com o ducto.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "CEA alto: lesão produtora de muco (NCM ou IPMN)", "cat": "L", "dica": "O muco é a assinatura do risco de câncer.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "NCM: CEA alto e amilase baixa", "cat": "L", "dica": "Mucinosa, mas sem contato com o ducto principal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Amilase muito alta, sem mucina e com CEA baixo", "cat": "P", "dica": "Diferencia o pseudocisto das neoplasias císticas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Deriva da pancreatite intersticial edematosa", "cat": "P", "dica": "Não deriva da necrosante.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Coleção líquida pura, encapsulada, sem componente sólido", "cat": "P", "dica": "Debris sólidos mudam o nome.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Só existe após 4 semanas; antes é coleção líquida peripancreática aguda", "cat": "P", "dica": "Antes disso não há cápsula fibrótica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Conduta inicial conservadora: até 70% regridem (sobretudo os menores de 4 cm)", "cat": "P", "dica": "Não se drena de rotina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Se precisar intervir: drenagem endoscópica transgástrica ou transduodenal", "cat": "P", "dica": "Padrão-ouro atual; cirurgia se o endoscopista falhar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Drenagem percutânea só para o séptico instável, como medida temporária", "cat": "P", "dica": "Medida salvadora, não definitiva.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Coleções mistas: tecido morto + líquido", "cat": "N", "dica": "Origem diferente do pseudocisto.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Após 4 semanas vira necrose pancreática encapsulada (walled-off necrosis)", "cat": "N", "dica": "Manejo e prognóstico distintos do pseudocisto.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Debris sólidos dentro da cápsula na imagem", "cat": "N", "dica": "O nome passa a ser necrose encapsulada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" }
+      ],
+      "quiz": [
+        { "pergunta": "Sobre o pseudocisto pancreático, qual afirmação está INCORRETA?", "opcoes": ["O líquido tem amilase muito elevada", "Pode derivar de pancreatite necrosante", "Só é definido após 4 semanas", "Tem conteúdo líquido homogêneo, sem debris"], "correta": 1, "explicacao": "Pelo Atlanta revisado, o pseudocisto vem da pancreatite intersticial edematosa. A necrosante, após 4 semanas, gera necrose pancreática encapsulada (walled-off).", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Coleção de 6 semanas, encapsulada, com debris sólidos, após pancreatite necrosante. Qual o nome?", "opcoes": ["Pseudocisto", "Coleção líquida peripancreática aguda", "Necrose pancreática encapsulada (walled-off)", "Coleção necrótica aguda"], "correta": 2, "explicacao": "Necrosante + mais de 4 semanas + cápsula = necrose encapsulada. Debris sólidos tiram o nome de pseudocisto.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Pseudocisto comprimindo o estômago em paciente estável, com indicação de intervenção. Qual o padrão-ouro?", "opcoes": ["Drenagem percutânea guiada por TC", "Cistojejunostomia aberta", "Drenagem endoscópica transgástrica ou transduodenal", "Ressecção pancreática"], "correta": 2, "explicacao": "Drenagem endoscópica é o padrão-ouro atual. Cirurgia se o endoscopista falhar; percutânea só no séptico instável, como medida temporária.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Líquido de cisto pancreático com CEA alto e amilase baixa sugere:", "opcoes": ["Neoplasia cística mucinosa", "Pseudocisto", "IPMN de ducto principal", "Coleção líquida aguda"], "correta": 0, "explicacao": "CEA alto = muco; amilase baixa = sem contato com o ducto principal. Esse é o perfil da NCM.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "pergunta": "Qual a conduta inicial no pseudocisto assintomático de 3 cm?", "opcoes": ["Drenagem endoscópica imediata", "Conservadora, pois a maioria regride", "Drenagem percutânea", "Cirurgia de derivação"], "correta": 1, "explicacao": "Até 70% regridem espontaneamente, sobretudo os menores de 4 cm.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" }
+      ],
+      "forca": [
+        { "palavra": "Amilase", "dica": "Enzima alta no líquido do pseudocisto e do IPMN", "explicacao": "Indica contato com o suco pancreático.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "palavra": "Pseudocisto", "dica": "Coleção líquida pura e encapsulada da pancreatite edematosa", "explicacao": "Só após 4 semanas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "palavra": "Atlanta", "dica": "Classificação das coleções da pancreatite por tempo e tipo", "explicacao": "Matriz 2x2: antes/depois de 4 semanas e intersticial/necrosante.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" }
+      ]
+    },
+    {
+      "titulo": "Câncer de pâncreas: estadiamento e quimioterapia adjuvante",
+      "categorias": { "E": "Estadiamento", "Q": "Esquemas de quimioterapia" },
+      "itens": [
+        { "texto": "Ponto crítico: definir a ressecabilidade (relação com porta, VMS, AMS e tronco celíaco)", "cat": "E", "dica": "O tumor encosta, engloba ou invade os vasos?", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "TC multidetectores com contraste, \"protocolo pâncreas\" (cortes finos, fases arterial e portal)", "cat": "E", "dica": "Exame de escolha: melhor resolução espacial.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "RM com contraste hepatoespecífico não acrescenta na avaliação dos vasos peripancreáticos", "cat": "E", "dica": "O contraste é captado pelos hepatócitos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "RM como resgate: dúvida de metástase hepática ou alergia grave ao iodo", "cat": "E", "dica": "Não é o exame principal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Contraste hepatoespecífico: acha micrometástases e diferencia HNF de adenoma", "cat": "E", "dica": "Serve para nódulos dentro do fígado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "FOLFIRINOX: adjuvante de 1ª linha após ressecção, com bom estado geral", "cat": "Q", "dica": "Maior sobrevida global e livre de doença.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4 e 5" },
+        { "texto": "Gencitabina: idoso frágil ou com múltiplas comorbidades", "cat": "Q", "dica": "Padrão histórico; não foi extinta.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "FLOT: estômago e transição esofagogástrica (perioperatório)", "cat": "Q", "dica": "Não é esquema de pâncreas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "FOLFOX / FOLFIRI: câncer colorretal", "cat": "Q", "dica": "Campeões do colorretal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual o exame de escolha para definir a ressecabilidade do adenocarcinoma de pâncreas?", "opcoes": ["RM com contraste hepatoespecífico", "PET-CT", "TC multidetectores com contraste (protocolo pâncreas)", "USG com Doppler"], "correta": 2, "explicacao": "A TC com cortes finos e fases arterial e portal mapeia a relação com os vasos. A RM hepatoespecífica serve para nódulos hepáticos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "pergunta": "Paciente de 58 anos, bom estado geral, após ressecção curativa de adenocarcinoma de pâncreas. Qual a quimioterapia adjuvante de escolha?", "opcoes": ["FOLFIRINOX", "Gencitabina isolada", "FLOT", "FOLFOX"], "correta": 0, "explicacao": "Para pacientes com bom estado geral, FOLFIRINOX é a 1ª linha (maior sobrevida). Gencitabina fica para o idoso frágil.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "pergunta": "Em qual paciente operado de câncer de pâncreas a gencitabina ainda é a resposta?", "opcoes": ["Jovem com bom estado geral", "Idoso frágil ou com múltiplas comorbidades", "Tumor de transição esofagogástrica", "Qualquer paciente, pois é o padrão atual"], "correta": 1, "explicacao": "A gencitabina é a escolha quando o paciente não suportaria a toxicidade do FOLFIRINOX.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "pergunta": "O esquema FLOT associa-se a qual tumor?", "opcoes": ["Pâncreas", "Colorretal", "Fígado", "Estômago e transição esofagogástrica"], "correta": 3, "explicacao": "FLOT: estômago e TEG, geralmente perioperatório. FOLFIRINOX: pâncreas. FOLFOX/FOLFIRI: colorretal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "pergunta": "Para que serve o contraste hepatoespecífico (como o Primovist) na RM?", "opcoes": ["Avaliar invasão da veia porta pelo tumor de pâncreas", "Achar micrometástases hepáticas e diferenciar HNF de adenoma", "Estadiar linfonodos peripancreáticos", "Substituir a TC no protocolo pâncreas"], "correta": 1, "explicacao": "É captado pelos hepatócitos: resolve dúvidas de nódulos no fígado. Não acrescenta nada na avaliação dos vasos peripancreáticos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" }
+      ],
+      "forca": [
+        { "palavra": "FOLFIRINOX", "dica": "Quimioterapia adjuvante de 1ª linha no câncer de pâncreas", "explicacao": "Ácido folínico, fluorouracil, irinotecano e oxaliplatina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "palavra": "Gencitabina", "dica": "Quimioterápico do pâncreas reservado ao paciente frágil", "explicacao": "Padrão histórico, ainda usado no idoso com comorbidades.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "palavra": "Ressecabilidade", "dica": "O que o estadiamento do pâncreas precisa definir antes de tudo", "explicacao": "Depende da relação do tumor com os grandes vasos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" }
+      ]
+    },
+    {
+      "titulo": "Tumores neuroendócrinos pancreáticos (p-NET)",
+      "categorias": { "G": "Regras gerais e estadiamento", "I": "Insulinoma", "Z": "Gastrinoma" },
+      "itens": [
+        { "texto": "A imensa maioria é não funcionante", "cat": "G", "dica": "Não produz síndrome clínica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "texto": "Hipervascular: captação intensa e precoce na fase arterial", "cat": "G", "dica": "Comportamento nos exames contrastados.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "texto": "Células com grande quantidade de receptores de somatostatina", "cat": "G", "dica": "Base do exame funcional.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "PET-CT com DOTATATE (Gálio-68 ou Cobre-64): padrão-ouro do estadiamento sistêmico", "cat": "G", "dica": "Faz a lesão e os implantes \"brilharem\" no corpo inteiro.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "texto": "USG com microbolhas e RM hepatoespecífica avaliam só o fígado", "cat": "G", "dica": "Não servem para carga tumoral sistêmica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Tumor funcionante mais comum", "cat": "I", "dica": "O \"bonzinho\" dos funcionantes.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Quase sempre benigno, pequeno e único", "cat": "I", "dica": "Regra do insulinoma.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Hipoglicemia severa (tríade de Whipple)", "cat": "I", "dica": "Clínica do excesso de insulina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Quase sempre maligno e múltiplo", "cat": "Z", "dica": "Regra inversa à do insulinoma.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Localização no triângulo (duodeno/cabeça do pâncreas)", "cat": "Z", "dica": "Triângulo que leva o nome do tumor.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Úlceras pépticas refratárias (Zollinger-Ellison)", "cat": "Z", "dica": "Excesso de gastrina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual o melhor exame para avaliar a carga tumoral sistêmica de um p-NET, incluindo metástases fora do abdome?", "opcoes": ["USG com microbolhas", "RM com contraste hepatoespecífico", "TC de abdome com contraste", "PET-CT com DOTATATE"], "correta": 3, "explicacao": "O DOTATATE se liga aos receptores de somatostatina e mapeia o corpo inteiro. USG com microbolhas e RM hepatoespecífica focam só no fígado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "pergunta": "Qual é o tumor neuroendócrino pancreático funcionante mais comum?", "opcoes": ["Insulinoma", "Gastrinoma", "VIPoma", "Glucagonoma"], "correta": 0, "explicacao": "O insulinoma é o funcionante mais comum: quase sempre benigno, pequeno e único.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "pergunta": "Qual afirmação descreve o gastrinoma?", "opcoes": ["Quase sempre benigno, pequeno e único", "Causa hipoglicemia com tríade de Whipple", "Quase sempre maligno e múltiplo, no triângulo do gastrinoma", "Localiza-se preferencialmente na cauda do pâncreas"], "correta": 2, "explicacao": "Gastrinoma: regra inversa à do insulinoma. Maligno, múltiplo, no duodeno/cabeça do pâncreas, com úlceras refratárias.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "pergunta": "Quais são os dois \"dogmas\" dos p-NETs para provas?", "opcoes": ["Funcionantes e hipovasculares", "Não funcionantes e hipervasculares", "Não funcionantes e hipovasculares", "Funcionantes e hipervasculares"], "correta": 1, "explicacao": "A imensa maioria é não funcionante e hipervascular na fase arterial.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" }
+      ],
+      "forca": [
+        { "palavra": "DOTATATE", "dica": "Marcador do PET que se liga aos receptores de somatostatina", "explicacao": "PET com Gálio-68 ou Cobre-64, padrão-ouro do estadiamento sistêmico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5 e 6" },
+        { "palavra": "Insulinoma", "dica": "Tumor neuroendócrino funcionante mais comum, quase sempre benigno", "explicacao": "Pequeno, único, com hipoglicemia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "palavra": "Whipple", "dica": "Nome da tríade da hipoglicemia", "explicacao": "Clínica do insulinoma.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "palavra": "Gastrinoma", "dica": "Tumor maligno e múltiplo de Zollinger-Ellison", "explicacao": "Fica no triângulo duodeno/cabeça do pâncreas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" }
+      ]
+    }
+  ]
+}

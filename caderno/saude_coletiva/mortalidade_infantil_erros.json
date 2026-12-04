@@ -1,0 +1,28 @@
+{
+  "titulo": "Mortalidade Infantil - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "quiz", "forca"],
+  "blocos": [
+    {
+      "titulo": "Componentes da mortalidade infantil",
+      "categorias": { "G": "Mortalidade infantil (período todo)", "P": "Neonatal precoce", "T": "Neonatal tardia", "N": "Pós-neonatal" },
+      "itens": [
+        { "texto": "De 0 a 364 dias de vida", "cat": "G", "dica": "Abrange o primeiro ano inteiro.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "texto": "Dividida em neonatal precoce, neonatal tardia e pós-neonatal", "cat": "G", "dica": "Três componentes.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "texto": "De 0 a 6 dias", "cat": "P", "dica": "Primeira semana de vida.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "texto": "Começa no dia 0", "cat": "P", "dica": "O nome \"precoce\" entrega a questão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "texto": "De 7 a 28 dias", "cat": "T", "dica": "Depois da primeira semana, ainda no período neonatal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "texto": "De 29 dias a menos de 1 ano", "cat": "N", "dica": "Depois do período neonatal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual período define a mortalidade infantil?", "opcoes": ["De 7 a 364 dias", "De 0 a 28 dias", "De 0 a 364 dias", "De 1 a 5 anos"], "correta": 2, "explicacao": "Mortalidade infantil vai de 0 a 364 dias e se divide em neonatal precoce, neonatal tardia e pós-neonatal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "pergunta": "Em que dia começa o componente neonatal precoce?", "opcoes": ["No dia 0", "No dia 1", "No dia 7", "No dia 28"], "correta": 0, "explicacao": "Neonatal precoce: de 0 a 6 dias. O nome \"precoce\" entrega: começa no dia 0.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "pergunta": "Óbito de uma criança com 15 dias de vida entra em qual componente?", "opcoes": ["Neonatal precoce", "Pós-neonatal", "Perinatal", "Neonatal tardia"], "correta": 3, "explicacao": "Neonatal tardia vai de 7 a 28 dias, segundo o material.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "pergunta": "Óbito de uma criança com 4 meses de vida entra em qual componente?", "opcoes": ["Neonatal tardia", "Pós-neonatal", "Neonatal precoce", "Não entra na mortalidade infantil"], "correta": 1, "explicacao": "Pós-neonatal vai de 29 dias a menos de 1 ano, segundo o material.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" }
+      ],
+      "forca": [
+        { "palavra": "Neonatal precoce", "dica": "Componente que vai do dia 0 ao dia 6", "explicacao": "O nome \"precoce\" indica que começa no dia 0.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" },
+        { "palavra": "Pós-neonatal", "dica": "Componente que vai até o fim do primeiro ano", "explicacao": "De 29 dias a menos de 1 ano, segundo o material.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (Conceitos chaves)" }
+      ]
+    }
+  ]
+}

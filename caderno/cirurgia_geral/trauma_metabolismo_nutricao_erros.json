@@ -1,0 +1,86 @@
+{
+  "titulo": "Trauma, Resposta Metabólica e Nutrição - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Trauma abdominal penetrante e hipotensão permissiva",
+      "categorias": { "C": "Conduta por cenário", "F": "FAST e limites dos exames", "H": "Hipotensão permissiva" },
+      "itens": [
+        { "texto": "Instabilidade refratária, peritonite franca ou evisceração: laparotomia sem exame de imagem", "cat": "C", "dica": "Indicações absolutas: maca direto para o centro cirúrgico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Paciente estável e com abdome indolor: TC com contraste", "cat": "C", "dica": "Mapeia o trajeto, órgãos sólidos e retroperitônio.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Laparoscopia diagnóstica: avaliar o diafragma em ferimento toracoabdominal", "cat": "C", "dica": "O grande nicho da laparoscopia no trauma penetrante.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "FAST tem sensibilidade péssima no trauma penetrante", "cat": "F", "dica": "É ótimo no contuso (baço, fígado).", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "FAST negativo não exclui lesão (víscera oca, retroperitônio)", "cat": "F", "dica": "A lesão pode não derramar líquido livre no início.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "A TC pode deixar passar furos pequenos no diafragma", "cat": "F", "dica": "Por isso a laparoscopia entra nesse cenário.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Estratégia recomendada no trauma penetrante de tronco com hemorragia ativa", "cat": "H", "dica": "Ressuscitação de controle de danos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Alvo: PAM de 40 a 50 mmHg ou PAS de 80 a 90 mmHg até o controle do sangramento", "cat": "H", "dica": "Segurar a mão no soro.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Cristaloide em excesso rompe o coágulo e causa coagulopatia dilucional", "cat": "H", "dica": "Por que não normalizar a pressão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Contraindicada no TCE grave associado", "cat": "H", "dica": "O cérebro isquêmico precisa de pressão para perfundir.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" }
+      ],
+      "quiz": [
+        { "pergunta": "Sobre o trauma abdominal penetrante, qual afirmação está INCORRETA?", "opcoes": ["FAST negativo não exclui lesão significativa", "A hipotensão permissiva está contraindicada", "Evisceração indica laparotomia sem imagem", "Paciente estável com abdome indolor pode fazer TC com contraste"], "correta": 1, "explicacao": "A hipotensão permissiva é a estratégia recomendada no trauma penetrante de tronco com hemorragia ativa. Só fica contraindicada se houver TCE grave.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7 e 8" },
+        { "pergunta": "Qual o alvo pressórico da hipotensão permissiva até o controle cirúrgico do sangramento?", "opcoes": ["PAS de 120 mmHg", "PAM de 65 a 70 mmHg", "PAM de 40 a 50 mmHg ou PAS de 80 a 90 mmHg", "PAS abaixo de 60 mmHg"], "correta": 2, "explicacao": "Manter PAM de 40 a 50 (ou PAS de 80 a 90) evita romper o coágulo e a coagulopatia dilucional.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Em qual situação a hipotensão permissiva fica contraindicada?", "opcoes": ["TCE grave associado", "Trauma penetrante de tronco", "Hemorragia ativa", "Paciente jovem"], "correta": 0, "explicacao": "No TCE grave o cérebro precisa de pressão para perfundir; a hipotensão agravaria a lesão secundária.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Ferimento por arma branca na transição toracoabdominal, paciente estável. Qual o papel da laparoscopia?", "opcoes": ["Nenhum: a TC basta", "Avaliar o diafragma, onde a TC pode perder furos pequenos", "Substituir a laparotomia no paciente instável", "Avaliar o retroperitônio"], "correta": 1, "explicacao": "A laparoscopia diagnóstica tem alta acurácia para lesões do diafragma na transição toracoabdominal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Por que o FAST é pouco útil no trauma penetrante?", "opcoes": ["Porque não detecta sangue", "Porque é demorado", "Porque é contraindicado em facadas", "Porque lesões de víscera oca e retroperitônio podem não gerar líquido livre no início"], "correta": 3, "explicacao": "O FAST tem sensibilidade péssima no penetrante; negativo não tranquiliza.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ],
+      "forca": [
+        { "palavra": "Hipotensão permissiva", "dica": "Estratégia de segurar o soro até controlar o sangramento", "explicacao": "Contraindicada só no TCE grave.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7 e 8" },
+        { "palavra": "Evisceração", "dica": "Achado que leva direto à laparotomia, sem imagem", "explicacao": "Junto com instabilidade refratária e peritonite.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "palavra": "Diafragma", "dica": "Estrutura que a laparoscopia avalia no ferimento toracoabdominal", "explicacao": "A TC pode perder furos pequenos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "palavra": "Dilucional", "dica": "Tipo de coagulopatia causada pelo excesso de cristaloide", "explicacao": "O soro \"agua\" o sangue.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" }
+      ]
+    },
+    {
+      "titulo": "Resposta metabólica ao trauma: gliconeogênese",
+      "categorias": { "S": "Substrato da gliconeogênese", "N": "Não vira glicose" },
+      "itens": [
+        { "texto": "Lactato", "cat": "S", "dica": "Vem da glicólise anaeróbia do músculo (ciclo de Cori).", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Alanina", "cat": "S", "dica": "Leva nitrogênio do músculo ao fígado (ciclo glicose-alanina).", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Glicerol", "cat": "S", "dica": "Liberado na lipólise; tem três carbonos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Lactato muscular levado ao fígado e transformado em glicose", "cat": "S", "dica": "Descrição do ciclo de Cori.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Ácidos graxos de cadeia longa", "cat": "N", "dica": "Viram acetil-CoA e não têm via de retorno.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Acetil-CoA", "cat": "N", "dica": "Destino dos ácidos graxos, sem via para glicose.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual destes NÃO é substrato da gliconeogênese hepática no trauma?", "opcoes": ["Lactato", "Alanina", "Glicerol", "Ácidos graxos de cadeia longa"], "correta": 3, "explicacao": "Os ácidos graxos viram acetil-CoA e não têm via de retorno para glicose. A tríade de substratos é lactato, alanina e glicerol.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "O que descreve o ciclo de Cori?", "opcoes": ["O músculo produz lactato, que o fígado transforma em glicose", "A alanina leva nitrogênio ao fígado", "O glicerol é convertido em acetil-CoA", "Os ácidos graxos viram glicose no fígado"], "correta": 0, "explicacao": "No estresse, o músculo faz glicólise anaeróbia, gera lactato e o fígado o reconverte em glicose.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "No estresse cirúrgico, qual o papel dos ácidos graxos?", "opcoes": ["São o principal substrato para fazer glicose", "Não têm função metabólica", "São a principal fonte de energia (ATP) por beta-oxidação, mas não viram glicose", "Viram glicerol no fígado"], "correta": 2, "explicacao": "A queima de gordura é a principal fonte de ATP; o que os ácidos graxos não fazem é virar glicose.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "Por que o glicerol pode virar glicose e os ácidos graxos não?", "opcoes": ["Porque o glicerol tem nitrogênio", "Porque o glicerol tem três carbonos e entra na via da glicose", "Porque o glicerol vem do músculo", "Porque os ácidos graxos são eliminados na urina"], "correta": 1, "explicacao": "O glicerol, com três carbonos, é compatível com a gliconeogênese; os ácidos graxos viram acetil-CoA.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "forca": [
+        { "palavra": "Ciclo de Cori", "dica": "Lactato do músculo vira glicose no fígado", "explicacao": "Um dos três caminhos da gliconeogênese no trauma.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "palavra": "Alanina", "dica": "Aminoácido que leva nitrogênio do músculo ao fígado", "explicacao": "Ciclo glicose-alanina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "palavra": "Glicerol", "dica": "Parte da gordura, com três carbonos, que pode virar glicose", "explicacao": "Liberado pela lipólise.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ]
+    },
+    {
+      "titulo": "Triagem nutricional NRS-2002",
+      "categorias": { "N": "Domínio nutricional", "G": "Gravidade da doença", "I": "Idade e conduta" },
+      "itens": [
+        { "texto": "1 ponto: perda de peso > 5% em 3 meses ou ingestão de 50 a 75% do habitual", "cat": "N", "dica": "O erro da letra A foi aqui.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "2 pontos: perda de peso > 5% em 2 meses ou ingestão de 25 a 50%", "cat": "N", "dica": "Perda mais rápida, mais pontos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "3 pontos: perda > 5% em 1 mês (ou IMC < 18,5 com comprometimento geral) ou ingestão < 25%", "cat": "N", "dica": "Pontuação máxima do domínio.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "1 ponto: doenças crônicas (oncologia, cirrose, DPOC, diabetes, hemodiálise)", "cat": "G", "dica": "Estresse metabólico menor.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "2 pontos: cirurgia abdominal de grande porte, pneumonia grave, neoplasia hematológica", "cat": "G", "dica": "Agressões maiores.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "3 pontos: críticos em UTI (TCE grave, transplante de medula, APACHE > 10)", "cat": "G", "dica": "Pneumonia grave e TCE grave ficam em categorias diferentes.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "70 anos ou mais: +1 ponto automático", "cat": "I", "dica": "Reserva fisiológica menor. Foi o gabarito.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "NRS ≥ 3: risco nutricional, planejar suporte", "cat": "I", "dica": "Não exige suspender a cirurgia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "NRS ≥ 5: risco grave, suspender a eletiva e nutrir por 7 a 10 dias", "cat": "I", "dica": "Só este grupo adia a cirurgia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Ferramenta padrão-ouro de triagem no paciente cirúrgico hospitalizado", "cat": "I", "dica": "Cobrada junto com o protocolo ACERTO.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "quiz": [
+        { "pergunta": "No NRS-2002, o que acontece com o paciente de 70 anos ou mais?", "opcoes": ["Recebe 1 ponto a mais automaticamente", "Recebe 2 pontos a mais", "Já é classificado como risco grave", "A idade não entra no escore"], "correta": 0, "explicacao": "Independentemente da doença ou da ingestão, 70 anos ou mais somam 1 ponto, pela menor reserva fisiológica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "Paciente com perda de peso > 5% em 3 meses. Quantos pontos no domínio nutricional?", "opcoes": ["2 pontos", "3 pontos", "1 ponto", "0 ponto"], "correta": 2, "explicacao": "5% em 3 meses = 1 ponto; em 2 meses = 2; em 1 mês = 3.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "A partir de qual pontuação a diretriz manda suspender a cirurgia eletiva para nutrir por 7 a 10 dias?", "opcoes": ["NRS ≥ 2", "NRS ≥ 3", "NRS ≥ 4", "NRS ≥ 5"], "correta": 3, "explicacao": "NRS ≥ 3 = risco nutricional (planejar suporte). Só NRS ≥ 5 (risco grave) obriga suspender a eletiva. Misturar essas condutas foi a armadilha em que mais da metade caiu.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "No domínio de gravidade, pneumonia grave e TCE grave valem, respectivamente:", "opcoes": ["3 e 3 pontos", "2 e 3 pontos", "1 e 2 pontos", "2 e 2 pontos"], "correta": 1, "explicacao": "Pneumonia grave = 2 pontos (agressão maior). TCE grave = 3 pontos (crítico de UTI).", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "Em qual categoria de gravidade (1 ponto) entram cirrose, DPOC e hemodiálise?", "opcoes": ["Críticos de UTI", "Agressões maiores", "Doenças crônicas", "Não pontuam"], "correta": 2, "explicacao": "Doenças crônicas e sistêmicas valem 1 ponto: oncologia, cirrose, DPOC, diabetes e hemodiálise.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "forca": [
+        { "palavra": "Setenta anos", "dica": "Idade que soma 1 ponto automático no escore", "explicacao": "Reserva fisiológica menor.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "palavra": "APACHE", "dica": "Escore de UTI que, acima de 10, vale 3 pontos de gravidade", "explicacao": "Junto com TCE grave e transplante de medula.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "palavra": "ACERTO", "dica": "Protocolo de preparo pré-operatório cobrado junto com o NRS", "explicacao": "O NRS-2002 aparece em questões sobre ele.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ]
+    }
+  ]
+}

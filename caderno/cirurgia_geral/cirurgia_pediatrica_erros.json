@@ -1,0 +1,164 @@
+{
+  "titulo": "Cirurgia Pediátrica - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "★ Intussuscepção, torção testicular e hérnia inguinal (caiu 1x SES-PE)",
+      "categorias": { "I": "Intussuscepção", "T": "Torção testicular", "H": "Hérnia inguinal e hidrocele" },
+      "itens": [
+        { "texto": "Lactente com dor em cólica, vômitos, fezes em \"geleia de framboesa\" e massa palpável", "cat": "I", "dica": "Quadro clássico da invaginação intestinal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "USG com sinal do alvo e pseudorrim faz o diagnóstico", "cat": "I", "dica": "USG vê, enema resolve.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Tratamento: redução por enema (ar ou líquido)", "cat": "I", "dica": "O enema trata; a USG diagnostica. Não inverter os papéis.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Cirurgia se o enema falhar ou se houver perfuração ou peritonite", "cat": "I", "dica": "A cirurgia é a segunda linha.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Idade acima de 2 anos não contraindica o enema", "cat": "I", "dica": "Só aumenta a chance de causa anatômica (pólipo, divertículo de Meckel, linfoma), que deve ser investigada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Contraindicam o enema: peritonite, perfuração e choque", "cat": "I", "dica": "Nesses casos, vai direto para cirurgia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Dor súbita com testículo elevado e horizontalizado", "cat": "T", "dica": "Quadro típico da torção.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Reflexo cremastérico ausente", "cat": "T", "dica": "Achado do exame físico que reforça a torção.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Menos de 6 horas: salvamento quase total", "cat": "T", "dica": "\"6 horas de ouro\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Mais de 24 horas: salvamento muito baixo, mas ainda possível", "cat": "T", "dica": "Mesmo tarde, ainda se opera.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Clínica típica: cirurgia sem esperar exame, com orquidopexia bilateral", "cat": "T", "dica": "Fixa os dois lados.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Congênita: conduto peritônio-vaginal aberto", "cat": "H", "dica": "Origem da hérnia inguinal na criança.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Nunca observar: risco de encarceramento é maior no 1º ano de vida", "cat": "H", "dica": "Na criança, a hérnia sempre se opera, e logo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Encarcerada que foi reduzida: operar em 24 a 48 horas, depois que o edema diminui", "cat": "H", "dica": "Não é exagero: é a conduta certa (raciocínio de adulto engana aqui).", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Hidrocele não comunicante: observar até 1 a 2 anos", "cat": "H", "dica": "Hérnia não se observa; hidrocele sim.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" }
+      ],
+      "quiz": [
+        { "pergunta": "Na intussuscepção do lactente, qual é o papel da USG e do enema?", "opcoes": ["O enema diagnostica e a USG guia a redução", "A USG diagnostica e o enema trata", "A USG diagnostica e o tratamento é sempre cirúrgico", "O enema diagnostica e a cirurgia trata"], "correta": 1, "explicacao": "USG vê (sinal do alvo, pseudorrim), enema resolve (redução com ar ou líquido). A cirurgia fica para falha, perfuração ou peritonite. A alternativa que inverte os papéis foi o erro da questão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "Qual das situações abaixo NÃO contraindica a redução da intussuscepção por enema?", "opcoes": ["Peritonite", "Perfuração", "Idade acima de 2 anos", "Choque"], "correta": 2, "explicacao": "Idade acima de 2 anos só aumenta a chance de causa anatômica (pólipo, Meckel, linfoma), que deve ser investigada. Contraindicam o enema: peritonite, perfuração e choque.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "Adolescente com dor testicular súbita há 3 horas, testículo elevado e horizontalizado e reflexo cremastérico ausente. Qual a conduta?", "opcoes": ["USG com Doppler antes de qualquer decisão", "Analgesia e reavaliação em 6 horas", "Orquidopexia apenas do lado acometido", "Cirurgia sem esperar exame, com orquidopexia bilateral"], "correta": 3, "explicacao": "Com clínica típica, opera-se sem esperar exame e fixam-se os dois testículos. Abaixo de 6 horas o salvamento é quase total.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "Lactente com hérnia inguinal encarcerada que foi reduzida manualmente. Qual a conduta?", "opcoes": ["Operar em 24 a 48 horas, depois que o edema diminuir", "Observar até 1 a 2 anos", "Operar só se encarcerar de novo", "Cirurgia eletiva após o 1º ano de vida"], "correta": 0, "explicacao": "Hérnia inguinal na criança nunca se observa: o risco de encarceramento é maior no 1º ano. Encarcerada e reduzida: operar em 24 a 48 horas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "Qual condição inguinoescrotal da criança pode ser apenas observada até 1 a 2 anos?", "opcoes": ["Hérnia inguinal redutível", "Hérnia inguinal encarcerada reduzida", "Hidrocele não comunicante", "Torção testicular com mais de 24 horas"], "correta": 2, "explicacao": "Hérnia na criança não se observa; hidrocele não comunicante sim, até 1 a 2 anos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" }
+      ],
+      "forca": [
+        { "palavra": "Enema", "dica": "Tratamento que reduz a invaginação intestinal do lactente", "explicacao": "Redução por enema com ar ou líquido; cirurgia se falhar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "palavra": "Cremastérico", "dica": "Reflexo que some na torção do testículo", "explicacao": "Reflexo ausente, testículo elevado e horizontalizado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "palavra": "Orquidopexia", "dica": "Fixação cirúrgica feita dos dois lados na torção", "explicacao": "Na torção, fixa-se o testículo torcido e também o contralateral.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "palavra": "Hidrocele", "dica": "Coleção escrotal que, se não comunicante, pode ser observada até 1 a 2 anos", "explicacao": "Contraste com a hérnia, que na criança nunca se observa.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" }
+      ]
+    },
+    {
+      "titulo": "★ Pneumoperitônio no lactente e sinais radiológicos (caiu 1x SES-PE)",
+      "categorias": { "P": "Pneumoperitônio (ar fora da alça)", "O": "Obstrução e malformações", "K": "Atresia de vias biliares (Kasai)" },
+      "itens": [
+        { "texto": "Ar sob as cúpulas diafragmáticas no RX em pé", "cat": "P", "dica": "Ar livre na cavidade, fora das alças.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Decúbito lateral esquerdo: ar entre o fígado e a parede abdominal", "cat": "P", "dica": "Posição usada quando o paciente não fica em pé.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Sinal de Rigler: as duas faces da parede da alça ficam visíveis", "cat": "P", "dica": "Há ar dos dois lados da parede.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Sinal da bola de futebol: grande bolha central no RX deitado", "cat": "P", "dica": "Típico do lactente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Criança internada que piora: pensar em deiscência de anastomose ou enterocolite necrosante", "cat": "P", "dica": "Piorou na internação = complicação, não malformação de base.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Alças distendidas com níveis hidroaéreos", "cat": "O", "dica": "Ar dentro da alça = obstrução.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Válvulas coniventes em \"empilhamento de moedas\"", "cat": "O", "dica": "Padrão de delgado obstruído.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Dupla bolha sem ar distal", "cat": "O", "dica": "Atresia duodenal, que aparece nas primeiras horas de vida.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Miolo de pão + microcólon", "cat": "O", "dica": "Íleo meconial.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Alças no tórax", "cat": "O", "dica": "Hérnia diafragmática.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Alça em Y de Roux anastomosada ao hilo hepático", "cat": "K", "dica": "Técnica da cirurgia de Kasai.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Fazer idealmente até 60 dias de vida (8 semanas de idade)", "cat": "K", "dica": "É idade do bebê, e não \"8 semanas de doença\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" }
+      ],
+      "quiz": [
+        { "pergunta": "Lactente internado que piora durante a internação. O RX deitado mostra grande bolha central de ar. Qual o achado?", "opcoes": ["Atresia duodenal", "Pneumoperitônio (sinal da bola de futebol)", "Obstrução de delgado", "Íleo meconial"], "correta": 1, "explicacao": "Grande bolha central no RX deitado do lactente é o sinal da bola de futebol: ar livre na cavidade. Piora na internação sugere complicação; a atresia duodenal aparece nas primeiras horas de vida.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "O que caracteriza o sinal de Rigler?", "opcoes": ["Ar sob as cúpulas diafragmáticas", "Dupla bolha sem ar distal", "Válvulas coniventes em empilhamento de moedas", "As duas faces da parede da alça ficam visíveis"], "correta": 3, "explicacao": "No pneumoperitônio há ar dentro e fora da alça, e as duas faces da parede aparecem.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "Criança no pós-operatório de cirurgia abdominal com pneumoperitônio. Qual a principal hipótese?", "opcoes": ["Deiscência de anastomose", "Atresia duodenal", "Hérnia diafragmática", "Íleo meconial"], "correta": 0, "explicacao": "Pneumoperitônio = perfuração de víscera oca. Pós-operatório = deiscência. Na criança internada, pensar também em enterocolite necrosante.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "Até quando a cirurgia de Kasai deve ser feita idealmente?", "opcoes": ["Até 8 semanas do início da doença", "Até 6 meses de vida", "Até 60 dias de vida", "Até 1 ano de vida"], "correta": 2, "explicacao": "Idealmente até 60 dias de vida (8 semanas de idade), e não \"8 semanas de doença\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "pergunta": "Qual a diferença essencial entre obstrução e pneumoperitônio no RX?", "opcoes": ["Obstrução: ar fora da alça; pneumoperitônio: ar dentro da alça", "Obstrução: ar dentro da alça; pneumoperitônio: ar fora da alça", "Nos dois há ar livre; muda só a posição do RX", "Obstrução não tem nível hidroaéreo"], "correta": 1, "explicacao": "Ar dentro da alça = obstrução (alças distendidas, níveis hidroaéreos). Ar fora da alça = perfuração.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" }
+      ],
+      "forca": [
+        { "palavra": "Rigler", "dica": "Sinal em que as duas faces da parede da alça aparecem", "explicacao": "Sinal de pneumoperitônio.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "palavra": "Bola de futebol", "dica": "Sinal da grande bolha central no RX deitado do lactente", "explicacao": "Pneumoperitônio no lactente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "palavra": "Kasai", "dica": "Cirurgia da atresia de vias biliares com Y de Roux no hilo hepático", "explicacao": "Idealmente até 60 dias de vida.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "palavra": "Deiscência", "dica": "Complicação a pensar no pneumoperitônio do pós-operatório", "explicacao": "Falha da anastomose, com perfuração.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" }
+      ]
+    },
+    {
+      "titulo": "★ Atresia de esôfago: classificação de Gross (caiu 2x SES-PE)",
+      "categorias": { "A": "Com atresia (tipos A a D)", "E": "Tipo E: fístula em H, sem atresia" },
+      "itens": [
+        { "texto": "Tipo A: atresia sem fístula (~8%)", "cat": "A", "dica": "Abdome sem ar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Tipo B: atresia + fístula proximal (raro)", "cat": "A", "dica": "Abdome sem ar: não há fístula distal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Tipo C: atresia + fístula distal (~85%), o mais comum", "cat": "A", "dica": "\"C de Comum\". Fundo cego proximal + fístula distal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 e 2" },
+        { "texto": "Tipo D: atresia + fístulas proximal e distal (raro)", "cat": "A", "dica": "Tem ar no abdome pela fístula distal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Polidrâmnio na gestação", "cat": "A", "dica": "O feto não consegue deglutir o líquido.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Pode faltar a bolha gástrica na USG", "cat": "A", "dica": "O líquido não chega ao estômago.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "RN com sialorreia intensa, engasgo e cianose às mamadas; a sonda não passa", "cat": "A", "dica": "Quadro dos tipos com atresia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "RX com a sonda enrolada no coto", "cat": "A", "dica": "O esôfago termina em fundo cego.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Ar no abdome indica fístula distal (C ou D)", "cat": "A", "dica": "Abdome sem ar = A ou B.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Esôfago contínuo (~4%)", "cat": "E", "dica": "Fístula em H: não há atresia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Sem polidrâmnio", "cat": "E", "dica": "O feto deglute normalmente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" },
+        { "texto": "Tosse ou engasgo ao mamar e pneumonias de repetição", "cat": "E", "dica": "Quadro respiratório arrastado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Diagnóstico tardio; pode ser confundido com refluxo por meses", "cat": "E", "dica": "Esôfago inteiro esconde a doença.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 e 2" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual é o tipo mais comum de atresia de esôfago na classificação de Gross?", "opcoes": ["Tipo A: atresia sem fístula", "Tipo E: fístula em H", "Tipo B: atresia com fístula proximal", "Tipo C: atresia com fístula distal"], "correta": 3, "explicacao": "\"C de Comum\": cerca de 85%. Fundo cego proximal + fístula distal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 e 2" },
+        { "pergunta": "RN com sialorreia, a sonda não passa e o RX mostra a sonda enrolada no coto e abdome SEM ar. Quais tipos são possíveis?", "opcoes": ["A ou B", "C ou D", "Somente C", "Somente E"], "correta": 0, "explicacao": "Ar no abdome significa fístula distal (C ou D). Abdome sem ar = A ou B.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "Criança com tosse ao mamar e pneumonias de repetição, tratada como refluxo por meses. Gestação sem polidrâmnio. Qual o tipo?", "opcoes": ["Tipo C", "Tipo A", "Tipo E (fístula em H)", "Tipo D"], "correta": 2, "explicacao": "No tipo E o esôfago é contínuo: não há polidrâmnio e o diagnóstico costuma ser tardio.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1 e 2" },
+        { "pergunta": "Por que há polidrâmnio nos tipos A a D?", "opcoes": ["Por excesso de produção de urina fetal", "Porque o feto não consegue deglutir o líquido", "Pela fístula traqueoesofágica que drena líquido para o pulmão", "Por obstrução duodenal associada"], "correta": 1, "explicacao": "Com atresia, o líquido amniótico não é deglutido. Na USG também pode faltar a bolha gástrica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "Qual estrutura NÃO faz parte da associação VACTERL, que deve ser investigada na atresia de esôfago?", "opcoes": ["Rim", "Membros", "Fígado", "Vértebras"], "correta": 2, "explicacao": "VACTERL: vértebras, ânus, coração, traqueia/esôfago, rim e membros.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ],
+      "forca": [
+        { "palavra": "VACTERL", "dica": "Sigla das malformações associadas que se investigam na atresia de esôfago", "explicacao": "Vértebras, ânus, coração, traqueia/esôfago, rim e membros.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Polidrâmnio", "dica": "Achado da gestação que falta no tipo E", "explicacao": "Aparece nos tipos A a D porque o feto não deglute.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Fístula em H", "dica": "Nome do tipo E, em que o esôfago é contínuo", "explicacao": "Sem atresia, sem polidrâmnio, diagnóstico tardio.", "fonte": "Caderno de erros 'Cirurgia' · pág. 1" }
+      ]
+    },
+    {
+      "titulo": "★ Criptorquidia bilateral e genitália ambígua (caiu 1x SES-PE)",
+      "categorias": { "D": "Critério de genitália ambígua (DDS)", "C": "Conduta na suspeita de DDS", "U": "Criptorquidia unilateral isolada" },
+      "itens": [
+        { "texto": "Ambiguidade óbvia", "cat": "D", "dica": "Critério direto.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Aspecto masculino com criptorquidia bilateral", "cat": "D", "dica": "\"Dois testículos sumidos = pode ser menina virilizada.\"", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Aspecto feminino com clitoromegalia (> 6 mm de largura ou > 9 mm de comprimento)", "cat": "D", "dica": "São milímetros, e não 6 cm.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Aspecto feminino com fusão labial posterior ou massa inguinal/labial", "cat": "D", "dica": "Massa pode ser gônada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Micropênis (< 2,5 cm)", "cat": "D", "dica": "Critério do lado masculino.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Hipospádia grave (ou leve + criptorquidia)", "cat": "D", "dica": "A leve isolada não entra.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Internar o recém-nascido", "cat": "C", "dica": "Não é caso de ambulatório.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Não definir o sexo na Declaração de Nascido Vivo até concluir a investigação", "cat": "C", "dica": "Na dúvida, não registra.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Cariótipo", "cat": "C", "dica": "Exame da investigação inicial.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "17-OH-progesterona", "cat": "C", "dica": "Rastreia hiperplasia adrenal congênita.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Eletrólitos (sódio e potássio)", "cat": "C", "dica": "Risco de crise perdedora de sal nas primeiras semanas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "USG pélvica (procura útero e gônadas)", "cat": "C", "dica": "Exame de imagem da investigação.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Acompanhamento ambulatorial", "cat": "U", "dica": "Unilateral = ambulatório. Bilateral = internação.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "O testículo pode descer até os 6 meses", "cat": "U", "dica": "Por isso se espera.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Se não descer, orquidopexia entre 6 e 12 meses", "cat": "U", "dica": "Janela da cirurgia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ],
+      "quiz": [
+        { "pergunta": "RN com genitália de aspecto masculino e os dois testículos impalpáveis. Qual a conduta?", "opcoes": ["Acompanhamento ambulatorial e orquidopexia entre 6 e 12 meses", "Registrar como masculino e reavaliar aos 6 meses", "Internar, não definir o sexo na DNV e investigar DDS", "USG inguinal ambulatorial e alta"], "correta": 2, "explicacao": "Criptorquidia bilateral com aspecto masculino é critério de genitália ambígua: internar, não registrar o sexo e investigar (cariótipo, 17-OH-progesterona, eletrólitos, USG pélvica).", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "No RN \"menino\" com criptorquidia bilateral, qual diagnóstico grave se deve temer?", "opcoes": ["Menina 46,XX virilizada por hiperplasia adrenal congênita", "Torção testicular bilateral neonatal", "Hérnia inguinal encarcerada bilateral", "Hidrocele comunicante"], "correta": 0, "explicacao": "Pode ser uma menina 46,XX virilizada por HAC, com risco de crise perdedora de sal nas primeiras semanas de vida.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "Qual é o critério de clitoromegalia?", "opcoes": ["> 6 cm de comprimento", "> 2,5 cm de comprimento", "> 6 mm de comprimento ou > 9 mm de largura", "> 6 mm de largura ou > 9 mm de comprimento"], "correta": 3, "explicacao": "Mais de 6 mm de largura (e não 6 cm) ou mais de 9 mm de comprimento.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "Lactente com criptorquidia unilateral isolada. Qual a conduta?", "opcoes": ["Internação e cariótipo", "Ambulatório; orquidopexia entre 6 e 12 meses se não descer", "Orquidopexia imediata no período neonatal", "Observar até os 5 anos"], "correta": 1, "explicacao": "Unilateral isolada: ambulatório. O testículo pode descer até os 6 meses; se não descer, orquidopexia entre 6 e 12 meses.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ],
+      "forca": [
+        { "palavra": "Cariótipo", "dica": "Exame genético da investigação do RN com genitália ambígua", "explicacao": "Junto com 17-OH-progesterona, eletrólitos e USG pélvica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Micropênis", "dica": "Pênis com menos de 2,5 cm, critério de DDS", "explicacao": "Um dos critérios de genitália ambígua.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Perdedora de sal", "dica": "Tipo de crise da HAC que exige dosar sódio e potássio", "explicacao": "Risco nas primeiras semanas de vida.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ]
+    },
+    {
+      "titulo": "★ Anomalias congênitas torácicas e digestivas (caiu 1x SES-PE)",
+      "categorias": { "H": "Hérnia diafragmática", "P": "Lesões pulmonares", "D": "Malformações digestivas" },
+      "itens": [
+        { "texto": "Bochdalek: posterolateral esquerda (~85%), a mais comum", "cat": "H", "dica": "\"Back + Left\": atrás e à esquerda.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Morgagni: anterior, atrás do esterno, mais à direita", "cat": "H", "dica": "Morgagni = frente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Cisto broncogênico: no mediastino, perto da carina", "cat": "P", "dica": "Localização típica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Cisto broncogênico não se comunica com os brônquios e comprime a via aérea", "cat": "P", "dica": "Bolha fechada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Sequestro: tecido pulmonar sem conexão com brônquios e com artéria vinda da aorta", "cat": "P", "dica": "Pulmão \"pirata\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Sequestro intralobar: o mais comum, no lobo inferior esquerdo, com pneumonias de repetição", "cat": "P", "dica": "Forma mais frequente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Sequestro extralobar: predomina em meninos e se associa a outras malformações", "cat": "P", "dica": "Forma menos frequente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Dupla bolha: atresia duodenal, associada à síndrome de Down", "cat": "D", "dica": "Dupla bolha = duodeno + Down.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Diferenciais da dupla bolha: pâncreas anular e má rotação", "cat": "D", "dica": "Outras causas de obstrução duodenal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Íleo meconial: miolo de pão (bolhas de sabão) e microcólon", "cat": "D", "dica": "Associado à fibrose cística.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "texto": "Atresia de esôfago tipo C: fundo cego proximal + fístula distal", "cat": "D", "dica": "O tipo mais comum (~85%).", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual é a hérnia diafragmática congênita mais comum e onde fica?", "opcoes": ["Morgagni, anterior e à direita", "Bochdalek, posterolateral esquerda", "Bochdalek, anterior e à esquerda", "Morgagni, posterolateral direita"], "correta": 1, "explicacao": "Bochdalek = \"Back + Left\", cerca de 85%. Morgagni é anterior, retroesternal, mais à direita.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "Lesão pulmonar sem conexão com os brônquios e irrigada por artéria vinda da aorta. Qual é?", "opcoes": ["Cisto broncogênico", "Hérnia de Morgagni", "Sequestro pulmonar", "Enfisema lobar"], "correta": 2, "explicacao": "Sequestro = pulmão \"pirata\": sem brônquio, com artéria da aorta. O cisto broncogênico também não se comunica, mas é uma bolha no mediastino, perto da carina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "A imagem de dupla bolha associa-se classicamente a qual síndrome?", "opcoes": ["Síndrome de Down", "Fibrose cística", "Síndrome de Turner", "VACTERL"], "correta": 0, "explicacao": "Dupla bolha = atresia duodenal + Down. A fibrose cística associa-se ao íleo meconial.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "RN com imagem em \"miolo de pão\" e microcólon. Qual doença de base investigar?", "opcoes": ["Síndrome de Down", "Doença de Hirschsprung", "Hipotireoidismo congênito", "Fibrose cística"], "correta": 3, "explicacao": "Miolo de pão = íleo meconial = fibrose cística.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "pergunta": "Criança com pneumonias de repetição no lobo inferior esquerdo e lesão com irrigação sistêmica. Qual o diagnóstico mais provável?", "opcoes": ["Sequestro extralobar", "Sequestro intralobar", "Cisto broncogênico", "Hérnia de Bochdalek"], "correta": 1, "explicacao": "O intralobar é o mais comum, no lobo inferior esquerdo, com pneumonias de repetição. O extralobar predomina em meninos e se associa a outras malformações.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ],
+      "forca": [
+        { "palavra": "Bochdalek", "dica": "Hérnia diafragmática posterolateral esquerda, a mais comum", "explicacao": "\"Back + Left\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Morgagni", "dica": "Hérnia diafragmática anterior, retroesternal", "explicacao": "Fica na frente, mais à direita.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Sequestro", "dica": "Pulmão \"pirata\", sem brônquio e com artéria da aorta", "explicacao": "Intralobar é o mais comum.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" },
+        { "palavra": "Microcólon", "dica": "Cólon de calibre reduzido que acompanha o miolo de pão", "explicacao": "Íleo meconial da fibrose cística.", "fonte": "Caderno de erros 'Cirurgia' · pág. 2" }
+      ]
+    }
+  ]
+}

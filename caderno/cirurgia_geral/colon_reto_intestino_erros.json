@@ -1,0 +1,147 @@
+{
+  "titulo": "Cólon, Reto e Intestino - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Hemorroidas: tratamento",
+      "categorias": { "I": "Hemorroida interna", "E": "Hemorroida externa trombosada", "L": "Ligadura elástica: regras" },
+      "itens": [
+        { "texto": "Dieta, água e fibras para todos os graus (I a IV)", "cat": "I", "dica": "Passo inicial obrigatório.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Graus I e II refratários à dieta: procedimento ambulatorial", "cat": "I", "dica": "A ligadura elástica reina absoluta.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Graus III e IV (ou falha do ambulatório): hemorroidectomia no bloco", "cat": "I", "dica": "Tratamento cirúrgico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Hemorroidopexia grampeada (PPH/Longo): traciona e fixa a mucosa prolapsada", "cat": "I", "dica": "Criada exclusivamente para hemorroidas internas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Grampeada: menos dor que Milligan-Morgan ou Ferguson, mas mais recidiva", "cat": "I", "dica": "O preço do conforto.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Fica na borda anal, abaixo da linha pectínea", "cat": "E", "dica": "Região de inervação somática riquíssima.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Nunca usar grampeador: dor insuportável e erro técnico", "cat": "E", "dica": "A PPH é só para internas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Tratamento clínico, ou excisão do trombo com anestesia local se chegar em até 72 horas com dor intensa", "cat": "E", "dica": "Procedimento ambulatorial.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "texto": "Sempre acima da linha pectínea (inervação visceral)", "cat": "L", "dica": "O paciente sente só peso ou tenesmo temporário.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Sobre ou abaixo da pectínea: dor lancinante, retirar o elástico", "cat": "L", "dica": "Pega nervo somático.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Superior à escleroterapia e à fotocoagulação infravermelha, com menos recidiva", "cat": "L", "dica": "Por isso é a escolha nos graus I e II.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Perigosa no anticoagulado: a escara cai entre o 5º e o 7º dia e pode sangrar muito", "cat": "L", "dica": "A banca inverteu esse conceito.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "No anticoagulado, a escleroterapia passa a ser a preferência ambulatorial", "cat": "L", "dica": "Alternativa à ligadura.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ],
+      "quiz": [
+        { "pergunta": "Qual o tratamento ambulatorial de escolha para hemorroidas internas graus I e II refratárias à dieta?", "opcoes": ["Ligadura elástica", "Escleroterapia", "Fotocoagulação infravermelha", "Hemorroidopexia grampeada"], "correta": 0, "explicacao": "A ligadura elástica é superior à escleroterapia e à fotocoagulação, com as menores taxas de recidiva.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3 e 4" },
+        { "pergunta": "Paciente com hemorroida externa trombosada há 48 horas, com dor intensa. Qual a conduta?", "opcoes": ["Hemorroidopexia grampeada", "Ligadura elástica", "Excisão simples do trombo no ambulatório com anestesia local", "Hemorroidectomia de Milligan-Morgan de urgência"], "correta": 2, "explicacao": "A externa fica abaixo da pectínea (inervação somática): grampear causa dor insuportável. Até 72 horas com dor intensa, excisão do trombo com anestesia local; senão, tratamento clínico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 3" },
+        { "pergunta": "Onde a ligadura elástica deve ser aplicada?", "opcoes": ["Sobre a linha pectínea", "Abaixo da linha pectínea", "Na borda anal", "Acima da linha pectínea"], "correta": 3, "explicacao": "Acima da pectínea a inervação é visceral: só sensação de peso. Sobre ou abaixo pega nervo somático e exige retirar o elástico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Paciente anticoagulado com hemorroida interna grau II. Qual o método ambulatorial preferido?", "opcoes": ["Ligadura elástica", "Escleroterapia", "Hemorroidectomia", "Hemorroidopexia grampeada"], "correta": 1, "explicacao": "Na ligadura, a escara cai entre o 5º e o 7º dia e pode sangrar muito no anticoagulado. Nesses pacientes a escleroterapia é a preferência.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Comparada à hemorroidectomia clássica, a hemorroidopexia grampeada tem:", "opcoes": ["Mais dor e menos recidiva", "Menos dor e menos recidiva", "Menos dor e mais recidiva", "Mais dor e mais recidiva"], "correta": 2, "explicacao": "Menos dor no pós-operatório, mas maior taxa de recidiva e de retorno do prolapso a longo prazo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ],
+      "forca": [
+        { "palavra": "Pectínea", "dica": "Linha acima da qual se aplica a ligadura elástica", "explicacao": "Acima dela a inervação é visceral.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "palavra": "Ligadura elástica", "dica": "Procedimento ambulatorial que reina nos graus I e II", "explicacao": "Menor recidiva entre os métodos ambulatoriais.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "palavra": "Escleroterapia", "dica": "Método ambulatorial preferido no anticoagulado", "explicacao": "Evita o sangramento da queda da escara.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ]
+    },
+    {
+      "titulo": "Câncer colorretal: vias moleculares",
+      "categorias": { "M": "Instabilidade de microssatélites (MSI-H / dMMR)", "C": "Instabilidade cromossômica (CIN)", "H": "HER2" },
+      "itens": [
+        { "texto": "Cólon direito (ceco)", "cat": "M", "dica": "Parte do \"retrato falado\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Grande volume tumoral, pouco diferenciado ou mucinoso", "cat": "M", "dica": "Parte do \"retrato falado\".", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Intenso infiltrado linfocitário (padrão Crohn-like)", "cat": "M", "dica": "O sistema imune ataca o tumor muito mutado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Tumor grande sem metástases", "cat": "M", "dica": "O \"exército\" de linfócitos bloqueia a disseminação.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Proteínas de reparo do DNA (MLH1, MSH2) não funcionam: alta carga mutacional", "cat": "M", "dica": "Mecanismo de base.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Hipermetilação (via CIMP) silencia o MLH1", "cat": "M", "dica": "Gera instabilidade de microssatélites esporádica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Via mais comum (65 a 70% dos casos)", "cat": "C", "dica": "O exato oposto do caso MSI.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Predomina no cólon esquerdo", "cat": "C", "dica": "Lado oposto ao MSI.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Tumores moderadamente diferenciados, com alta propensão a metástase", "cat": "C", "dica": "Comportamento oposto ao MSI.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "APC inativado por mutação direta, e não por hipermetilação", "cat": "C", "dica": "A banca fez salada de conceitos com o APC.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Mutação do KRAS ligada à via clássica e a tumores esquerdos", "cat": "C", "dica": "Não explica tumor mucinoso à direita.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Evento raro no câncer colorretal", "cat": "H", "dica": "Famoso na mama e no estômago, não no cólon.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Predileção pelo reto e cólon esquerdo, histologia bem ou moderadamente diferenciada", "cat": "H", "dica": "Não bate com o tumor direito e mucinoso.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ],
+      "quiz": [
+        { "pergunta": "Tumor de 5 cm no ceco, pouco diferenciado e mucinoso, com intenso infiltrado linfocitário e sem metástases. Qual a via molecular?", "opcoes": ["Amplificação do HER2", "Instabilidade cromossômica (CIN)", "Mutação do KRAS", "Instabilidade de microssatélites (MSI-H / dMMR)"], "correta": 3, "explicacao": "É o \"retrato falado\" do MSI-H: direito, volumoso, mucinoso, com infiltrado Crohn-like e sem metástase.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Por que o tumor MSI-H grande e pouco diferenciado costuma não ter metástases?", "opcoes": ["Porque cresce devagar", "Porque o infiltrado de linfócitos bloqueia a disseminação", "Porque não tem vasos", "Porque é sempre in situ"], "correta": 1, "explicacao": "A alta carga mutacional o torna \"diferente\" e o sistema imune o ataca; o exército de linfócitos bloqueia a disseminação.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Qual é a via mais comum do câncer de cólon?", "opcoes": ["Instabilidade cromossômica (CIN)", "Instabilidade de microssatélites", "Via CIMP", "Amplificação do HER2"], "correta": 0, "explicacao": "A CIN responde por 65 a 70% dos casos: cólon esquerdo, moderadamente diferenciado, alta propensão a metástase.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Na via CIMP, a hipermetilação silencia principalmente qual gene?", "opcoes": ["APC", "KRAS", "MLH1", "HER2"], "correta": 2, "explicacao": "A hipermetilação silencia o MLH1, gerando MSI esporádica. O APC é inativado por mutação direta na via CIN.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ],
+      "forca": [
+        { "palavra": "Microssatélites", "dica": "A instabilidade deles marca o tumor direito, mucinoso e cheio de linfócitos", "explicacao": "MSI-H / dMMR.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "palavra": "Crohn-like", "dica": "Nome do padrão de infiltrado linfocitário do tumor MSI", "explicacao": "Intenso infiltrado de linfócitos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "palavra": "Ceco", "dica": "Local típico do tumor com instabilidade de microssatélites", "explicacao": "Cólon direito.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ]
+    },
+    {
+      "titulo": "Síndrome carcinoide",
+      "categorias": { "F": "Fisiopatologia", "T": "Tratamento de escolha", "X": "Não serve (distrator)" },
+      "itens": [
+        { "texto": "Tumor primário de íleo ou apêndice produz muita serotonina", "cat": "F", "dica": "A vilã absoluta é a serotonina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "O fígado destrói a serotonina no metabolismo de primeira passagem", "cat": "F", "dica": "Por isso o tumor intestinal isolado não dá síndrome.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "A síndrome só aparece com metástase hepática", "cat": "F", "dica": "A serotonina cai direto na veia cava.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Flushing, diarreia aquosa e broncoespasmo", "cat": "F", "dica": "Quadro clínico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Análogos da somatostatina (octreotida LAR ou lanreotida)", "cat": "T", "dica": "Primeira linha indiscutível.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Ligam-se aos receptores SSTR2 e SSTR5 do tumor", "cat": "T", "dica": "Bloqueiam a liberação de serotonina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Controlam os sintomas em até 80% e têm efeito antiproliferativo", "cat": "T", "dica": "Benefício duplo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Bloqueadores H2 (cimetidina, ranitidina)", "cat": "X", "dica": "Seriam úteis no gastrinoma, não aqui.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Estreptozotocina", "cat": "X", "dica": "Quimioterápico focado em TNE de pâncreas.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Corticosteroides", "cat": "X", "dica": "Não inibem serotonina nem bradicinina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "texto": "Antidepressivos tricíclicos", "cat": "X", "dica": "Bloqueiam a recaptação de serotonina: quase perigosos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ],
+      "quiz": [
+        { "pergunta": "Paciente com tumor neuroendócrino de íleo irressecável, flushing e diarreia. Qual o tratamento de primeira linha para os sintomas?", "opcoes": ["Bloqueador H2", "Análogo da somatostatina (octreotida LAR ou lanreotida)", "Estreptozotocina", "Corticosteroide"], "correta": 1, "explicacao": "Os análogos da somatostatina bloqueiam a liberação de serotonina, controlam os sintomas em até 80% e têm efeito antiproliferativo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Por que a síndrome carcinoide exige, em geral, metástase hepática?", "opcoes": ["Porque o fígado produz serotonina", "Porque o tumor primário não produz serotonina", "Porque o fígado destrói a serotonina vinda da porta; as metástases a lançam na cava", "Porque a metástase produz bradicinina"], "correta": 2, "explicacao": "A serotonina do primário intestinal é destruída na primeira passagem. Metástases hepáticas a jogam direto na veia cava.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Em qual síndrome o bloqueador H2 seria útil?", "opcoes": ["Zollinger-Ellison (gastrinoma)", "Síndrome carcinoide", "Insulinoma", "VIPoma"], "correta": 0, "explicacao": "O H2 inibe a secreção ácida: útil no gastrinoma. Na carcinoide a vilã é a serotonina, e o H2 não faz efeito.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "pergunta": "Por que os antidepressivos tricíclicos são inadequados na síndrome carcinoide?", "opcoes": ["Porque aumentam a produção de gastrina", "Porque causam hipoglicemia", "Porque são hepatotóxicos", "Porque bloqueiam a recaptação de serotonina, num paciente já inundado por ela"], "correta": 3, "explicacao": "Não inibem o tumor e ainda trazem efeitos anticolinérgicos indesejados.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ],
+      "forca": [
+        { "palavra": "Serotonina", "dica": "A vilã absoluta da síndrome carcinoide", "explicacao": "Produzida pelo tumor de íleo/apêndice.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "palavra": "Octreotida", "dica": "Análogo da somatostatina usado na forma LAR", "explicacao": "Primeira linha, junto com a lanreotida.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" },
+        { "palavra": "Flushing", "dica": "Rubor facial da síndrome carcinoide", "explicacao": "Com diarreia aquosa e broncoespasmo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 4" }
+      ]
+    },
+    {
+      "titulo": "Cirurgia na retocolite ulcerativa",
+      "categorias": { "U": "Urgência (salvamento)", "E": "Eletiva (curativa)" },
+      "itens": [
+        { "texto": "Megacólon tóxico ou colite aguda fulminante refratária", "cat": "U", "dica": "Paciente instável, toxêmico e desnutrido.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Objetivo: controle de danos, tirar a fonte da sepse", "cat": "U", "dica": "Menor tempo cirúrgico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Colectomia subtotal com ileostomia terminal", "cat": "U", "dica": "Cirurgia de escolha no cenário grave.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Reto preservado (Hartmann ou fístula mucosa)", "cat": "U", "dica": "Evita a dissecção pélvica demorada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Via aberta (laparotomia) é a mais segura", "cat": "U", "dica": "Parede do cólon como papel molhado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9 e 10" },
+        { "texto": "Laparoscopia arrisca perfuração (pneumoperitônio e tração das pinças)", "cat": "U", "dica": "Exceção à regra da via minimamente invasiva.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Paciente estável, fora da crise e bem nutrido", "cat": "E", "dica": "Cenário do tratamento definitivo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Panproctocolectomia total com bolsa ileal em J e anastomose íleo-anal", "cat": "E", "dica": "Cirurgia longa e complexa: nunca na urgência.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "quiz": [
+        { "pergunta": "Paciente com RCU em megacólon tóxico, instável. Qual a cirurgia indicada?", "opcoes": ["Panproctocolectomia com bolsa ileal em J", "Colectomia subtotal com ileostomia terminal, preservando o reto", "Hemicolectomia direita", "Retossigmoidectomia com anastomose primária"], "correta": 1, "explicacao": "Na urgência o objetivo é controle de danos: colectomia subtotal com ileostomia terminal, reto preservado. A panproctocolectomia é a cirurgia eletiva.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "Por que a laparotomia é preferida à laparoscopia no megacólon tóxico?", "opcoes": ["Porque a parede do cólon está friável e pode romper com o pneumoperitônio ou a tração", "Porque a laparoscopia é contraindicada em qualquer DII", "Porque o tempo cirúrgico laparoscópico é menor", "Porque não há instrumental adequado"], "correta": 0, "explicacao": "A inflamação transmural deixa o cólon como papel molhado; o risco de perfuração iatrogênica faz da via aberta a mais segura.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9 e 10" },
+        { "pergunta": "Qual o tratamento cirúrgico definitivo da RCU no paciente estável e nutrido?", "opcoes": ["Colectomia subtotal com ileostomia", "Hartmann", "Panproctocolectomia total com bolsa ileal em J e anastomose íleo-anal", "Colectomia segmentar"], "correta": 2, "explicacao": "Fora da crise, faz-se a panproctocolectomia com bolsa ileal em J.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "pergunta": "Qual afirmação sobre a RCU é ABSURDA?", "opcoes": ["Megacólon tóxico se opera de preferência por via aberta", "Na urgência, o reto pode ser deixado no lugar", "A cirurgia eletiva é a panproctocolectomia com bolsa em J", "Na colite fulminante instável, fazer panproctocolectomia de uma vez"], "correta": 3, "explicacao": "Propor a cirurgia mais longa e radical no pior cenário (urgência, instabilidade) foi o gabarito da questão.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "forca": [
+        { "palavra": "Megacólon tóxico", "dica": "Complicação da RCU que exige colectomia de urgência", "explicacao": "Cólon friável; via aberta.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "palavra": "Ileostomia", "dica": "Estoma terminal da colectomia subtotal de urgência", "explicacao": "Ileostomia terminal com reto preservado.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "palavra": "Bolsa ileal", "dica": "Reservatório em J da cirurgia eletiva da RCU", "explicacao": "Com anastomose íleo-anal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ]
+    },
+    {
+      "titulo": "Enterite actínica (radioterapia)",
+      "categorias": { "A": "Fase aguda", "C": "Fase crônica" },
+      "itens": [
+        { "texto": "Durante a radioterapia ou semanas depois", "cat": "A", "dica": "Momento da fase.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "A radiação destrói a mucosa superficial (células de multiplicação rápida)", "cat": "A", "dica": "Mecanismo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Diarreia intensa por perda da absorção", "cat": "A", "dica": "Quadro clínico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Costuma se resolver sozinha quando a mucosa regenera", "cat": "A", "dica": "Evolução.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Meses, anos ou décadas após a radioterapia, sem teto temporal", "cat": "C", "dica": "Limitar a \"três anos\" foi o erro da alternativa.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Endarterite obliterante dos pequenos vasos", "cat": "C", "dica": "Lesão vascular silenciosa e irreversível.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Submucosa e muscular substituídas por fibrose", "cat": "C", "dica": "Consequência da isquemia crônica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Estenoses e aderências: causa clássica de obstrução intestinal tardia", "cat": "C", "dica": "Intestino duro e fibrótico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Íleo terminal é a alça mais atingida", "cat": "C", "dica": "Fica acomodado na pelve, na linha de fogo da radiação.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "texto": "Diagnóstico por entero-TC ou entero-RM", "cat": "C", "dica": "Mostram espessamento, estenose e aderências.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" }
+      ],
+      "quiz": [
+        { "pergunta": "Sobre a enterite actínica crônica, qual afirmação está INCORRETA?", "opcoes": ["Manifesta-se no máximo até três anos após a radioterapia", "Decorre de endarterite obliterante", "O íleo terminal é o segmento mais atingido", "Entero-TC e entero-RM são exames de escolha"], "correta": 0, "explicacao": "Não há teto temporal: pode surgir meses, anos ou décadas (10, 20 anos) após a radioterapia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "pergunta": "Por que o íleo terminal é a alça mais atingida pela radioterapia pélvica?", "opcoes": ["Porque tem mucosa mais fina", "Porque fica anatomicamente na pelve, na linha de fogo da radiação", "Porque tem menos vasos", "Porque absorve vitamina B12"], "correta": 1, "explicacao": "O íleo terminal fica acomodado na pelve; radioterapia de próstata, colo do útero e reto mira essa região.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "pergunta": "Qual o mecanismo da fase crônica da enterite actínica?", "opcoes": ["Destruição da mucosa superficial", "Infecção bacteriana secundária", "Endarterite obliterante com isquemia crônica e fibrose", "Reação autoimune"], "correta": 2, "explicacao": "A lesão dos pequenos vasos leva a isquemia crônica, fibrose, estenoses e aderências. A destruição da mucosa é a fase aguda.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "pergunta": "Paciente irradiada na pelve há 15 anos, agora com obstrução intestinal. Qual a relação com a radioterapia?", "opcoes": ["Nenhuma: passou do prazo de três anos", "Só se houver diarreia associada", "Só se a dose foi alta", "Pode ser enterite actínica crônica, causa clássica de obstrução tardia"], "correta": 3, "explicacao": "A fase crônica não tem prazo de validade; estenoses e bridas causam obstrução tardia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" }
+      ],
+      "forca": [
+        { "palavra": "Endarterite", "dica": "Lesão obliterante dos pequenos vasos na fase crônica", "explicacao": "Leva a isquemia crônica e fibrose.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "palavra": "Íleo terminal", "dica": "Alça mais atingida por ficar na pelve", "explicacao": "Fica na linha de fogo da radioterapia pélvica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" },
+        { "palavra": "Fibrose", "dica": "Cicatriz dura que substitui submucosa e muscular", "explicacao": "Causa estenoses e aderências.", "fonte": "Caderno de erros 'Cirurgia' · pág. 10" }
+      ]
+    }
+  ]
+}

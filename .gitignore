@@ -14,3 +14,4 @@ __pycache__/
 
 # Gerado na Vercel a cada publicação
 temas/index.json
+caderno/index.json

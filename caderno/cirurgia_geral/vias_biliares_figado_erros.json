@@ -1,0 +1,118 @@
+{
+  "titulo": "Vias Biliares e Fígado - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Vesícula: pólipo, porcelana e câncer incidental",
+      "categorias": { "R": "Sinal de risco de malignidade", "C": "Câncer incidental: conduta" },
+      "itens": [
+        { "texto": "Pólipo maior que 1 cm", "cat": "R", "dica": "Diâmetro é a mesma coisa que tamanho.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Pólipo séssil", "cat": "R", "dica": "Critério de malignidade do pólipo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Pólipo único", "cat": "R", "dica": "Critério de malignidade do pólipo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Paciente com mais de 60 anos", "cat": "R", "dica": "Critério de malignidade do pólipo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Colangite esclerosante primária", "cat": "R", "dica": "Critério de malignidade do pólipo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "Vesícula de porcelana: calcificações na parede", "cat": "R", "dica": "Calcificação só em partes aumenta ainda mais a suspeita de neoplasia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "texto": "T1a (restrito à mucosa): a colecistectomia simples foi curativa", "cat": "C", "dica": "Não precisa reabordar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "T1b (invade a muscular) ou maior: reabordagem para radicalização", "cat": "C", "dica": "A conduta é ditada pela profundidade (T).", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Ressecção do leito hepático (segmentos IVb e V)", "cat": "C", "dica": "Etapa inegociável da radicalização.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Linfadenectomia do pedículo hepático (ligamento hepatoduodenal)", "cat": "C", "dica": "Etapa inegociável da radicalização.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Via biliar principal só é ressecada se a margem do ducto cístico vier positiva", "cat": "C", "dica": "Cístico livre: biliodigestiva só traz risco (fístula, estenose).", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Ressecção dos portais: abandonada pelo NCCN, mas ainda cobrada por bancas", "cat": "C", "dica": "Não melhora a sobrevida; os livros clássicos ainda incluem.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ],
+      "quiz": [
+        { "pergunta": "Câncer de vesícula achado no anatomopatológico, restrito à mucosa (T1a). Qual a conduta?", "opcoes": ["Ressecção dos segmentos IVb e V", "Nenhuma: a colecistectomia simples foi curativa", "Linfadenectomia do pedículo hepático", "Ressecção da via biliar principal"], "correta": 1, "explicacao": "T1a: a colecistectomia simples já foi curativa. A partir de T1b, reabordagem para radicalização.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "Câncer incidental de vesícula T1b, com ducto cístico livre. Qual conduta NÃO deve ser feita?", "opcoes": ["Ressecção do leito hepático (IVb e V)", "Linfadenectomia do ligamento hepatoduodenal", "Ressecção da via biliar extra-hepática com anastomose biliodigestiva", "Reabordagem cirúrgica"], "correta": 2, "explicacao": "A via biliar principal só é ressecada se a margem do cístico for positiva. Com cístico livre, a biliodigestiva só expõe a fístula e estenose, sem benefício oncológico.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "Quais segmentos hepáticos são ressecados na radicalização do câncer de vesícula?", "opcoes": ["IVb e V", "II e III", "VI e VII", "I e IV"], "correta": 0, "explicacao": "Ressecção do leito hepático (segmentos IVb e V) + linfadenectomia do pedículo hepático.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "Qual destes NÃO é critério de malignidade do pólipo de vesícula?", "opcoes": ["Pólipo maior que 1 cm", "Pólipo séssil", "Paciente com colangite esclerosante primária", "Microlitíase assintomática associada"], "correta": 3, "explicacao": "Critérios: maior que 1 cm, séssil, único, mais de 60 anos ou CEP. Microlitíase assintomática é achado à parte.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "pergunta": "Na vesícula de porcelana, qual padrão de calcificação aumenta mais a suspeita de neoplasia?", "opcoes": ["Calcificação difusa de toda a parede", "Calcificação apenas em algumas partes da parede", "Ausência de calcificação", "Calcificação apenas do cálculo"], "correta": 1, "explicacao": "Calcificações em parte da parede, e não em toda a extensão, aumentam ainda mais a suspeição de neoplasia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" }
+      ],
+      "forca": [
+        { "palavra": "Porcelana", "dica": "Nome da vesícula com calcificação na parede", "explicacao": "Calcificação parcial aumenta a suspeita de câncer.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "palavra": "Séssil", "dica": "Tipo de implantação do pólipo que conta como risco", "explicacao": "Junto com > 1 cm, único, > 60 anos e CEP.", "fonte": "Caderno de erros 'Cirurgia' · pág. 5" },
+        { "palavra": "Linfadenectomia", "dica": "Retirada dos linfonodos do pedículo hepático na radicalização", "explicacao": "Junto com a ressecção dos segmentos IVb e V.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ]
+    },
+    {
+      "titulo": "Cistos de colédoco: classificação de Todani",
+      "categorias": { "A": "Tipo I", "B": "Tipo II", "C": "Tipo III (coledococele)", "D": "Tipo IVa", "E": "Tipo V (Caroli)" },
+      "itens": [
+        { "texto": "O mais comum (~80% dos casos)", "cat": "A", "dica": "Mas a anatomia descrita vence a estatística.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Dilatação fusiforme ou sacular do colédoco extra-hepático, proximal ao duodeno", "cat": "A", "dica": "Forma clássica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Divertículo projetando-se lateralmente da parede do ducto extra-hepático", "cat": "B", "dica": "Não é dilatação: é divertículo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Dilatação confinada à porção intraduodenal do colédoco", "cat": "C", "dica": "Dentro da parede do duodeno.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Episódios de pancreatite aguda de repetição", "cat": "C", "dica": "Funciona como um balão na papila de Vater.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Tratamento por papilotomia endoscópica, sem ressecção nem Y de Roux", "cat": "C", "dica": "Único cisto que dispensa a ressecção da via biliar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "texto": "Múltiplos cistos intra e extra-hepáticos ao mesmo tempo", "cat": "D", "dica": "Forma disseminada.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Acomete exclusivamente os ductos intra-hepáticos", "cat": "E", "dica": "Extremo oposto da coledococele.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "texto": "Doença de Caroli", "cat": "E", "dica": "Nome próprio do tipo V.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "quiz": [
+        { "pergunta": "Paciente com pancreatite aguda de repetição e dilatação cística restrita à porção intraduodenal do colédoco, sem acometimento extra-hepático proximal nem intra-hepático. Qual o tipo de Todani?", "opcoes": ["Tipo I", "Tipo II", "Tipo III (coledococele)", "Tipo V (Caroli)"], "correta": 2, "explicacao": "Dilatação intraduodenal = coledococele. A descrição anatômica vence a estatística: o tipo I é o mais comum, mas acomete o extra-hepático proximal.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Qual o tratamento padrão da coledococele (Todani III)?", "opcoes": ["Ressecção da via biliar com Y de Roux", "Papilotomia endoscópica", "Transplante hepático", "Hepatectomia segmentar"], "correta": 1, "explicacao": "Por ser intraduodenal, é o único cisto de colédoco tratado com papilotomia endoscópica simples, abrindo o teto do cisto.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "Qual é o tipo de cisto de colédoco mais comum?", "opcoes": ["Tipo I", "Tipo III", "Tipo IVa", "Tipo V"], "correta": 0, "explicacao": "O tipo I corresponde a cerca de 80% dos casos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "pergunta": "O que caracteriza a doença de Caroli (Todani V)?", "opcoes": ["Divertículo lateral do colédoco", "Cistos intra e extra-hepáticos simultâneos", "Dilatação intraduodenal do colédoco", "Acometimento exclusivo dos ductos intra-hepáticos"], "correta": 3, "explicacao": "Caroli acomete só os ductos intra-hepáticos. Intra + extra é o IVa; divertículo é o II.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" }
+      ],
+      "forca": [
+        { "palavra": "Coledococele", "dica": "Cisto de colédoco intraduodenal, tipo III de Todani", "explicacao": "Causa pancreatite de repetição; trata-se com papilotomia.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" },
+        { "palavra": "Caroli", "dica": "Doença do tipo V de Todani, só intra-hepática", "explicacao": "Extremo oposto da coledococele.", "fonte": "Caderno de erros 'Cirurgia' · pág. 9" },
+        { "palavra": "Papilotomia", "dica": "Procedimento endoscópico que trata o tipo III", "explicacao": "Abre o teto do cisto, sem ressecar a via biliar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 8" }
+      ]
+    },
+    {
+      "titulo": "Colangite esclerosante primária e estadiamento do Klatskin",
+      "categorias": { "C": "Colangite esclerosante primária", "K": "Klatskin: papel de cada exame" },
+      "itens": [
+        { "texto": "Doença inflamatória crônica que fibrosa e destrói as vias biliares", "cat": "C", "dica": "Definição.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Associação com colangiocarcinoma", "cat": "C", "dica": "Tumor da via biliar, e não do parênquima hepático.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Até 80% dos pacientes têm retocolite ulcerativa", "cat": "C", "dica": "Associação quase indissociável com as DII.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Risco aumentado de adenocarcinoma colorretal", "cat": "C", "dica": "Vem da inflamação intestinal crônica (RCU).", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Hepatocarcinoma não é a associação típica (é da cirrose alcoólica ou viral)", "cat": "C", "dica": "Pegadinha de troca de tumor.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "Sem relação com tumores neuroendócrinos", "cat": "C", "dica": "Não encaixar neuroendócrino em tudo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "texto": "PET-CT: só rastreia metástase à distância", "cat": "K", "dica": "Resolução espacial ruim para tumor x vasos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "USG com Doppler: avalia fluxo portal, mas é operador-dependente", "cat": "K", "dica": "Não substitui a TC para definir ressecabilidade.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Laparoscopia diagnóstica: procura carcinomatose e metástases na cápsula do fígado", "cat": "K", "dica": "Olha a superfície, não vasos profundos.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ],
+      "quiz": [
+        { "pergunta": "A colangite esclerosante primária associa-se classicamente a quais neoplasias?", "opcoes": ["Hepatocarcinoma e tumor neuroendócrino", "Colangiocarcinoma e câncer colorretal", "Colangiocarcinoma e tumor neuroendócrino", "Hepatocarcinoma e câncer gástrico"], "correta": 1, "explicacao": "CEP = alarme em dois lugares: ductos biliares (colangiocarcinoma) e intestino (RCU / câncer de cólon).", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "pergunta": "Que proporção dos pacientes com CEP tem retocolite ulcerativa?", "opcoes": ["Até 80%", "Cerca de 5%", "Cerca de 20%", "Menos de 1%"], "correta": 0, "explicacao": "Até 80% dos pacientes com CEP têm RCU; é essa inflamação que eleva o risco de câncer de cólon.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "pergunta": "No estadiamento do tumor de Klatskin, para que serve a laparoscopia diagnóstica?", "opcoes": ["Avaliar invasão da veia porta", "Avaliar a artéria hepática", "Procurar carcinomatose peritoneal e metástases na cápsula do fígado", "Substituir a TC"], "correta": 2, "explicacao": "A laparoscopia olha a superfície: carcinomatose e pequenas metástases capsulares que a tomografia deixou passar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "Por que o PET-CT não serve para avaliar a relação do Klatskin com os vasos?", "opcoes": ["Porque é operador-dependente", "Porque só vê a superfície do fígado", "Porque usa contraste hepatoespecífico", "Porque tem resolução espacial ruim"], "correta": 3, "explicacao": "O PET é usado só para doença metastática à distância. A USG Doppler é que é operador-dependente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ],
+      "forca": [
+        { "palavra": "Colangiocarcinoma", "dica": "Tumor primário da via biliar associado à CEP", "explicacao": "Não confundir com hepatocarcinoma.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "palavra": "Retocolite", "dica": "Doença intestinal presente em até 80% dos pacientes com CEP", "explicacao": "Retocolite ulcerativa.", "fonte": "Caderno de erros 'Cirurgia' · pág. 6" },
+        { "palavra": "Carcinomatose", "dica": "O que a laparoscopia diagnóstica procura no peritônio", "explicacao": "Junto com metástases na cápsula hepática.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ]
+    },
+    {
+      "titulo": "Adenoma hepatocelular: subtipos moleculares",
+      "categorias": { "H": "HNF1-alfa inativado", "B": "Beta-catenina ativada", "I": "Inflamatório", "F": "Hiperplasia nodular focal" },
+      "itens": [
+        { "texto": "\"Adenoma clássico\": mulheres jovens usuárias de anticoncepcional oral", "cat": "H", "dica": "Subtipo mais tranquilo.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Acumula gordura", "cat": "H", "dica": "Característica histológica.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Risco baixíssimo de virar câncer", "cat": "H", "dica": "Oposto do beta-catenina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Menor que 5 cm: suspender o anticoncepcional e observar", "cat": "H", "dica": "Tratamento conservador permitido.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "O único mais frequente em homens", "cat": "B", "dica": "O vilão da história.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Associado a anabolizantes e glicogenose tipo 1A", "cat": "B", "dica": "\"Bomba\" e doença de depósito.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Maior risco de carcinoma hepatocelular (> 40% com mutação no exon 3)", "cat": "B", "dica": "Bomba-relógio.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Ressecção obrigatória, independentemente do tamanho", "cat": "B", "dica": "Diagnosticou, opera.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "O adenoma mais comum", "cat": "I", "dica": "Subtipo mais frequente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Típico de obesidade e síndrome metabólica", "cat": "I", "dica": "Perfil do paciente.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Risco intermediário de malignização (~10%); acima de 5 cm vai para cirurgia", "cat": "I", "dica": "Nem sempre conservador.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "texto": "Não é adenoma verdadeiro; risco de transformação maligna zero", "cat": "F", "dica": "É outra entidade.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ],
+      "quiz": [
+        { "pergunta": "Homem de 28 anos, usuário de anabolizantes, com adenoma hepático de 3 cm com ativação da beta-catenina. Qual a conduta?", "opcoes": ["Observar, pois é menor que 5 cm", "Suspender o anabolizante e repetir imagem em 6 meses", "Ressecção cirúrgica", "Biópsia seriada"], "correta": 2, "explicacao": "Beta-catenina tem o maior risco de virar CHC: ressecção obrigatória, independentemente do tamanho.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "Qual o subtipo de adenoma hepatocelular mais comum?", "opcoes": ["HNF1-alfa", "Inflamatório", "Beta-catenina", "Hiperplasia nodular focal"], "correta": 1, "explicacao": "O inflamatório é o mais comum, típico de obesidade e síndrome metabólica, com risco intermediário (~10%).", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "Mulher de 30 anos, usuária de anticoncepcional, com adenoma HNF1-alfa de 3 cm. Qual a conduta?", "opcoes": ["Suspender o anticoncepcional e observar", "Ressecção obrigatória", "Transplante hepático", "Embolização imediata"], "correta": 0, "explicacao": "O HNF1-alfa é o adenoma clássico, de risco baixíssimo. Abaixo de 5 cm, conservador: suspender o ACO e observar.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "A banca descreveu um adenoma \"mais frequente em homens, ligado a anabolizantes e com alto risco de malignização\", mas chamou de HNF1-alfa. Qual o erro?", "opcoes": ["Essas características são do inflamatório", "Essas características são da HNF", "Não há erro", "Essas características são do beta-catenina"], "correta": 3, "explicacao": "A pegadinha foi trocar os perfis: as características do subtipo mais perigoso (beta-catenina) coladas no nome do mais tranquilo (HNF1-alfa).", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "pergunta": "Qual o risco de transformação maligna da hiperplasia nodular focal?", "opcoes": ["Cerca de 10%", "Zero", "Mais de 40%", "Igual ao do adenoma inflamatório"], "correta": 1, "explicacao": "A HNF nem é adenoma verdadeiro; o risco de transformação maligna é zero.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ],
+      "forca": [
+        { "palavra": "Beta-catenina", "dica": "Subtipo de adenoma que sempre se opera", "explicacao": "Maior risco de CHC; mais frequente em homens.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "palavra": "Anabolizantes", "dica": "\"Bomba\" associada ao adenoma mais perigoso", "explicacao": "Junto com a glicogenose tipo 1A.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" },
+        { "palavra": "Glicogenose", "dica": "Doença de depósito tipo 1A ligada ao adenoma de alto risco", "explicacao": "Associada ao subtipo beta-catenina.", "fonte": "Caderno de erros 'Cirurgia' · pág. 7" }
+      ]
+    }
+  ]
+}
