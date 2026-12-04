@@ -1,0 +1,2004 @@
+{
+  "titulo": "Diarreia e Desidratação - Pediatria (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "forca"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Classificação da desidratação (diarreia aguda caiu 4x SES-PE)",
+      "categorias": {
+        "A": "SEM desidratação",
+        "B": "COM desidratação sem gravidade",
+        "C": "Desidratação GRAVE"
+      },
+      "itens": [
+        {
+          "texto": "Criança ativa e alerta, sem sede",
+          "cat": "A",
+          "dica": "Estado geral preservado e sem sede: nada a repor além das perdas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Olhos normais e lágrimas presentes, boca úmida",
+          "cat": "A",
+          "dica": "Cabeça, olho e boca normais: sem desidratação.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "Prega cutânea desaparece imediatamente",
+          "cat": "A",
+          "dica": "Turgor normal.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Irritada, intranquila, bebe rápido e avidamente",
+          "cat": "B",
+          "dica": "Irritação e sede intensa são sinais da coluna do meio.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Olhos fundos, lágrimas ausentes e boca seca, com pulso cheio",
+          "cat": "B",
+          "dica": "Há desidratação, mas a perfusão (pulso) está preservada.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "Prega cutânea desaparece lentamente",
+          "cat": "B",
+          "dica": "Lentamente = com desidratação sem gravidade; muito lentamente = grave.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Perda de peso de até 10%",
+          "cat": "B",
+          "dica": "Até 10%: com desidratação sem gravidade; acima de 10%: grave.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Comatosa, hipotônica ou letárgica e pouco responsiva",
+          "cat": "C",
+          "dica": "Alteração do nível de consciência é sinal destacado de gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Bebe mal ou não é capaz de beber",
+          "cat": "C",
+          "dica": "Sinal destacado (*): basta um para desidratação grave.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Prega cutânea desaparece muito lentamente (mais de 2 segundos)",
+          "cat": "C",
+          "dica": "Mais de 2 segundos: coluna da desidratação grave.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Pulso fraco ou ausente",
+          "cat": "C",
+          "dica": "Pulso avalia perfusão: sinal destacado de gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Perda de peso acima de 10%",
+          "cat": "C",
+          "dica": "Perda de peso é o critério mais objetivo da classificação.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Pelo Ministério da Saúde, quantos sinais de um grupo a criança precisa ter para entrar nele?",
+          "opcoes": [
+            "Um sinal qualquer do grupo",
+            "Dois ou mais sinais do grupo, ou um sinal destacado",
+            "Três ou mais sinais do grupo",
+            "Apenas a perda de peso define o grupo"
+          ],
+          "correta": 1,
+          "explicacao": "São necessários dois ou mais sinais do grupo; na desidratação grave, basta um sinal destacado (*), que avalia perfusão.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Qual é considerado o melhor indicador (o mais objetivo) de desidratação?",
+          "opcoes": [
+            "Sinal da prega",
+            "Presença de lágrimas",
+            "Estado de sede",
+            "Perda de peso"
+          ],
+          "correta": 3,
+          "explicacao": "A perda de peso é o melhor indicador: sem perda, até 10% (com desidratação sem gravidade) e acima de 10% (grave).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Lactente com diarreia, olhos fundos e sedento, mas sonolento e pouco responsivo. Como classificar?",
+          "opcoes": [
+            "Desidratação grave, Plano C",
+            "Com desidratação sem gravidade, Plano B",
+            "Sem desidratação, Plano A",
+            "Com desidratação sem gravidade, Plano A reforçado"
+          ],
+          "correta": 0,
+          "explicacao": "A sonolência já classificava a desidratação como grave (SES-PE 2024 Q76): alteração de consciência é sinal destacado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Na classificação atual do Ministério da Saúde, qual termo deixou de ser usado?",
+          "opcoes": [
+            "Sem desidratação",
+            "Com desidratação sem gravidade",
+            "Desidratação moderada",
+            "Desidratação grave"
+          ],
+          "correta": 2,
+          "explicacao": "A classificação atual é sem desidratação, com desidratação sem gravidade e desidratação grave. A palavra moderada saiu da classificação.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Criança com olhos fundos, lágrimas ausentes, boca seca, bebe avidamente e pulso cheio. Conduta?",
+          "opcoes": [
+            "Plano A em casa",
+            "Plano C com expansão venosa",
+            "Plano B na unidade de saúde",
+            "Internação para antibiótico"
+          ],
+          "correta": 2,
+          "explicacao": "Dois ou mais sinais da coluna B, sem sinal destacado de perfusão: com desidratação sem gravidade, Plano B (TRO na unidade).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Perda de peso",
+          "dica": "O critério mais objetivo para classificar a desidratação",
+          "explicacao": "Até 10% é desidratação sem gravidade; acima de 10% é desidratação grave.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Prega cutânea",
+          "dica": "Sinal examinado no abdome; na grave some em mais de 2 segundos",
+          "explicacao": "Desaparece imediatamente (sem desidratação), lentamente (com desidratação sem gravidade) ou muito lentamente (grave).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "palavra": "Pulso",
+          "dica": "Fica fraco ou ausente na desidratação grave",
+          "explicacao": "Sinal de perfusão: cheio nos grupos A e B, fraco ou ausente no C.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Planos A, B e C: onde e como reidratar (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "Plano A",
+        "B": "Plano B",
+        "C": "Plano C"
+      },
+      "itens": [
+        {
+          "texto": "Tratamento no domicílio",
+          "cat": "A",
+          "dica": "Sem desidratação: trata em casa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Líquidos após cada evacuação: 50 a 100 mL abaixo de 1 ano",
+          "cat": "A",
+          "dica": "Reposição das perdas em casa (1 a 10 anos: 100 a 200 mL).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "Orientar sinais de perigo, uso do SRO e higiene ao acompanhante",
+          "cat": "A",
+          "dica": "Educação do cuidador faz parte do plano domiciliar.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "SRO 50 a 100 mL/kg em 4 a 6 horas na unidade de saúde",
+          "cat": "B",
+          "dica": "Terapia de reidratação oral supervisionada.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Gastróclise a 20 mL/kg/h se vômitos persistirem",
+          "cat": "B",
+          "dica": "Recurso do Plano B para quem não consegue ingerir o soro.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Suspende a alimentação durante a reidratação, exceto o leite materno",
+          "cat": "B",
+          "dica": "No B a amamentação é mantida.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "Sem melhora em 6 horas, a criança é internada",
+          "cat": "B",
+          "dica": "Reavaliação frequente; falha leva à internação.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Hidratação venosa com soro fisiológico ou Ringer lactato",
+          "cat": "C",
+          "dica": "Desidratação grave: sempre venoso, com cristaloide.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Íleo paralítico, abdome agudo, alteração de consciência ou convulsões",
+          "cat": "C",
+          "dica": "Contraindicação à via oral indica reidratação parenteral.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Falha do Plano B ou vômitos intratáveis",
+          "cat": "C",
+          "dica": "Também são indicações de terapia parenteral.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Nenhum alimento durante a expansão, nem leite materno",
+          "cat": "C",
+          "dica": "Diferente do B: aqui nem o aleitamento é oferecido na expansão.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Reavaliar e reiniciar a TRO depois de 3 a 6 horas, tão logo melhore",
+          "cat": "C",
+          "dica": "A via oral volta assim que possível após a expansão.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que a terapia de reidratação oral funciona mesmo na diarreia aguda?",
+          "opcoes": [
+            "Porque a glicose bloqueia a via do AMP cíclico",
+            "Porque o potássio do soro neutraliza a toxina",
+            "Porque o soro hiposmolar inibe a encefalinase",
+            "Porque o cotransporte sódio-glicose do enterócito continua intacto"
+          ],
+          "correta": 3,
+          "explicacao": "O cotransporte sódio-glicose do enterócito continua funcionando, permitindo absorver água e sódio.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Na gastróclise do Plano B, o que se infunde?",
+          "opcoes": [
+            "Soro fisiológico 0,9%",
+            "O próprio soro de reidratação oral",
+            "Ringer lactato",
+            "Soro glicosado 5%"
+          ],
+          "correta": 1,
+          "explicacao": "A gastróclise infunde o próprio SRO (20 mL/kg/h), nunca soro fisiológico.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Criança no Plano B com vômitos frequentes. Sobre antieméticos (SES-PE 2024 Q66):",
+          "opcoes": [
+            "Ondansetrona, a partir dos 6 meses",
+            "Nenhum antiemético é permitido",
+            "Metoclopramida é a primeira escolha",
+            "Bromoprida associada à gastróclise"
+          ],
+          "correta": 0,
+          "explicacao": "A assertiva que proibia todo antiemético estava errada. Ondansetrona é a de maior segurança; metoclopramida e bromoprida seguem evitadas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Quando a gastróclise é indicada?",
+          "opcoes": [
+            "Em toda criança com sede intensa",
+            "Na desidratação grave com pulso ausente",
+            "Vômitos persistentes, distensão com peristalse ou perda de peso após 2 horas",
+            "Como primeira resposta ao vômito, antes da ondansetrona"
+          ],
+          "correta": 2,
+          "explicacao": "É a saída para quem não consegue ingerir o soro. Não substitui a tentativa com ondansetrona (2024 Q66).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Como é a alta da criança reidratada no Plano B?",
+          "opcoes": [
+            "Com soro caseiro e suspensão do aleitamento",
+            "No Plano A, com SRO e aleitamento mantido",
+            "Só após 24 horas de observação",
+            "Com antibiótico empírico"
+          ],
+          "correta": 1,
+          "explicacao": "Hidratada e realimentada, recebe alta com as orientações do Plano A e SRO, não soro caseiro.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "No Plano A, quanto oferecer após cada evacuação a uma criança de 1 a 10 anos?",
+          "opcoes": [
+            "50 a 100 mL",
+            "20 mL/kg",
+            "O quanto aceitar",
+            "100 a 200 mL"
+          ],
+          "correta": 3,
+          "explicacao": "Menor de 1 ano: 50 a 100 mL; 1 a 10 anos: 100 a 200 mL; maior de 10 anos: o quanto aceitar.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Gastróclise",
+          "dica": "Infusão do soro por sonda, a 20 mL/kg/h, para quem não consegue beber",
+          "explicacao": "Recurso do Plano B; usa o próprio SRO.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Ondansetrona",
+          "dica": "Antiemético mais seguro, a partir dos 6 meses",
+          "explicacao": "Orientação do MS e da SBP; metoclopramida e bromoprida seguem evitadas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Domicílio",
+          "dica": "Onde se faz o Plano A",
+          "explicacao": "Sem desidratação, a criança é tratada em casa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "palavra": "Cotransporte",
+          "dica": "Mecanismo sódio-glicose do enterócito que mantém a TRO eficaz",
+          "explicacao": "Continua intacto na diarreia aguda, por isso a reidratação oral funciona.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Plano C: fase de expansão por idade (caiu 2x SES-PE)",
+      "categorias": {
+        "M": "Menor de 1 ano",
+        "I": "1 ano ou mais",
+        "T": "Igual nas duas faixas"
+      },
+      "itens": [
+        {
+          "texto": "30 mL/kg na primeira hora",
+          "cat": "M",
+          "dica": "Abaixo de 1 ano a primeira etapa é mais lenta.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "30 mL/kg em 30 minutos",
+          "cat": "I",
+          "dica": "A partir de 1 ano, a mesma etapa na metade do tempo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "70 mL/kg em 5 horas",
+          "cat": "M",
+          "dica": "Segunda etapa do lactente.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "70 mL/kg em 2 horas e 30 minutos",
+          "cat": "I",
+          "dica": "Segunda etapa a partir de 1 ano.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Expansão completa em 6 horas",
+          "cat": "M",
+          "dica": "1 h + 5 h.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Expansão completa em 3 horas",
+          "cat": "I",
+          "dica": "30 min + 2 h 30 min.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Volume total da expansão de 100 mL/kg",
+          "cat": "T",
+          "dica": "O volume é o mesmo; a idade muda só o tempo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Soro fisiológico 0,9% ou Ringer lactato",
+          "cat": "T",
+          "dica": "Cristaloide nas duas faixas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Reavaliação ao fim de cada etapa",
+          "cat": "T",
+          "dica": "Avaliar continuamente em qualquer idade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Lactente de 8 meses que não consegue beber: 30 mL/kg em 1 hora",
+          "cat": "M",
+          "dica": "SES-PE 2023.2 Q78: as alternativas trocavam 1 hora por 30 minutos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Ritmo mais lento por menor reserva para variação rápida de volume",
+          "cat": "M",
+          "dica": "Justificativa do tempo maior no lactente.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Lactente de 10 kg com desidratação grave. Qual o volume de TODA a fase de expansão (SES-PE 2025 Q67)?",
+          "opcoes": [
+            "300 mL",
+            "700 mL",
+            "1.000 mL",
+            "1.500 mL"
+          ],
+          "correta": 2,
+          "explicacao": "100 mL/kg = 1.000 mL em 6 horas (300 mL na 1ª hora + 700 mL nas 5 seguintes). A palavra 'toda' pedia o total.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Criança de 3 anos e 14 kg com desidratação grave. Primeira etapa da expansão?",
+          "opcoes": [
+            "420 mL em 1 hora",
+            "420 mL em 30 minutos",
+            "980 mL em 30 minutos",
+            "1.400 mL em 6 horas"
+          ],
+          "correta": 1,
+          "explicacao": "A partir de 1 ano: 30 mL/kg em 30 minutos (14 x 30 = 420 mL), depois 70 mL/kg em 2 h 30 min.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Lactente de 8 meses, pouco responsivo e incapaz de beber. Primeira etapa (SES-PE 2023.2 Q78)?",
+          "opcoes": [
+            "30 mL/kg em 30 minutos",
+            "70 mL/kg em 5 horas",
+            "20 mL/kg em 20 minutos",
+            "30 mL/kg em 1 hora"
+          ],
+          "correta": 3,
+          "explicacao": "Abaixo de 1 ano: 30 mL/kg em 1 hora. A armadilha era trocar 1 hora por 30 minutos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Recém-nascido ou menor de 5 anos com cardiopatia grave no Plano C. Como fazer a expansão?",
+          "opcoes": [
+            "10 mL/kg, ajustando a velocidade pelos parâmetros clínicos",
+            "30 mL/kg em 30 minutos",
+            "Não fazer expansão, só manutenção",
+            "100 mL/kg em 1 hora"
+          ],
+          "correta": 0,
+          "explicacao": "Nesses casos, 10 mL/kg com velocidade adequada à resposta clínica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Quando suspender a hidratação venosa?",
+          "opcoes": [
+            "Ao fim da expansão, sempre",
+            "Após 24 horas fixas",
+            "Quando hidratado, aceitando bem o SRO e sem vômitos",
+            "Quando a diarreia cessar"
+          ],
+          "correta": 2,
+          "explicacao": "Suspende-se quando o paciente estiver hidratado, com boa aceitação do SRO e sem vômitos.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Ringer lactato",
+          "dica": "Cristaloide alternativo ao soro fisiológico na expansão",
+          "explicacao": "SF 0,9% ou esta solução, nas duas faixas de idade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Expansão",
+          "dica": "Fase rápida do Plano C, de 100 mL/kg",
+          "explicacao": "6 horas abaixo de 1 ano; 3 horas a partir de 1 ano.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Trinta minutos",
+          "dica": "Tempo da primeira etapa a partir de 1 ano",
+          "explicacao": "30 mL/kg nesse tempo; abaixo de 1 ano, em 1 hora.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        }
+      ]
+    },
+    {
+      "titulo": "Manutenção venosa e regra de Holliday-Segar",
+      "categorias": {
+        "P": "Até 10 kg",
+        "Q": "10 a 20 kg",
+        "R": "Acima de 20 kg"
+      },
+      "itens": [
+        {
+          "texto": "100 mL/kg/dia",
+          "cat": "P",
+          "dica": "Primeira faixa da regra.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "texto": "1.000 mL + 50 mL/kg do que exceder 10 kg",
+          "cat": "Q",
+          "dica": "Segunda faixa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "texto": "1.500 mL + 20 mL/kg do que exceder 20 kg",
+          "cat": "R",
+          "dica": "Terceira faixa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "texto": "Gasto de 100 cal/kg/dia",
+          "cat": "P",
+          "dica": "Estimativa energética da primeira faixa; 1 mL de água por caloria.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "texto": "Lactente de 6 kg: 600 mL em 24 horas",
+          "cat": "P",
+          "dica": "6 x 100.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Criança de 8 kg: 800 mL em 24 horas",
+          "cat": "P",
+          "dica": "8 x 100.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Criança de 15 kg: 1.250 mL em 24 horas",
+          "cat": "Q",
+          "dica": "1.000 + 5 x 50.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Criança de 18 kg: 1.400 mL em 24 horas",
+          "cat": "Q",
+          "dica": "1.000 + 8 x 50.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Criança de 25 kg: 1.600 mL em 24 horas",
+          "cat": "R",
+          "dica": "1.500 + 5 x 20.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Criança de 30 kg: 1.700 mL em 24 horas",
+          "cat": "R",
+          "dica": "1.500 + 10 x 20.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual é a base da regra de Holliday e Segar (1957)?",
+          "opcoes": [
+            "Superfície corporal da criança",
+            "Estimativa do gasto energético: cada caloria gasta corresponde a 1 mL de água perdida",
+            "Cada kg corresponde a 1 mL/h de soro",
+            "Perda de peso medida na admissão"
+          ],
+          "correta": 1,
+          "explicacao": "Estima o gasto energético; para cada caloria gasta há perda de 1 mL de água (insensível e diurese).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "pergunta": "Ao longo do tempo, as soluções hipotônicas da regra tradicional foram associadas a maior risco de:",
+          "opcoes": [
+            "Hipernatremia",
+            "Hipocalemia",
+            "Acidose metabólica",
+            "Hiponatremia"
+          ],
+          "correta": 3,
+          "explicacao": "Por isso há tendência de usar mais soluções isotônicas na fluidoterapia pediátrica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "pergunta": "Criança de 12 kg: volume de manutenção em 24 horas?",
+          "opcoes": [
+            "1.200 mL",
+            "1.100 mL",
+            "1.240 mL",
+            "1.600 mL"
+          ],
+          "correta": 1,
+          "explicacao": "1.000 mL + 50 mL x 2 kg excedentes = 1.100 mL.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "No Plano C, a reposição (soro glicosado + fisiológico) começa com quanto?",
+          "opcoes": [
+            "50 mL/kg/dia, ajustando conforme as perdas",
+            "20 mL/kg/dia",
+            "100 mL/kg/dia fixos",
+            "Volume fixo de 500 mL"
+          ],
+          "correta": 0,
+          "explicacao": "Inicia com 50 mL/kg/dia e reavalia a quantidade de acordo com as perdas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a tendência atual da fluidoterapia pediátrica?",
+          "opcoes": [
+            "Uso exclusivo de soluções hipotônicas",
+            "Abandono do soro glicosado",
+            "Aumento do uso de soluções isotônicas",
+            "Restrição hídrica a 50% da regra"
+          ],
+          "correta": 2,
+          "explicacao": "Pelo risco de hiponatremia das hipotônicas, cresce o uso de isotônicas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Hiponatremia",
+          "dica": "Distúrbio associado às soluções hipotônicas de manutenção",
+          "explicacao": "Motivo da tendência de usar soluções isotônicas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "palavra": "Isotônica",
+          "dica": "Tipo de solução cada vez mais usada na manutenção pediátrica",
+          "explicacao": "Substitui as hipotônicas pelo menor risco de hiponatremia.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "palavra": "Gasto energético",
+          "dica": "O que a regra de 1957 estima para calcular a água",
+          "explicacao": "1 mL de água para cada caloria gasta.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Mecanismos da diarreia (caiu na SES-PE 2024 Q76)",
+      "categorias": {
+        "O": "Osmótico",
+        "S": "Secretor",
+        "I": "Inflamatório (invasivo)",
+        "M": "Alteração da motilidade"
+      },
+      "itens": [
+        {
+          "texto": "Cede com o jejum",
+          "cat": "O",
+          "dica": "Sem a substância na luz, a diarreia para.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Substância na luz com poder osmótico que atrai líquido",
+          "cat": "O",
+          "dica": "Definição do mecanismo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Rotavírus destrói a borda em escova e reduz as dissacaridases",
+          "cat": "O",
+          "dica": "Carboidrato não absorvido fica na luz e puxa água.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Persiste em jejum, com fezes aquosas volumosas",
+          "cat": "S",
+          "dica": "SES-PE 2024 Q76.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Aumento de AMPc, GMPc e cálcio, mediadores de secreção",
+          "cat": "S",
+          "dica": "Mediadores intracelulares de secreção.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Vibrio cholerae com fezes em água de arroz",
+          "cat": "S",
+          "dica": "Protótipo: toxina ativa a via do AMP cíclico.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "E. coli enterotoxigênica (ETEC)",
+          "cat": "S",
+          "dica": "Enterotoxina, como a do cólera.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Febre, cólica e sangue nas fezes",
+          "cat": "I",
+          "dica": "Invasão da mucosa com resposta inflamatória.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Shigella, Salmonella e E. coli enteroinvasiva",
+          "cat": "I",
+          "dica": "Agentes invasivos.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Disenteria e maior risco de infecção sistêmica",
+          "cat": "I",
+          "dica": "Sangue e pus; lesão da mucosa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Bisacodil e síndrome do intestino irritável",
+          "cat": "M",
+          "dica": "Aumento da peristalse.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Menor tempo de trânsito intestinal",
+          "cat": "M",
+          "dica": "Peristalse aumentada.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Diarreia que continua mesmo em jejum, com fezes em água de arroz. Agente protótipo (SES-PE 2024 Q76)?",
+          "opcoes": [
+            "Rotavírus",
+            "Shigella",
+            "Vibrio cholerae",
+            "Giardia"
+          ],
+          "correta": 2,
+          "explicacao": "Diarreia secretória; o vibrião colérico ativa a via do AMP cíclico.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "A toxina colérica produz diarreia por qual via?",
+          "opcoes": [
+            "Ativação da via do AMP cíclico",
+            "Destruição da borda em escova",
+            "Invasão da mucosa colônica",
+            "Aumento da peristalse"
+          ],
+          "correta": 0,
+          "explicacao": "Mecanismo secretor: aumento de mediadores como AMPc.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Além do mecanismo osmótico, o que é correto sobre o rotavírus?",
+          "opcoes": [
+            "Atua só pela motilidade",
+            "Também tem mecanismo inflamatório e pode haver sangue nas fezes",
+            "É exclusivamente secretor",
+            "Nunca causa sangue nas fezes"
+          ],
+          "correta": 1,
+          "explicacao": "Os mecanismos se sobrepõem; o rotavírus também tem componente inflamatório.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "pergunta": "Qual é um mecanismo protetor do trato digestório contra a diarreia infecciosa?",
+          "opcoes": [
+            "Hipocloridria",
+            "Redução do peristaltismo",
+            "Antibiótico de amplo espectro",
+            "Microbiota normal"
+          ],
+          "correta": 3,
+          "explicacao": "Protetores: pH ácido gástrico, fatores antimicrobianos, microbiota normal, mucina, peristaltismo, MALT e aleitamento materno.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "pergunta": "Qual mecanismo se associa à disenteria (sangue e pus)?",
+          "opcoes": [
+            "Osmótico",
+            "Secretor",
+            "Alteração da motilidade",
+            "Inflamatório (invasivo)"
+          ],
+          "correta": 3,
+          "explicacao": "A invasão da mucosa gera resposta inflamatória e disenteria (Shigella, Salmonella, EIEC).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Água de arroz",
+          "dica": "Aspecto das fezes no cólera",
+          "explicacao": "Diarreia secretória de grande volume.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Borda em escova",
+          "dica": "Estrutura do enterócito destruída pelo rotavírus",
+          "explicacao": "Reduz dissacaridases e gera diarreia osmótica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "palavra": "AMP cíclico",
+          "dica": "Via ativada pela toxina colérica",
+          "explicacao": "Mediador de secreção do mecanismo secretor.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Mucina",
+          "dica": "Um dos mecanismos protetores da mucosa, ao lado do pH ácido e da microbiota",
+          "explicacao": "Faz parte da barreira de defesa do sistema digestório.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Agentes etiológicos da diarreia infecciosa",
+      "categorias": {
+        "V": "Vírus",
+        "B": "Bactéria",
+        "P": "Protozoário"
+      },
+      "itens": [
+        {
+          "texto": "Rotavírus",
+          "cat": "V",
+          "dica": "Vírus com vacina desde 2006; principal grupo de agentes.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Norovírus (calicivírus)",
+          "cat": "V",
+          "dica": "Altamente infectante, baixa carga necessária.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Astrovírus e adenovírus",
+          "cat": "V",
+          "dica": "Também na lista viral.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Campylobacter, associado a quadro neurológico",
+          "cat": "B",
+          "dica": "Bactéria lembrada pela complicação neurológica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Clostridium difficile após antibiótico de amplo espectro",
+          "cat": "B",
+          "dica": "Diarreia hospitalar, colite pseudomembranosa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "E. coli O157:H7",
+          "cat": "B",
+          "dica": "Hemorrágica; causa SHU.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Shigella e Salmonella",
+          "cat": "B",
+          "dica": "Diarreias disentéricas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Yersinia",
+          "cat": "B",
+          "dica": "Bactéria da lista do resumo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Giardia: diarreia persistente com perda de peso e disabsorção",
+          "cat": "P",
+          "dica": "Protozoário do intestino delgado.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Entamoeba histolytica: disenteria intensa e queda do estado geral",
+          "cat": "P",
+          "dica": "Ameba com sangramento intenso.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Cryptosporidium, Cyclospora e Isospora",
+          "cat": "P",
+          "dica": "Muito associados a imunodeficiência.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Diarreia em criança internada em uso de antibiótico de amplo espectro, com colite pseudomembranosa. Agente?",
+          "opcoes": [
+            "Campylobacter",
+            "Clostridium difficile",
+            "Yersinia",
+            "E. coli enterotoxigênica"
+          ],
+          "correta": 1,
+          "explicacao": "C. difficile: diarreia hospitalar após antibiótico de largo espectro.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "pergunta": "Na sigla TIPH, aplicada à E. coli, as letras significam:",
+          "opcoes": [
+            "Tóxica, Intestinal, Persistente, Hospitalar",
+            "Tipos de Shigella por gravidade",
+            "Toxigênica, Invasiva, Patogênica, Hemorrágica",
+            "Fases da infecção por rotavírus"
+          ],
+          "correta": 2,
+          "explicacao": "TIPH: Toxigênica, Invasiva, Patogênica e Hemorrágica (O157:H7, que leva à SHU).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "pergunta": "Criança com diarreia persistente, perda de peso e sinais de disabsorção. Protozoário mais lembrado?",
+          "opcoes": [
+            "Giardia",
+            "Entamoeba histolytica",
+            "Cyclospora",
+            "Vibrio cholerae"
+          ],
+          "correta": 0,
+          "explicacao": "Giardia: diarreia persistente com perda de peso e disabsorção.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "pergunta": "Diarreia por fungos se associa mais a:",
+          "opcoes": [
+            "Criança eutrófica em aleitamento",
+            "Surtos de verão em creches",
+            "Vacinação recente contra rotavírus",
+            "Imunossupressão e antibiótico de amplo espectro por muito tempo"
+          ],
+          "correta": 3,
+          "explicacao": "Fungos: imunossupressão e uso prolongado de antibiótico de largo espectro.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "pergunta": "Qual bactéria o resumo associa a quadro neurológico?",
+          "opcoes": [
+            "Salmonella",
+            "Campylobacter",
+            "Shigella",
+            "Yersinia"
+          ],
+          "correta": 1,
+          "explicacao": "Campylobacter é lembrado pela associação com quadro neurológico.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Rotavírus",
+          "dica": "Vírus com vacina no calendário desde 2006, que reduziu a mortalidade",
+          "explicacao": "Destrói a borda em escova: diarreia osmótica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "palavra": "Giardia",
+          "dica": "Protozoário da diarreia persistente com disabsorção",
+          "explicacao": "Antiparasitário só quando houver suspeita de parasitose.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "palavra": "Clostridium difficile",
+          "dica": "Colite pseudomembranosa após antibiótico",
+          "explicacao": "Diarreia hospitalar.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "palavra": "Campylobacter",
+          "dica": "Bactéria lembrada pelo quadro neurológico",
+          "explicacao": "Uma das bactérias da diarreia infecciosa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Conceitos, duração e quando investigar",
+      "categorias": {
+        "A": "Aguda (até 14 dias)",
+        "P": "Persistente (14 a 30 dias)",
+        "C": "Crônica (mais de 30 dias)"
+      },
+      "itens": [
+        {
+          "texto": "A maioria resolve em 7 dias, principal causa viral",
+          "cat": "A",
+          "dica": "Autolimitada.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Autolimitada e de etiologia presumivelmente infecciosa",
+          "cat": "A",
+          "dica": "Até 14 dias.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Duração de 14 a 30 dias",
+          "cat": "P",
+          "dica": "Faixa intermediária.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "3 a 20% das diarreias agudas evoluem para ela",
+          "cat": "P",
+          "dica": "Prolongamento do quadro agudo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Pensar em parasitas e em imunossuprimidos",
+          "cat": "P",
+          "dica": "Outros agentes e contextos.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Intercorrência após um episódio agudo",
+          "cat": "P",
+          "dica": "Ainda presumivelmente infecciosa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Duração maior que 30 dias",
+          "cat": "C",
+          "dica": "Faixa mais longa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "Etiologia presumivelmente não infecciosa",
+          "cat": "C",
+          "dica": "Muda o raciocínio etiológico.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "texto": "DII, doença celíaca e síndrome do intestino irritável",
+          "cat": "C",
+          "dica": "Causas a pensar além de 30 dias.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual é a definição de diarreia?",
+          "opcoes": [
+            "5 ou mais evacuações em 24 horas",
+            "Qualquer evacuação líquida",
+            "3 ou mais evacuações amolecidas ou líquidas em 24 horas, ou acima do padrão habitual",
+            "3 ou mais evacuações em 12 horas"
+          ],
+          "correta": 2,
+          "explicacao": "3 ou mais evacuações amolecidas ou líquidas em 24 horas, ou mais frequentes que o padrão habitual.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "pergunta": "Lactente jovem em aleitamento exclusivo, várias evacuações amolecidas, bom estado e bom ganho. Interpretação?",
+          "opcoes": [
+            "Diarreia aguda, Plano A",
+            "Padrão normal pelo reflexo gastrocólico exacerbado",
+            "Alergia à proteína do leite de vaca",
+            "Diarreia persistente"
+          ],
+          "correta": 1,
+          "explicacao": "Nessa faixa etária esse padrão pode ocorrer sem ser diarreia aguda.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "pergunta": "Disenteria é definida por:",
+          "opcoes": [
+            "Sangue e/ou leucócitos nas fezes",
+            "Mais de 10 evacuações ao dia",
+            "Diarreia com febre alta",
+            "Diarreia com vômitos"
+          ],
+          "correta": 0,
+          "explicacao": "Denota lesão da mucosa; aumenta o risco de infecção sistêmica, mas nem sempre.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "pergunta": "Quando os exames laboratoriais (coprocultura, ionograma etc.) estão indicados na diarreia aguda?",
+          "opcoes": [
+            "Em toda diarreia aguda",
+            "Apenas na desidratação grave",
+            "Em todas as crianças acima de 5 anos",
+            "Evolução atípica ou grave, sangue nas fezes, menores de 4 meses ou imunodeprimidos"
+          ],
+          "correta": 3,
+          "explicacao": "O diagnóstico é clínico; a investigação fica para esses casos especiais.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "pergunta": "Qual é grupo de risco para complicações da diarreia?",
+          "opcoes": [
+            "Maiores de 5 anos",
+            "Criança em aleitamento exclusivo",
+            "Menores de 2 meses",
+            "Febre baixa isolada"
+          ],
+          "correta": 2,
+          "explicacao": "Risco: menores de 2 meses, comorbidades, vômitos persistentes, perdas volumosas e percepção dos pais de desidratação.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "pergunta": "Entre os menores de 5 anos, a diarreia é qual causa de morte?",
+          "opcoes": [
+            "1ª",
+            "2ª",
+            "3ª",
+            "5ª"
+          ],
+          "correta": 1,
+          "explicacao": "2ª causa de morte em menores de 5 anos, apesar da redução pela vacina do rotavírus e pelo melhor tratamento.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Reflexo gastrocólico",
+          "dica": "Exacerbado no lactente jovem, explica evacuações frequentes sem diarreia",
+          "explicacao": "Comum em aleitamento materno exclusivo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "palavra": "Disenteria",
+          "dica": "Sangue e/ou leucócitos nas fezes",
+          "explicacao": "Indica lesão da mucosa intestinal.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1"
+        },
+        {
+          "palavra": "Desnutrição",
+          "dica": "Pode causar a diarreia e também ser causada por ela",
+          "explicacao": "Complicação ou fator agravante da diarreia aguda.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 1 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Tratamentos adjuvantes: zinco, antiemético e antibiótico (caiu na SES-PE 2024 Q66)",
+      "categorias": {
+        "R": "Rotina",
+        "S": "Só em situações específicas",
+        "N": "Não usar"
+      },
+      "itens": [
+        {
+          "texto": "Zinco em menores de 5 anos",
+          "cat": "R",
+          "dica": "Uso de rotina por 10 a 14 dias.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Alimentação habitual, oferecida com mais frequência, sem desidratação",
+          "cat": "R",
+          "dica": "Criança sem desidratação mantém a dieta.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Soro de reidratação oral após cada evacuação",
+          "cat": "R",
+          "dica": "Base do Plano A.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "Ondansetrona",
+          "cat": "S",
+          "dica": "Vômitos frequentes, em especial no Plano B.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Antibiótico na disenteria com queda do estado geral ou cólera grave",
+          "cat": "S",
+          "dica": "O uso de antibiótico é exceção.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Antiparasitário na suspeita de amebíase ou giardíase",
+          "cat": "S",
+          "dica": "Não é de rotina.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Vitamina A em populações de risco para deficiência",
+          "cat": "S",
+          "dica": "Reduz morbimortalidade, sobretudo no Norte e Nordeste.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "texto": "Metoclopramida ou bromoprida",
+          "cat": "N",
+          "dica": "Seguem evitadas; prefere-se ondansetrona.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "texto": "Antiperistálticos na diarreia aguda",
+          "cat": "N",
+          "dica": "Não usar.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "Antibiótico na diarreia aquosa sem sangue e sem cólera grave",
+          "cat": "N",
+          "dica": "Ineficaz e causa resistência.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "texto": "Antiemético para toda criança com diarreia",
+          "cat": "N",
+          "dica": "Antiemético não é de rotina.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Dose de zinco para lactente de 4 meses com diarreia aguda:",
+          "opcoes": [
+            "5 mg/dia",
+            "10 mg/dia",
+            "20 mg/dia",
+            "40 mg/dia"
+          ],
+          "correta": 1,
+          "explicacao": "Menor de 6 meses: 10 mg/dia; 6 meses ou mais: 20 mg/dia; por 10 a 14 dias.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Quais são os benefícios do zinco na diarreia aguda?",
+          "opcoes": [
+            "Dispensa o soro de reidratação oral",
+            "Previne a síndrome hemolítico-urêmica",
+            "Reduz duração, persistência além de 7 dias e novos episódios nos 3 meses seguintes",
+            "Trata a giardíase"
+          ],
+          "correta": 2,
+          "explicacao": "Reduz duração, risco de persistência por mais de 7 dias e novos episódios nos 3 meses seguintes.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Criança de 6 anos e 20 kg com disenteria e queda do estado geral. Antibiótico (SES-PE 2024 Q66)?",
+          "opcoes": [
+            "Ciprofloxacino",
+            "Metronidazol",
+            "Amoxicilina",
+            "Azitromicina (ou ceftriaxona)"
+          ],
+          "correta": 3,
+          "explicacao": "Até 10 anos ou 30 kg: azitromicina ou ceftriaxona. Ciprofloxacino fica para os maiores.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "pergunta": "Qual é o mecanismo da racecadotrila?",
+          "opcoes": [
+            "Inibição da encefalinase, reduzindo a secreção intestinal",
+            "Antiperistáltico opioide",
+            "Probiótico que recoloniza a microbiota",
+            "Antiemético central"
+          ],
+          "correta": 0,
+          "explicacao": "Inibidor da encefalinase: reduz a secreção para a luz, a diarreia e a necessidade de fluidos.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "pergunta": "Sobre antibiótico em desnutridos e imunossuprimidos com diarreia:",
+          "opcoes": [
+            "Nunca devem receber antibiótico",
+            "Têm limiar menor para prescrição",
+            "Recebem antibiótico em todo episódio",
+            "Devem usar só ciprofloxacino"
+          ],
+          "correta": 1,
+          "explicacao": "Deve-se ter limiar menor para prescrever antibióticos nesses pacientes.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "pergunta": "O que o resumo diz sobre probióticos na diarreia aguda?",
+          "opcoes": [
+            "São de uso obrigatório",
+            "Substituem o soro de reidratação oral",
+            "São contraindicados",
+            "Faltam estudos para consenso; reduzem a diarreia em cerca de 24 horas"
+          ],
+          "correta": 3,
+          "explicacao": "L. rhamnosus GG, S. boulardii e L. reuteri reduzem a diarreia em cerca de 24 h, mas falta consenso para uso sistemático.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Racecadotrila",
+          "dica": "Inibidor da encefalinase que reduz a secreção intestinal",
+          "explicacao": "Reduz a diarreia e a necessidade de fluidos.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3"
+        },
+        {
+          "palavra": "Zinco",
+          "dica": "Rotina abaixo de 5 anos, 10 ou 20 mg/dia por 10 a 14 dias",
+          "explicacao": "Reduz duração e recorrência.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Azitromicina",
+          "dica": "Antibiótico da disenteria grave até 10 anos ou 30 kg",
+          "explicacao": "Alternativa: ceftriaxona; acima disso, ciprofloxacino.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 64)"
+        },
+        {
+          "palavra": "Vitamina A",
+          "dica": "Reduz morbimortalidade em populações de risco do Norte e Nordeste",
+          "explicacao": "Adjuvante para populações com risco de deficiência.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Soro de reidratação oral: padrão x hiposmolar",
+      "categorias": {
+        "P": "SRO padrão (OMS, 1970)",
+        "H": "SRO hiposmolar (OMS, desde 2002)"
+      },
+      "itens": [
+        {
+          "texto": "Sódio 90 mEq/L",
+          "cat": "P",
+          "dica": "Mais sódio no soro antigo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Sódio 75 mEq/L",
+          "cat": "H",
+          "dica": "Sódio reduzido.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Cloro 80",
+          "cat": "P",
+          "dica": "Soro antigo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Cloro 65",
+          "cat": "H",
+          "dica": "Soro atual.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Glicose 111",
+          "cat": "P",
+          "dica": "Mais glicose no antigo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Glicose 75",
+          "cat": "H",
+          "dica": "Igual ao sódio no soro atual.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Osmolaridade 311 mOsm/L",
+          "cat": "P",
+          "dica": "Osmolaridade maior.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Osmolaridade 245 mOsm/L",
+          "cat": "H",
+          "dica": "Osmolaridade reduzida.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Menos vômitos, menor volume e duração da diarreia",
+          "cat": "H",
+          "dica": "Vantagens da formulação recomendada desde 2002.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Menor risco de hipernatremia",
+          "cat": "H",
+          "dica": "Menos sódio.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a osmolaridade do SRO hiposmolar?",
+          "opcoes": [
+            "311 mOsm/L",
+            "270 mOsm/L",
+            "245 mOsm/L",
+            "200 mOsm/L"
+          ],
+          "correta": 2,
+          "explicacao": "Hiposmolar: 245 mOsm/L; padrão: 311 mOsm/L.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Desde quando a OMS recomenda o soro hiposmolar?",
+          "opcoes": [
+            "2002",
+            "1970",
+            "1990",
+            "2006"
+          ],
+          "correta": 0,
+          "explicacao": "O SRO padrão foi preconizado em 1970; o hiposmolar é recomendado desde 2002.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a concentração de potássio nos dois soros?",
+          "opcoes": [
+            "30 no padrão e 20 no hiposmolar",
+            "Ausente no hiposmolar",
+            "10 no padrão e 20 no hiposmolar",
+            "20 em ambos"
+          ],
+          "correta": 3,
+          "explicacao": "O potássio é o único que não muda: 20 nos dois.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual NÃO é vantagem do soro hiposmolar em relação ao padrão?",
+          "opcoes": [
+            "Menos vômitos",
+            "Menor risco de hiponatremia",
+            "Menor volume e duração da diarreia",
+            "Menor risco de hipernatremia"
+          ],
+          "correta": 1,
+          "explicacao": "As vantagens citadas são menos vômitos, menor volume e duração da diarreia e menor risco de HIPERnatremia.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Hiposmolar",
+          "dica": "Tipo de SRO recomendado pela OMS desde 2002",
+          "explicacao": "245 mOsm/L, com sódio e glicose em 75.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "palavra": "Hipernatremia",
+          "dica": "Distúrbio cujo risco caiu com o soro de osmolaridade reduzida",
+          "explicacao": "O soro atual tem menos sódio (75 contra 90).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "palavra": "Osmolaridade",
+          "dica": "311 no soro antigo e 245 no atual",
+          "explicacao": "Medida em mOsm/L.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Síndrome hemolítico-urêmica associada à diarreia (STEC-SHU)",
+      "categorias": {
+        "C": "Quadro e diagnóstico",
+        "G": "Sinal de maior gravidade",
+        "T": "Tratamento de suporte",
+        "N": "Sem benefício claro"
+      },
+      "itens": [
+        {
+          "texto": "Anemia hemolítica microangiopática + plaquetopenia + injúria renal aguda",
+          "cat": "C",
+          "dica": "Tríade da microangiopatia trombótica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Esquizócitos no sangue periférico",
+          "cat": "C",
+          "dica": "Achado da hemólise microangiopática.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Coombs direto positivo em 90% dos casos",
+          "cat": "C",
+          "dica": "Achado laboratorial frequente na STEC-SHU.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Palidez, astenia, letargia, oligúria e petéquias",
+          "cat": "C",
+          "dica": "Quadro clínico.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Leucocitose",
+          "cat": "G",
+          "dica": "Correlaciona-se com maior gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Hiponatremia",
+          "cat": "G",
+          "dica": "Correlaciona-se com maior gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Enterite prodrômica grave",
+          "cat": "G",
+          "dica": "Correlaciona-se com maior gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Uso de antibióticos",
+          "cat": "G",
+          "dica": "Correlaciona-se com maior gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Manutenção da euvolemia",
+          "cat": "T",
+          "dica": "Base do suporte.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Hemotransfusão se Hb abaixo de 6 g/dL ou Ht abaixo de 18%",
+          "cat": "T",
+          "dica": "Limiar transfusional do resumo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Terapia renal substitutiva em alguns casos",
+          "cat": "T",
+          "dica": "Suporte da injúria renal.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Plasmaférese",
+          "cat": "N",
+          "dica": "Testada sem benefício claro.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "texto": "Eculizumabe",
+          "cat": "N",
+          "dica": "Testado sem benefício claro.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Principal agente da SHU associada à diarreia em nosso meio?",
+          "opcoes": [
+            "Shigella",
+            "E. coli entero-hemorrágica O157:H7",
+            "Salmonella",
+            "Campylobacter"
+          ],
+          "correta": 1,
+          "explicacao": "A lesão renal é induzida pela toxina Shiga (Shigella e EHEC); a EHEC O157:H7 é o principal agente em nosso meio.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "pergunta": "Qual é a tríade clínica da SHU?",
+          "opcoes": [
+            "Febre, icterícia e dor abdominal",
+            "Hematúria, hipertensão e edema",
+            "Oligoanúria, anemia microangiopática e plaquetopenia",
+            "Diarreia, vômitos e desidratação"
+          ],
+          "correta": 2,
+          "explicacao": "Injúria renal aguda (oligoanúria) + anemia microangiopática + plaquetopenia.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2"
+        },
+        {
+          "pergunta": "Em que faixa etária a STEC-SHU é mais comum?",
+          "opcoes": [
+            "Recém-nascidos",
+            "Lactentes menores de 2 meses",
+            "Adolescentes",
+            "Pré-escolares e escolares"
+          ],
+          "correta": 3,
+          "explicacao": "Mais comum em pré-escolares e escolares; corresponde a 90% dos casos de SHU na infância.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "pergunta": "Sobre o prognóstico da STEC-SHU:",
+          "opcoes": [
+            "Mortalidade menor que 5% e recuperação em 2 a 5 semanas em 60-70%",
+            "Mortalidade acima de 50%",
+            "Evolução para diálise crônica na maioria",
+            "Recuperação completa em 48 horas"
+          ],
+          "correta": 0,
+          "explicacao": "Mortalidade menor que 5% na maioria dos centros; recuperação completa habitualmente entre 2 e 5 semanas em 60-70%.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 6"
+        },
+        {
+          "pergunta": "A SHU associada à diarreia surge só após quadros disentéricos graves?",
+          "opcoes": [
+            "Sim, só após disenteria com internação",
+            "Não: associa-se a quadros graves, mas pode surgir após quadros triviais",
+            "Sim, só em imunossuprimidos",
+            "Não: só após diarreia aquosa"
+          ],
+          "correta": 1,
+          "explicacao": "Associa-se a diarreias mais graves e disentéricas, mas também pode seguir quadros triviais.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "pergunta": "Na STEC-SHU, em que proporção dos casos o Coombs direto é positivo?",
+          "opcoes": [
+            "Menos de 10%",
+            "Cerca de 50%",
+            "90%",
+            "Nunca é positivo"
+          ],
+          "correta": 2,
+          "explicacao": "Coombs direto positivo em 90% dos casos de SHU associada à diarreia.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Esquizócitos",
+          "dica": "Hemácias fragmentadas no sangue periférico da microangiopatia",
+          "explicacao": "Achado da anemia hemolítica microangiopática.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "palavra": "Toxina Shiga",
+          "dica": "Produzida pela EHEC e pela Shigella, lesa o rim",
+          "explicacao": "Causa da STEC-SHU.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "palavra": "Plaquetopenia",
+          "dica": "Um dos três componentes da tríade, ao lado da anemia e da lesão renal",
+          "explicacao": "Também chamada trombocitopenia.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 2 | PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Doença celíaca: formas e diagnóstico",
+      "categorias": {
+        "C": "Forma clássica",
+        "A": "Forma atípica",
+        "S": "Forma silenciosa"
+      },
+      "itens": [
+        {
+          "texto": "Diarreia crônica, distensão abdominal e perda de peso",
+          "cat": "C",
+          "dica": "Quadro intestinal típico.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Bumbum do celíaco",
+          "cat": "C",
+          "dica": "Achado da forma clássica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Crise celíaca com diarreia profusa e perdas hidroeletrolíticas",
+          "cat": "C",
+          "dica": "Forma grave da clássica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Anemia, infertilidade ou baixa estatura",
+          "cat": "A",
+          "dica": "Pode ser tudo; o intestino pesa menos.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Distúrbios psiquiátricos com poucas queixas intestinais",
+          "cat": "A",
+          "dica": "Manifestações extraintestinais.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Dermatite herpetiforme associada à ingesta de glúten",
+          "cat": "A",
+          "dica": "Manifestação cutânea.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Assintomática, identificada na triagem de grupo de risco",
+          "cat": "S",
+          "dica": "Sem sintomas, com sorologia e histologia alteradas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Parente de 1º grau sem sintomas, com sorologia alterada",
+          "cat": "S",
+          "dica": "Achado em triagem.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "texto": "Criança com síndrome de Down, assintomática, com biópsia alterada",
+          "cat": "S",
+          "dica": "Down, Turner e Williams são grupos de risco triados.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Marcador sorológico mais utilizado na doença celíaca?",
+          "opcoes": [
+            "Antigliadina nativa IgG",
+            "Antitransglutaminase IgA",
+            "Antiendomísio IgG",
+            "HLA DQ2"
+          ],
+          "correta": 1,
+          "explicacao": "Antitransglutaminase IgA é o mais usado; também antiendomísio IgA e antigliadina desaminada IgA e IgG.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Por que dosar a IgA sérica junto com a sorologia?",
+          "opcoes": [
+            "Para afastar falso-negativo por deficiência de IgA",
+            "Para medir a atividade da doença",
+            "Para substituir a biópsia",
+            "Para definir a forma clínica"
+          ],
+          "correta": 0,
+          "explicacao": "Deficiência seletiva de IgA pode dar sorologia IgA falsamente negativa.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual é o padrão-ouro e o que ele mostra?",
+          "opcoes": [
+            "Sorologia: antitransglutaminase elevada",
+            "Teste genético: HLA DQ2 e DQ8",
+            "Biópsia de intestino delgado: atrofia vilositária e infiltrado linfocitário intraepitelial",
+            "Colonoscopia: úlceras aftoides"
+          ],
+          "correta": 2,
+          "explicacao": "Diagnóstico definitivo pela biópsia de intestino delgado.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o valor do estudo genético HLA DQ2 e DQ8?",
+          "opcoes": [
+            "Alto valor preditivo positivo",
+            "Confirma o diagnóstico",
+            "Define a dieta",
+            "Alto valor preditivo negativo"
+          ],
+          "correta": 3,
+          "explicacao": "HLA DQ2 e DQ8 têm alto valor preditivo negativo: ausentes, a doença é improvável.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Quando iniciar a dieta isenta de glúten?",
+          "opcoes": [
+            "Logo após a sorologia positiva",
+            "Apenas após a biópsia",
+            "Antes de qualquer exame, como teste",
+            "Só se houver diarreia"
+          ],
+          "correta": 1,
+          "explicacao": "A dieta (sem trigo, centeio e cevada) começa só após a biópsia.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Cuidado especial no diagnóstico em menores de 2 anos:",
+          "opcoes": [
+            "Nunca têm alteração histológica",
+            "Não precisam de biópsia",
+            "Podem ter alteração histológica sem alteração sorológica",
+            "A sorologia é sempre positiva"
+          ],
+          "correta": 2,
+          "explicacao": "Abaixo de 2 anos, às vezes há alteração histológica sem alteração sorológica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Antitransglutaminase",
+          "dica": "Anticorpo IgA mais usado na triagem sorológica",
+          "explicacao": "Dosar IgA sérica junto para afastar falso-negativo.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "palavra": "Atrofia vilositária",
+          "dica": "Achado da biópsia de delgado, com infiltrado linfocitário",
+          "explicacao": "Biópsia é o padrão-ouro.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "palavra": "Dermatite herpetiforme",
+          "dica": "Lesão de pele da forma atípica, ligada ao glúten",
+          "explicacao": "Pode aparecer na forma atípica.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "palavra": "Centeio",
+          "dica": "Cereal do trio com trigo e cevada que deve sair da dieta",
+          "explicacao": "Trigo, centeio e cevada (TCC).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Alergia à proteína do leite de vaca (APLV)",
+      "categorias": {
+        "I": "IgE mediada",
+        "N": "Não IgE mediada",
+        "M": "Mista"
+      },
+      "itens": [
+        {
+          "texto": "Urticária e angioedema",
+          "cat": "I",
+          "dica": "Reação imediata, perto da exposição.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Anafilaxia",
+          "cat": "I",
+          "dica": "Motivo do teste de provocação em unidade com suporte.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Síndrome oral alérgica",
+          "cat": "I",
+          "dica": "Reação imediata.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Rinoconjuntivite alérgica",
+          "cat": "I",
+          "dica": "Reação imediata.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Hipersensibilidade gastrintestinal",
+          "cat": "I",
+          "dica": "Na tabela das IgE mediadas.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "FPIES: vômitos repetitivos 1 a 4 horas após a ingesta, podendo chocar",
+          "cat": "N",
+          "dica": "Enterocolite induzida por proteína.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Síndrome de Heiner",
+          "cat": "N",
+          "dica": "Na coluna não IgE mediada.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Dermatite de contato",
+          "cat": "N",
+          "dica": "Na coluna não IgE mediada.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Dermatite atópica",
+          "cat": "M",
+          "dica": "Mecanismo misto.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Esofagite eosinofílica",
+          "cat": "M",
+          "dica": "Mecanismo misto.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Gastroenteropatia eosinofílica",
+          "cat": "M",
+          "dica": "Mecanismo misto.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "texto": "Asma",
+          "cat": "M",
+          "dica": "Na coluna mista da tabela.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Lactente em aleitamento materno exclusivo com APLV. Conduta?",
+          "opcoes": [
+            "Suspender o aleitamento e iniciar fórmula de soja",
+            "Dieta de restrição materna e manter o aleitamento",
+            "Fórmula de aminoácidos para todos",
+            "Leite sem lactose"
+          ],
+          "correta": 1,
+          "explicacao": "Em aleitamento: dieta de restrição materna, mantendo a amamentação.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "pergunta": "Lactente em uso de fórmula com APLV, sem gravidade. Qual fórmula?",
+          "opcoes": [
+            "Fórmula sem lactose",
+            "Fórmula de soja em qualquer idade",
+            "Leite de cabra",
+            "Fórmula extensamente hidrolisada"
+          ],
+          "correta": 3,
+          "explicacao": "Extensamente hidrolisada; aminoácidos para casos refratários, alergias múltiplas ou graves. Soja só acima de 6 meses.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "pergunta": "Como se confirma o diagnóstico de APLV?",
+          "opcoes": [
+            "IgE específica positiva",
+            "Teste cutâneo positivo",
+            "Dieta de eliminação de 2 a 4 semanas seguida de teste de provocação oral",
+            "Biópsia de cólon"
+          ],
+          "correta": 2,
+          "explicacao": "Eliminação, melhora, provocação e retorno dos sintomas. Testes de sensibilização não definem diagnóstico.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "pergunta": "Lactente com fezes com muco e sangue, bom estado geral e ganho de peso adequado. Manifestação?",
+          "opcoes": [
+            "Proctite ou proctocolite alérgica",
+            "FPIES",
+            "Anafilaxia",
+            "Síndrome hemolítico-urêmica"
+          ],
+          "correta": 0,
+          "explicacao": "Proctocolite: diarreia com muco/sangue sem comprometer estado geral nem ganho de peso.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "pergunta": "Sobre APLV e lactose, é correto:",
+          "opcoes": [
+            "APLV é alergia à lactose",
+            "APLV é o mesmo que intolerância à lactose",
+            "Leite sem lactose trata a APLV",
+            "APLV não é intolerância nem alergia à lactose"
+          ],
+          "correta": 3,
+          "explicacao": "A alergia é à proteína do leite, não ao açúcar (lactose).",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 4"
+        },
+        {
+          "pergunta": "Por quanto tempo manter a restrição antes de reavaliar com nova provocação?",
+          "opcoes": [
+            "2 semanas",
+            "6 a 12 meses, em média",
+            "Até os 10 anos",
+            "Para sempre"
+          ],
+          "correta": 1,
+          "explicacao": "Restrição em média por 6 a 12 meses e reavaliação com teste de provocação.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Provocação oral",
+          "dica": "Teste que fecha o diagnóstico após a dieta de eliminação",
+          "explicacao": "Nas formas IgE mediadas, fazer em unidade com suporte para anafilaxia.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "palavra": "Proctocolite",
+          "dica": "Muco e sangue nas fezes com bom ganho de peso",
+          "explicacao": "Manifestação gastrintestinal da alergia ao leite.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "palavra": "Hidrolisada",
+          "dica": "Fórmula de escolha (extensamente...) no lactente que não mama",
+          "explicacao": "Aminoácidos nos graves ou refratários.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        },
+        {
+          "palavra": "Soja",
+          "dica": "Leite que pode ser usado só acima de 6 meses",
+          "explicacao": "Não é primeira escolha no lactente pequeno.",
+          "fonte": "PDF 1 'Resumo Unificado Pediatria - Diarreia' · pág. 5"
+        }
+      ]
+    }
+  ]
+}
