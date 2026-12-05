@@ -1,0 +1,651 @@
+{
+  "titulo": "HIV/AIDS - Clínica Médica (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Vírus, transmissão e epidemiologia",
+      "categorias": {
+        "V": "O vírus",
+        "T": "Transmissão",
+        "E": "Epidemiologia"
+      },
+      "itens": [
+        {"texto": "Tipo 1: responsável pela pandemia e predominante no Brasil", "cat": "V", "dica": "O tipo 2 fica mais restrito à África.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 1 (rodapé 289)"},
+        {"texto": "Tipo 2: mais comum na África", "cat": "V", "dica": "No Brasil predomina o tipo 1.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 1 (rodapé 289)"},
+        {"texto": "Grupo M é o mais comum; subtipo B é o mais comum no Brasil", "cat": "V", "dica": "Tipo 1, grupo M, subtipo B.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 1 (rodapé 289)"},
+        {"texto": "Transcriptase reversa transforma o RNA viral em DNA", "cat": "V", "dica": "É o que define o retrovírus.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 1 (rodapé 289)"},
+        {"texto": "Tropismo por células CD4: linfócitos T helper, macrófagos e células de Langerhans", "cat": "V", "dica": "Todas expressam a molécula CD4.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 1 (rodapé 289)"},
+        {"texto": "Maior risco sexual: anal receptivo (0,1 a 3%)", "cat": "T", "dica": "Anal > vaginal > oral; mais trauma e contato com sangue.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Acidente ocupacional percutâneo: risco de cerca de 0,3%", "cat": "T", "dica": "Exposição percutânea.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Vertical sem TARV: 15 a 45%, mais no parto", "cat": "T", "dica": "Parto > gestação > aleitamento; com TARV regular o risco é quase zero.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Carga viral detectável, IST e ausência de circuncisão aumentam o risco", "cat": "T", "dica": "Fatores que aumentam o contágio.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Feminização, heterossexualização, pauperização e interiorização", "cat": "E", "dica": "Transição epidemiológica da doença.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Aumento entre HSH de 15 a 19 anos e acima de 50 anos", "cat": "E", "dica": "Observação da epidemia recente.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Meta 95-95-95: diagnosticados, em tratamento e indetectáveis", "cat": "E", "dica": "Cascata de cuidado contínuo (Unaids).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Notificação compulsória de HIV e de AIDS", "cat": "E", "dica": "Faz parte da 'virada do jogo' junto com a TARV para todos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual a ordem de risco na transmissão vertical do HIV?", "opcoes": ["Gestação > parto > aleitamento", "Parto > gestação > aleitamento", "Aleitamento > parto > gestação", "Parto > aleitamento > gestação"], "correta": 1, "explicacao": "Parto > gestação > aleitamento. Mesmo com taxa menor no aleitamento, o MS contraindica a amamentação em mulheres soropositivas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"pergunta": "Qual forma de exposição sexual tem o maior risco de transmissão do HIV?", "opcoes": ["Vaginal receptiva", "Oral receptiva", "Anal insertiva", "Anal receptiva"], "correta": 3, "explicacao": "O maior risco é o anal receptivo (0,1 a 3%), por mais trauma e contato com sangue e secreções.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"pergunta": "Qual a combinação mais comum do HIV no Brasil?", "opcoes": ["Tipo 2, grupo M, subtipo C", "Tipo 1, grupo O, subtipo B", "Tipo 1, grupo M, subtipo B", "Tipo 2, grupo N, subtipo B"], "correta": 2, "explicacao": "Tipo principal: 1. Grupo mais comum: M. Subtipo mais comum no Brasil: B. O tipo 2 é mais comum na África.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 1 (rodapé 289)"},
+        {"pergunta": "Qual destas NÃO é tendência atual da epidemia de HIV no Brasil?", "opcoes": ["Concentração em pessoas de alta renda nas capitais", "Feminização", "Interiorização", "Heterossexualização"], "correta": 0, "explicacao": "Antes a doença era mais comum em homens, homossexuais, jovens e de alta classe nas capitais. Hoje há feminização, heterossexualização, pauperização e interiorização.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"pergunta": "Na meta 95-95-95, o terceiro 95 se refere às pessoas em tratamento que estão:", "opcoes": ["Com CD4 acima de 500", "Com carga viral indetectável", "Com teste rápido negativo", "Em uso de PrEP"], "correta": 1, "explicacao": "95% diagnosticados, 95% em TARV e, destes, 95% com carga viral indetectável.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"}
+      ],
+      "forca": [
+        {"palavra": "Transcriptase reversa", "dica": "Enzima que transforma o RNA do vírus em DNA", "explicacao": "É ela que faz do HIV um retrovírus, e é alvo dos ITRN e ITRNN.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 1 (rodapé 289)"},
+        {"palavra": "Interiorização", "dica": "Tendência da epidemia de sair das capitais", "explicacao": "Junto com feminização, heterossexualização e pauperização.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"palavra": "Pauperização", "dica": "Tendência da epidemia de atingir quem tem menos renda", "explicacao": "Antes a doença predominava na classe alta das capitais.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"}
+      ]
+    },
+    {
+      "titulo": "Fases da infecção: aguda, latência, sintomática precoce e AIDS",
+      "categorias": {
+        "A": "Infecção aguda",
+        "L": "Latência clínica",
+        "S": "Sintomática precoce (CD4 < 500)",
+        "D": "Fase AIDS (CD4 < 200)"
+      },
+      "itens": [
+        {"texto": "Síndrome mononucleose-like: febre, adenopatia, faringite e rash", "cat": "A", "dica": "Ocorre em 50 a 70% dos pacientes na infecção aguda.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"texto": "Imunoensaios ainda negativos: janela imunológica", "cat": "A", "dica": "Ainda não há anticorpos; é a fase de soroconversão.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"texto": "Pico de carga viral com queda abrupta do CD4", "cat": "A", "dica": "O 'boom' da carga viral; período de maior infectividade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"texto": "Linfonodomegalia generalizada persistente, indolor, de 0,5 a 2 cm", "cat": "L", "dica": "Poucos sintomas; linfonodos por mais de 3 a 6 meses, principalmente cervicais.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"texto": "Set-point viral: quanto mais alto, pior o prognóstico", "cat": "L", "dica": "Não há latência virológica: o vírus continua se multiplicando.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"texto": "Candidíase oral ou vaginal de repetição", "cat": "S", "dica": "Infecção não usual que surge quando o CD4 cai abaixo de 500.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Leucoplasia pilosa oral (EBV)", "cat": "S", "dica": "Fase sintomática precoce.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Câncer cervical in situ", "cat": "S", "dica": "In situ é sintomática precoce; invasivo é AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Púrpura trombocitopênica imune (PTI)", "cat": "S", "dica": "Alteração hematológica da fase sintomática precoce.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Candidíase de esôfago ou traqueobrônquica", "cat": "D", "dica": "Candidíase oral é precoce; esôfago ou via aérea é AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "TB extrapulmonar: ganglionar, pleural ou miliar", "cat": "D", "dica": "TB pulmonar é precoce; extrapulmonar é AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Câncer cervical invasivo", "cat": "D", "dica": "O in situ fica na fase sintomática precoce.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"texto": "Neurotoxoplasmose, pneumocistose e sarcoma de Kaposi", "cat": "D", "dica": "As três clássicas da fase AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente com quadro mononucleose-like há 1 semana após exposição de risco e teste rápido negativo. O que pode confirmar a infecção aguda?", "opcoes": ["Carga viral (RNA do HIV)", "Western blot", "Repetir teste rápido no mesmo dia", "Contagem de CD4"], "correta": 0, "explicacao": "Na fase aguda ainda não há anticorpos (janela). Diagnostica-se com carga viral, antígeno p24 ou IE de 4ª geração (janela de 10 a 15 dias).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"pergunta": "Qual achado marca a fase AIDS, e não a fase sintomática precoce?", "opcoes": ["Candidíase oral de repetição", "TB pulmonar", "Câncer cervical invasivo", "Leucoplasia pilosa oral"], "correta": 2, "explicacao": "Câncer cervical invasivo é AIDS; o in situ, a candidíase oral, a TB pulmonar e a leucoplasia pilosa são da fase sintomática precoce.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"},
+        {"pergunta": "Sobre a latência clínica do HIV, é correto afirmar:", "opcoes": ["Não há replicação viral", "Há latência clínica e virológica", "O vírus continua se multiplicando: não há latência virológica", "A carga viral sobe sem parar desde o início"], "correta": 2, "explicacao": "Há poucos sintomas, mas o vírus segue se multiplicando. A carga viral se estabiliza no set-point pela resposta imune.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"pergunta": "Sem tratamento, quantas células CD4 o paciente perde, em média, por ano?", "opcoes": ["10", "50", "200", "500"], "correta": 1, "explicacao": "Ano a ano o indivíduo perde cerca de 50 células CD4 até chegar à fase AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"pergunta": "Além das clássicas, qual destas também é cobrada como doença definidora de AIDS?", "opcoes": ["Herpes-zóster de um dermátomo", "Pneumonia bacteriana única", "Candidíase oral isolada", "Septicemia recorrente por Salmonella não typhi"], "correta": 3, "explicacao": "Lembrar dos termos recorrente, crônico, disseminado e extrapulmonar. Também cobradas: isosporíase crônica, histoplasmose disseminada, Salmonella não typhi recorrente e criptosporidiose crônica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"}
+      ],
+      "forca": [
+        {"palavra": "Janela imunológica", "dica": "Período inicial em que os testes de anticorpo ainda dão negativo", "explicacao": "Na infecção aguda ainda não há anticorpos; o IE de 4ª geração encurta esse período para 10 a 15 dias.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"palavra": "Set-point viral", "dica": "Nível basal de vírus no sangue que se estabiliza após a infecção aguda", "explicacao": "Quanto mais alto, pior o prognóstico e mais rápida a evolução para AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"},
+        {"palavra": "Controladores de elite", "dica": "Pessoas que mantêm carga viral indetectável sem tratamento", "explicacao": "Demoram mais para chegar à fase AIDS, podendo nem chegar.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290)"}
+      ]
+    },
+    {
+      "titulo": "★ Diagnóstico: triagem, confirmatório e teste rápido",
+      "categorias": {
+        "T": "Triagem (imunoensaio)",
+        "C": "Confirmatório",
+        "R": "Testes rápidos (situações especiais)"
+      },
+      "itens": [
+        {"texto": "Imunoensaio (ELISA) de 4ª geração", "cat": "T", "dica": "Teste de triagem do fluxo clássico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Detecta anticorpos e também o antígeno p24", "cat": "T", "dica": "O p24 ajuda quando ainda não dá para detectar anticorpos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Janela diagnóstica de cerca de 15 dias", "cat": "T", "dica": "IE de 4ª geração: janela de 10 a 15 dias.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Teste molecular (PCR) que detecta e quantifica o RNA viral", "cat": "C", "dica": "Confirmatório do fluxo clássico: busca o vírus.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "IE reagente + carga viral acima de 5.000 cópias/mL fecha o diagnóstico", "cat": "C", "dica": "Triagem + confirmatório = HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Western blot ou imunoblot", "cat": "C", "dica": "Usado quando o IE é reagente e a carga viral fica abaixo de 5.000.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Alta especificidade, mas caro e trabalhoso", "cat": "C", "dica": "Por isso o Western blot não é o primeiro teste da rotina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Dois testes rápidos em sequência com amostras de sangue", "cat": "R", "dica": "TR1 e TR2.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Fluido oral seguido de teste rápido em sangue", "cat": "R", "dica": "Opção em pessoas com vulnerabilidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Resultado em cerca de 30 minutos", "cat": "R", "dica": "Imunoensaio simples.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Gestante, tuberculose ou pós-violência sexual", "cat": "R", "dica": "Situações em que não se pode esperar dias pelo resultado.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Morador de rua ou paciente de difícil seguimento", "cat": "R", "dica": "Também entra nas situações especiais.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"texto": "Local sem infraestrutura laboratorial", "cat": "R", "dica": "Sem laboratório, o diagnóstico é por testes rápidos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"}
+      ],
+      "quiz": [
+        {"pergunta": "IE de 4ª geração reagente e carga viral de 12.000 cópias/mL. Qual a conclusão?", "opcoes": ["Solicitar Western blot", "Repetir o IE em 30 dias", "Diagnóstico de HIV confirmado", "Solicitar teste rápido de fluido oral"], "correta": 2, "explicacao": "IE de 4ª geração + carga viral acima de 5.000 cópias/mL (triagem + confirmatório) fecha o diagnóstico de HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"pergunta": "IE de 4ª geração reagente e carga viral de 1.200 cópias/mL. Próximo passo?", "opcoes": ["Western blot ou imunoblot", "Diagnóstico confirmado; iniciar TARV", "Considerar falso-positivo e encerrar", "Repetir a carga viral em 6 meses"], "correta": 0, "explicacao": "Com IE positivo e carga viral abaixo de 5.000 cópias/mL, pede-se Western blot ou imunoblot (alta especificidade).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"pergunta": "Por que o Western blot não é o primeiro teste na rotina?", "opcoes": ["Tem baixa especificidade", "Não detecta o HIV-1", "Só funciona com fluido oral", "É caro e trabalhoso"], "correta": 3, "explicacao": "Tem alta especificidade, mas é mais caro e laborioso.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"pergunta": "Em qual paciente o diagnóstico deve ser feito com dois testes rápidos, sem esperar o laboratório?", "opcoes": ["Assintomático com fácil acesso ao laboratório", "Gestante", "Paciente em seguimento regular", "Paciente com CD4 recente"], "correta": 1, "explicacao": "Situações especiais: gestante, morador de rua, tuberculose, difícil seguimento, local sem laboratório e pós-violência sexual.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"pergunta": "Além dos anticorpos, o que o imunoensaio de 4ª geração detecta?", "opcoes": ["Antígeno p24", "RNA viral", "DNA proviral", "Glicoproteína gp41"], "correta": 0, "explicacao": "O IE de 4ª geração detecta anticorpos e o antígeno p24, o que reduz a janela para 10 a 15 dias.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"pergunta": "Em qual fluxo o Western blot ou imunoblot entra como confirmatório?", "opcoes": ["Dois testes rápidos em sangue", "Fluido oral seguido de sangue", "IE com discordância em relação à pesquisa do RNA viral", "Autoteste reagente"], "correta": 2, "explicacao": "Triagem com IE de 3ª ou 4ª geração e Western blot/imunoblot para casos com discordância entre o imunoensaio e a procura do RNA viral.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"}
+      ],
+      "forca": [
+        {"palavra": "Antígeno p24", "dica": "Proteína do capsídeo que o teste de 4ª geração também detecta", "explicacao": "Permite o diagnóstico antes dos anticorpos; janela de 10 a 15 dias.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 2 (rodapé 290) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"palavra": "Western blot", "dica": "Confirmatório de alta especificidade, caro e trabalhoso", "explicacao": "Pedido quando o IE é reagente e a carga viral fica abaixo de 5.000 cópias/mL.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"palavra": "Teste molecular", "dica": "Confirmatório por PCR que quantifica o RNA viral", "explicacao": "No fluxo clássico: IE de 4ª geração + teste molecular.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"},
+        {"palavra": "Cinco mil", "dica": "Valor de carga viral, em cópias/mL, que separa confirmar de pedir imunoblot", "explicacao": "IE reagente + CV acima de 5.000 = HIV; abaixo disso, Western blot ou imunoblot.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"}
+      ]
+    },
+    {
+      "titulo": "★ Ciclo do HIV e classes de antirretrovirais",
+      "categorias": {
+        "E": "Bloqueia a entrada (CCR5 ou fusão)",
+        "N": "ITRN (análogo de nucleosídeo)",
+        "Q": "ITRNN (não análogo)",
+        "I": "Inibidor de integrase",
+        "P": "Inibidor de protease"
+      },
+      "itens": [
+        {"texto": "Maraviroque", "cat": "E", "dica": "Antagonista do CCR5: maraviroCC.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Enfuvirtida", "cat": "E", "dica": "Inibidor da FUsão: enFUvirtida.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Abacavir", "cat": "N", "dica": "Análogo de nucleosídeo: falso nucleotídeo incorporado.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Lamivudina (3TC)", "cat": "N", "dica": "ITRN do esquema base.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Zidovudina (AZT)", "cat": "N", "dica": "ITRN conhecido pela mielotoxicidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Tenofovir (TDF)", "cat": "N", "dica": "ITRN do esquema base.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Efavirenz", "cat": "Q", "dica": "'Nefavirenz': Nevirapina e Efavirenz são os ITRNN.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Nevirapina", "cat": "Q", "dica": "Inibição direta da transcriptase.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Etravirina", "cat": "Q", "dica": "Também é não análogo de nucleosídeo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Dolutegravir", "cat": "I", "dica": "Terminação -GRAVIR = inibidor de inteGRase.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Raltegravir", "cat": "I", "dica": "Terminação -GRAVIR.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Atazanavir", "cat": "P", "dica": "Terminação -NAVIR = inibidor de protease.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Darunavir", "cat": "P", "dica": "Terminação -NAVIR; usado na resistência.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual destas drogas é inibidor de integrase?", "opcoes": ["Darunavir", "Dolutegravir", "Efavirenz", "Enfuvirtida"], "correta": 1, "explicacao": "Terminação -GRAVIR = inibidor de inteGRase (raltegravir, dolutegravir, elvitegravir). Darunavir é IP, efavirenz é ITRNN e enfuvirtida inibe a fusão.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Qual enzima integra o DNA viral ao DNA da célula hospedeira?", "opcoes": ["Protease", "Transcriptase reversa", "Integrase", "Gp41"], "correta": 2, "explicacao": "A transcriptase reversa faz DNA a partir do RNA; a integrase o integra ao DNA do hospedeiro; a protease amadurece as proteínas dos novos vírus.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "O maraviroque age bloqueando:", "opcoes": ["O correceptor CCR5", "A gp41", "A protease", "A integrase"], "correta": 0, "explicacao": "Maraviroque é antagonista do CCR5 (maraviroCC). A fusão (gp41) é bloqueada pela enfuvirtida.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Qual dupla é de inibidores da transcriptase reversa NÃO análogos de nucleosídeo (ITRNN)?", "opcoes": ["Abacavir e lamivudina", "Atazanavir e ritonavir", "Raltegravir e dolutegravir", "Efavirenz e nevirapina"], "correta": 3, "explicacao": "ITRNN: 'Nefavirenz' (nevirapina e efavirenz), além da etravirina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Depois da ligação da gp120 e do reforço pelos correceptores, qual glicoproteína faz a fusão?", "opcoes": ["Gp120", "Gp41", "P24", "CXCR4"], "correta": 1, "explicacao": "Ligação pela gp120, conexão reforçada por CCR5/CXCR4 e fusão pela gp41.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292)"}
+      ],
+      "forca": [
+        {"palavra": "Integrase", "dica": "Enzima que insere o DNA viral no DNA da célula", "explicacao": "Alvo das drogas terminadas em -gravir, como o dolutegravir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 4 (rodapé 292) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Maraviroque", "dica": "Antirretroviral que bloqueia o correceptor CCR5", "explicacao": "Macete: maraviroCC.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Enfuvirtida", "dica": "Único inibidor da fusão citado no resumo", "explicacao": "Macete: inibidor da FUsão = enFUvirtida.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Protease", "dica": "Enzima que amadurece as proteínas dos novos vírus", "explicacao": "Alvo das drogas terminadas em -navir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"}
+      ]
+    },
+    {
+      "titulo": "★ Esquema base (TDF + 3TC + DTG) e situações especiais",
+      "categorias": {
+        "D": "Dolutegravir (DTG)",
+        "T": "Tenofovir (TDF) e lamivudina",
+        "A": "Alternativas: abacavir, darunavir e injetáveis"
+      },
+      "itens": [
+        {"texto": "Mantido na gestação, em qualquer idade gestacional", "cat": "D", "dica": "Esquema padrão na gestação: lamivudina + tenofovir + dolutegravir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Antes era trocado no 1º trimestre por medo de teratogenicidade", "cat": "D", "dica": "Trocava-se por efavirenz ou atazanavir até 13 semanas; hoje não mais.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "A rifampicina reduz seus níveis circulantes", "cat": "D", "dica": "Interação na coinfecção com tuberculose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Com rifampicina, basta dobrar a dose", "cat": "D", "dica": "Antes se trocava por efavirenz ou raltegravir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Evitar em paciente com doença renal crônica", "cat": "T", "dica": "Risco de nefrotoxicidade do tenofovir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Junto com a lamivudina, também trata hepatite B", "cat": "T", "dica": "3TC + TDF = tratamento para hepatite B.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Causa tubulopatia proximal e reduz a massa óssea", "cat": "T", "dica": "Tenofovir pode levar à osteoporose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Na PEP, trocado por zidovudina se houver nefropatia ou intolerância", "cat": "T", "dica": "Substituição possível do TDF → AZT.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Substitui o tenofovir em alguns pacientes", "cat": "A", "dica": "Abacavir, com risco de hipersensibilidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Pesquisar HLA-B5701 antes de usar", "cat": "A", "dica": "Abacavir: teste positivo aumenta o risco de hipersensibilidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Darunavir 800 mg em caso de resistência", "cat": "A", "dica": "Opção citada no resumo para resistência.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Rilpivirina + cabotegravir injetáveis a cada 3 meses", "cat": "A", "dica": "O futuro sem comprimidos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Lenacapavir injetável a cada 6 meses a 1 ano como PrEP", "cat": "A", "dica": "Profilaxia pré-exposição injetável.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"}
+      ],
+      "quiz": [
+        {"pergunta": "Gestante de 8 semanas recebe o diagnóstico de HIV. Qual o esquema inicial?", "opcoes": ["Efavirenz até 13 semanas, depois dolutegravir", "Tenofovir + lamivudina + dolutegravir", "Atazanavir até 13 semanas, depois dolutegravir", "Zidovudina + lamivudina + efavirenz"], "correta": 1, "explicacao": "Hoje se usa DTG independentemente da idade gestacional. O esquema padrão na gestação continua TDF + 3TC + DTG.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "PVHIV em uso de TDF + 3TC + DTG vai iniciar RIPE para tuberculose. Conduta com a TARV:", "opcoes": ["Trocar o DTG por efavirenz", "Trocar o DTG por raltegravir", "Dobrar a dose do DTG", "Suspender a TARV até o fim do RIPE"], "correta": 2, "explicacao": "A rifampicina reduz os níveis de DTG. Antes se trocava por efavirenz ou raltegravir; hoje basta dobrar a dose do DTG.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Antes de prescrever abacavir, deve-se pesquisar:", "opcoes": ["HLA-B5701", "HLA-B27", "Clearance de creatinina", "Tropismo do CCR5"], "correta": 0, "explicacao": "HLA-B5701 positivo aumenta a probabilidade de reação de hipersensibilidade ao abacavir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Qual dupla da TARV também trata hepatite B?", "opcoes": ["AZT + 3TC", "DTG + 3TC", "ABC + 3TC", "3TC + TDF"], "correta": 3, "explicacao": "Lamivudina (3TC) + tenofovir (TDF) = tratamento para hepatite B.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Paciente com doença renal crônica vai iniciar TARV. Qual droga do esquema base deve ser evitada?", "opcoes": ["Dolutegravir", "Lamivudina", "Tenofovir", "Nenhuma delas"], "correta": 2, "explicacao": "Tenofovir tem risco de nefrotoxicidade (e tubulopatia proximal) e não deve ser usado na DRC; em alguns pacientes troca-se por abacavir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ],
+      "forca": [
+        {"palavra": "Dolutegravir", "dica": "Inibidor de integrase do esquema base, mantido na gestação", "explicacao": "Com rifampicina, dobra-se a dose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Abacavir", "dica": "Substituto do tenofovir que exige teste genético antes", "explicacao": "Risco de hipersensibilidade; pesquisar HLA-B5701.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Rifampicina", "dica": "Tuberculostático que reduz os níveis do dolutegravir", "explicacao": "Por isso se dobra a dose do DTG na coinfecção HIV + TB.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Hepatite B", "dica": "Infecção também tratada pela dupla lamivudina + tenofovir", "explicacao": "3TC + TDF trata HBV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"}
+      ]
+    },
+    {
+      "titulo": "★ Quando indicar TARV",
+      "categorias": {
+        "P": "Prioridade: iniciar com celeridade",
+        "G": "Regra geral da TARV"
+      },
+      "itens": [
+        {"texto": "PVHIV sintomática", "cat": "P", "dica": "Primeira linha da tabela de prioridade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "CD4 abaixo de 350 células/mm³", "cat": "P", "dica": "O corte da tabela de prioridade é 350.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Gestante", "cat": "P", "dica": "Prioridade, com o esquema padrão TDF + 3TC + DTG.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Tuberculose ativa", "cat": "P", "dica": "TARV em até 7 dias do início dos tuberculostáticos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "Coinfecção pelo vírus da hepatite B", "cat": "P", "dica": "Coinfecção HBV ou HCV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Coinfecção pelo vírus da hepatite C", "cat": "P", "dica": "Coinfecção HBV ou HCV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Risco cardiovascular acima de 20%", "cat": "P", "dica": "Última linha da tabela de prioridade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Assintomático com CD4 de 800 também recebe TARV", "cat": "G", "dica": "TARV para todos, independentemente do CD4.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Iniciar no mesmo dia ou em até 7 dias do diagnóstico", "cat": "G", "dica": "Regra para todos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Primeiro objetivo: zerar a carga viral", "cat": "G", "dica": "Reduz a transmissão sexual e vertical.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente assintomático, CD4 de 750, carga viral detectável. Conduta?", "opcoes": ["Aguardar o CD4 cair abaixo de 350", "Iniciar TARV, de preferência no mesmo dia ou em até 7 dias", "Iniciar só se a carga viral passar de 100.000", "Repetir o CD4 em 6 meses"], "correta": 1, "explicacao": "A TARV é indicada para todos, no mesmo dia ou em até 7 dias do diagnóstico. O CD4 alto só tira o paciente da lista de prioridade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Qual destas situações NÃO está na lista de prioridade para início da TARV?", "opcoes": ["CD4 de 600 em assintomático", "Gestante", "Coinfecção pelo HCV", "Risco cardiovascular acima de 20%"], "correta": 0, "explicacao": "Prioridade: sintomático, CD4 < 350, gestante, TB ativa, coinfecção HBV/HCV e risco cardiovascular > 20%. Mesmo assim, o assintomático com CD4 alto também trata.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Coinfecção HIV + TB pulmonar. Quando iniciar a TARV?", "opcoes": ["Depois de terminar o RIPE", "Após 8 semanas de RIPE", "Em até 7 dias do início do RIPE", "Antes de começar o RIPE"], "correta": 2, "explicacao": "Coinfecção HIV + TB: TARV em até 7 dias (1 semana) após o início dos tuberculostáticos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"pergunta": "Qual o corte de CD4 que entra na lista de prioridade para TARV?", "opcoes": ["Abaixo de 500", "Abaixo de 200", "Abaixo de 100", "Abaixo de 350"], "correta": 3, "explicacao": "LT-CD4+ < 350 células/mm³.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Qual o primeiro objetivo da TARV?", "opcoes": ["Normalizar o CD4", "Zerar a carga viral", "Negativar o anti-HIV", "Evitar a síndrome de reconstituição imune"], "correta": 1, "explicacao": "O primeiro objetivo é zerar a carga viral, o que também diminui a transmissão sexual e vertical.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291)"}
+      ],
+      "forca": [
+        {"palavra": "Celeridade", "dica": "Como a tabela manda iniciar a TARV nos casos prioritários", "explicacao": "Prioridade de acesso e início da TARV com celeridade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Mesmo dia", "dica": "Momento ideal de iniciar a TARV após o diagnóstico", "explicacao": "No mesmo dia ou em até 7 dias.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Risco cardiovascular", "dica": "Acima de 20%, entra na lista de prioridade da TARV", "explicacao": "Junto com sintomático, CD4 < 350, gestante, TB ativa e HBV/HCV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"}
+      ]
+    },
+    {
+      "titulo": "★ Efeitos colaterais dos antirretrovirais",
+      "categorias": {
+        "E": "Efavirenz",
+        "P": "Inibidores de protease",
+        "T": "Tenofovir",
+        "Z": "Zidovudina (AZT)",
+        "A": "Abacavir"
+      },
+      "itens": [
+        {"texto": "Alteração do sono", "cat": "E", "dica": "EfavirenZZZ.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Sonhos vívidos", "cat": "E", "dica": "EfavirenZZZ: mexe com o sono.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Dislipidemia", "cat": "P", "dica": "DisLIPidemia: o IP está no meio da palavra.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Interage com a sinvastatina", "cat": "P", "dica": "Preferir atorvastatina ou rosuvastatina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Nefrotoxicidade", "cat": "T", "dica": "TeNEFROvir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Tubulopatia proximal", "cat": "T", "dica": "Lesão renal do tenofovir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Redução da massa óssea e osteoporose", "cat": "T", "dica": "Efeito ósseo do tenofovir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Contraindicado na doença renal crônica", "cat": "T", "dica": "Pela nefrotoxicidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Mielotoxicidade", "cat": "Z", "dica": "Toxicidade na medula óssea.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Substitui o tenofovir na PEP quando há nefropatia", "cat": "Z", "dica": "TDF → AZT em caso de intolerância ou nefropatia.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Reação de hipersensibilidade", "cat": "A", "dica": "Risco principal do abacavir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"texto": "Risco maior se HLA-B5701 positivo", "cat": "A", "dica": "Pesquisar antes de prescrever.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente em TARV refere insônia e sonhos vívidos. Droga mais provável:", "opcoes": ["Tenofovir", "Efavirenz", "Lamivudina", "Dolutegravir"], "correta": 1, "explicacao": "EfavirenZZZ: alteração do sono e sonhos vívidos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Mielotoxicidade em paciente em TARV aponta para:", "opcoes": ["Zidovudina (AZT)", "Tenofovir", "Efavirenz", "Atazanavir"], "correta": 0, "explicacao": "AZT: mielotoxicidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"pergunta": "Qual destes efeitos NÃO é do tenofovir?", "opcoes": ["Nefrotoxicidade", "Tubulopatia proximal", "Redução da massa óssea", "Dislipidemia"], "correta": 3, "explicacao": "Dislipidemia é dos inibidores de protease. Tenofovir: nefrotoxicidade, tubulopatia proximal e osteoporose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Dislipidemia em PVHIV está mais associada a qual classe?", "opcoes": ["ITRN", "Inibidores de integrase", "Inibidores de protease", "Antagonista do CCR5"], "correta": 2, "explicacao": "DisLIPidemia: inibidores de protease. HIV + IP aumentam o risco cardiovascular.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "No macete do resumo, qual droga é 'sem dicas, sem efeitos'?", "opcoes": ["Zidovudina", "Lamivudina", "Efavirenz", "Tenofovir"], "correta": 1, "explicacao": "Lamivudina: sem dicas, sem efeitos. Zidovudina: mielotoxicidade. Efavirenz: sono. Tenofovir: nefrotoxicidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"}
+      ],
+      "forca": [
+        {"palavra": "Mielotoxicidade", "dica": "Efeito colateral clássico da zidovudina", "explicacao": "AZT: toxicidade na medula óssea.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Sonhos vívidos", "dica": "Queixa típica do efavirenz", "explicacao": "EfavirenZZZ: alteração do sono e sonhos vívidos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Nefrotoxicidade", "dica": "Efeito do tenofovir que impede o uso na DRC", "explicacao": "TeNEFROvir.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 5 (rodapé 293)"},
+        {"palavra": "Tubulopatia proximal", "dica": "Lesão renal específica do tenofovir", "explicacao": "Junto com redução da massa óssea.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ]
+    },
+    {
+      "titulo": "★ Síndrome da reconstituição imune (SIR)",
+      "categorias": {
+        "C": "Característica da SIR",
+        "M": "Manejo ou prevenção"
+      },
+      "itens": [
+        {"texto": "Restauração intensa e desorganizada da imunidade", "cat": "C", "dica": "A reconstituição é objetivo da TARV, mas pode virar síndrome.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Piora de doenças preexistentes depois de iniciar a TARV", "cat": "C", "dica": "A infecção já existia; a resposta imune é que piora o quadro.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Carga viral caindo e CD4 subindo", "cat": "C", "dica": "A TARV está funcionando.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Surge 4 a 8 semanas após iniciar ou modificar a TARV", "cat": "C", "dica": "Intervalo típico das manifestações.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Mortalidade maior nos primeiros 3 meses", "cat": "C", "dica": "Especialmente com doença avançada.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Maior risco com CD4 abaixo de 100", "cat": "C", "dica": "Imunodeficiência grave.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Reação de hipersensibilidade tardia", "cat": "C", "dica": "Mecanismo citado no resumo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Manter a TARV", "cat": "M", "dica": "Não se suspende a TARV na SIR.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Tratar a infecção oportunista", "cat": "M", "dica": "Junto com a TARV mantida.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Corticoide em dose imunossupressora, se necessário", "cat": "M", "dica": "Para os casos mais intensos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Rastrear criptococo (CrAg) antes da TARV com CD4 < 200", "cat": "M", "dica": "Evita SIR com infecção fúngica ativa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "HIV + TB: iniciar TARV em até 1 semana após o RIPE", "cat": "M", "dica": "Coinfecção com tuberculose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "LEMP: TARV, suporte e atenção para a SIR", "cat": "M", "dica": "O resumo alerta: cuidado com a SIR.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"}
+      ],
+      "quiz": [
+        {"pergunta": "Iniciou TARV há 6 semanas; o CD4 subiu e a carga viral caiu, mas os linfonodos da TB pioraram. Diagnóstico e conduta:", "opcoes": ["Falha virológica; trocar o esquema", "SIR; manter a TARV, tratar a infecção e usar corticoide se necessário", "TB resistente; trocar os tuberculostáticos", "SIR; suspender a TARV até melhorar"], "correta": 1, "explicacao": "Piora de doença preexistente com CV caindo e CD4 subindo, 4 a 8 semanas após a TARV: SIR. Mantém-se a TARV, trata-se a infecção e, se preciso, corticoide.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Em que intervalo as manifestações da SIR costumam surgir?", "opcoes": ["4 a 8 semanas após iniciar ou modificar a TARV", "1 a 2 semanas", "3 a 6 meses", "Depois de 1 ano"], "correta": 0, "explicacao": "As manifestações clínicas surgem 4 a 8 semanas após início ou modificação da TARV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Qual o comportamento laboratorial típico na SIR?", "opcoes": ["CV subindo e CD4 caindo", "CV e CD4 caindo", "CV caindo e CD4 subindo", "CV e CD4 subindo"], "correta": 2, "explicacao": "A TARV funciona (CV cai, CD4 sobe), e a imunidade recuperada reage de forma desorganizada.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Quando a mortalidade da SIR é maior?", "opcoes": ["Com CD4 acima de 500", "Depois de 1 ano de TARV", "Quando a CV já era indetectável no diagnóstico", "Nos primeiros 3 meses, com CD4 abaixo de 100"], "correta": 3, "explicacao": "Mortalidade maior nos primeiros 3 meses, em doença avançada e imunodeficiência grave (CD4 < 100).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Por que rastrear antígeno criptocócico (CrAg) antes de iniciar a TARV com CD4 < 200?", "opcoes": ["Para escolher o esquema", "Para evitar SIR com infecção fúngica ativa", "Porque o CrAg contraindica o dolutegravir", "Para dispensar a punção lombar"], "correta": 1, "explicacao": "O LF-CrAg é usado no rastreamento antes da TARV para evitar SIR com infecção fúngica ativa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ],
+      "forca": [
+        {"palavra": "Reconstituição imune", "dica": "Objetivo da TARV que pode virar uma síndrome", "explicacao": "Restauração intensa e desorganizada da imunidade, com piora de doenças preexistentes.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"palavra": "Corticoide", "dica": "Usado em dose imunossupressora na SIR, se necessário", "explicacao": "Mantém-se a TARV e trata-se a infecção oportunista.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"palavra": "Hipersensibilidade tardia", "dica": "Tipo de reação que explica a SIR", "explicacao": "Tratamento: manter TARV, tratar a infecção e corticoide se preciso.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ]
+    },
+    {
+      "titulo": "★ Vacinação e rastreio por fluxo lateral (LF-LAM e LF-CrAg)",
+      "categorias": {
+        "V": "Vacina de vírus vivo",
+        "L": "LF-LAM (tuberculose)",
+        "C": "LF-CrAg (criptococo)"
+      },
+      "itens": [
+        {"texto": "Febre amarela", "cat": "V", "dica": "Vírus vivo: não vacinar com CD4 < 200.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Varicela", "cat": "V", "dica": "Vírus vivo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Sarampo, caxumba e rubéola", "cat": "V", "dica": "Vírus vivos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Poliomielite oral (VOP)", "cat": "V", "dica": "Só a vacina oral é de vírus atenuado; a inativada não.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Detecta lipoarabinomanano da parede da micobactéria", "cat": "L", "dica": "LAM: antígeno do M. tuberculosis.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Amostra de urina", "cat": "L", "dica": "O teste da TB é feito na urina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Ambulatório: CD4 abaixo de 100, com ou sem sintomas", "cat": "L", "dica": "No internado o corte sobe para 200.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Internado: CD4 abaixo de 200, com ou sem sintomas", "cat": "L", "dica": "No ambulatório o corte é 100.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Positivo: tratar como tuberculose ativa", "cat": "L", "dica": "Conduta do teste positivo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Amostra de sangue (digital)", "cat": "C", "dica": "O teste do fungo é no sangue.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "CD4 abaixo de 200, com ou sem sintomas neurológicos", "cat": "C", "dica": "Indicação em PVHA.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Negativo: iniciar a TARV", "cat": "C", "dica": "Sem fungo, a TARV pode começar.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Positivo: hemocultura e LCR", "cat": "C", "dica": "Investigar doença criptocócica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ],
+      "quiz": [
+        {"pergunta": "PVHIV com CD4 de 150 pede a vacina de febre amarela. Conduta:", "opcoes": ["Vacinar", "Não vacinar", "Vacinar com meia dose", "Vacinar após 1 semana de TARV"], "correta": 1, "explicacao": "Vacinas de vírus vivo com CD4 < 200: NÃO vacinar, para evitar reativações.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Segundo o resumo, com qual CD4 as vacinas de vírus vivo podem ser feitas?", "opcoes": ["Acima de 100", "Acima de 200", "Acima de 350", "Acima de 500"], "correta": 2, "explicacao": "CD4 < 200: não vacinar. CD4 > 350: vacinar.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "PVHIV ambulatorial, assintomática, CD4 de 80. Qual rastreio de TB está indicado?", "opcoes": ["LF-LAM na urina", "LF-CrAg no sangue", "LF-LAM no escarro", "Nenhum, pois não tem sintomas"], "correta": 0, "explicacao": "No ambulatório, LF-LAM com CD4 < 100, com ou sem sintomas. A amostra é urina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "LF-CrAg positivo em PVHIV sem sintomas neurológicos. Próximo passo:", "opcoes": ["Iniciar a TARV imediatamente", "Fluconazol e repetir em 6 meses", "Nenhuma conduta", "Hemocultura e LCR"], "correta": 3, "explicacao": "CrAg positivo → hemocultura e LCR. CrAg negativo → iniciar a TARV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Paciente internado, CD4 de 180, sem sintomas de TB. O LF-LAM está:", "opcoes": ["Contraindicado, pois não há sintomas", "Indicado: internado com CD4 abaixo de 200", "Indicado só com CD4 abaixo de 50", "Indicado só no escarro"], "correta": 1, "explicacao": "Internação: CD4 < 200 com ou sem sintomas, ou qualquer CD4 com sintomas de TB.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ],
+      "forca": [
+        {"palavra": "Lipoarabinomanano", "dica": "Antígeno da parede da micobactéria detectado na urina", "explicacao": "É o LAM do LF-LAM; se positivo, trata-se como TB ativa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"palavra": "Febre amarela", "dica": "Vacina de vírus vivo proibida com CD4 abaixo de 200", "explicacao": "Vírus vivos: pólio oral, varicela, rubéola, febre amarela, sarampo e caxumba.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"palavra": "Urina", "dica": "Amostra usada no LF-LAM", "explicacao": "O LF-CrAg usa sangue digital.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ]
+    },
+    {
+      "titulo": "★ Principais doenças por faixa de CD4",
+      "categorias": {
+        "A": "CD4 entre 200 e 500",
+        "B": "CD4 abaixo de 200",
+        "C": "CD4 abaixo de 100",
+        "D": "CD4 abaixo de 50"
+      },
+      "itens": [
+        {"texto": "Pneumonia bacteriana", "cat": "A", "dica": "Primeira faixa da tabela.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "TB pulmonar", "cat": "A", "dica": "A extrapulmonar ou disseminada fica abaixo de 200.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Herpes simples recorrente e herpes-zóster", "cat": "A", "dica": "O herpes crônico ou disseminado cai abaixo de 100.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Candidíase orofaríngea", "cat": "A", "dica": "A esofágica fica abaixo de 100.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Leucoplasia pilosa oral", "cat": "A", "dica": "Primeira faixa da tabela.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Pneumocistose (PPJ)", "cat": "B", "dica": "Profilaxia com SMX-TMP a partir de CD4 < 200.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Histoplasmose ou coccidioidomicose disseminada", "cat": "B", "dica": "Faixa abaixo de 200.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "LEMP", "cat": "B", "dica": "Faixa abaixo de 200 na tabela.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "TB extrapulmonar ou disseminada", "cat": "B", "dica": "Abaixo de 200.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Neurotoxoplasmose", "cat": "C", "dica": "Cefaleia + déficit focal com CD4 < 100.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Criptococose", "cat": "C", "dica": "Faixa abaixo de 100.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Candidíase esofágica", "cat": "C", "dica": "A orofaríngea aparece antes, entre 200 e 500.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Linfoma primário do SNC", "cat": "C", "dica": "Faixa abaixo de 100, nos valores mais baixos dela.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Citomegalovírus (CMV) e MAC", "cat": "D", "dica": "Os dois da faixa mais baixa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ],
+      "quiz": [
+        {"pergunta": "A retinite por CMV ocorre tipicamente com CD4:", "opcoes": ["Entre 200 e 500", "Abaixo de 200", "Abaixo de 100", "Abaixo de 50"], "correta": 3, "explicacao": "CMV e MAC: CD4 < 50.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "Qual infecção é esperada com CD4 entre 200 e 500?", "opcoes": ["Neurotoxoplasmose", "Herpes-zóster", "Pneumocistose", "MAC"], "correta": 1, "explicacao": "200 a 500: pneumonia bacteriana, TB pulmonar, herpes recorrente e zóster, candidíase orofaríngea e leucoplasia pilosa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Qual destas surge já com CD4 abaixo de 200 (sem precisar cair abaixo de 100)?", "opcoes": ["Pneumocistose", "Candidíase esofágica", "Criptococose", "CMV"], "correta": 0, "explicacao": "PPJ está na faixa < 200. Candidíase esofágica e criptococose ficam em < 100; CMV em < 50.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Candidíase orofaríngea não é exclusiva do HIV porque também aparece em:", "opcoes": ["Hipertensos", "Gestantes no 1º trimestre", "Usuários crônicos de corticoide e idosos", "Pacientes vacinados recentemente"], "correta": 2, "explicacao": "OBS. do resumo: pode estar presente em usuários crônicos de corticoide, idosos etc.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "Neurotoxoplasmose e criptococose costumam aparecer com CD4:", "opcoes": ["Entre 200 e 500", "Abaixo de 350", "Abaixo de 100", "Em qualquer valor"], "correta": 2, "explicacao": "Ambas estão na faixa < 100, junto com herpes crônico, criptosporidiose e candidíase esofágica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"}
+      ],
+      "forca": [
+        {"palavra": "Pneumocistose", "dica": "Pneumonia fúngica típica com CD4 abaixo de 200", "explicacao": "PPJ; profilaxia com SMX-TMP quando CD4 < 200.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"palavra": "Histoplasmose", "dica": "Micose disseminada da faixa abaixo de 200", "explicacao": "Profilaxia com itraconazol em áreas hiperendêmicas (CD4 < 150).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"palavra": "Citomegalovírus", "dica": "Vírus que causa retinite com CD4 abaixo de 50", "explicacao": "Tratamento com ganciclovir ou foscarnet.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ]
+    },
+    {
+      "titulo": "★ Manifestações do próprio HIV e cardiovasculares",
+      "categorias": {
+        "R": "Rim",
+        "N": "Sistema nervoso",
+        "C": "Coração e vasos",
+        "M": "Metabólico e estatina"
+      },
+      "itens": [
+        {"texto": "Glomeruloesclerose segmentar e focal (GESF)", "cat": "R", "dica": "Nefropatia do próprio HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Variante colapsante: a forma mais grave", "cat": "R", "dica": "GESF colapsante.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Perda de memória, déficit de atenção e demência", "cat": "N", "dica": "Alterações neurológicas do próprio HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Distúrbio de marcha e tremores", "cat": "N", "dica": "Também do próprio HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Cardiomiopatia por replicação viral e ativação imunoinflamatória", "cat": "C", "dica": "Manifestação do próprio HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"texto": "Aumento de citocinas eleva o risco tromboembólico", "cat": "C", "dica": "Ativação imunoinflamatória.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Aterosclerose acelerada", "cat": "C", "dica": "Envelhecimento precoce.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Miocardite evoluindo para insuficiência cardíaca", "cat": "C", "dica": "Doença cardíaca do HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Derrame pericárdico", "cat": "C", "dica": "Doença cardíaca do HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Dislipidemia pelo HIV somado a inibidores de protease", "cat": "M", "dica": "HIV + IP.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Evitar sinvastatina, que interage com a TARV", "cat": "M", "dica": "Especialmente com inibidores de protease.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Preferir atorvastatina ou rosuvastatina", "cat": "M", "dica": "Estatinas indicadas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Esteatose hepática e síndrome metabólica", "cat": "M", "dica": "Alterações metabólicas associadas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual a nefropatia associada ao próprio HIV?", "opcoes": ["Nefropatia membranosa", "Glomeruloesclerose segmentar e focal", "Nefrite intersticial aguda", "Doença de lesões mínimas"], "correta": 1, "explicacao": "Nefropatia do HIV: GESF; a versão mais grave é a colapsante.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "PVHIV em uso de inibidor de protease com dislipidemia. Qual estatina evitar?", "opcoes": ["Atorvastatina", "Rosuvastatina", "Sinvastatina", "Nenhuma, todas são seguras"], "correta": 2, "explicacao": "Evitar sinvastatina pela interação com a TARV, especialmente IP. Preferir atorvastatina ou rosuvastatina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "Por que a sinvastatina deve ser evitada na PVHIV?", "opcoes": ["Interage com a TARV, especialmente com inibidores de protease", "Não reduz colesterol no HIV", "Soma nefrotoxicidade com o tenofovir", "Desencadeia a SIR"], "correta": 0, "explicacao": "A sinvastatina interage com a TARV, sobretudo com os inibidores de protease.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "Qual a forma mais grave da GESF associada ao HIV?", "opcoes": ["Membranosa", "Proliferativa", "Crescêntica", "Colapsante"], "correta": 3, "explicacao": "GESF: a versão mais grave é a colapsante.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"pergunta": "As manifestações do 'próprio HIV' (nefropatia, alterações neurológicas, cardiomiopatia) se devem a:", "opcoes": ["Doenças oportunistas", "O próprio vírus e a ativação imunoinflamatória", "Efeito colateral da TARV", "Coinfecção pelo HHV-8"], "correta": 1, "explicacao": "Não têm relação com doenças oportunistas: são devidas ao HIV (replicação viral e ativação imunoinflamatória).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ],
+      "forca": [
+        {"palavra": "Colapsante", "dica": "Variante mais grave da GESF no HIV", "explicacao": "Nefropatia do próprio HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 6 (rodapé 294)"},
+        {"palavra": "Sinvastatina", "dica": "Estatina a evitar com inibidores de protease", "explicacao": "Preferir atorvastatina ou rosuvastatina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"palavra": "Aterosclerose acelerada", "dica": "Consequência vascular da ativação imunoinflamatória crônica", "explicacao": "Parte do envelhecimento precoce da PVHIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ]
+    },
+    {
+      "titulo": "Infecções respiratórias: pneumocistose, TB, pneumonia e MAC",
+      "categorias": {
+        "P": "Pneumocistose",
+        "T": "Tuberculose",
+        "B": "Pneumonia bacteriana",
+        "M": "MAC"
+      },
+      "itens": [
+        {"texto": "Quadro arrastado com tosse seca, febre baixa e hipoxemia", "cat": "P", "dica": "Diferente da PAC bacteriana típica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "LDH elevado (acima de 500)", "cat": "P", "dica": "Achado laboratorial típico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "Infiltrado peri-hilar bilateral, sem derrame pleural", "cat": "P", "dica": "Rx normal em 25%; sem adenopatia hilar.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "Vidro fosco difuso na TC", "cat": "P", "dica": "Diagnóstico presuntivo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "SMX-TMP por 21 dias; corticoide se PaO2 < 70", "cat": "P", "dica": "Tratamento empírico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "Principal causa de óbito na PVHIV", "cat": "T", "dica": "Rastrear sempre.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "CD4 acima de 350: cavitação apical", "cat": "T", "dica": "Há resposta imune para formar cavidade.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "CD4 abaixo de 350: formas atípicas e miliar", "cat": "T", "dica": "Sem resposta imune, forma atípica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "PPD ≥ 5 mm sem doença ativa: isoniazida + rifapentina por 3 meses", "cat": "T", "dica": "Tratamento da ILTB.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Causa mais comum de infecção respiratória no HIV", "cat": "B", "dica": "Risco 5x maior com CD4 < 300.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "Tosse produtiva, consolidação e leucocitose", "cat": "B", "dica": "Quadro agudo típico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"texto": "CD4 abaixo de 50: tratar com macrolídeo", "cat": "M", "dica": "MAC = MACrolídeo; profilaxia com azitromicina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"}
+      ],
+      "quiz": [
+        {"pergunta": "CD4 de 120, tosse seca há 3 semanas, febre baixa, LDH 650, PaO2 62 e infiltrado peri-hilar bilateral. Conduta:", "opcoes": ["Ceftriaxona + azitromicina", "SMX-TMP por 21 dias + corticoide", "Esquema RIPE", "SMX-TMP por 21 dias, sem corticoide"], "correta": 1, "explicacao": "Pneumocistose: SMX-TMP por 21 dias + corticoide se PaO2 < 70 mmHg.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"pergunta": "Qual o padrão-ouro para o diagnóstico da pneumocistose?", "opcoes": ["TC de tórax", "LDH", "Biópsia", "Radiografia de tórax"], "correta": 2, "explicacao": "O diagnóstico costuma ser presuntivo; pode-se usar escarro, lavado broncoalveolar e biópsia (padrão-ouro).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"pergunta": "PVHIV com PPD de 7 mm, assintomática e com Rx normal. Conduta:", "opcoes": ["RIPE por 6 meses", "Repetir o PPD em 1 ano", "Nenhuma", "Isoniazida + rifapentina por 3 meses"], "correta": 3, "explicacao": "PPD ≥ 5 mm sem clínica ou Rx compatível = TB latente: isoniazida + rifapentina por 3 meses.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"pergunta": "Qual achado fala CONTRA pneumocistose?", "opcoes": ["Derrame pleural", "Vidro fosco na TC", "LDH elevado", "Ausculta pulmonar normal"], "correta": 0, "explicacao": "Na pneumocistose não há adenopatia hilar nem derrame pleural; 50% têm ausculta normal.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"pergunta": "Qual a principal causa de óbito na PVHIV?", "opcoes": ["Pneumocistose", "Tuberculose", "Sarcoma de Kaposi", "Neurotoxoplasmose"], "correta": 1, "explicacao": "A tuberculose é a principal causa de óbito no HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"}
+      ],
+      "forca": [
+        {"palavra": "Vidro fosco", "dica": "Padrão da TC de tórax na pneumocistose", "explicacao": "Disseminado; Rx com infiltrado peri-hilar bilateral.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"palavra": "Pneumatocele", "dica": "Cavidade de parede fina que pode aparecer no Rx da pneumocistose", "explicacao": "Infiltrado peri-hilar bilateral + pneumatoceles.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"},
+        {"palavra": "Rifapentina", "dica": "Droga que se associa à isoniazida no tratamento da ILTB", "explicacao": "Isoniazida + rifapentina por 3 meses.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295)"}
+      ]
+    },
+    {
+      "titulo": "★ Neurológico: quadro clínico e imagem",
+      "categorias": {
+        "T": "Neurotoxoplasmose",
+        "L": "Linfoma primário do SNC",
+        "J": "LEMP (vírus JC)",
+        "C": "Neurocriptococose"
+      },
+      "itens": [
+        {"texto": "Cefaleia + sinal neurológico focal + CD4 < 100", "cat": "T", "dica": "Hemiparesia e convulsão; 1ª hipótese do déficit focal.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Múltiplas lesões hipodensas nos gânglios da base e na periferia", "cat": "T", "dica": "Aparecem nas duas localizações.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Realce anelar por contraste com edema perilesional", "cat": "T", "dica": "Lesão focal expansiva.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Lesão única em 50% dos casos", "cat": "L", "dica": "2ª hipótese do déficit focal.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Lesão periventricular, perimeníngea ou no corpo caloso", "cat": "L", "dica": "Localização típica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Subagudo com sintomas B: febre, sudorese e perda de peso", "cat": "L", "dica": "3 semanas a 2 meses.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Lesões de substância branca sem efeito de massa", "cat": "J", "dica": "Déficit multifocal arrastado.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Não capta contraste; hiperintensa em T2 e FLAIR", "cat": "J", "dica": "Lesão subcortical sem captação.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Poucas convulsões; altera marcha, visão, fala e cognição", "cat": "J", "dica": "Lesão de substância branca convulsiona pouco.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Febre e cefaleia sem sinal focal", "cat": "C", "dica": "Síndrome meníngea.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Meningismo, fotofobia e alterações visuais", "cat": "C", "dica": "Quadro subagudo de 2 a 4 semanas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "TC geralmente normal", "cat": "C", "dica": "Pode haver pseudocistos mucinosos e criptococomas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Hipertensão intracraniana em 50 a 75% dos casos", "cat": "C", "dica": "Pressão de abertura elevada.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"}
+      ],
+      "quiz": [
+        {"pergunta": "CD4 de 60, cefaleia, hemiparesia e múltiplas lesões com realce anelar nos gânglios da base. Primeira hipótese:", "opcoes": ["Linfoma primário do SNC", "Neurotoxoplasmose", "LEMP", "Neurocriptococose"], "correta": 1, "explicacao": "Déficit focal com lesões múltiplas nos gânglios da base e na periferia, realce anelar e edema: 1ª hipótese neurotoxoplasmose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"pergunta": "Déficit multifocal arrastado com lesões de substância branca, sem efeito de massa e sem captar contraste:", "opcoes": ["LEMP", "Neurotoxoplasmose", "Linfoma primário do SNC", "Neurocriptococose"], "correta": 0, "explicacao": "LEMP (vírus JC): lesões de substância branca sem efeito expansivo nem captação de contraste.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"pergunta": "Febre e cefaleia há 3 semanas, sem sinal focal, TC sem alterações:", "opcoes": ["Neurotoxoplasmose", "LEMP", "Linfoma primário do SNC", "Neurocriptococose"], "correta": 3, "explicacao": "Quadro neurológico sem sinal focal com síndrome meníngea: meningite criptocócica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"pergunta": "CD4 baixo, quadro subagudo com sintomas B e lesão única periventricular:", "opcoes": ["Neurotoxoplasmose", "LEMP", "Linfoma primário do SNC", "Neurocriptococose"], "correta": 2, "explicacao": "Linfoma primário do SNC: lesão única em 50%, periventricular, perimeníngea ou no corpo caloso, com sintomas B.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"pergunta": "Na divisão sindrômica, qual doença fica no grupo da lesão focal expansiva, junto com toxoplasmose e linfoma?", "opcoes": ["LEMP", "Paracoccidioidomicose", "Neurocriptococose", "CMV"], "correta": 1, "explicacao": "Lesão focal expansiva: toxoplasmose, linfoma primário e paracoccidioidomicose. Substância branca: LEMP. Meníngea: neurocriptococose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"pergunta": "Onde a tuberculose meníngea entra na divisão sindrômica?", "opcoes": ["Só na lesão focal expansiva", "Nunca causa síndrome meníngea", "Só nas lesões de substância branca", "Pode ocupar qualquer grupo, mas costuma dar síndrome meníngea"], "correta": 3, "explicacao": "A TB meníngea pode ocupar qualquer uma das classificações, normalmente com síndrome meníngea.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"}
+      ],
+      "forca": [
+        {"palavra": "Realce anelar", "dica": "Padrão de captação de contraste da neurotoxoplasmose", "explicacao": "Com edema perilesional, em lesões múltiplas nos gânglios da base.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"palavra": "Gânglios da base", "dica": "Local preferido das lesões da neurotoxoplasmose", "explicacao": "Lesões hipodensas múltiplas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"palavra": "Substância branca", "dica": "Onde ficam as lesões da LEMP", "explicacao": "Sem efeito de massa e sem captar contraste.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"palavra": "Corpo caloso", "dica": "Uma das localizações típicas do linfoma primário do SNC", "explicacao": "Também periventricular ou perimeníngea.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"}
+      ]
+    },
+    {
+      "titulo": "★ Neurológico: diagnóstico e tratamento",
+      "categorias": {
+        "T": "Neurotoxoplasmose",
+        "L": "Linfoma primário do SNC",
+        "J": "LEMP (vírus JC)",
+        "C": "Neurocriptococose"
+      },
+      "itens": [
+        {"texto": "Sulfadiazina + pirimetamina + ácido folínico", "cat": "T", "dica": "Tratamento empírico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Trata-se empiricamente, sem biópsia inicial", "cat": "T", "dica": "A biópsia fica para quem não responde.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Pirimetamina com toxicidade hematológica", "cat": "T", "dica": "Por isso se associa ácido folínico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Pensar nele quando não há resposta ao tratamento da toxo em 2 a 4 semanas", "cat": "L", "dica": "Diagnóstico diferencial da toxo que não melhora.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "PCR para vírus Epstein-Barr no líquor", "cat": "L", "dica": "Achado típico no LCR.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Biópsia estereotáxica", "cat": "L", "dica": "Feita após falha do tratamento empírico da toxo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "TARV + radioterapia + corticoide ou metotrexato", "cat": "L", "dica": "Tratamento.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "PCR para vírus JC no líquor", "cat": "J", "dica": "Confirma o diagnóstico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Tratamento: TARV e suporte", "cat": "J", "dica": "Cuidado com a SIR.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"texto": "Tinta da China (nanquim) positiva", "cat": "C", "dica": "Ou cultura positiva para Cryptococcus neoformans.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Pressão de abertura do líquor elevada", "cat": "C", "dica": "Hipertensão intracraniana em 50 a 75%.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Anfotericina B; sem ela, flucitosina + fluconazol em alta dose", "cat": "C", "dica": "A dupla 5-FC + fluconazol é a alternativa quando não dá para usar anfotericina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Punção lombar diária ou derivação ventriculoperitoneal", "cat": "C", "dica": "Controle da hipertensão intracraniana.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"}
+      ],
+      "quiz": [
+        {"pergunta": "Neurotoxoplasmose presumida sem melhora após 3 semanas de tratamento empírico. Próximo passo:", "opcoes": ["Biópsia, pelo diagnóstico diferencial com linfoma primário do SNC", "Trocar por anfotericina B", "Dobrar a sulfadiazina", "Suspender a TARV"], "correta": 0, "explicacao": "Sem resposta em 2 a 4 semanas: biópsia (estereotáxica), pensando em linfoma primário do SNC.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"pergunta": "Qual achado no líquor sugere linfoma primário do SNC?", "opcoes": ["PCR para vírus JC", "PCR para Epstein-Barr", "Tinta da China positiva", "Antígeno lipoarabinomanano"], "correta": 1, "explicacao": "No linfoma primário do SNC, o líquor geralmente traz PCR positivo para EBV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"pergunta": "Como se faz o diagnóstico da LEMP?", "opcoes": ["Biópsia estereotáxica obrigatória", "Cultura para fungos", "PCR para vírus JC no líquor", "Sorologia IgG para toxoplasma"], "correta": 2, "explicacao": "LEMP: LCR com PCR positivo para vírus JC.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"pergunta": "Meningite criptocócica com pressão de abertura muito elevada. Além do antifúngico, o que fazer?", "opcoes": ["Corticoide em dose alta", "Manitol isolado", "Craniotomia descompressiva", "Punção lombar diária ou DVP"], "correta": 3, "explicacao": "Tratamento: controle da HIC (DVP ou punção lombar diária) + anfotericina B. Sem anfotericina, a alternativa é 5-flucitosina + fluconazol em alta dose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"pergunta": "Qual o tratamento empírico da neurotoxoplasmose?", "opcoes": ["SMX-TMP por 7 dias", "Anfotericina B + fluconazol", "Sulfadiazina + pirimetamina + ácido folínico", "Ganciclovir"], "correta": 2, "explicacao": "Sulfadiazina + pirimetamina (toxicidade hematológica) + ácido folínico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"}
+      ],
+      "forca": [
+        {"palavra": "Tinta da China", "dica": "Coloração do líquor que mostra o fungo encapsulado", "explicacao": "Também chamada de nanquim; positiva na neurocriptococose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"palavra": "Pirimetamina", "dica": "Droga da neurotoxo com toxicidade hematológica", "explicacao": "Associada à sulfadiazina e ao ácido folínico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"palavra": "Vírus JC", "dica": "Agente cuja PCR no líquor confirma a LEMP", "explicacao": "Tratamento: TARV e suporte, com cuidado com a SIR.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"},
+        {"palavra": "Ácido folínico", "dica": "Associado ao tratamento da neurotoxo para proteger o sangue", "explicacao": "Compensa a toxicidade hematológica da pirimetamina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 8 (rodapé 296)"}
+      ]
+    },
+    {
+      "titulo": "★ Boca e esôfago: candidíase, leucoplasia, aftas, CMV e herpes",
+      "categorias": {
+        "C": "Candidíase",
+        "L": "Leucoplasia pilosa",
+        "A": "Úlcera aftosa",
+        "M": "CMV no esôfago",
+        "H": "Herpes no esôfago"
+      },
+      "itens": [
+        {"texto": "Exsudato branco que sai com a espátula, sobre base eritematosa", "cat": "C", "dica": "CAI com a espátula.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Nistatina tópica nos casos leves", "cat": "C", "dica": "Fluconazol sistêmico nos graves.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "No esôfago, concomitante com a boca: fluconazol empírico", "cat": "C", "dica": "Placas brancas sobre base eritematosa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Lesão branca que não sai com a espátula", "cat": "L", "dica": "PERSISTE.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Fica na borda lateral da língua", "cat": "L", "dica": "Localização típica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Replicação local do EBV", "cat": "L", "dica": "Vírus Epstein-Barr.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Não é pré-neoplásica e em geral não precisa de tratamento", "cat": "L", "dica": "Conduta expectante.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Dolorosa, por ativação imunoinflamatória do HIV", "cat": "A", "dica": "Úlcera da boca.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Tratada com anestésico tópico e talidomida", "cat": "A", "dica": "Tratamento citado no resumo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"texto": "Úlceras grandes e largas que ocupam toda a circunferência", "cat": "M", "dica": "Úlcera esofágica extensa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Tratar com ganciclovir e avaliar retinite", "cat": "M", "dica": "Procurar acometimento ocular.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Pequenos agrupamentos de úlceras dolorosas com vesículas", "cat": "H", "dica": "Lesões pequenas e agrupadas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"}
+      ],
+      "quiz": [
+        {"pergunta": "Lesão branca na borda lateral da língua que não sai com a espátula:", "opcoes": ["Candidíase oral", "Leucoplasia pilosa", "Úlcera aftosa", "Sarcoma de Kaposi"], "correta": 1, "explicacao": "Leucoplasia pilosa: lesão branca não removível na borda lateral da língua, por replicação local do EBV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"pergunta": "Qual a conduta na leucoplasia pilosa oral?", "opcoes": ["Em geral, não requer tratamento", "Biópsia pelo risco de câncer", "Nistatina tópica", "Fluconazol sistêmico"], "correta": 0, "explicacao": "Não é lesão pré-neoplásica e em geral não requer tratamento.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"pergunta": "Odinofagia com úlceras grandes e circunferenciais no esôfago. Agente provável:", "opcoes": ["Candida", "Herpes simples", "Citomegalovírus", "Úlcera aftosa"], "correta": 2, "explicacao": "CMV: úlceras grandes, largas, ocupando toda a circunferência. Tratar com ganciclovir e avaliar retinite.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"pergunta": "PVHIV com odinofagia e candidíase oral visível. Conduta:", "opcoes": ["Endoscopia obrigatória antes de tratar", "Nistatina tópica", "Ganciclovir", "Fluconazol sistêmico empírico"], "correta": 3, "explicacao": "Candidíase esofágica costuma ser concomitante à oral; tratamento empírico com fluconazol sistêmico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"pergunta": "Qual o tratamento das úlceras aftosas no HIV?", "opcoes": ["Aciclovir", "Anestésicos tópicos e talidomida", "Fluconazol", "Ganciclovir"], "correta": 1, "explicacao": "Úlceras aftosas: anestésicos tópicos e talidomida.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"}
+      ],
+      "forca": [
+        {"palavra": "Leucoplasia pilosa", "dica": "Lesão branca não removível na borda da língua", "explicacao": "Replicação do EBV; não é pré-neoplásica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"palavra": "Talidomida", "dica": "Droga usada nas úlceras aftosas do HIV", "explicacao": "Junto com anestésicos tópicos.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"palavra": "Nistatina", "dica": "Antifúngico tópico para candidíase oral leve", "explicacao": "Casos graves: fluconazol sistêmico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 9 (rodapé 297)"},
+        {"palavra": "Ganciclovir", "dica": "Antiviral da esofagite e da retinite por CMV", "explicacao": "Na retinite, alternativa é o foscarnet.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ]
+    },
+    {
+      "titulo": "★ Diarreia crônica no HIV",
+      "categorias": {
+        "I": "Causa infecciosa",
+        "N": "Causa neoplásica",
+        "O": "Outras causas"
+      },
+      "itens": [
+        {"texto": "Salmonella, Shigella e Yersinia", "cat": "I", "dica": "Diarreias invasivas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Campylobacter, que pode se associar a Guillain-Barré", "cat": "I", "dica": "Infecção com complicação neurológica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Cryptosporidium e Isospora", "cat": "I", "dica": "Protozoários da diarreia crônica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "MAC com CD4 abaixo de 50", "cat": "I", "dica": "Micobactéria atípica.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Clostridium após exposição a antibiótico", "cat": "I", "dica": "Relacionado ao uso de ATB.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "TB intestinal, que pode estenosar ou perfurar", "cat": "I", "dica": "Tuberculose no intestino.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "CMV e herpes simples", "cat": "I", "dica": "Vírus que causam diarreia invasiva.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Sarcoma de Kaposi intestinal", "cat": "N", "dica": "Pode ser cutâneo, intestinal e de vias aéreas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Linfoma intestinal, principalmente no íleo", "cat": "N", "dica": "Neoplasia intestinal.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Diarreia pelos próprios antirretrovirais", "cat": "O", "dica": "Causa medicamentosa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Má absorção, como deficiência de zinco", "cat": "O", "dica": "Síndrome de má absorção.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"texto": "Enteropatia perdedora de proteínas", "cat": "O", "dica": "Pode ocorrer na má absorção.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"}
+      ],
+      "quiz": [
+        {"pergunta": "PVHIV com diarreia que evolui com fraqueza ascendente. Agente que deve ser lembrado:", "opcoes": ["Salmonella", "Isospora", "Campylobacter", "Citomegalovírus"], "correta": 2, "explicacao": "Campylobacter pode se associar à síndrome de Guillain-Barré.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"pergunta": "Qual estrutura, perdida no HIV, explica a translocação bacteriana intestinal?", "opcoes": ["GALT (tecido linfoide associado ao TGI)", "Mucosa gástrica", "Vilosidades do jejuno", "Fígado"], "correta": 0, "explicacao": "O GALT forma a barreira imune da mucosa. No HIV há perda dessa barreira e aumento da translocação de bactérias e LPS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"pergunta": "O linfoma intestinal no HIV acomete principalmente:", "opcoes": ["Estômago", "Reto", "Íleo", "Duodeno"], "correta": 2, "explicacao": "Linfoma intestinal: principalmente em porção do íleo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"pergunta": "Diarreia por Clostridium na PVHIV se relaciona a:", "opcoes": ["CD4 abaixo de 50", "Uso de dolutegravir", "Sarcoma de Kaposi", "Exposição a antibiótico"], "correta": 3, "explicacao": "Clostridium = exposição a ATB. MAC é que se relaciona a CD4 < 50.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"pergunta": "Qual complicação a tuberculose intestinal pode causar?", "opcoes": ["Volvo", "Estenose ou perfuração", "Intussuscepção", "Megacólon congênito"], "correta": 1, "explicacao": "TB intestinal pode ser estenosante ou perfurativa.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"}
+      ],
+      "forca": [
+        {"palavra": "Campylobacter", "dica": "Bactéria da diarreia associada a Guillain-Barré", "explicacao": "Causa infecciosa de diarreia no HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"palavra": "Translocação bacteriana", "dica": "Passagem de bactérias e LPS pela mucosa sem barreira imune", "explicacao": "Ocorre pela perda do GALT no HIV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"},
+        {"palavra": "Zinco", "dica": "Mineral cuja deficiência aparece na má absorção do HIV", "explicacao": "Síndrome de má absorção, com possível enteropatia perdedora de proteínas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298)"}
+      ]
+    },
+    {
+      "titulo": "★ Neoplasias e citomegalovírus",
+      "categorias": {
+        "K": "Sarcoma de Kaposi",
+        "C": "Citomegalovírus (CMV)",
+        "L": "Outra neoplasia que marca AIDS"
+      },
+      "itens": [
+        {"texto": "HIV + HHV-8 formando nódulos vasculares", "cat": "K", "dica": "Herpesvírus humano tipo 8.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Lesões violáceas que não doem e não coçam", "cat": "K", "dica": "Pele e mucosas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "No pulmão: tosse seca, dispneia e derrame pleural", "cat": "K", "dica": "Derrame em 70% dos casos pulmonares.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Acomete pele, mucosas, linfonodos e TGI", "cat": "K", "dica": "Pode ser cutâneo, intestinal e em vias aéreas.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 10 (rodapé 298) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Tratamento: TARV", "cat": "K", "dica": "Conduta citada no resumo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Fundoscopia em 'queijo com ketchup'", "cat": "C", "dica": "Retinite.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Retinite com CD4 abaixo de 50, com risco de cegueira", "cat": "C", "dica": "Faixa mais baixa de CD4.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Ganciclovir ou foscarnet", "cat": "C", "dica": "Tratamento da retinite.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Colite com ulcerações: investigar retinite", "cat": "C", "dica": "Achou colite? Procurar retinite.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Colite que pode sangrar ou perfurar", "cat": "C", "dica": "Complicações intestinais.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Linfoma de Burkitt", "cat": "L", "dica": "Linfoma não Hodgkin que marca fase AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Linfoma primário do SNC", "cat": "L", "dica": "Linfoma não Hodgkin que marca fase AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"texto": "Câncer de colo uterino invasivo", "cat": "L", "dica": "O in situ não marca AIDS.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ],
+      "quiz": [
+        {"pergunta": "PVHIV com CD4 de 30 e fundoscopia em 'queijo com ketchup'. Diagnóstico:", "opcoes": ["Retinocoroidite por toxoplasma", "Retinite por CMV", "Retinopatia diabética", "Endoftalmite por Candida"], "correta": 1, "explicacao": "Retinite por CMV: 'queijo com ketchup', CD4 < 50, risco de cegueira. Tratar com ganciclovir ou foscarnet.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "Colonoscopia mostra colite ulcerada por CMV. O que investigar em seguida?", "opcoes": ["Retinite", "Sarcoma de Kaposi", "Linfoma de Burkitt", "Criptococose"], "correta": 0, "explicacao": "Achou colite por CMV? Investigar retinite.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "O sarcoma de Kaposi está associado a qual vírus?", "opcoes": ["Epstein-Barr", "HPV", "Citomegalovírus", "HHV-8"], "correta": 3, "explicacao": "Sarcoma de Kaposi: HIV + HHV-8, formando nódulos vasculares.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "Segundo o resumo, qual o tratamento do sarcoma de Kaposi?", "opcoes": ["Excisão cirúrgica", "Ganciclovir", "TARV", "Talidomida"], "correta": 2, "explicacao": "Tratamento: TARV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"pergunta": "Qual destas NÃO marca a fase AIDS?", "opcoes": ["Linfoma de Burkitt", "Câncer de colo uterino in situ", "Sarcoma de Kaposi", "Linfoma primário do SNC"], "correta": 1, "explicacao": "Marcam AIDS: LNH (primário do SNC, Burkitt, linfoblástico), Kaposi e câncer de colo invasivo. O in situ é da fase sintomática precoce.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 3 (rodapé 291) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ],
+      "forca": [
+        {"palavra": "Queijo com ketchup", "dica": "Aspecto da fundoscopia na retinite por CMV", "explicacao": "CD4 < 50; ganciclovir ou foscarnet.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"palavra": "Foscarnet", "dica": "Alternativa ao ganciclovir na retinite por CMV", "explicacao": "Tratamento da retinite.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"},
+        {"palavra": "Burkitt", "dica": "Linfoma não Hodgkin que marca a fase AIDS", "explicacao": "Junto com o primário do SNC e o linfoblástico.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 11 (rodapé 299)"}
+      ]
+    },
+    {
+      "titulo": "Profilaxias: primárias, PEP e PrEP",
+      "categorias": {
+        "I": "Profilaxia primária (infecção oportunista)",
+        "E": "PEP (pós-exposição)",
+        "R": "PrEP (pré-exposição)"
+      },
+      "itens": [
+        {"texto": "CD4 < 200, candidíase oral ou febre prolongada: SMX-TMP", "cat": "I", "dica": "Profilaxia da pneumocistose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "CD4 < 100 com IgG para toxo positiva: SMX-TMP", "cat": "I", "dica": "Profilaxia da neurotoxoplasmose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "CD4 < 50: azitromicina e fundoscopia", "cat": "I", "dica": "MAC e rastreio de CMV.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "CD4 < 150 em área hiperendêmica: itraconazol", "cat": "I", "dica": "Profilaxia da histoplasmose.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Ideal em até 2 horas; no máximo em 72 horas", "cat": "E", "dica": "Prazo de início.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "TDF + 3TC + DTG por 28 dias", "cat": "E", "dica": "Esquema padrão.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Gestante mantém o esquema padrão", "cat": "E", "dica": "Sem troca na gestação.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Exposto já é HIV positivo (mesmo com fonte negativa): TARV, não PEP", "cat": "E", "dica": "Quem já tem a infecção trata; PEP é para o exposto negativo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Saliva, vômito, fezes e urina sem sangue visível não são de risco", "cat": "E", "dica": "Fluidos geralmente não contaminantes.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "TDF + entricitabina, 1 comprimido por dia", "cat": "R", "dica": "Uso contínuo enquanto houver risco.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Sexo anal receptivo: protege após 7 dias de uso", "cat": "R", "dica": "Tempo para proteção eficaz.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Sexo vaginal ou anal insertivo: protege após 20 dias de uso", "cat": "R", "dica": "Vale para a relação vaginal e para quem penetra no sexo anal.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Teste de HIV a cada 3 meses", "cat": "R", "dica": "Seguimento, que pode ser por telemedicina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"texto": "Parceiro sorodiferente de PVHIV", "cat": "R", "dica": "População elegível.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"}
+      ],
+      "quiz": [
+        {"pergunta": "Acidente com agulha há 50 horas, fonte de sorologia desconhecida, profissional HIV negativo. Conduta:", "opcoes": ["Não há mais indicação de profilaxia", "Iniciar PEP por 28 dias", "Iniciar PrEP contínua", "Apenas sorologia em 3 meses"], "correta": 1, "explicacao": "Prazo da PEP: ideal até 2 horas, máximo 72 horas. Fonte positiva ou desconhecida com exposto negativo: PEP por 28 dias.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"pergunta": "Qual o esquema da PrEP oral?", "opcoes": ["TDF + entricitabina, 1 comprimido ao dia", "TDF + 3TC + DTG por 28 dias", "AZT + 3TC", "Dolutegravir isolado"], "correta": 0, "explicacao": "PrEP: tenofovir 300 mg + entricitabina 200 mg, 1 comprimido ao dia, enquanto houver risco.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"pergunta": "Mulher em PrEP diária para proteção no sexo vaginal está protegida após:", "opcoes": ["2 horas", "7 dias", "20 dias", "28 dias"], "correta": 2, "explicacao": "Sexo vaginal ou inserção anal: 20 dias consecutivos. Anal receptivo: 7 dias.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"pergunta": "CD4 de 80 e IgG para toxoplasma positivo. Qual profilaxia primária?", "opcoes": ["Sulfadiazina", "Pirimetamina isolada", "Azitromicina", "SMX-TMP"], "correta": 3, "explicacao": "CD4 < 100 + IgG toxo positivo: SMX-TMP (Bactrim).", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"pergunta": "Sem sangue visível, qual destes fluidos NÃO é considerado de risco para PEP?", "opcoes": ["Líquor", "Urina", "Líquido pleural", "Leite materno"], "correta": 1, "explicacao": "Não contaminantes (exceto com sangue): saliva, escarro, vômito, lágrimas, fezes e urina.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"pergunta": "Após exposição sexual, a fonte tem teste rápido negativo, mas o teste rápido da pessoa exposta é reagente. Conduta:", "opcoes": ["Iniciar PEP por 28 dias", "Não fazer nada, pois a fonte é negativa", "Iniciar TARV, pois o exposto já vive com HIV", "Iniciar PrEP"], "correta": 2, "explicacao": "Se quem foi exposto já é HIV positivo, a infecção é prévia: inicia-se a TARV, e não a PEP.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"}
+      ],
+      "forca": [
+        {"palavra": "Itraconazol", "dica": "Profilaxia da histoplasmose em área hiperendêmica", "explicacao": "Com CD4 < 150.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"palavra": "Azitromicina", "dica": "Profilaxia do MAC com CD4 abaixo de 50", "explicacao": "MAC = MACrolídeo.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 7 (rodapé 295) | PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"},
+        {"palavra": "Entricitabina", "dica": "Droga que acompanha o tenofovir na PrEP", "explicacao": "TDF 300 mg + FTC 200 mg, 1 comprimido ao dia.", "fonte": "PDF 'REVISAO - RESUMO UNIFICADO CM (HIV)' · pág. 12 (rodapé 300)"}
+      ]
+    }
+  ]
+}
