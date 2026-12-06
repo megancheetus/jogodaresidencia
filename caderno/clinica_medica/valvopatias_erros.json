@@ -1,0 +1,183 @@
+{
+  "titulo": "Valvopatias - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "★ Curva de pressão arterial invasiva e bulhas (caiu 1x SES-PE)",
+      "categorias": { "S": "Sístole", "D": "Diástole" },
+      "itens": [
+        { "texto": "Subida da curva arterial: ejeção do ventrículo esquerdo", "cat": "S", "dica": "É o ventrículo ejetando sangue na artéria.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "texto": "Pico da curva arterial = pressão sistólica", "cat": "S", "dica": "O pico vem antes da incisura dicrótica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "texto": "Rampa da curva em que o sangue escoa para a periferia", "cat": "D", "dica": "Vem depois da incisura: é a rampa diastólica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "texto": "Ponto mais baixo da curva arterial", "cat": "D", "dica": "É a pressão diastólica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "texto": "Fase que termina na incisura dicrótica", "cat": "S", "dica": "A incisura marca o fim da sístole e o início da diástole.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "texto": "Fase que começa logo depois da incisura dicrótica", "cat": "D", "dica": "Incisura corta a curva ao meio: sístole antes, diástole depois.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "texto": "Fase que começa com B1 (fecham mitral e tricúspide)", "cat": "S", "dica": "B1 marca o início da sístole.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "texto": "Fase que termina com B2 (fecham aórtica e pulmonar)", "cat": "S", "dica": "B2 marca o fim da sístole, no mesmo momento da incisura dicrótica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" }
+      ],
+      "quiz": [
+        { "pergunta": "Na curva de pressão arterial invasiva da figura, qual número marca a incisura dicrótica (fechamento da valva aórtica)?", "imagem": "caderno/imagens/curva_pressao_arterial_invasiva.jpg", "manter_ordem": true, "opcoes": ["1", "2", "3", "4", "5", "6"], "correta": 3, "explicacao": "O 4 é a incisura (nó) dicrótica: pequena deflexão depois do pico sistólico, que representa o fechamento da valva aórtica e marca o fim da sístole e o início da diástole. 1 = subida sistólica, 2 = pico sistólico, 3 = descida sistólica, 5 = rampa diastólica, 6 = pressão diastólica final.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026) e imagem 'Valvopatias1'" },
+        { "pergunta": "Na curva de pressão arterial invasiva da figura, qual número marca o pico sistólico (pressão sistólica)?", "imagem": "caderno/imagens/curva_pressao_arterial_invasiva.jpg", "manter_ordem": true, "opcoes": ["1", "2", "3", "4", "5", "6"], "correta": 1, "explicacao": "O 2 é o pico sistólico, a maior pressão da sístole ventricular. O pico vem antes da incisura dicrótica (4).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026) e imagem 'Valvopatias1'" },
+        { "pergunta": "Na curva de pressão arterial invasiva da figura, qual número marca a rampa diastólica (o sangue escoa para a periferia)?", "imagem": "caderno/imagens/curva_pressao_arterial_invasiva.jpg", "manter_ordem": true, "opcoes": ["1", "2", "3", "4", "5", "6"], "correta": 4, "explicacao": "O 5 é a rampa diastólica: depois da incisura dicrótica (4), a pressão cai enquanto o sangue escoa para a periferia, até a pressão diastólica final (6).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026) e imagem 'Valvopatias1'" },
+        { "pergunta": "A incisura dicrótica da curva de pressão arterial invasiva corresponde a:", "opcoes": ["Fechamento da valva mitral", "Abertura da valva aórtica", "Fechamento da valva aórtica", "Contração atrial"], "correta": 2, "explicacao": "A curva é registrada na artéria, então só registra a valva entre o ventrículo e a artéria: a aórtica. A mitral fica entre átrio e ventrículo e não aparece nessa curva.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "pergunta": "As valvas aórtica e pulmonar são classificadas como:", "opcoes": ["Semilunares (ventrículo → artéria)", "Ventriculoatriais", "Atrioventriculares", "Venoatriais"], "correta": 0, "explicacao": "Aórtica e pulmonar são semilunares, entre ventrículo e artéria. Chamá-las de \"ventriculoatriais\" está errado (era o erro do material).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "pergunta": "A incisura dicrótica acontece no mesmo momento de qual evento da ausculta?", "opcoes": ["B1", "B3", "B4", "B2"], "correta": 3, "explicacao": "B2 = fechamento da aórtica e da pulmonar = fim da sístole, mesmo momento da incisura dicrótica. B1 é o fechamento da mitral e da tricúspide (início da sístole).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" }
+      ],
+      "forca": [
+        { "palavra": "Incisura dicrótica", "dica": "Pequena deflexão da curva arterial depois do pico, que marca o fechamento da aórtica", "explicacao": "Incisura dicrótica = B2 = aórtica fechando. Sístole antes, diástole depois.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "palavra": "Semilunares", "dica": "Tipo das valvas aórtica e pulmonar (ventrículo → artéria)", "explicacao": "Aórtica e pulmonar são semilunares; mitral e tricúspide ficam entre átrio e ventrículo.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" },
+        { "palavra": "Aórtica", "dica": "Valva cujo fechamento aparece na curva de pressão arterial", "explicacao": "A curva é da artéria, então a valva é a aórtica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q01 SES-PE 2026)" }
+      ]
+    },
+    {
+      "titulo": "★ Anatomia do coração e do pericárdio (caiu 1x SES-PE)",
+      "categorias": { "P": "Pericárdio", "A": "Posição das câmaras", "V": "Drenagem venosa e valvas" },
+      "itens": [
+        { "texto": "Camada mais externa: saco resistente", "cat": "P", "dica": "É o pericárdio fibroso.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Seroso parietal, grudado no fibroso", "cat": "P", "dica": "Fibroso e seroso parietal ficam colados por fora.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Espaço virtual com pouco líquido", "cat": "P", "dica": "É a cavidade pericárdica, no meio do \"sanduíche\".", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Seroso visceral (epicárdio), grudado no coração", "cat": "P", "dica": "Camada mais interna; é praticamente insensível.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Inervado pelo frênico (C3–C5)", "cat": "P", "dica": "Igual ao diafragma; não são os nervos torácicos.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Dor irradia para o ombro e a borda do trapézio", "cat": "P", "dica": "Dor da pericardite, pela inervação frênica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Ventrículo direito é a câmara mais anterior", "cat": "A", "dica": "Fica atrás do esterno.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Câmara mais atingida em trauma penetrante anterior", "cat": "A", "dica": "É a mais anterior: ventrículo direito.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Átrio esquerdo é a câmara mais posterior", "cat": "A", "dica": "Encosta no esôfago.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Quando aumentado, comprime o esôfago", "cat": "A", "dica": "Átrio esquerdo, a câmara mais posterior.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Seio coronário desemboca no átrio direito", "cat": "V", "dica": "Entre o óstio da veia cava inferior e o óstio da valva tricúspide.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Valva do seio coronário: de Tebésio", "cat": "V", "dica": "A da veia cava inferior é a de Eustáquio.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "texto": "Valva da veia cava inferior: de Eustáquio", "cat": "V", "dica": "A do seio coronário é a de Tebésio.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" }
+      ],
+      "quiz": [
+        { "pergunta": "O pericárdio é inervado por:", "opcoes": ["Nervos torácicos", "Nervo vago", "Nervo frênico (C3–C5)", "Nervos intercostais"], "correta": 2, "explicacao": "O pericárdio é inervado pelo frênico (C3–C5), como o diafragma. A alternativa dos nervos torácicos era a incorreta da questão.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "pergunta": "Qual a ordem das camadas do pericárdio, de fora para dentro?", "opcoes": ["Fibroso, seroso parietal, cavidade pericárdica, seroso visceral", "Seroso parietal, fibroso, cavidade pericárdica, seroso visceral", "Fibroso, seroso visceral, cavidade pericárdica, seroso parietal", "Seroso visceral, cavidade pericárdica, seroso parietal, fibroso"], "correta": 0, "explicacao": "Sanduíche: fibroso + seroso parietal colados por fora, cavidade no meio, seroso visceral (epicárdio) grudado no coração.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "pergunta": "Qual é a câmara cardíaca mais posterior, que encosta no esôfago?", "opcoes": ["Ventrículo direito", "Átrio direito", "Ventrículo esquerdo", "Átrio esquerdo"], "correta": 3, "explicacao": "Ventrículo direito na frente (atrás do esterno), átrio esquerdo atrás (encostado no esôfago; quando aumentado, comprime o esôfago).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "pergunta": "Onde desemboca o seio coronário?", "opcoes": ["Entre a veia cava inferior e a sua válvula", "No átrio direito, entre o óstio da veia cava inferior e o óstio da valva tricúspide", "No átrio esquerdo, junto às veias pulmonares", "Na veia cava superior"], "correta": 1, "explicacao": "O seio coronário desemboca no átrio direito, entre o óstio da veia cava inferior e o óstio da tricúspide. \"Entre a veia cava inferior e a sua válvula\" estava errado no material.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "pergunta": "A dor da pericardite irradia tipicamente para:", "opcoes": ["Mandíbula", "Ombro e borda do trapézio", "Região epigástrica", "Face medial do braço esquerdo"], "correta": 1, "explicacao": "Pela inervação frênica, a dor da pericardite irradia para o ombro e a borda do trapézio. O epicárdio é praticamente insensível.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" }
+      ],
+      "forca": [
+        { "palavra": "Frênico", "dica": "Nervo (C3–C5) que inerva o pericárdio e o diafragma", "explicacao": "\"C3, C4, C5 mantêm o diafragma vivo\", e o pericárdio também.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "palavra": "Tebésio", "dica": "Epônimo da valva do seio coronário", "explicacao": "Valva do seio coronário = de Tebésio; da veia cava inferior = de Eustáquio.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "palavra": "Eustáquio", "dica": "Epônimo da valva da veia cava inferior", "explicacao": "Valva da veia cava inferior = de Eustáquio; do seio coronário = de Tebésio.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" },
+        { "palavra": "Epicárdio", "dica": "Outro nome do seroso visceral, praticamente insensível", "explicacao": "Camada mais interna do pericárdio, grudada no coração.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q02 SES-PE 2024)" }
+      ]
+    },
+    {
+      "titulo": "Anticoagulação na gestante com prótese valvar mecânica",
+      "categorias": { "H": "Heparina", "V": "Varfarina" },
+      "itens": [
+        { "texto": "1º trimestre (6–12 semanas) no esquema clássico", "cat": "H", "dica": "Para evitar embriopatia.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Do 2º trimestre até 36 semanas", "cat": "V", "dica": "\"Heparina, varfarina, heparina\": varfarina no meio.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "A partir de 36 semanas", "cat": "H", "dica": "Heparina nas pontas.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Forma EV não fracionada, suspensa poucas horas antes do parto", "cat": "H", "dica": "Troca feita perto do parto.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Dose ajustada pelo anti-Xa", "cat": "H", "dica": "Enoxaparina no 1º trimestre.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Protege melhor a prótese mecânica contra trombose", "cat": "V", "dica": "Por isso é usada no meio da gestação.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Causa hipoplasia nasal e epífises pontilhadas", "cat": "V", "dica": "Embriopatia quando usada entre 6 e 12 semanas.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Perto do parto, atravessa a placenta e o feto pode ter hemorragia intracraniana", "cat": "V", "dica": "\"Perto do parto = feto sangra.\"", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Demora para ser revertida", "cat": "V", "dica": "Mais um motivo para não usá-la no fim da gestação.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "texto": "Pela ESC e AHA/ACC, aceitável no 1º trimestre se dose ≤ 5 mg/dia", "cat": "V", "dica": "Risco de embriopatia baixo nessa dose; protege melhor a prótese.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" }
+      ],
+      "quiz": [
+        { "pergunta": "No esquema clássico de anticoagulação da gestante com prótese valvar mecânica, qual a sequência?", "opcoes": ["Varfarina no 1º trimestre, heparina até 36 semanas, varfarina até o parto", "Heparina a gestação inteira, sem varfarina", "Heparina no 1º trimestre, varfarina até 36 semanas, heparina a partir de 36 semanas", "Heparina no 1º trimestre, varfarina até o parto"], "correta": 2, "explicacao": "\"Heparina, varfarina, heparina\": heparina nas pontas (6–12 semanas e a partir de 36 semanas), varfarina no meio. Varfarina no fim da gestação foi o erro da questão.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "pergunta": "Qual o principal risco da varfarina no 1º trimestre?", "opcoes": ["Embriopatia (malformação)", "Sangramento fetal", "Trombose da prótese", "Descolamento de placenta"], "correta": 0, "explicacao": "No 1º trimestre o risco é a embriopatia. O sangramento fetal é o risco perto do parto.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "pergunta": "A embriopatia varfarínica (6–12 semanas) se caracteriza por:", "opcoes": ["Fenda palatina e cardiopatia", "Microcefalia e catarata", "Defeito de tubo neural", "Hipoplasia nasal e epífises pontilhadas"], "correta": 3, "explicacao": "Varfarina no 1º trimestre = nariz achatado (hipoplasia nasal) + epífises pontilhadas.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "pergunta": "Por que não usar varfarina perto do parto?", "opcoes": ["Porque causa embriopatia", "Porque atravessa a placenta, o feto pode ter hemorragia intracraniana no parto e ela demora para ser revertida", "Porque protege pouco a prótese mecânica", "Porque inibe a contração uterina"], "correta": 1, "explicacao": "Perto do parto, a varfarina atravessa a placenta (feto sangra) e demora para ser revertida. Por isso troca-se para heparina não fracionada EV, suspensa poucas horas antes.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "pergunta": "Qual situação tem o maior risco de trombose na gestação?", "opcoes": ["Prótese aórtica biológica", "Prótese mitral mecânica", "Prolapso da valva mitral", "Prótese mitral biológica"], "correta": 1, "explicacao": "Prótese mitral mecânica é a situação de maior risco de trombose na gestação.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" }
+      ],
+      "forca": [
+        { "palavra": "Embriopatia", "dica": "Principal risco da varfarina entre 6 e 12 semanas", "explicacao": "Hipoplasia nasal e epífises pontilhadas.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "palavra": "Epífises pontilhadas", "dica": "Achado ósseo da embriopatia varfarínica", "explicacao": "Junto com a hipoplasia nasal.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "palavra": "Hipoplasia nasal", "dica": "\"Nariz achatado\" da embriopatia por varfarina", "explicacao": "Junto com as epífises pontilhadas.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" },
+        { "palavra": "Anti-Xa", "dica": "Exame que guia a dose de enoxaparina na gestante com prótese", "explicacao": "No 1º trimestre: enoxaparina com dose ajustada pelo anti-Xa, ou heparina não fracionada.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q03 USP-SP 2023)" }
+      ]
+    },
+    {
+      "titulo": "Insuficiência aórtica crônica: sobrecarga de volume x pressão",
+      "categorias": { "V": "Sobrecarga de volume", "P": "Sobrecarga de pressão" },
+      "itens": [
+        { "texto": "Insuficiência aórtica", "cat": "V", "dica": "Parte do sangue ejetado volta pela valva.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2-3 (Q06 USP-RP 2026)" },
+        { "texto": "Insuficiência mitral", "cat": "V", "dica": "As insuficiências são sobrecarga de volume.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2-3 (Q06 USP-RP 2026)" },
+        { "texto": "Estenose aórtica", "cat": "P", "dica": "A parede engrossa contra a obstrução.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "texto": "Hipertensão arterial", "cat": "P", "dica": "Hipertrofia concêntrica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "texto": "Hipertrofia excêntrica", "cat": "V", "dica": "Volume = excêntrica (dilata).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "texto": "Hipertrofia concêntrica", "cat": "P", "dica": "Pressão = concêntrica (engrossa).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "texto": "Ventrículo esquerdo dilata", "cat": "V", "dica": "Volume = excêntrica (dilata).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "texto": "Parede engrossa, cavidade normal ou pequena", "cat": "P", "dica": "Pressão = concêntrica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "texto": "Volume ejetado total aumenta", "cat": "V", "dica": "Parte dele volta pela valva; o que cai é o volume efetivo.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2-3 (Q06 USP-RP 2026)" },
+        { "texto": "Ictus desviado para baixo e para a esquerda, amplo", "cat": "V", "dica": "Sinal de ventrículo dilatado.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" }
+      ],
+      "quiz": [
+        { "pergunta": "Sopro diastólico aspirativo em decrescendo na borda esternal esquerda (3º–4º espaço intercostal) sugere:", "opcoes": ["Insuficiência mitral", "Estenose aórtica", "Insuficiência aórtica", "Estenose mitral"], "correta": 2, "explicacao": "A pista é o momento do sopro: diastólico em decrescendo na borda esternal esquerda é insuficiência aórtica. A insuficiência mitral tem sopro sistólico no ápice.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2-3 (Q06 USP-RP 2026)" },
+        { "pergunta": "Paciente com PA 152x76, ictus desviado para baixo e para a esquerda e pulso em martelo d'água. A pressão de pulso alargada faz pensar em:", "opcoes": ["Insuficiência aórtica", "Estenose aórtica", "Cardiomiopatia hipertrófica", "Prolapso da valva mitral"], "correta": 0, "explicacao": "Pressão de pulso ampla (sistólica alta, diastólica baixa) e pulso em martelo d'água são pistas de insuficiência aórtica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "pergunta": "Na insuficiência aórtica crônica, o que acontece com o volume ejetado?", "opcoes": ["O volume ejetado total cai", "O volume ejetado total e o efetivo aumentam", "Nada muda, só a pressão", "O volume ejetado total aumenta, mas o volume efetivo que segue adiante cai"], "correta": 3, "explicacao": "Sobrecarga de volume: o VE dilata e o volume ejetado total aumenta, porque parte dele volta pela valva. O que cai é o volume efetivo.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 2 (Q06 USP-RP 2026)" },
+        { "pergunta": "Por que pode haver sopro sistólico no foco aórtico na insuficiência aórtica?", "opcoes": ["Por estenose aórtica associada obrigatória", "Por fluxo: grande volume passando pela valva", "Por insuficiência mitral funcional", "Por obstrução dinâmica da via de saída"], "correta": 1, "explicacao": "É um sopro sistólico de fluxo, pelo grande volume que passa pela valva aórtica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "pergunta": "Qual tipo de hipertrofia ocorre na estenose aórtica?", "opcoes": ["Excêntrica, com cavidade dilatada", "Concêntrica, com cavidade normal ou pequena", "Excêntrica, com parede fina", "Não há hipertrofia"], "correta": 1, "explicacao": "Sobrecarga de pressão (estenose aórtica, hipertensão): a parede engrossa, hipertrofia concêntrica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" }
+      ],
+      "forca": [
+        { "palavra": "Martelo d'água", "dica": "Tipo de pulso da insuficiência aórtica", "explicacao": "Junto com a pressão de pulso ampla.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "palavra": "Excêntrica", "dica": "Hipertrofia da sobrecarga de volume (o ventrículo dilata)", "explicacao": "Volume = excêntrica (dilata). Pressão = concêntrica (engrossa).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "palavra": "Concêntrica", "dica": "Hipertrofia da sobrecarga de pressão (a parede engrossa)", "explicacao": "Estenose aórtica e hipertensão.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" },
+        { "palavra": "Pressão de pulso", "dica": "Diferença entre sistólica e diastólica, alargada na insuficiência aórtica", "explicacao": "Pressão de pulso alargada = pense em insuficiência aórtica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q06 USP-RP 2026)" }
+      ]
+    },
+    {
+      "titulo": "Bulhas: B3, B4, estalido de abertura e ruflar",
+      "categorias": { "A": "B3", "B": "B4", "E": "Estenose mitral (estalido / ruflar)" },
+      "itens": [
+        { "texto": "Início da diástole (protodiastólica)", "cat": "A", "dica": "Vem logo depois de B2.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Fim da diástole (telediastólica / pré-sistólica)", "cat": "B", "dica": "Vem logo antes de B1.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Enchimento rápido encontrando ventrículo dilatado", "cat": "A", "dica": "Ventrículo \"frouxo\".", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Contração atrial contra ventrículo rígido", "cat": "B", "dica": "Ventrículo \"duro\".", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Normal em crianças, jovens e gestantes", "cat": "A", "dica": "A bulha do ventrículo \"frouxo\".", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Patológica na insuficiência cardíaca com ventrículo dilatado e nas insuficiências valvares", "cat": "A", "dica": "Sobrecarga de volume.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Patológica na hipertensão, estenose aórtica, cardiomiopatia hipertrófica e isquemia", "cat": "B", "dica": "Ventrículo rígido.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Não existe na fibrilação atrial", "cat": "B", "dica": "Depende da contração atrial.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Estalido logo depois de B2", "cat": "E", "dica": "Estalido de abertura.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Sopro mesodiastólico grave em \"rolar de tambor\"", "cat": "E", "dica": "É o ruflar: sopro, não bulha.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "texto": "Reforço pré-sistólico que some na fibrilação atrial", "cat": "E", "dica": "Reforço do ruflar pela contração atrial.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" }
+      ],
+      "quiz": [
+        { "pergunta": "Ruído débil e curto, no fim da diástole, logo antes de B1, causado pela contração atrial contra um ventrículo rígido. Trata-se de:", "opcoes": ["Ruflar diastólico", "B3", "B4", "Estalido de abertura"], "correta": 2, "explicacao": "B4: fim da diástole, contração atrial contra ventrículo rígido. O ruflar também tem reforço no fim da diástole, mas é sopro e sempre patológico, não um ruído curto.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "pergunta": "Sobre o ruflar diastólico da estenose mitral, é correto:", "opcoes": ["É um sopro contínuo", "É uma bulha, como B3 e B4", "É um sopro sistólico em diamante", "É um sopro mesodiastólico grave, com reforço pré-sistólico que some na fibrilação atrial"], "correta": 3, "explicacao": "O ruflar não é sopro contínuo: é mesodiastólico, grave, em \"rolar de tambor\", com reforço pré-sistólico que some na fibrilação atrial.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "pergunta": "Paciente em fibrilação atrial. Qual destes achados não pode estar presente?", "opcoes": ["B4", "B3", "Sopro sistólico", "Estalido de abertura"], "correta": 0, "explicacao": "Fibrilação atrial = sem B4, porque não há contração atrial.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "pergunta": "Em qual destes pacientes a B3 pode ser normal?", "opcoes": ["Idoso hipertenso", "Gestante", "Paciente com estenose aórtica", "Paciente com cardiomiopatia hipertrófica"], "correta": 1, "explicacao": "B3 é normal em crianças, jovens e gestantes. Hipertensão, estenose aórtica e cardiomiopatia hipertrófica são causas de B4.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "pergunta": "B3 está ligada a ventrículo ___; B4, a ventrículo ___.", "opcoes": ["Rígido; dilatado", "Hipertrófico; dilatado", "Dilatado (frouxo); rígido (duro)", "Normal; dilatado"], "correta": 2, "explicacao": "B3 = ventrículo frouxo (dilatado). B4 = ventrículo duro (rígido).", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" }
+      ],
+      "forca": [
+        { "palavra": "Ruflar", "dica": "Sopro mesodiastólico em \"rolar de tambor\" da estenose mitral", "explicacao": "É sopro, não bulha.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "palavra": "Estalido de abertura", "dica": "Ruído da estenose mitral logo depois de B2", "explicacao": "Início da diástole, na estenose mitral.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" },
+        { "palavra": "Contração atrial", "dica": "Causa da B4 e do reforço pré-sistólico do ruflar", "explicacao": "Por isso a B4 e o reforço pré-sistólico somem na fibrilação atrial.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q07 SES-GO 2026)" }
+      ]
+    },
+    {
+      "titulo": "Manobras: cardiomiopatia hipertrófica e prolapso mitral",
+      "categorias": { "C": "Cardiomiopatia hipertrófica obstrutiva", "P": "Prolapso da valva mitral", "E": "Estenose aórtica" },
+      "itens": [
+        { "texto": "Jovem com síncope ao esforço", "cat": "C", "dica": "Perfil típico, com dispneia, palpitações ou dor torácica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "texto": "Causa importante de morte súbita em atletas", "cat": "C", "dica": "Jovem + síncope ao esforço.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "texto": "Ventrículo menor aproxima septo e mitral e aumenta a obstrução", "cat": "C", "dica": "\"Coração vazio, obstrução maior.\"", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "texto": "Sopro diminui com handgrip", "cat": "C", "dica": "Handgrip aumenta a resistência periférica; insuficiência mitral e aórtica aumentam.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "texto": "Clique mesossistólico + sopro telessistólico no foco mitral", "cat": "P", "dica": "Ausculta clássica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "texto": "Mulher jovem ou de meia-idade, geralmente com evolução benigna", "cat": "P", "dica": "Sintomas inespecíficos: palpitações, dor torácica atípica, tontura, ansiedade.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "texto": "Clique mais precoce com Valsalva ou ao ficar de pé", "cat": "P", "dica": "Ventrículo menor: clique mais precoce e sopro mais longo.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "texto": "Clique mais tardio ao agachar", "cat": "P", "dica": "Ventrículo maior: clique mais tardio e sopro mais curto.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "texto": "Assintomático: só observação e ecocardiograma periódico", "cat": "P", "dica": "Com sintomas, betabloqueador.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "texto": "Com insuficiência mitral grave: cirurgia, de preferência plástica da valva", "cat": "P", "dica": "Reparo da valva.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "texto": "Obstrução fixa: sopro sistólico em diamante que diminui com Valsalva", "cat": "E", "dica": "Sopro parecido com o da cardiomiopatia hipertrófica, mas segue a regra geral.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" }
+      ],
+      "quiz": [
+        { "pergunta": "Jovem com síncope ao esforço e sopro sistólico que aumenta com a manobra de Valsalva. Qual o diagnóstico mais provável?", "opcoes": ["Estenose aórtica", "Insuficiência mitral", "Cardiomiopatia hipertrófica obstrutiva", "Comunicação interventricular"], "correta": 2, "explicacao": "Valsalva diminui o retorno venoso e quase todos os sopros diminuem. Na cardiomiopatia hipertrófica obstrutiva, ventrículo menor = mais obstrução, e o sopro aumenta. Na estenose aórtica a obstrução é fixa e o sopro diminui.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "pergunta": "Quais sopros aumentam com Valsalva e ao ficar de pé?", "opcoes": ["Estenose aórtica e insuficiência mitral", "Cardiomiopatia hipertrófica e prolapso da valva mitral", "Insuficiência aórtica e insuficiência mitral", "Estenose mitral e insuficiência tricúspide"], "correta": 1, "explicacao": "Valsalva e ficar de pé aumentam só dois sopros: cardiomiopatia hipertrófica e prolapso mitral.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "pergunta": "Mulher jovem com prolapso da valva mitral, ritmo regular, com palpitações, dor torácica e tontura. Qual o tratamento?", "opcoes": ["Apenas observação", "Digital", "Plástica da valva mitral", "Betabloqueador"], "correta": 3, "explicacao": "Observação só basta no prolapso assintomático. Com sintomas adrenérgicos, betabloqueador. Digital é só para controle de frequência na fibrilação atrial; cirurgia, na insuficiência mitral grave.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "pergunta": "A inspiração profunda (manobra de Rivero-Carvalho) aumenta qual sopro?", "opcoes": ["Insuficiência tricúspide", "Insuficiência mitral", "Estenose aórtica", "Cardiomiopatia hipertrófica"], "correta": 0, "explicacao": "Rivero-Carvalho aumenta os sopros do lado direito, como a insuficiência tricúspide.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "pergunta": "Agachar e elevar as pernas fazem o quê com o sopro da cardiomiopatia hipertrófica obstrutiva?", "opcoes": ["Aumentam o sopro", "Diminuem o sopro", "Não alteram", "Transformam em sopro diastólico"], "correta": 1, "explicacao": "Agachar e elevar as pernas aumentam o retorno venoso: o ventrículo fica maior, a obstrução diminui e o sopro da cardiomiopatia hipertrófica diminui. Os outros sopros aumentam.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "pergunta": "No prolapso da valva mitral, a manobra de Valsalva faz:", "opcoes": ["Clique mais tardio e sopro mais curto", "Desaparecer o clique", "Clique mais precoce e sopro mais longo", "Sopro passar a ser diastólico"], "correta": 2, "explicacao": "Ventrículo menor (Valsalva, ficar de pé): clique mais precoce e sopro mais longo. Ventrículo maior (agachar): clique mais tardio e sopro mais curto.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" }
+      ],
+      "forca": [
+        { "palavra": "Betabloqueador", "dica": "Tratamento do prolapso mitral com palpitações e dor torácica", "explicacao": "Alivia os sintomas adrenérgicos. Sem sintomas, só acompanhar.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q10 ICC-CE 2026)" },
+        { "palavra": "Valsalva", "dica": "Manobra que diminui o retorno venoso e aumenta o sopro da cardiomiopatia hipertrófica", "explicacao": "Também deixa o clique do prolapso mais precoce.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "palavra": "Handgrip", "dica": "Apertar a mão: aumenta a resistência periférica", "explicacao": "Diminui o sopro da cardiomiopatia hipertrófica; aumenta os de insuficiência mitral e aórtica.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" },
+        { "palavra": "Rivero-Carvalho", "dica": "Manobra de inspiração profunda que aumenta sopros do lado direito", "explicacao": "Aumenta, por exemplo, o sopro da insuficiência tricúspide.", "fonte": "Caderno de erros 'Valvulopatias' · pág. 3 (Q09 UEPA 2026)" }
+      ]
+    }
+  ]
+}

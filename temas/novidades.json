@@ -1,5 +1,17 @@
 [
   {
+    "data": "2026-12-06",
+    "area": "clinica_medica",
+    "titulo": "Caderno de erros: Trombectomia no AVC",
+    "texto": "2 blocos: siglas e escalas (ACI/M1, ASPECTS, NIHSS, mRS, PC-ASPECTS) e indicações de trombectomia por janela de tempo."
+  },
+  {
+    "data": "2026-12-06",
+    "area": "clinica_medica",
+    "titulo": "Caderno de erros: Valvopatias",
+    "texto": "6 blocos: curva de pressão arterial invasiva (com quiz de figura), anatomia do pericárdio, anticoagulação na gestante com prótese mecânica, insuficiência aórtica, bulhas B3 e B4, e manobras na cardiomiopatia hipertrófica e no prolapso mitral."
+  },
+  {
     "data": "2026-12-05",
     "area": "clinica_medica",
     "titulo": "Novo tema: HIV/AIDS",

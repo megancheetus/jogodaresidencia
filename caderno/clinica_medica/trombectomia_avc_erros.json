@@ -1,0 +1,67 @@
+{
+  "titulo": "Trombectomia Mecânica no AVC - Caderno de Erros (SES-PE)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Siglas e escalas: ACI/M1, ASPECTS, NIHSS, mRS",
+      "categorias": { "O": "Local da oclusão (ACI/M1)", "A": "ASPECTS / PC-ASPECTS", "N": "NIHSS", "R": "mRS (Rankin modificada)" },
+      "itens": [
+        { "texto": "Carótida interna e primeiro segmento (tronco principal) da cerebral média", "cat": "O", "dica": "ACI/M1.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "\"Oclusões de grandes vasos\", as que respondem à trombectomia", "cat": "O", "dica": "ACI, M1 (e basilar, na circulação posterior).", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Mede o tamanho da área já infartada na tomografia sem contraste", "cat": "A", "dica": "Alberta Stroke Program Early CT Score.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Começa com 10 pontos e subtrai 1 por região com isquemia precoce", "cat": "A", "dica": "Território da cerebral média dividido em 10 regiões.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Quanto menor, maior o estrago já feito", "cat": "A", "dica": "Raciocínio inverso ao que parece.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Caudado, lentiforme, cápsula interna, ínsula e córtex M1, M2, M3", "cat": "A", "dica": "Regiões avaliadas no nível dos núcleos da base.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Mesencéfalo e ponte valem 2 pontos cada", "cat": "A", "dica": "Versão da circulação posterior (PC-ASPECTS).", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Escala de gravidade clínica de 0 a 42; quanto maior, pior", "cat": "N", "dica": "Mede o déficit.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "≥ 6 = déficit pelo menos moderado", "cat": "N", "dica": "Justifica um procedimento invasivo.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Na circulação posterior pede-se ≥ 10", "cat": "N", "dica": "Oclusão basilar.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Vai de 0 (sem sintomas) a 6 (óbito)", "cat": "R", "dica": "Mede a funcionalidade.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "texto": "Valor prévio 0-1 = paciente independente antes do AVC", "cat": "R", "dica": "Não faz sentido \"devolver\" uma funcionalidade que o paciente já não tinha.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" }
+      ],
+      "quiz": [
+        { "pergunta": "Um ASPECTS de 10 significa:", "opcoes": ["Todo o território da cerebral média infartado", "Infarto grande (large core)", "Tomografia normal, nada infartado ainda", "Déficit neurológico grave"], "correta": 2, "explicacao": "Começa com 10 e subtrai 1 por região com isquemia precoce. ASPECTS 10 = tomografia normal. Quanto menor, maior o estrago.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "pergunta": "ASPECTS de 3 a 5 corresponde a:", "opcoes": ["Infarto grande (large core)", "Infarto pequeno a moderado", "Tomografia normal", "Quase todo o território da cerebral média comprometido"], "correta": 0, "explicacao": "ASPECTS 6-10: pequeno a moderado; 3-5: infarto grande (large core); 0-2: quase todo o território da cerebral média comprometido.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "pergunta": "Quais sinais de isquemia precoce na TC sem contraste tiram pontos do ASPECTS?", "opcoes": ["Hiperdensidade, realce ao contraste e calcificação", "Hipodensidade, perda da diferenciação entre substância branca e cinzenta e apagamento de sulcos", "Apenas desvio da linha média", "Hidrocefalia e hemorragia subaracnóidea"], "correta": 1, "explicacao": "Subtrai 1 ponto por região com hipodensidade, perda da diferenciação branca-cinzenta ou apagamento de sulcos.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "pergunta": "No material, \"mRS prévio 0-1\" quer dizer que:", "opcoes": ["O paciente tem NIHSS baixo", "O infarto é pequeno", "O paciente está em coma", "O paciente era independente antes do AVC"], "correta": 3, "explicacao": "mRS vai de 0 (sem sintomas) a 6 (óbito). Prévio 0-1 = independente antes do AVC.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "pergunta": "No PC-ASPECTS (circulação posterior), quais estruturas valem 2 pontos cada?", "opcoes": ["Tálamos", "Cerebelos", "Mesencéfalo e ponte", "Territórios das cerebrais posteriores"], "correta": 2, "explicacao": "Tálamos, cerebelos e territórios das cerebrais posteriores valem 1 ponto de cada lado; mesencéfalo e ponte valem 2 pontos cada. Total de 10; quanto menor, pior.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "pergunta": "Quais regiões do ASPECTS ficam no nível acima dos núcleos da base?", "opcoes": ["Caudado, lentiforme e cápsula interna", "Córtex M4, M5 e M6", "Ínsula e córtex M1", "Tálamo e ponte"], "correta": 1, "explicacao": "Nível dos núcleos da base: caudado, lentiforme, cápsula interna, ínsula e M1-M3. Acima dos núcleos da base: M4, M5 e M6.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" }
+      ],
+      "forca": [
+        { "palavra": "ASPECTS", "dica": "Escore da TC sem contraste que mede a área já infartada no território da cerebral média", "explicacao": "Começa com 10 e perde 1 ponto por região com isquemia precoce.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "palavra": "Rankin", "dica": "Nome da escala de funcionalidade (mRS), de 0 a 6", "explicacao": "mRS prévio 0-1 = paciente independente antes do AVC.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "palavra": "Large core", "dica": "Termo em inglês para infarto grande (ASPECTS 3 a 5)", "explicacao": "ASPECTS 3-5 = infarto grande.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" },
+        { "palavra": "NIHSS", "dica": "Escala de gravidade clínica do AVC, de 0 a 42", "explicacao": "≥ 6 = déficit pelo menos moderado; ≥ 10 na circulação posterior.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (As siglas)" }
+      ]
+    },
+    {
+      "titulo": "Indicações de trombectomia por janela de tempo",
+      "categorias": { "A": "ACI/M1 até 6h", "T": "ACI/M1 entre 6 e 24h", "B": "Basilar até 24h" },
+      "itens": [
+        { "texto": "ASPECTS 3-10, NIHSS ≥ 6 e mRS prévio 0-1: faz trombectomia", "cat": "A", "dica": "Infarto ainda não enorme, déficit relevante, paciente independente.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "texto": "ASPECTS 0-2: pode-se considerar se < 80 anos, NIHSS ≥ 6, mRS 0-1 e sem efeito de massa significativo", "cat": "A", "dica": "Infarto muito extenso: mais critérios de segurança.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "texto": "Única janela em que o material aceita ASPECTS 0-2", "cat": "A", "dica": "A janela mais curta.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "texto": "ASPECTS 3-5, < 80 anos, mRS 0-1, sem efeito de massa", "cat": "T", "dica": "Janela tardia: mesmo infarto grande pode se beneficiar.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "texto": "Texto antigo: 6-16h com estudo de perfusão", "cat": "T", "dica": "Regra antiga da janela tardia.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Por que isso é uma atualização)" },
+        { "texto": "Texto antigo: 16-24h, individualizar", "cat": "T", "dica": "Regra antiga da janela tardia.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Por que isso é uma atualização)" },
+        { "texto": "PC-ASPECTS ≥ 6", "cat": "B", "dica": "Tronco encefálico não muito comprometido.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "texto": "NIHSS ≥ 10", "cat": "B", "dica": "Déficit grave, exigido na circulação posterior.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "texto": "Mortalidade muito alta sem tratamento, por isso a janela é ampla", "cat": "B", "dica": "AVC de circulação posterior.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" }
+      ],
+      "quiz": [
+        { "pergunta": "Oclusão de M1 há 3 horas, ASPECTS 8, NIHSS 14, paciente independente antes do AVC (mRS 0). Conduta quanto à trombectomia:", "opcoes": ["Contraindicada, pois o NIHSS é alto", "Só com estudo de perfusão", "Indicada", "Só se tiver menos de 80 anos"], "correta": 2, "explicacao": "ACI/M1 até 6h com ASPECTS 3-10, NIHSS ≥ 6 e mRS prévio 0-1: faz trombectomia. O limite de < 80 anos é exigido para ASPECTS 0-2.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "pergunta": "Por que se exige ausência de efeito de massa significativo para trombectomia em infartos muito extensos?", "opcoes": ["Porque o risco de sangramento e herniação é alto", "Porque o trombo não é alcançável", "Porque o NIHSS fica falsamente baixo", "Porque a perfusão fica impossível"], "correta": 0, "explicacao": "Com edema empurrando estruturas (efeito de massa), o risco de sangramento e herniação é alto.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "pergunta": "Na oclusão basilar até 24h, os critérios do material são:", "opcoes": ["ASPECTS 3-10 e NIHSS ≥ 6", "PC-ASPECTS ≤ 5 e NIHSS ≥ 6", "Apenas estudo de perfusão favorável", "PC-ASPECTS ≥ 6, mRS 0-1 e NIHSS ≥ 10"], "correta": 3, "explicacao": "Basilar até 24h: PC-ASPECTS ≥ 6 (tronco não muito comprometido), mRS 0-1 e NIHSS ≥ 10 (déficit grave).", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "pergunta": "O que os ensaios de 2023-2024 (SELECT2, ANGEL-ASPECT, RESCUE-Japan LIMIT, TENSION) mostraram?", "opcoes": ["Que a trombectomia só beneficia infartos pequenos", "Que mesmo pacientes com infarto grande (ASPECTS baixo) melhoram com trombectomia", "Que a perfusão é obrigatória até 24h", "Que pacientes acima de 80 anos se beneficiam mais"], "correta": 1, "explicacao": "Mostraram benefício mesmo com ASPECTS baixo. Como incluíram principalmente < 80 anos e sem edema importante, esses critérios entraram nas indicações.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Por que isso é uma atualização)" },
+        { "pergunta": "Na regra antiga da janela tardia, a perfusão (TC ou RM) servia para mostrar:", "opcoes": ["Ainda muito tecido salvável (penumbra) em relação ao que já tinha morrido", "O local exato do trombo", "A presença de hemorragia", "O NIHSS do paciente"], "correta": 0, "explicacao": "Antigamente, na janela tardia era preciso perfusão mostrando muita penumbra em relação ao que já tinha morrido.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Por que isso é uma atualização)" },
+        { "pergunta": "Para indicar trombectomia, o que o tempo desde o início dos sintomas define?", "opcoes": ["Qual escala usar", "Se a oclusão é de grande vaso", "O quão rígidos são os critérios", "A dose do trombolítico"], "correta": 2, "explicacao": "Pergunte: onde está o trombo, quanto cérebro já morreu (ASPECTS), quão grave é o déficit (NIHSS) e como o paciente era antes (mRS). O tempo define o quão rígidos são esses critérios.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Resumo para memorizar)" }
+      ],
+      "forca": [
+        { "palavra": "Penumbra", "dica": "Tecido cerebral ainda salvável, mostrado na perfusão", "explicacao": "A regra antiga da janela tardia exigia muita dele em relação ao que já tinha morrido.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Por que isso é uma atualização)" },
+        { "palavra": "Efeito de massa", "dica": "Edema empurrando estruturas; contraindica nos infartos extensos", "explicacao": "Risco alto de sangramento e herniação.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "palavra": "Basilar", "dica": "Artéria da circulação posterior com janela de até 24h e NIHSS ≥ 10", "explicacao": "Mortalidade muito alta sem tratamento, por isso a janela é ampla.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Traduzindo a imagem 1)" },
+        { "palavra": "Perfusão", "dica": "Estudo de TC ou RM exigido na janela de 6-16h pela regra antiga", "explicacao": "Mostrava a penumbra em relação ao tecido já morto.", "fonte": "Caderno de erros 'Trombectomia mecânica, AVC' · pág. 1 (Por que isso é uma atualização)" }
+      ]
+    }
+  ]
+}

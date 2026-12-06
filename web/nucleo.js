@@ -209,11 +209,17 @@ export async function perguntarItem(main, cats, item) {
   return { ok: resp === item.cat, segundos: (performance.now() - t0) / 1000 };
 }
 
-/** Pergunta de múltipla escolha (opções embaralhadas). Devolve {ok, certa}. */
+/**
+ * Pergunta de múltipla escolha (opções embaralhadas). Devolve {ok, certa}.
+ * Campos opcionais: "imagem" (caminho a partir da raiz do site, ex. "caderno/imagens/x.jpg")
+ * e "manter_ordem": true (não embaralha, útil quando as opções são números da figura).
+ */
 export async function perguntarQuiz(main, q) {
   main.append(h("div", { class: "cartao-item pergunta" }, q.pergunta));
-  const ordem = embaralhar(q.opcoes.map((_, i) => i));
-  const letras = "ABCDE";
+  if (q.imagem) main.append(h("img", { class: "quiz-imagem", src: `../${q.imagem}`, alt: "Figura da questão" }));
+  const ordem = q.opcoes.map((_, i) => i);
+  if (!q.manter_ordem) embaralhar(ordem);
+  const letras = "ABCDEF";
   const botoes = ordem.map((idx, i) =>
     h("button", { class: "opcao" }, h("kbd", {}, letras[i]), h("span", {}, q.opcoes[idx])));
   main.append(h("div", { class: "opcoes lista" }, ...botoes));
