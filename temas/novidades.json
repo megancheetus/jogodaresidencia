@@ -1,5 +1,17 @@
 [
   {
+    "data": "2026-12-07",
+    "area": "ginecologia_obstetricia",
+    "titulo": "Novo tema: Ciclo Menstrual e Fisiologia",
+    "texto": "13 blocos: teoria das duas células, foliculogênese, GnRH e feedback, ciclo ovariano, endométrio e muco, estrogênios, ações extragenitais, SHBG, ciclo normal, hipotálamo e hipófise, malformações müllerianas, embriologia e vascularização, e síndrome pré-menstrual."
+  },
+  {
+    "data": "2026-12-07",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Cirurgia Vascular",
+    "texto": "13 blocos: dissecção de aorta (DeBakey e Stanford), ITB e tratamento da DAOP, TASC II, aneurisma de aorta abdominal (indicações cirúrgicas, ruptura, EVAR e fatores de risco), oclusão arterial aguda (Rutherford), insuficiência venosa e pé diabético."
+  },
+  {
     "data": "2026-12-06",
     "area": "clinica_medica",
     "titulo": "Caderno de erros: Trombectomia no AVC",

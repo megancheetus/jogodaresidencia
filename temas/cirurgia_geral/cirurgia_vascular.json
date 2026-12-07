@@ -1,0 +1,2121 @@
+{
+  "titulo": "Cirurgia Vascular - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "forca"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Dissecção de aorta: classificação de DeBakey (caiu SES-PE 2025)",
+      "categorias": {
+        "A": "DeBakey I",
+        "B": "DeBakey II",
+        "C": "DeBakey IIIa",
+        "D": "DeBakey IIIb"
+      },
+      "itens": [
+        {
+          "texto": "Começa na aorta ascendente e se estende pelo arco até a aorta descendente e abdominal",
+          "cat": "A",
+          "dica": "Começa em cima e pega a aorta inteira: I = Inteira.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Envolve a aorta ascendente e a aorta toracoabdominal",
+          "cat": "A",
+          "dica": "Ascendente + toracoabdominal = tipo I.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Corresponde a Stanford A e pega praticamente toda a aorta",
+          "cat": "A",
+          "dica": "Sobe e desce: é o tipo I.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Começa e termina na aorta ascendente",
+          "cat": "B",
+          "dica": "II = só a primeira parte (ascendente).",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Limitada à aorta ascendente, sem chegar ao arco nem à descendente",
+          "cat": "B",
+          "dica": "Ficou só na ascendente: tipo II.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Corresponde a Stanford A, mas não desce para a aorta torácica descendente",
+          "cat": "B",
+          "dica": "Pega a ascendente e para nela: tipo II.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Começa depois da artéria subclávia esquerda e fica só no tórax",
+          "cat": "C",
+          "dica": "III começa após a subclávia; o 'a' fica no tórax.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Confinada à aorta torácica descendente",
+          "cat": "C",
+          "dica": "Só a torácica descendente: IIIa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Poupa a ascendente e não chega à aorta abdominal",
+          "cat": "C",
+          "dica": "Tipo III que não desce até o abdome: IIIa.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Começa depois da artéria subclávia esquerda e desce até o abdome",
+          "cat": "D",
+          "dica": "III que desce até o abdome: IIIb.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Envolve a aorta torácica descendente e a aorta abdominal",
+          "cat": "D",
+          "dica": "Descendente torácica + abdominal = IIIb.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Poupa a ascendente e se estende até a aorta abdominal",
+          "cat": "D",
+          "dica": "Começou após a subclávia e desceu ao abdome: IIIb.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Dissecção que começa na aorta ascendente e se estende até a aorta abdominal. Pela classificação de DeBakey, é do tipo:",
+          "opcoes": [
+            "Tipo I",
+            "Tipo II",
+            "Tipo IIIb",
+            "Tipo IV"
+          ],
+          "correta": 0,
+          "explicacao": "Começa na ascendente e desce pela aorta toda: DeBakey I ('I = Inteira'). O tipo II fica só na ascendente, e não existe tipo IV.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Dissecção que começa logo após a artéria subclávia esquerda e fica restrita à aorta torácica descendente. Classificação de DeBakey:",
+          "opcoes": [
+            "Tipo IIIb",
+            "Tipo II",
+            "Tipo IIIa",
+            "Tipo I"
+          ],
+          "correta": 2,
+          "explicacao": "Tipo III = começa depois da subclávia esquerda. Se fica só no tórax, é IIIa; se desce até o abdome, é IIIb.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Sobre a classificação de DeBakey da dissecção de aorta, é correto afirmar:",
+          "opcoes": [
+            "Existe um tipo IV, que acomete só a aorta abdominal",
+            "O tipo III começa depois da artéria subclávia esquerda",
+            "O tipo II começa na descendente e sobe até a ascendente",
+            "O tipo I fica restrito ao arco aórtico"
+          ],
+          "correta": 1,
+          "explicacao": "DeBakey tem só os tipos I, II e III (IIIa e IIIb). O tipo III é o que começa após a subclávia esquerda. Não existe tipo IV.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "pergunta": "Uma questão chama de 'aneurisma' um rasgo na camada íntima da aorta com formação de falsa luz. Na verdade, ela descreve:",
+          "opcoes": [
+            "Aneurisma verdadeiro",
+            "Pseudoaneurisma",
+            "Dissecção de aorta",
+            "Aneurisma sacular"
+          ],
+          "correta": 2,
+          "explicacao": "Rasgo na íntima com falsa luz é dissecção: o sangue corre por dois lúmens, o verdadeiro e o falso. Aneurisma é dilatação. A SES-PE 2025 trocou os nomes no enunciado.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Qual é o primeiro dado a olhar para classificar uma dissecção pela DeBakey?",
+          "opcoes": [
+            "O diâmetro máximo da aorta",
+            "A presença de dor irradiada para o dorso",
+            "Se há ruptura associada",
+            "Onde a dissecção começa"
+          ],
+          "correta": 3,
+          "explicacao": "O ponto de partida decide: se começa na ascendente, só pode ser tipo I ou II; se começa depois da subclávia esquerda, é tipo III.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "DeBakey",
+          "dica": "Classificação da dissecção de aorta com tipos I, II, IIIa e IIIb",
+          "explicacao": "DeBakey: I sobe e desce, II só ascendente, III começa após a subclávia esquerda.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "palavra": "Subclávia esquerda",
+          "dica": "Artéria depois da qual começa a dissecção tipo III",
+          "explicacao": "O tipo III de DeBakey começa depois da subclávia esquerda: IIIa fica no tórax, IIIb desce ao abdome.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "palavra": "Falsa luz",
+          "dica": "Trajeto anormal do sangue criado pelo rasgo na íntima",
+          "explicacao": "Na dissecção, o sangue circula por dois lúmens: o verdadeiro e o falso.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Dissecção de aorta: Stanford e conduta (caiu SES-PE 2025)",
+      "categorias": {
+        "A": "Stanford A (pega a ascendente)",
+        "B": "Stanford B (poupa a ascendente)"
+      },
+      "itens": [
+        {
+          "texto": "DeBakey I",
+          "cat": "A",
+          "dica": "O tipo I começa na ascendente: qualquer envolvimento dela é Stanford A.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "DeBakey II",
+          "cat": "A",
+          "dica": "O tipo II fica na ascendente: Stanford A.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "DeBakey IIIa",
+          "cat": "B",
+          "dica": "Começa após a subclávia, poupa a ascendente: Stanford B.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "DeBakey IIIb",
+          "cat": "B",
+          "dica": "Também poupa a ascendente: Stanford B.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Qualquer envolvimento da aorta ascendente, mesmo que só um trecho",
+          "cat": "A",
+          "dica": "'A' de Ascendente.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Também chamada de dissecção proximal",
+          "cat": "A",
+          "dica": "Na figura do PDF: tipo A = proximal ou ascendente.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Também chamada de dissecção distal ou descendente",
+          "cat": "B",
+          "dica": "Na figura do PDF: tipo B = distal ou descendente.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Emergência cirúrgica",
+          "cat": "A",
+          "dica": "Stanford A = Ascendente = Abre (opera).",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "texto": "Alto risco de tamponamento cardíaco, regurgitação aórtica, IAM e AVC",
+          "cat": "A",
+          "dica": "Por isso a ascendente vai direto para a cirurgia.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "texto": "Não complicada: betabloqueador EV primeiro, com controle da dor, da pressão e da frequência cardíaca",
+          "cat": "B",
+          "dica": "Stanford B = Betabloqueador.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "texto": "Não complicada: suporte intensivo e vigilância com TC ou RNM",
+          "cat": "B",
+          "dica": "Tratamento clínico e seguimento por imagem.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "texto": "Endovascular (TEVAR) se houver ruptura, má perfusão de órgão, expansão aneurismática ou dor refratária",
+          "cat": "B",
+          "dica": "Tipo B complicada: intervém, de preferência por via endovascular.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Homem hipertenso com dor torácica súbita e lancinante, irradiando para o dorso. A angiotomografia mostra dissecção desde a aorta ascendente até a aorta abdominal. Classificação e conduta:",
+          "opcoes": [
+            "DeBakey IIIb / Stanford B: betabloqueador EV",
+            "DeBakey I / Stanford A: cirurgia de emergência",
+            "DeBakey II / Stanford A: betabloqueador EV e vigilância",
+            "DeBakey I / Stanford B: TEVAR eletivo"
+          ],
+          "correta": 1,
+          "explicacao": "Começa na ascendente e desce: DeBakey I. Pegou a ascendente: Stanford A, que é emergência cirúrgica.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "pergunta": "Dissecção Stanford B não complicada. Qual é a primeira medida?",
+          "opcoes": [
+            "Cirurgia aberta de emergência",
+            "TEVAR imediato",
+            "Betabloqueador EV com controle da pressão e da frequência cardíaca",
+            "Trombólise sistêmica"
+          ],
+          "correta": 2,
+          "explicacao": "Stanford B não complicada é tratamento clínico: controle álgico e pressórico com betabloqueador EV primeiro, e vigilância por imagem.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "pergunta": "Na dissecção Stanford B, qual destas situações NÃO indica intervenção (cirurgia ou TEVAR)?",
+          "opcoes": [
+            "Ruptura",
+            "Má perfusão de órgão",
+            "Dor intratável",
+            "Dor controlada e pressão estável com betabloqueador"
+          ],
+          "correta": 3,
+          "explicacao": "Tipo B só vai para intervenção se complicar: ruptura, expansão aneurismática, má perfusão ou dor intratável. Sem complicação, segue clínico.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "pergunta": "Suspeita de dissecção de aorta em paciente instável. Qual exame o material indica?",
+          "opcoes": [
+            "Angiotomografia",
+            "Ecocardiograma transesofágico",
+            "Ressonância magnética",
+            "Arteriografia"
+          ],
+          "correta": 1,
+          "explicacao": "A angiotomografia é a base do diagnóstico, mas no paciente instável usa-se o ecocardiograma transesofágico, feito à beira do leito.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Qual a classificação que define a conduta na dissecção de aorta?",
+          "opcoes": [
+            "Stanford",
+            "DeBakey",
+            "Rutherford",
+            "Fontaine"
+          ],
+          "correta": 0,
+          "explicacao": "Stanford é a que define a conduta: A opera, B começa clínico. DeBakey descreve a extensão; Rutherford e Fontaine são de isquemia de membro.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Betabloqueador",
+          "dica": "Primeiro remédio EV na dissecção tipo B não complicada",
+          "explicacao": "Stanford B = Betabloqueador: controla a frequência cardíaca e a pressão.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "palavra": "TEVAR",
+          "dica": "Reparo endovascular da aorta torácica, usado no tipo B complicado",
+          "explicacao": "Indicado se houver ruptura, isquemia de órgão ou dor refratária.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "palavra": "Ascendente",
+          "dica": "Segmento da aorta que, se acometido, define o tipo A",
+          "explicacao": "Stanford A = Ascendente = Abre (opera).",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "palavra": "Tamponamento cardíaco",
+          "dica": "Complicação grave que faz o tipo A ser emergência cirúrgica",
+          "explicacao": "O tipo A tem risco de tamponamento, regurgitação aórtica, IAM, AVC e ruptura.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Dissecção x aneurisma: não confunda",
+      "categorias": {
+        "D": "Dissecção de aorta",
+        "A": "Aneurisma de aorta"
+      },
+      "itens": [
+        {
+          "texto": "Defeito na camada íntima com formação de falso trajeto do sangue",
+          "cat": "D",
+          "dica": "Rasgo na íntima = dissecção.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "O sangue circula por dois lúmens: o verdadeiro e o falso",
+          "cat": "D",
+          "dica": "Luz verdadeira + falsa luz.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Diâmetro da artéria maior que 50% do normal",
+          "cat": "A",
+          "dica": "Dilatação é aneurisma.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Aorta abdominal com 3 cm ou mais",
+          "cat": "A",
+          "dica": "3 cm já é aneurisma, não 'quase'.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Degradação da matriz extracelular, principalmente da elastina",
+          "cat": "A",
+          "dica": "Enfraquece a parede, sobretudo a média, e ela dilata.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Síndrome de Marfan como fator de risco",
+          "cat": "D",
+          "dica": "Doença do tecido conjuntivo predispõe ao rasgo na íntima.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Gestação e levantamento de peso olímpico como fatores de risco",
+          "cat": "D",
+          "dica": "Fatores de risco listados para dissecção.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Dor torácica súbita e 'rasgante', irradiando para o dorso",
+          "cat": "D",
+          "dica": "Dor lancinante é dissecção.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Diferença de pressão arterial entre os braços",
+          "cat": "D",
+          "dica": "A dissecção pode comprometer os ramos do arco.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "D-dímero abaixo de 500 ajuda a excluir",
+          "cat": "D",
+          "dica": "O PDF cita o D-dímero < 500 como exclusão de dissecção.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Massa abdominal pulsátil",
+          "cat": "A",
+          "dica": "Em prova, massa pulsátil = aneurisma.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "A maioria é assintomática, achada em exame de rotina",
+          "cat": "A",
+          "dica": "O aneurisma costuma ser achado de USG.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Diabetes como fator protetor",
+          "cat": "A",
+          "dica": "No diabetes a artéria fica rígida e calcificada e dilata menos.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Em questões de prova, 'massa abdominal pulsátil' deve fazer pensar em:",
+          "opcoes": [
+            "Dissecção de aorta",
+            "Aneurisma de aorta abdominal",
+            "Oclusão arterial aguda",
+            "Síndrome de Leriche"
+          ],
+          "correta": 1,
+          "explicacao": "O PDF destaca: massa abdominal pulsátil = aneurisma.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual destes é fator de risco para dissecção de aorta, segundo o material?",
+          "opcoes": [
+            "Sexo feminino",
+            "Diabetes mellitus",
+            "Síndrome de Marfan",
+            "Baixo peso"
+          ],
+          "correta": 2,
+          "explicacao": "Fatores de risco para dissecção: doenças do tecido conjuntivo (Marfan), hipertensão, doença valvar, gestação, levantamento de peso olímpico e sexo masculino.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Suspeita de dissecção de aorta com D-dímero abaixo de 500. Segundo o material, isso:",
+          "opcoes": [
+            "Confirma a dissecção",
+            "Indica cirurgia de emergência",
+            "Classifica como Stanford B",
+            "Ajuda a excluir a dissecção"
+          ],
+          "correta": 3,
+          "explicacao": "O resumo lista o D-dímero < 500 como critério de exclusão. A confirmação é por imagem, com a angiotomografia.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "O que diferencia o aneurisma verdadeiro do falso (pseudoaneurisma)?",
+          "opcoes": [
+            "No verdadeiro, as três camadas da parede (íntima, média e adventícia) estão enfraquecidas",
+            "O verdadeiro é sempre sacular e o falso é sempre fusiforme",
+            "O falso acomete só a aorta abdominal",
+            "O verdadeiro tem falsa luz e o falso não"
+          ],
+          "correta": 0,
+          "explicacao": "Verdadeiro: enfraquecimento das três camadas. Falso (pseudoaneurisma): não envolve as três camadas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual formato de aneurisma tem mais risco de romper?",
+          "opcoes": [
+            "Fusiforme",
+            "Sacular",
+            "Circunferencial",
+            "Infrarrenal"
+          ],
+          "correta": 1,
+          "explicacao": "O sacular forma um 'saco' e rompe mais. O fusiforme é a dilatação circunferencial e homogênea.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Elastina",
+          "dica": "Principal proteína da matriz degradada na parede do aneurisma",
+          "explicacao": "A degradação da matriz extracelular enfraquece a parede, sobretudo a camada média.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "palavra": "Marfan",
+          "dica": "Síndrome do tecido conjuntivo que predispõe à dissecção",
+          "explicacao": "Doenças do tecido conjuntivo são fator de risco para dissecção de aorta.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "palavra": "Sacular",
+          "dica": "Formato de aneurisma em 'saco', com mais risco de romper",
+          "explicacao": "Também indica cirurgia em qualquer tamanho.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Índice tornozelo-braço (ITB) (caiu SES-PE 2026)",
+      "categorias": {
+        "N": "Não compressível (> 1,30)",
+        "O": "Normal (0,91 a 1,30)",
+        "D": "DAOP leve a moderada (0,41 a 0,90)",
+        "C": "DAOP grave / isquemia crítica (≤ 0,40)"
+      },
+      "itens": [
+        {
+          "texto": "ITB de 1,5 em paciente diabético",
+          "cat": "N",
+          "dica": "ITB alto demais = artéria de pedra (calcificada).",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "ITB de 1,45 em paciente em hemodiálise",
+          "cat": "N",
+          "dica": "Hemodiálise calcifica a artéria, e o manguito não comprime.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Calcificação de Mönckeberg",
+          "cat": "N",
+          "dica": "Artéria calcificada não é comprimida pelo manguito.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Precisa confirmar com o índice hálux-braço",
+          "cat": "N",
+          "dica": "ITB alto não exclui DAOP: confirmar pelo hálux.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "ITB de 1,1",
+          "cat": "O",
+          "dica": "Entre 0,91 e 1,30 é normal.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "ITB de 1,2 em paciente sem queixas",
+          "cat": "O",
+          "dica": "Entre 0,91 e 1,30: normal.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "ITB de 0,85",
+          "cat": "D",
+          "dica": "Entre 0,41 e 0,90: DAOP leve a moderada.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "ITB de 0,7 com dor na panturrilha ao caminhar, que melhora no repouso",
+          "cat": "D",
+          "dica": "Claudicação intermitente: DAOP leve a moderada.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "ITB de 0,5",
+          "cat": "D",
+          "dica": "Entre 0,41 e 0,90: DAOP leve a moderada.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "ITB de 0,3 com dor em repouso",
+          "cat": "C",
+          "dica": "0,40 ou menos: DAOP grave, isquemia crítica.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "ITB de 0,35 com úlcera e gangrena no pé",
+          "cat": "C",
+          "dica": "Lesão trófica com ITB baixo: isquemia crítica.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Indica intervenção (revascularização)",
+          "cat": "C",
+          "dica": "ITB ≤ 0,40 = isquemia crítica, que pede intervenção.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como se calcula o índice tornozelo-braço?",
+          "opcoes": [
+            "Pressão sistólica do braço ÷ pressão sistólica do tornozelo",
+            "Pressão sistólica do tornozelo ÷ pressão sistólica do braço",
+            "Pressão diastólica do tornozelo ÷ pressão diastólica do braço",
+            "Pressão média do tornozelo ÷ pressão média do braço"
+          ],
+          "correta": 1,
+          "explicacao": "ITB = PA sistólica do tornozelo dividida pela PA sistólica do braço. Normal fica entre 0,91 e 1,30.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "(SES-PE 2026) Sobre DAOP e índice tornozelo-braço, assinale a INCORRETA:",
+          "opcoes": [
+            "A angioplastia é o tratamento de primeira linha em todos os casos de claudicação",
+            "ITB muito alto sugere artéria calcificada, que o manguito não comprime",
+            "ITB entre 0,41 e 0,90 indica DAOP leve a moderada",
+            "ITB igual ou menor que 0,40 indica isquemia crítica"
+          ],
+          "correta": 0,
+          "explicacao": "Na claudicação o tratamento começa clínico (parar de fumar, exercício, antiplaquetário, estatina). Desconfie de palavras absolutas como 'todos' em questão de INCORRETA.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "pergunta": "Paciente diabético com ITB de 1,5. Qual a interpretação correta?",
+          "opcoes": [
+            "Normal: exclui DAOP",
+            "DAOP leve",
+            "Isquemia crítica",
+            "Artéria não compressível: não exclui DAOP, confirmar com o índice hálux-braço"
+          ],
+          "correta": 3,
+          "explicacao": "Acima de 1,30 a artéria não é compressível: está calcificada (Mönckeberg). O ITB fica falsamente alto, e o índice hálux-braço confirma.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "A partir de qual valor de ITB se diagnostica DAOP?",
+          "opcoes": [
+            "≤ 1,30",
+            "≤ 1,00",
+            "≤ 0,90",
+            "≤ 0,40"
+          ],
+          "correta": 2,
+          "explicacao": "Normal vai de 0,91 a 1,30. De 0,41 a 0,90 é DAOP leve a moderada; 0,40 ou menos é DAOP grave (isquemia crítica).",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "ITB de 0,30 com dor em repouso indica:",
+          "opcoes": [
+            "Claudicação leve: tratamento clínico",
+            "Isquemia crítica: revascularizar com urgência",
+            "Artéria não compressível",
+            "Faixa normal para idosos"
+          ],
+          "correta": 1,
+          "explicacao": "≤ 0,40 = DAOP grave, isquemia crítica (dor em repouso, úlcera, gangrena): revascularizar com urgência, por via endovascular ou aberta.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Mönckeberg",
+          "dica": "Calcificação da média que deixa o ITB falsamente alto",
+          "explicacao": "Comum em diabéticos e em pacientes em hemodiálise.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "palavra": "Índice hálux-braço",
+          "dica": "Exame que confirma DAOP quando a artéria não é compressível",
+          "explicacao": "ITB alto não exclui DAOP: o hálux é usado para confirmar.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "palavra": "Isquemia crítica",
+          "dica": "O que um ITB igual ou menor que 0,40 caracteriza",
+          "explicacao": "Dor em repouso, úlcera ou gangrena: exige intervenção.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "★ DAOP: tratamento e indicações de intervenção (caiu SES-PE 2026)",
+      "categorias": {
+        "C": "Tratamento clínico (primeira linha)",
+        "R": "Revascularização",
+        "A": "Amputação"
+      },
+      "itens": [
+        {
+          "texto": "Parar de fumar",
+          "cat": "C",
+          "dica": "A medida isolada de maior impacto.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Exercício supervisionado: caminhar até a dor, descansar e repetir",
+          "cat": "C",
+          "dica": "Primeiro largar o cigarro e caminhar.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "AAS ou clopidogrel + estatina, com controle de pressão e glicemia",
+          "cat": "C",
+          "dica": "Antiplaquetário e controle das comorbidades.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Cilostazol para aumentar a distância de caminhada",
+          "cat": "C",
+          "dica": "Melhora os sintomas da claudicação.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Pentoxifilina para melhorar os sintomas da claudicação",
+          "cat": "C",
+          "dica": "Ao lado do cilostazol, faz parte do tratamento medicamentoso.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Claudicação recém-diagnosticada em paciente tabagista",
+          "cat": "C",
+          "dica": "Claudicação começa no tratamento clínico.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Claudicação limitante e refratária ao tratamento clínico",
+          "cat": "R",
+          "dica": "Só aí a claudicação vai para procedimento.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Isquemia crítica com ITB igual ou menor que 0,40",
+          "cat": "R",
+          "dica": "Isquemia ameaçadora: revascularizar com urgência.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Dor isquêmica em repouso com lesão revascularizável",
+          "cat": "R",
+          "dica": "Endovascular ou cirurgia aberta, conforme a anatomia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Necrose extensa do membro",
+          "cat": "A",
+          "dica": "Indicação de amputação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Sepse ou osteomielite com doença grave intratável",
+          "cat": "A",
+          "dica": "Amputação: necrose extensa, sepse, osteomielite e doença intratável.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Isquemia crítica sem possibilidade de revascularização",
+          "cat": "A",
+          "dica": "Se revascularizar é inviável, amputa.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a medida isolada de maior impacto no tratamento da claudicação intermitente?",
+          "opcoes": [
+            "Angioplastia com stent",
+            "Cilostazol",
+            "Parar de fumar",
+            "Ponte com veia safena"
+          ],
+          "correta": 2,
+          "explicacao": "Parar de fumar é a medida isolada de maior impacto. 'DAOP: primeiro largar o cigarro e caminhar, depois pensar em procedimento.'",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "pergunta": "Quando está indicada a revascularização em um paciente com claudicação?",
+          "opcoes": [
+            "Sempre, assim que o ITB fica igual ou menor que 0,90",
+            "Quando a claudicação é limitante e refratária ao tratamento clínico",
+            "Em todo paciente diabético",
+            "Nunca: a claudicação só tem tratamento clínico"
+          ],
+          "correta": 1,
+          "explicacao": "Na claudicação, revascularizar só se for limitante e refratária ao tratamento clínico.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "pergunta": "Na classificação de Fontaine da DAOP crônica, o estágio IV corresponde a:",
+          "opcoes": [
+            "Dor isquêmica em repouso",
+            "Claudicação incapacitante",
+            "Paciente assintomático",
+            "Lesões tróficas"
+          ],
+          "correta": 3,
+          "explicacao": "Fontaine: I assintomático, IIa claudicação limitante, IIb claudicação incapacitante, III dor em repouso, IV lesões tróficas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "Dor isquêmica em repouso na DAOP crônica corresponde a:",
+          "opcoes": [
+            "Fontaine III / Rutherford categoria 4",
+            "Fontaine IV / Rutherford categoria 5",
+            "Fontaine IIb / Rutherford categoria 3",
+            "Fontaine II / Rutherford categoria 6"
+          ],
+          "correta": 0,
+          "explicacao": "Dor em repouso = Fontaine III = Rutherford 4. Lesão trófica pequena é Rutherford 5, e necrose extensa é Rutherford 6.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "Homem jovem com ausência de pulso femoral bilateral, claudicação de glúteos e impotência. Qual o diagnóstico?",
+          "opcoes": [
+            "Síndrome de Leriche",
+            "Dissecção de aorta tipo B",
+            "Oclusão arterial aguda por embolia",
+            "Aneurisma de poplítea"
+          ],
+          "correta": 0,
+          "explicacao": "Síndrome de Leriche: insuficiência arterial crônica aortoilíaca bilateral. Ausência de pulso femoral bilateral + claudicação de glúteos + impotência (amenorreia secundária na mulher).",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Cilostazol",
+          "dica": "Remédio que aumenta a distância de caminhada na claudicação",
+          "explicacao": "Faz parte do tratamento clínico, ao lado de antiplaquetário e estatina.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "palavra": "Leriche",
+          "dica": "Síndrome aortoilíaca com claudicação de glúteos e impotência",
+          "explicacao": "Insuficiência arterial crônica aortoilíaca bilateral, mais comum em homens jovens.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "palavra": "Fontaine",
+          "dica": "Classificação da DAOP crônica em estágios I a IV",
+          "explicacao": "I assintomático, II claudicação, III dor em repouso, IV lesões tróficas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "palavra": "Claudicação",
+          "dica": "Dor muscular ao caminhar que cede com o repouso",
+          "explicacao": "Primeiro sintoma típico da DAOP: começa com tratamento clínico.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "DAOP: endovascular x cirurgia aberta (TASC II)",
+      "categorias": {
+        "E": "Endovascular (angioplastia/stent)",
+        "B": "Cirurgia aberta (bypass)"
+      },
+      "itens": [
+        {
+          "texto": "TASC A",
+          "cat": "E",
+          "dica": "A e B: lesões curtas e focais.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "TASC B",
+          "cat": "E",
+          "dica": "A e B: endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "TASC C",
+          "cat": "B",
+          "dica": "C e D: lesões longas e complexas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "TASC D",
+          "cat": "B",
+          "dica": "C e D: bypass.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Estenose curta, lesão única, doença pouco complexa",
+          "cat": "E",
+          "dica": "Regra de prova: simples e curta, endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Lesão focal e não multissegmentar",
+          "cat": "E",
+          "dica": "Focal = TASC A/B.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Lesões pequenas e parciais",
+          "cat": "E",
+          "dica": "O balão e o stent vão melhor nelas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Lesão longa e multissegmentar",
+          "cat": "B",
+          "dica": "Longa + múltipla = TASC C/D.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Oclusão total extensa no território fêmoro-poplíteo",
+          "cat": "B",
+          "dica": "Costuma ser TASC D: bypass.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Acometimento de mais de um território arterial",
+          "cat": "B",
+          "dica": "Doença complexa: cirurgia aberta.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Lesões de bifurcação ou mais altas",
+          "cat": "B",
+          "dica": "Complexas: cirurgia é melhor.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Ponte com veia safena autóloga ou prótese",
+          "cat": "B",
+          "dica": "Bypass é cirurgia aberta.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na DAOP crônica, a escolha entre endovascular e cirurgia aberta depende principalmente:",
+          "opcoes": [
+            "Do diagnóstico de DAOP em si",
+            "Da anatomia da lesão",
+            "Do sexo do paciente",
+            "Do valor isolado do ITB"
+          ],
+          "correta": 1,
+          "explicacao": "A escolha da revascularização depende da anatomia da lesão: extensão, complexidade, número de segmentos e presença de oclusão extensa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "Oclusão total extensa no território aortoilíaco. Classificação TASC mais provável e conduta:",
+          "opcoes": [
+            "TASC A: angioplastia",
+            "TASC B: stent",
+            "TASC D: cirurgia aberta com bypass",
+            "TASC C: tratamento clínico exclusivo"
+          ],
+          "correta": 2,
+          "explicacao": "Oclusão total extensa, sobretudo fêmoro-poplítea ou aortoilíaca, aponta para TASC D, com maior chance de bypass.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "Estenose curta e única da artéria femoral superficial, em paciente com indicação de revascularização. Conduta preferencial:",
+          "opcoes": [
+            "Angioplastia com balão/stent",
+            "Bypass com prótese",
+            "Amputação",
+            "Ponte aortobifemoral"
+          ],
+          "correta": 0,
+          "explicacao": "Lesão curta e única = TASC A/B = endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "Na cirurgia aberta para DAOP, a ponte (bypass) pode ser feita com:",
+          "opcoes": [
+            "Só prótese sintética",
+            "Artéria radial obrigatoriamente",
+            "Veia autógena (safena) ou prótese",
+            "Stent recoberto"
+          ],
+          "correta": 2,
+          "explicacao": "Reparo cirúrgico: pontes com veias autógenas (safena) ou próteses.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Bypass",
+          "dica": "Ponte cirúrgica indicada nas lesões TASC C e D",
+          "explicacao": "Cirurgia aberta, com veia safena ou prótese.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "palavra": "Safena",
+          "dica": "Veia autógena usada nas pontes da DAOP",
+          "explicacao": "Usada no reparo cirúrgico de lesões complexas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "palavra": "Stent",
+          "dica": "Dispositivo da angioplastia nas lesões TASC A e B",
+          "explicacao": "Endovascular: melhor para lesões curtas, focais e parciais.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Aneurisma de aorta abdominal: quando operar (caiu 2x SES-PE: 2026 e 2025)",
+      "categorias": {
+        "U": "Acompanhar com USG",
+        "E": "Indicação de cirurgia (reparo)",
+        "M": "Cirurgia de emergência (ruptura)"
+      },
+      "itens": [
+        {
+          "texto": "Homem com aneurisma de 5,7 cm, assintomático",
+          "cat": "E",
+          "dica": "5,5 ele: passou do limiar.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Homem com aneurisma de 5,2 cm, assintomático e sem crescimento rápido",
+          "cat": "U",
+          "dica": "Abaixo de 5,5 no homem: seguir com USG.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Mulher com aneurisma de 5,2 cm, assintomática",
+          "cat": "E",
+          "dica": "5 ela: a mulher opera com menos.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Mulher com aneurisma de 4,5 cm, assintomática e estável",
+          "cat": "U",
+          "dica": "Abaixo de 5,0 na mulher: acompanhar.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Aneurisma que cresceu 0,7 cm em 6 meses",
+          "cat": "E",
+          "dica": "Crescimento rápido: mais de 0,5 cm em 6 meses.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Aneurisma que cresceu 1,2 cm em 1 ano",
+          "cat": "E",
+          "dica": "Crescimento rápido: mais de 1 cm em 1 ano.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Aneurisma de 4,8 cm com dor abdominal ou lombar, paciente estável",
+          "cat": "E",
+          "dica": "Sintomático opera em qualquer tamanho.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Aneurisma sacular de 4 cm",
+          "cat": "E",
+          "dica": "Sacular opera em qualquer tamanho.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Aorta abdominal de 3,2 cm achada em USG de rotina",
+          "cat": "U",
+          "dica": "Já é aneurisma (≥ 3 cm), mas pequeno: seguimento.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Dor abdominal ou lombar + hipotensão + massa pulsátil",
+          "cat": "M",
+          "dica": "Tríade da ruptura.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Ruptura com choque hipovolêmico e instabilidade",
+          "cat": "M",
+          "dica": "Instável roto: cirurgia aberta de emergência.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2026) A partir de qual diâmetro está indicada a cirurgia eletiva do aneurisma de aorta abdominal na mulher?",
+          "opcoes": [
+            "5,5 cm",
+            "6,0 cm",
+            "5,0 cm",
+            "4,0 cm"
+          ],
+          "correta": 2,
+          "explicacao": "'5,5 ele, 5 ela.' A mulher opera com 5,0 cm.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Por que o limiar de cirurgia do aneurisma de aorta abdominal é menor na mulher?",
+          "opcoes": [
+            "Porque a mulher tem mais aneurisma que o homem",
+            "Porque a aorta da mulher é menor, e ela tem mais risco de romper com o mesmo diâmetro",
+            "Porque o EVAR é contraindicado na mulher",
+            "Porque o tabagismo é mais frequente na mulher"
+          ],
+          "correta": 1,
+          "explicacao": "O homem tem mais aneurisma, mas a mulher rompe com menos. Aorta menor rompe antes, então a mulher opera com menos.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual taxa de crescimento indica cirurgia no aneurisma de aorta abdominal?",
+          "opcoes": [
+            "Mais de 0,2 cm em 1 ano",
+            "Mais de 0,5 cm em 6 meses ou mais de 1 cm em 1 ano",
+            "Mais de 2 cm em 6 meses",
+            "Qualquer crescimento detectado"
+          ],
+          "correta": 1,
+          "explicacao": "Crescimento rápido: > 0,5 cm em 6 meses ou > 1 cm em 1 ano.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Aorta abdominal com 3 cm de diâmetro. Segundo o material, isso:",
+          "opcoes": [
+            "Já configura aneurisma",
+            "Ainda não configura aneurisma",
+            "Indica cirurgia eletiva",
+            "É indicação de EVAR"
+          ],
+          "correta": 0,
+          "explicacao": "Aorta abdominal ≥ 3 cm já é aneurisma (ou > 1,5 vez o diâmetro normal). Um material da SES-PE dizia o contrário, e o seu caderno corrigiu.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1"
+        },
+        {
+          "pergunta": "Paciente com aneurisma de aorta abdominal, indicação de reparo e anatomia favorável. Via preferencial:",
+          "opcoes": [
+            "Cirurgia aberta sempre",
+            "Endovascular (EVAR)",
+            "Ligadura da aorta",
+            "Apenas acompanhamento com USG"
+          ],
+          "correta": 1,
+          "explicacao": "Com anatomia favorável, a via preferencial é a endovascular (EVAR).",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "EVAR",
+          "dica": "Reparo endovascular preferido no aneurisma de aorta abdominal com anatomia favorável",
+          "explicacao": "Exige critérios anatômicos: colo, diâmetro e angulação.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "palavra": "Massa pulsátil",
+          "dica": "Achado do exame do abdome que, com dor e hipotensão, sugere ruptura",
+          "explicacao": "Dor abdominal ou lombar + hipotensão + esse achado = cirurgia de emergência.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "palavra": "Crescimento rápido",
+          "dica": "Mais de 0,5 cm em 6 meses ou mais de 1 cm em 1 ano",
+          "explicacao": "Indica cirurgia independentemente do diâmetro.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Aneurisma de aorta abdominal: ruptura e tratamento endovascular",
+      "categorias": {
+        "A": "Favorece a cirurgia aberta",
+        "V": "Favorece o endovascular (EVAR)"
+      },
+      "itens": [
+        {
+          "texto": "Ruptura com paciente instável",
+          "cat": "A",
+          "dica": "Instável roto: cirurgia aberta.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Ruptura com paciente estável e anatomia favorável na TC",
+          "cat": "V",
+          "dica": "Estável: TC, e endovascular se a anatomia permitir.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Colo aórtico menor que 7 mm",
+          "cat": "A",
+          "dica": "Contraindicação ao endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Diâmetro da aorta maior que 32 mm",
+          "cat": "A",
+          "dica": "Contraindicação ao endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Colo aórtico de 10 a 15 mm",
+          "cat": "V",
+          "dica": "Critério anatômico do reparo endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Diâmetro de aorta saudável entre 18 e 32 mm",
+          "cat": "V",
+          "dica": "Critério anatômico do reparo endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Angulação do colo menor que 45 a 60 graus",
+          "cat": "V",
+          "dica": "Critério anatômico do reparo endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Balão de oclusão aórtico para estabilizar o paciente",
+          "cat": "V",
+          "dica": "Melhora a estabilidade para a abordagem endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "texto": "Endoleak como complicação",
+          "cat": "V",
+          "dica": "Complicação típica do tratamento endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o tipo de endoleak mais comum após o tratamento endovascular do aneurisma?",
+          "opcoes": [
+            "Tipo I",
+            "Tipo II",
+            "Tipo III",
+            "Tipo IV"
+          ],
+          "correta": 1,
+          "explicacao": "Tipo II: alimentação retrógrada por ramos colaterais da aorta, que enchem o saco aneurismático.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Na ruptura de aneurisma de aorta abdominal, por que se usa a hipotensão permissiva?",
+          "opcoes": [
+            "Porque elevar demais a pressão favorece o sangramento",
+            "Para facilitar a anestesia",
+            "Porque o volume piora a função renal",
+            "Para permitir a trombólise"
+          ],
+          "correta": 0,
+          "explicacao": "Aumentar demais a pressão favorece o sangramento. Faz-se a expansão volêmica só para manter a perfusão tecidual.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Paciente com aneurisma roto, chocado e instável. Conduta:",
+          "opcoes": [
+            "Angiotomografia antes de qualquer decisão",
+            "EVAR eletivo",
+            "Cirurgia aberta de emergência",
+            "Betabloqueador EV e observação"
+          ],
+          "correta": 2,
+          "explicacao": "Instável: cirurgia aberta. A TC fica para o paciente estável (ruptura bloqueada), para avaliar se dá para fazer endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Paciente com aneurisma roto, mas hemodinamicamente estável (ruptura bloqueada no retroperitônio). Próximo passo:",
+          "opcoes": [
+            "Cirurgia aberta imediata sem exame",
+            "Solicitar TC",
+            "Alta com USG em 6 meses",
+            "Ressuscitação volêmica agressiva para PA normal"
+          ],
+          "correta": 1,
+          "explicacao": "Estável: TC, que avalia se a anatomia permite o endovascular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "pergunta": "Qual achado contraindica o tratamento endovascular de um aneurisma roto?",
+          "opcoes": [
+            "Colo aórtico menor que 7 mm",
+            "Paciente estável",
+            "Angulação do colo de 30 graus",
+            "Diâmetro de aorta saudável de 25 mm"
+          ],
+          "correta": 0,
+          "explicacao": "Contraindicações: colo aórtico < 7 mm e diâmetro > 32 mm.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Endoleak",
+          "dica": "Vazamento para o saco aneurismático após o reparo endovascular",
+          "explicacao": "O tipo II é o mais comum e há indicação de reintervenção.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "palavra": "Hipotensão permissiva",
+          "dica": "Estratégia de não subir demais a pressão no aneurisma roto",
+          "explicacao": "Pressão alta favorece o sangramento: repõe só o suficiente para perfundir.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        },
+        {
+          "palavra": "Balão de oclusão",
+          "dica": "Dispositivo que estabiliza o paciente roto para a abordagem endovascular",
+          "explicacao": "Oclui a aorta por dentro e ganha tempo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Aneurisma de aorta abdominal: diagnóstico e fatores de risco (caiu SES-PE 2025)",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Tabagismo é o principal fator de risco para formação, expansão e ruptura",
+          "cat": "V",
+          "dica": "Cigarro faz nascer, crescer e romper.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Diabetes aumenta o risco de aneurisma de aorta",
+          "cat": "F",
+          "dica": "Diabetes é fator protetor: endurece a artéria.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "O homem tem mais aneurisma, mas a mulher rompe mais",
+          "cat": "V",
+          "dica": "Homem tem mais aneurisma, mulher rompe com menos.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Arteriografia normal exclui aneurisma",
+          "cat": "F",
+          "dica": "Arteriografia vê o rio, não a margem: o trombo na parede engana.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "USG normal praticamente exclui aneurisma infrarrenal",
+          "cat": "V",
+          "dica": "Sensibilidade próxima de 100%.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "A angiotomografia é usada para confirmar e planejar a cirurgia",
+          "cat": "V",
+          "dica": "Vê a parede, o trombo e a relação com as renais.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "A arteriografia mostra bem a parede e o trombo do aneurisma",
+          "cat": "F",
+          "dica": "Mostra só o lúmen por onde passa o contraste.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "A maioria dos pacientes com aneurisma tem sintomas",
+          "cat": "F",
+          "dica": "A maioria é assintomática.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "A topografia mais comum do aneurisma de aorta abdominal é infrarrenal",
+          "cat": "V",
+          "dica": "Infrarrenal: 80% dos casos.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "O aneurisma periférico mais comum é o femoral",
+          "cat": "F",
+          "dica": "O mais comum é o da poplítea; o femoral é o segundo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "O aneurisma visceral mais comum é o da artéria esplênica",
+          "cat": "V",
+          "dica": "Esplênica, depois hepática.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "texto": "Metformina se associa a menor expansão do aneurisma",
+          "cat": "V",
+          "dica": "Estudos citados no tratamento medicamentoso.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Além da ruptura, o aneurisma pode causar trombose e embolização distal",
+          "cat": "V",
+          "dica": "Pode dar isquemia de membros inferiores.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Hipercolesterolemia é fator de risco para ruptura",
+          "cat": "F",
+          "dica": "Na tabela, hipercolesterolemia é fator de desenvolvimento.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2025) Sobre o aneurisma de aorta abdominal, assinale a INCORRETA:",
+          "opcoes": [
+            "É mais comum no homem, mas proporcionalmente rompe mais na mulher",
+            "Arteriografia normal exclui o aneurisma",
+            "Tabagismo é o principal fator de risco",
+            "A angiotomografia é usada no planejamento cirúrgico"
+          ],
+          "correta": 1,
+          "explicacao": "A arteriografia mostra só o lúmen. Com trombo na parede, o canal parece normal, e o exame subestima ou não vê o aneurisma.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Por que a arteriografia pode não mostrar um aneurisma de aorta abdominal?",
+          "opcoes": [
+            "Porque o contraste não chega à aorta abdominal",
+            "Porque o aneurisma é sempre pequeno demais",
+            "Porque o trombo na parede faz o lúmen parecer normal",
+            "Porque ela só avalia artérias periféricas"
+          ],
+          "correta": 2,
+          "explicacao": "'Arteriografia vê o rio, não a margem.' O trombo mural deixa o canal com calibre normal.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual destes é fator PROTETOR contra aneurisma de aorta?",
+          "opcoes": [
+            "Hipertensão",
+            "Tabagismo",
+            "História familiar",
+            "Diabetes mellitus"
+          ],
+          "correta": 3,
+          "explicacao": "No diabetes as artérias ficam mais rígidas e calcificadas e dilatam menos.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o aneurisma periférico mais comum?",
+          "opcoes": [
+            "Poplítea",
+            "Femoral",
+            "Esplênica",
+            "Ilíaca"
+          ],
+          "correta": 0,
+          "explicacao": "Poplítea (3/4 dos periféricos), seguida da femoral. A esplênica é o visceral mais comum.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "pergunta": "Na tabela do resumo, qual destes aparece como fator de risco para RUPTURA do aneurisma?",
+          "opcoes": [
+            "Gênero masculino",
+            "Hipercolesterolemia",
+            "História familiar",
+            "Gênero feminino"
+          ],
+          "correta": 3,
+          "explicacao": "Ruptura: gênero feminino, aneurismas grandes, hipertensão, baixo VEF1 e tabagismo. Masculino, hipercolesterolemia e história familiar são de desenvolvimento.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual exame é usado para rastreio e seguimento do aneurisma de aorta abdominal?",
+          "opcoes": [
+            "Arteriografia",
+            "USG",
+            "Ressonância magnética",
+            "Radiografia de abdome"
+          ],
+          "correta": 1,
+          "explicacao": "USG para rastreio e seguimento; angiotomografia para confirmar e planejar a cirurgia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Tabagismo",
+          "dica": "Principal fator de risco: faz o aneurisma nascer, crescer e romper",
+          "explicacao": "Parar de fumar é fundamental no tratamento.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        },
+        {
+          "palavra": "Poplítea",
+          "dica": "Artéria do aneurisma periférico mais comum",
+          "explicacao": "3/4 dos periféricos; associa-se com frequência ao aneurisma de aorta abdominal.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "palavra": "Esplênica",
+          "dica": "Artéria do aneurisma visceral mais comum",
+          "explicacao": "Também pode ocorrer na hepática.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 1"
+        },
+        {
+          "palavra": "Diabetes",
+          "dica": "Doença que protege contra aneurisma por endurecer a artéria",
+          "explicacao": "Não é fator de risco, é protetor.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Oclusão arterial aguda: embolia x trombose e ordem de sofrimento (caiu SES-PE 2024)",
+      "categorias": {
+        "E": "Embolia",
+        "T": "Trombose (sobre DAOP)"
+      },
+      "itens": [
+        {
+          "texto": "Início súbito",
+          "cat": "E",
+          "dica": "O êmbolo chega de repente.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Paciente com fibrilação atrial",
+          "cat": "E",
+          "dica": "O coração é a fonte do êmbolo.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Membro contralateral com pulsos normais",
+          "cat": "E",
+          "dica": "Artérias sem doença prévia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Oclusão na bifurcação da artéria femoral",
+          "cat": "E",
+          "dica": "Embolia gosta de bifurcação, e a da femoral é a campeã.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Embolectomia com cateter de Fogarty",
+          "cat": "E",
+          "dica": "Tratamento típico da embolia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Paciente com claudicação prévia",
+          "cat": "T",
+          "dica": "Já tinha DAOP.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Quadro menos abrupto, amortecido pela circulação colateral",
+          "cat": "T",
+          "dica": "A DAOP crônica criou colaterais.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Placa aterosclerótica prévia no mesmo vaso",
+          "cat": "T",
+          "dica": "O trombo se forma sobre a placa.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Trombólise ou ponte/angioplastia como revascularização",
+          "cat": "T",
+          "dica": "Trombose sobre placa: trombólise ou ponte/angioplastia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024) Na oclusão arterial aguda, qual tecido é o MAIS resistente à isquemia?",
+          "opcoes": [
+            "Nervo sensitivo",
+            "Músculo",
+            "Pele",
+            "Nervo motor"
+          ],
+          "correta": 2,
+          "explicacao": "A pele é a última a sofrer. A palidez aparece cedo, mas é sinal de falta de fluxo, e não de lesão da pele.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Na oclusão arterial aguda, qual tecido sofre PRIMEIRO?",
+          "opcoes": [
+            "Nervo sensitivo",
+            "Pele",
+            "Tecido subcutâneo",
+            "Músculo"
+          ],
+          "correta": 0,
+          "explicacao": "Nervo sofre primeiro, pele por último. Por isso a parestesia vem antes da paralisia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Ordem de vulnerabilidade à isquemia, do mais sensível para o mais resistente:",
+          "opcoes": [
+            "Pele → subcutâneo → músculo → nervo motor → nervo sensitivo",
+            "Músculo → nervo sensitivo → nervo motor → pele → subcutâneo",
+            "Nervo motor → nervo sensitivo → músculo → pele → subcutâneo",
+            "Nervo sensitivo → nervo motor → músculo → subcutâneo → pele"
+          ],
+          "correta": 3,
+          "explicacao": "Nervo sensitivo → nervo motor → músculo → subcutâneo → pele.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual destes NÃO faz parte dos 6 Ps da isquemia arterial aguda?",
+          "opcoes": [
+            "Paralisia",
+            "Prurido",
+            "Poiquilotermia",
+            "Palidez"
+          ],
+          "correta": 1,
+          "explicacao": "Os 6 Ps: dor (pain), palidez, ausência de pulso, parestesia, paralisia e poiquilotermia (frialdade).",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "pergunta": "Qual a janela até a lesão irreversível de nervo e músculo na oclusão arterial aguda?",
+          "opcoes": [
+            "Cerca de 1 hora",
+            "Cerca de 6 horas",
+            "Cerca de 24 horas",
+            "Cerca de 72 horas"
+          ],
+          "correta": 1,
+          "explicacao": "Cerca de 6 horas.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Após revascularizar um membro com oclusão aguda, deve-se vigiar:",
+          "opcoes": [
+            "Síndrome compartimental e síndrome de reperfusão (hipercalemia, acidose, mioglobinúria)",
+            "Apenas sangramento no sítio de punção",
+            "Hipocalemia e alcalose",
+            "Formação de aneurisma de poplítea"
+          ],
+          "correta": 0,
+          "explicacao": "Síndrome compartimental (pode precisar de fasciotomia) e síndrome de reperfusão: hipercalemia, acidose e mioglobinúria.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Parestesia",
+          "dica": "Primeiro sinal neurológico da isquemia aguda: o alarme",
+          "explicacao": "Parestesia é o alarme. Paralisia é a sirene.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "palavra": "Fogarty",
+          "dica": "Cateter usado na embolectomia",
+          "explicacao": "Embolectomia com cateter de Fogarty na embolia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "palavra": "Poiquilotermia",
+          "dica": "Um dos 6 Ps: o membro frio",
+          "explicacao": "Frialdade do membro isquêmico.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "palavra": "Fasciotomia",
+          "dica": "Cirurgia para a síndrome compartimental após revascularizar",
+          "explicacao": "Vigiar a síndrome compartimental depois de restabelecer o fluxo.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Oclusão arterial aguda: conduta pela classificação de Rutherford (caiu SES-PE 2024)",
+      "categorias": {
+        "I": "I - Viável",
+        "A": "IIa - Ameaçado leve",
+        "B": "IIb - Ameaçado grave",
+        "X": "III - Irreversível"
+      },
+      "itens": [
+        {
+          "texto": "Sem perda de sensibilidade ou de força, Doppler arterial audível",
+          "cat": "I",
+          "dica": "Membro viável.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Revascularização eletiva/urgente; a trombólise por cateter é opção",
+          "cat": "I",
+          "dica": "Viável: há tempo para a trombólise.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Perda sensitiva só nos dedos, sem fraqueza",
+          "cat": "A",
+          "dica": "Ameaçado leve.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Pede revascularização rápida",
+          "cat": "A",
+          "dica": "IIa: rápida.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Perda sensitiva além dos dedos com fraqueza muscular",
+          "cat": "B",
+          "dica": "Ameaçado grave.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Revascularização imediata, geralmente cirúrgica (embolectomia com Fogarty)",
+          "cat": "B",
+          "dica": "Fraqueza no membro = sem tempo para trombólise: cirurgia já.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Fraqueza no membro: não há tempo para trombólise",
+          "cat": "B",
+          "dica": "IIb vai direto para a cirurgia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "texto": "Anestesia, paralisia e rigidez muscular",
+          "cat": "X",
+          "dica": "Membro rígido e paralisado.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Conduta: amputação",
+          "cat": "X",
+          "dica": "Membro inviável.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024) Qual a PRIMEIRA conduta em toda oclusão arterial aguda?",
+          "opcoes": [
+            "Embolectomia com cateter de Fogarty",
+            "Heparina não fracionada EV plena (bolus + infusão) e analgesia",
+            "Trombólise por cateter",
+            "Angioplastia com stent"
+          ],
+          "correta": 1,
+          "explicacao": "'Primeiro heparina, depois o resto.' A heparina EV impede o trombo de crescer enquanto se define a revascularização.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Paciente com fibrilação atrial, dor súbita na perna, perda sensitiva até o tornozelo e fraqueza para dorsifletir o pé. Após a heparina, a conduta é:",
+          "opcoes": [
+            "Trombólise por cateter e reavaliação em 24 horas",
+            "Revascularização eletiva",
+            "Amputação primária",
+            "Revascularização imediata, geralmente embolectomia com Fogarty"
+          ],
+          "correta": 3,
+          "explicacao": "Perda sensitiva além dos dedos + fraqueza = Rutherford IIb. Sem tempo para trombólise: cirurgia imediata.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Membro com anestesia, paralisia e rigidez muscular após oclusão arterial aguda. Conduta:",
+          "opcoes": [
+            "Amputação",
+            "Embolectomia imediata",
+            "Trombólise",
+            "Heparina e observação"
+          ],
+          "correta": 0,
+          "explicacao": "Rutherford III: membro irreversível. 'Membro rígido e paralisado = amputação.'",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "pergunta": "Angioplastia com stent é a conduta típica de qual situação?",
+          "opcoes": [
+            "Oclusão arterial aguda por embolia",
+            "Rutherford III",
+            "DAOP crônica",
+            "Dissecção Stanford A"
+          ],
+          "correta": 2,
+          "explicacao": "Angioplastia com stent é conduta da DAOP crônica. Na embolia aguda, o tratamento é a embolectomia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "pergunta": "Sobre o nome 'Rutherford', é correto afirmar:",
+          "opcoes": [
+            "Só existe para a oclusão arterial aguda",
+            "Há a classificação da isquemia aguda (I, IIa, IIb, III) e a da DAOP crônica (categorias 0 a 6)",
+            "A categoria 4 da DAOP crônica é necrose extensa",
+            "O tipo III da isquemia aguda é o membro viável"
+          ],
+          "correta": 1,
+          "explicacao": "Na isquemia aguda: I viável, IIa e IIb ameaçado, III irreversível. Na DAOP crônica: categorias 0 a 6 (4 = dor em repouso, 6 = necrose extensa).",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Heparina",
+          "dica": "Primeira conduta em toda oclusão arterial aguda",
+          "explicacao": "Não fracionada, EV, em bolus + infusão.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "palavra": "Embolectomia",
+          "dica": "Retirada do êmbolo com cateter de Fogarty",
+          "explicacao": "Conduta do membro ameaçado grave (IIb) por embolia.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2"
+        },
+        {
+          "palavra": "Amputação",
+          "dica": "Conduta no membro com paralisia, anestesia e rigidez",
+          "explicacao": "Rutherford III: irreversível.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Insuficiência venosa crônica e úlceras: arterial x venosa",
+      "categorias": {
+        "A": "Úlcera / doença arterial",
+        "V": "Úlcera / doença venosa"
+      },
+      "itens": [
+        {
+          "texto": "Úlcera próxima a proeminências ósseas",
+          "cat": "A",
+          "dica": "Pressão e cisalhamento com pouca perfusão.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "texto": "Úlcera muito dolorosa",
+          "cat": "A",
+          "dica": "A úlcera arterial dói bastante.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Úlcera pouco dolorosa",
+          "cat": "V",
+          "dica": "A úlcera venosa costuma doer pouco.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Úlcera pálida, de bordas regulares, com pouco exsudato e pouco tecido de granulação",
+          "cat": "A",
+          "dica": "Pouco fluxo, pouca granulação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 4"
+        },
+        {
+          "texto": "Hiperpigmentação e lipodermatoesclerose ao redor",
+          "cat": "V",
+          "dica": "Sinais de hipertensão venosa crônica.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Refluxo por válvulas incompetentes, com hipertensão venosa",
+          "cat": "V",
+          "dica": "É a definição de insuficiência venosa crônica.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Mulher, multípara, obesa, que passa muito tempo em pé",
+          "cat": "V",
+          "dica": "Fatores de risco da insuficiência venosa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Peso, desconforto, varizes, fadiga e edema nas pernas",
+          "cat": "V",
+          "dica": "Clínica da insuficiência venosa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Tratamento com elevação do membro e terapia compressiva",
+          "cat": "V",
+          "dica": "Base do tratamento venoso.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "texto": "Pulsos ausentes e ITB baixo",
+          "cat": "A",
+          "dica": "Doença arterial.",
+          "fonte": "PDF 1 'Material - caderno de erros (Vascular)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 5"
+        },
+        {
+          "texto": "Classificada pela CEAP",
+          "cat": "V",
+          "dica": "CEAP estratifica a doença venosa crônica.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na classificação CEAP, varizes com mais de 3 mm de diâmetro correspondem a:",
+          "opcoes": [
+            "C1",
+            "C2",
+            "C3",
+            "C4a"
+          ],
+          "correta": 1,
+          "explicacao": "C1 telangiectasias ou veias reticulares; C2 varizes (> 3 mm); C3 edema sem alteração de pele.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "pergunta": "Na classificação CEAP, úlcera venosa ATIVA é:",
+          "opcoes": [
+            "C4b",
+            "C3",
+            "C5",
+            "C6"
+          ],
+          "correta": 3,
+          "explicacao": "C5 = úlcera venosa cicatrizada; C6 = úlcera venosa ativa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "pergunta": "Lipodermatoesclerose ou atrofia branca correspondem a qual classe da CEAP?",
+          "opcoes": [
+            "C4b",
+            "C4a",
+            "C2",
+            "C5"
+          ],
+          "correta": 0,
+          "explicacao": "C4a = pigmentação ou eczema; C4b = lipodermatoesclerose ou atrofia branca.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o tratamento das telangiectasias e pequenas veias varicosas?",
+          "opcoes": [
+            "Safenectomia",
+            "Diurético",
+            "Escleroterapia",
+            "Ponte venosa"
+          ],
+          "correta": 2,
+          "explicacao": "Telangiectasias e pequenas varizes: escleroterapia. Veias varicosas: tratamento cirúrgico.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "pergunta": "Na insuficiência venosa crônica, quando o diurético está indicado?",
+          "opcoes": [
+            "Em todo paciente com varizes",
+            "No edema refratário à elevação dos membros",
+            "Na úlcera ativa, sempre",
+            "Nunca"
+          ],
+          "correta": 1,
+          "explicacao": "Diuréticos: em pacientes com edema refratário à elevação dos membros.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Escleroterapia",
+          "dica": "Tratamento das telangiectasias e das pequenas varizes",
+          "explicacao": "Veias varicosas maiores vão para cirurgia.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "palavra": "CEAP",
+          "dica": "Classificação que estratifica a doença venosa crônica de C0 a C6",
+          "explicacao": "C6 = úlcera ativa; C5 = cicatrizada.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        },
+        {
+          "palavra": "Lipodermatoesclerose",
+          "dica": "Endurecimento da pele e do subcutâneo na classe C4b",
+          "explicacao": "Ao lado da atrofia branca, é C4b.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Pé diabético: infecção, isquemia e amputação",
+      "categorias": {
+        "I": "Sinal de infecção",
+        "Q": "Sinal de isquemia",
+        "A": "Indicação de amputação primária"
+      },
+      "itens": [
+        {
+          "texto": "Secreção purulenta",
+          "cat": "I",
+          "dica": "Sinal de infecção.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Eritema, calor e edema",
+          "cat": "I",
+          "dica": "Sinais flogísticos.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Flutuação",
+          "cat": "I",
+          "dica": "Coleção: infecção.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Febre ou toxemia",
+          "cat": "I",
+          "dica": "Sinal de infecção grave.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Pulsos diminuídos ou ausentes",
+          "cat": "Q",
+          "dica": "Sinal de isquemia.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Extremidade fria e pálida",
+          "cat": "Q",
+          "dica": "Pouco fluxo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Dor em repouso",
+          "cat": "Q",
+          "dica": "Isquemia avançada.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Atraso de cicatrização",
+          "cat": "Q",
+          "dica": "Sem fluxo, não cicatriza.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Sepse",
+          "cat": "A",
+          "dica": "Indicação de amputação primária.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Isquemia crítica sem possibilidade de revascularização",
+          "cat": "A",
+          "dica": "Indicação de amputação primária.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "texto": "Gangrena extensa de todo o pé",
+          "cat": "A",
+          "dica": "Indicação de amputação primária.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o principal mecanismo fisiopatológico do pé diabético?",
+          "opcoes": [
+            "Doença arterial periférica isolada",
+            "Infecção por Gram-negativos",
+            "Polineuropatia distal simétrica",
+            "Insuficiência venosa"
+          ],
+          "correta": 2,
+          "explicacao": "A polineuropatia reduz a sensibilidade protetora: o paciente não percebe dor, pressão e microtraumas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "pergunta": "Infecção leve e superficial no pé diabético costuma ser causada por:",
+          "opcoes": [
+            "Gram-positivos",
+            "Anaeróbios exclusivamente",
+            "Fungos",
+            "Flora polimicrobiana obrigatoriamente"
+          ],
+          "correta": 0,
+          "explicacao": "Leve/superficial: Gram-positivos. Moderada a grave/profunda: frequentemente polimicrobiana, com cobertura ampliada.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "pergunta": "Suspeita de osteomielite no pé diabético. Exame inicial e melhor exame na dúvida, respectivamente:",
+          "opcoes": [
+            "Ressonância e cintilografia",
+            "Radiografia simples e ressonância magnética",
+            "Tomografia e radiografia",
+            "USG e radiografia"
+          ],
+          "correta": 1,
+          "explicacao": "Radiografia simples é o exame inicial; ressonância magnética é o melhor quando há dúvida.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "pergunta": "Qual destes NÃO é um dos quatro pilares do tratamento do pé diabético?",
+          "opcoes": [
+            "Controle da infecção",
+            "Desbridamento",
+            "Alívio da pressão plantar (offloading)",
+            "Amputação primária de rotina"
+          ],
+          "correta": 3,
+          "explicacao": "Os quatro pilares: controle da infecção, desbridamento, offloading e avaliação/correção da isquemia.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "pergunta": "Onde as úlceras do pé diabético surgem preferencialmente?",
+          "opcoes": [
+            "Dorso do pé",
+            "Cabeças dos metatarsos, hálux e calcâneo",
+            "Maléolo medial",
+            "Face lateral da perna"
+          ],
+          "correta": 1,
+          "explicacao": "Nas áreas de maior pressão: cabeças dos metatarsos, hálux e calcâneo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Offloading",
+          "dica": "Pilar do tratamento que tira a pressão plantar da úlcera",
+          "explicacao": "Essencial nas úlceras neuropáticas plantares.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "palavra": "Desbridamento",
+          "dica": "Retirada de necrose e tecido desvitalizado",
+          "explicacao": "Indicado em necrose, abscesso e infecção profunda.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        },
+        {
+          "palavra": "Polineuropatia",
+          "dica": "Principal mecanismo do pé diabético",
+          "explicacao": "Distal e simétrica: tira a sensibilidade protetora.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO CG (Vascular)' · pág. 7"
+        }
+      ]
+    }
+  ]
+}

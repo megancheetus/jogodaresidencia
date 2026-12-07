@@ -1,0 +1,2025 @@
+{
+  "titulo": "Ciclo Menstrual e Fisiologia - Ginecologia (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "forca"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Teoria das duas células (caiu 2x SES-PE: 2023.2 e 2024.2)",
+      "categorias": {
+        "T": "Célula da teca",
+        "G": "Célula da granulosa",
+        "F": "Fora da teoria"
+      },
+      "itens": [
+        {
+          "texto": "Tem receptores de LH (na fase folicular)",
+          "cat": "T",
+          "dica": "Teca Testosterona (LH).",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Tem receptores de FSH",
+          "cat": "G",
+          "dica": "Granulosa Gera estradiol (FSH).",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Produz androstenediona e testosterona",
+          "cat": "T",
+          "dica": "O principal produto é a androstenediona.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 5 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Produz estrona e estradiol",
+          "cat": "G",
+          "dica": "Aromatiza o androgênio que vem da teca.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 5 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Tem muita aromatase (P450arom, CYP19)",
+          "cat": "G",
+          "dica": "Só a granulosa converte androgênio em estrogênio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Tem a P450c17, que converte progestagênios em androgênios",
+          "cat": "T",
+          "dica": "Só a teca leva o colesterol até o androgênio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Não tem a enzima que forma androgênio a partir do colesterol",
+          "cat": "G",
+          "dica": "Depende do androgênio que chega da teca.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Não tem aromatase suficiente para chegar ao estrogênio",
+          "cat": "T",
+          "dica": "Para no androgênio.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Fica entremeada por capilares, de onde capta o colesterol",
+          "cat": "T",
+          "dica": "É a camada mais externa, vascularizada.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 5"
+        },
+        {
+          "texto": "Recebe o androgênio por difusão através da membrana basal",
+          "cat": "G",
+          "dica": "Célula mais interna do folículo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 5 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Corpo lúteo produzindo progesterona sob ação do LH",
+          "cat": "F",
+          "dica": "Corpo lúteo ou progesterona já saiu da fase folicular e da teoria.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "DHEA",
+          "cat": "F",
+          "dica": "DHEA aponta para a adrenal.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE) Na teoria das duas células, qual associação está correta?",
+          "opcoes": [
+            "Granulosa, LH, androgênio",
+            "Teca, FSH, estrogênio",
+            "Teca, LH, androgênio",
+            "Granulosa, LH, progesterona"
+          ],
+          "correta": 2,
+          "explicacao": "A trinca certa: teca, LH, androgênio e granulosa, FSH, estrogênio. A banca troca um elemento por vez (2023.2 Q54 e 2024.2 Q60).",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Por que a teoria se chama 'duas células, duas gonadotrofinas'?",
+          "opcoes": [
+            "Porque teca e granulosa produzem, cada uma sozinha, estradiol",
+            "Porque nenhuma das duas células faz estrogênio sozinha: a teca dá o androgênio e a granulosa o aromatiza",
+            "Porque o LH age na granulosa e o FSH na teca",
+            "Porque o corpo lúteo e o folículo dividem a produção de progesterona"
+          ],
+          "correta": 1,
+          "explicacao": "A teca não tem aromatase suficiente e a granulosa não forma androgênio a partir do colesterol. Só juntas fazem estrogênio.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Qual o principal produto das células da teca?",
+          "opcoes": [
+            "Estradiol",
+            "Progesterona",
+            "DHEA",
+            "Androstenediona"
+          ],
+          "correta": 3,
+          "explicacao": "A teca produz principalmente androstenediona, ao lado da testosterona. DHEA aponta para a adrenal.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "A enzima aromatase (CYP19) na granulosa depende do estímulo de qual hormônio?",
+          "opcoes": [
+            "FSH",
+            "LH",
+            "Prolactina",
+            "Progesterona"
+          ],
+          "correta": 0,
+          "explicacao": "A aromatase precisa do estímulo do FSH para converter androgênio em estrogênio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6 | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "(SES-PE 2026) Por que o estradiol sobe na fase antral?",
+          "opcoes": [
+            "Porque a teca passa a ter aromatase",
+            "Porque o corpo lúteo já está ativo",
+            "Porque a granulosa aromatiza o androgênio produzido pela teca",
+            "Porque a adrenal aumenta a produção de DHEA"
+          ],
+          "correta": 2,
+          "explicacao": "A mesma teoria das duas células explica a fase antral cobrada em 2026 Q53.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51) | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Aromatase",
+          "dica": "Enzima da granulosa que transforma androgênio em estrogênio",
+          "explicacao": "Também chamada de CYP19; depende do FSH.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6 | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "palavra": "Androstenediona",
+          "dica": "Principal produto das células da teca",
+          "explicacao": "Ao lado da testosterona; vai para a granulosa ser aromatizada.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 5 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Granulosa",
+          "dica": "Célula com receptor de FSH que gera o estradiol",
+          "explicacao": "Granulosa Gera estradiol (FSH).",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "palavra": "Teca",
+          "dica": "Célula com receptor de LH que produz androgênio",
+          "explicacao": "Teca Testosterona (LH).",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Foliculogênese: estrutura de cada folículo (SES-PE 2019, 2020 e 2026)",
+      "categorias": {
+        "P": "Primordial",
+        "R": "Primário",
+        "S": "Secundário (pré-antral)",
+        "A": "Antral",
+        "G": "Pré-ovulatório (de Graaf)"
+      },
+      "itens": [
+        {
+          "texto": "Oócito envolto por uma única camada de granulosa achatada, sem teca",
+          "cat": "P",
+          "dica": "O primordial ainda não tem teca.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Oócito parado no diplóteno da prófase da meiose I",
+          "cat": "P",
+          "dica": "A maioria dos folículos está nesse estágio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Ativação independente de FSH (recrutamento inicial)",
+          "cat": "P",
+          "dica": "Começo do folículo é 'autônomo'.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Uma camada de granulosa cúbica + zona pelúcida",
+          "cat": "R",
+          "dica": "Zona pelúcida aparece no primário.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Várias camadas de granulosa, que ganham receptores de FSH",
+          "cat": "S",
+          "dica": "Pré-antral: passa a depender do FSH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Teca interna e teca externa desenvolvidas",
+          "cat": "S",
+          "dica": "Teca é 'casca' que vem depois.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Surge a cavidade com líquido (antro), sob estímulo do FSH",
+          "cat": "A",
+          "dica": "Líquido = antro = folículo antral.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "FSH estimula a aromatase e o estradiol sobe",
+          "cat": "A",
+          "dica": "Teoria das duas células em ação.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Cumulus oophorus e corona radiata envolvem o oócito",
+          "cat": "A",
+          "dica": "Camadas de granulosa liberadas junto com o oócito.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "De 6 a 11 por ovário chegam a esta fase em cada ciclo",
+          "cat": "A",
+          "dica": "Dos 1000 recrutados, só 6 a 11 por ovário.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Antro grande, pronto para ovular",
+          "cat": "G",
+          "dica": "O folículo de Graaf.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Granulosa ganha receptores de LH (luteinização)",
+          "cat": "G",
+          "dica": "O dominante ganha LH na granulosa.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2019) Sobre o folículo primordial, é correto afirmar:",
+          "opcoes": [
+            "Tem teca interna e externa",
+            "É o oócito envolto por uma camada de granulosa achatada, sem teca",
+            "Já tem antro com líquido folicular",
+            "Depende do FSH para ser ativado"
+          ],
+          "correta": 1,
+          "explicacao": "O primordial é só o oócito com uma camada de granulosa achatada. A teca vem depois, e a ativação independe de FSH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "pergunta": "O que define o folículo antral?",
+          "opcoes": [
+            "A zona pelúcida",
+            "A teca externa",
+            "A cavidade com líquido folicular (antro)",
+            "Os receptores de LH na granulosa"
+          ],
+          "correta": 2,
+          "explicacao": "Líquido = antro = folículo antral. No gabarito da SES-PE 2019 isso foi discutível, porque a alternativa misturava as fases.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual etapa do desenvolvimento folicular é independente das gonadotrofinas?",
+          "opcoes": [
+            "Primordial → primário",
+            "Pré-antral → antral",
+            "Antral → pré-ovulatório",
+            "Pré-ovulatório → ovulação"
+          ],
+          "correta": 0,
+          "explicacao": "Primordial e primário não têm receptor de FSH. A partir do pré-antral, o crescimento depende do FSH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "pergunta": "Quanto tempo, em média, o folículo primário leva para se tornar antral?",
+          "opcoes": [
+            "15 dias",
+            "28 dias",
+            "1 ano",
+            "70 dias"
+          ],
+          "correta": 3,
+          "explicacao": "Cerca de 70 dias de primário a antral, e mais uns 15 dias de antral a pré-ovulatório. O folículo que ovula hoje começou 2 a 3 ciclos atrás.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "pergunta": "Em que fase da gestação ocorre o pico de produção de folículos (cerca de 7 milhões)?",
+          "opcoes": [
+            "6 a 8 semanas",
+            "5º mês",
+            "Ao nascimento",
+            "Na puberdade"
+          ],
+          "correta": 1,
+          "explicacao": "Começa com 6 a 8 semanas e atinge o pico de 7 milhões no 5º mês. Depois disso só há perda (atresia): 1 a 2 milhões ao nascer e 400 a 500 mil na puberdade.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Zona pelúcida",
+          "dica": "Camada que aparece em volta do oócito no folículo primário",
+          "explicacao": "Primário: uma camada de granulosa cúbica + essa estrutura.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Antro",
+          "dica": "Cavidade com líquido que define um tipo de folículo",
+          "explicacao": "Líquido = antro = folículo antral.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "palavra": "Diplóteno",
+          "dica": "Subfase da prófase I em que o oócito fica parado",
+          "explicacao": "O oócito do folículo primordial fica nessa subfase da meiose I.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "palavra": "Atresia",
+          "dica": "Destino dos folículos não selecionados",
+          "explicacao": "Dos 1000 recrutados por mês, 999 têm esse destino.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Eixo hipotálamo-hipófise-ovário: GnRH e feedback (SES-PE 2020 e 2026)",
+      "categorias": {
+        "F": "Favorece o FSH",
+        "L": "Favorece o LH (pico)",
+        "N": "Freia o eixo"
+      },
+      "itens": [
+        {
+          "texto": "Pulsos lentos de GnRH",
+          "cat": "F",
+          "dica": "GnRH lento = FSH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "texto": "Pulsos rápidos de GnRH",
+          "cat": "L",
+          "dica": "'Ligeiro = LH'.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "texto": "Queda de estradiol, progesterona e inibina A no fim do ciclo",
+          "cat": "F",
+          "dica": "O corpo lúteo morre e solta o freio do FSH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Estradiol ≥ 200 pg/mL sustentado por cerca de 48 a 50 horas (caderno, Q01)",
+          "cat": "L",
+          "dica": "Feedback positivo: gatilho do pico de LH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Estradiol alto sustentado por 36 a 50 horas (caderno, Q10)",
+          "cat": "L",
+          "dica": "Feedback positivo: a hipófise fica mais sensível ao GnRH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "texto": "Estradiol acima de 200 pg/mL por mais de 50 horas (revisão)",
+          "cat": "L",
+          "dica": "Feedback positivo sobre FSH e LH.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Estradiol baixo ou moderado na fase folicular, agindo sobre o FSH",
+          "cat": "N",
+          "dica": "Feedback negativo: derruba o FSH e seleciona o dominante.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Inibina B dos folículos em crescimento",
+          "cat": "N",
+          "dica": "Inibe o FSH na fase folicular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Inibina A do corpo lúteo",
+          "cat": "N",
+          "dica": "O inibidor mais potente do FSH.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Progesterona na fase lútea",
+          "cat": "N",
+          "dica": "Progesterona é freio: desacelera o pulso.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "texto": "GnRH liberado de forma contínua",
+          "cat": "N",
+          "dica": "Contínuo bloqueia as gonadotrofinas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(EMR 2026) Sobre a progesterona na fase lútea, é correto afirmar:",
+          "opcoes": [
+            "Acelera os pulsos de GnRH e estimula o LH",
+            "Não tem efeito sobre o eixo",
+            "Dispara o pico de LH",
+            "Desacelera os pulsos de GnRH e faz feedback negativo no eixo"
+          ],
+          "correta": 3,
+          "explicacao": "Progesterona é freio: desacelera o pulso de GnRH e segura o eixo.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "Pulsos rápidos de GnRH favorecem a liberação de:",
+          "opcoes": [
+            "LH",
+            "FSH",
+            "Prolactina",
+            "Inibina"
+          ],
+          "correta": 0,
+          "explicacao": "GnRH rápido = LH ('Ligeiro = LH'). Lento = FSH. Os dois são liberados juntos; a frequência só favorece um deles.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "O que acontece se o GnRH for liberado de forma contínua?",
+          "opcoes": [
+            "Aumenta o FSH",
+            "Bloqueia a liberação das gonadotrofinas",
+            "Aumenta o LH",
+            "Antecipa a ovulação"
+          ],
+          "correta": 1,
+          "explicacao": "O GnRH só estimula as gonadotrofinas se for pulsátil. Contínuo, bloqueia.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "(SES-PE 2020) Quando o feedback do estradiol se inverte de negativo para positivo?",
+          "opcoes": [
+            "Em toda a fase antral",
+            "Logo após a menstruação",
+            "No fim da fase folicular, com estradiol alto (cerca de 200 pg/mL) e sustentado",
+            "Na fase lútea, por ação da progesterona"
+          ],
+          "correta": 2,
+          "explicacao": "Antes disso o estradiol faz feedback negativo, principalmente sobre o FSH. Só alto e sustentado ele dispara o pico de LH. Caderno Q01: ≥ 200 pg/mL por cerca de 48 a 50 h. Caderno Q10: alto por 36 a 50 h. Revisão: > 200 pg/mL por mais de 50 h.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "pergunta": "Segundo a revisão, por quanto tempo o estradiol precisa ficar acima de 200 pg/mL para disparar o feedback positivo?",
+          "opcoes": [
+            "Cerca de 12 horas",
+            "Mais de 50 horas",
+            "Cerca de 7 dias",
+            "Cerca de 24 horas"
+          ],
+          "correta": 1,
+          "explicacao": "Revisão: > 200 pg/mL por mais de 50 h. Nas outras fontes: caderno Q01, cerca de 48 a 50 h; caderno Q10, 36 a 50 h. Saiba as três.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6 | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "No seu caderno (Q10), qual a faixa de tempo de estradiol alto citada para disparar o pico de LH?",
+          "opcoes": [
+            "36 a 50 horas",
+            "10 a 12 horas",
+            "24 a 36 horas",
+            "5 a 7 dias"
+          ],
+          "correta": 0,
+          "explicacao": "Caderno Q10: 36 a 50 h. Caderno Q01: cerca de 48 a 50 h, com estradiol ≥ 200 pg/mL. Revisão: > 200 pg/mL por mais de 50 h.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o inibidor mais potente do FSH?",
+          "opcoes": [
+            "Progesterona",
+            "Estradiol",
+            "Inibina",
+            "Testosterona"
+          ],
+          "correta": 2,
+          "explicacao": "As inibinas são os inibidores mais potentes do FSH: a B na fase folicular, a A no corpo lúteo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Inibina",
+          "dica": "Família de inibidores mais potentes do FSH, tipos A e B",
+          "explicacao": "B: folículos em crescimento. A: corpo lúteo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "palavra": "Pulsátil",
+          "dica": "Forma em que o GnRH precisa ser liberado para estimular a hipófise",
+          "explicacao": "Liberado de forma contínua, bloqueia as gonadotrofinas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "palavra": "Feedback positivo",
+          "dica": "Efeito do estradiol alto e sustentado sobre o LH",
+          "explicacao": "Estradiol alto e sustentado dispara o pico de LH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Ciclo ovariano: fase folicular, ovulação e fase lútea (SES-PE 2024 e 2026)",
+      "categorias": {
+        "F": "Fase folicular",
+        "O": "Ovulação",
+        "L": "Fase lútea"
+      },
+      "itens": [
+        {
+          "texto": "FSH sobe no início e recruta os folículos",
+          "cat": "F",
+          "dica": "No gráfico, FSH aparece no começo.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Estrogênio é o principal hormônio da fase",
+          "cat": "F",
+          "dica": "Estradiol subindo, com pico antes do LH.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Seleção do folículo dominante pela queda do FSH",
+          "cat": "F",
+          "dica": "Sobrevive quem tem mais receptores de FSH.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Androgênios sobem, aumentando a libido",
+          "cat": "F",
+          "dica": "Teca e folículos em atresia produzem androgênio.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "É a fase de duração variável, que explica as diferenças entre ciclos",
+          "cat": "F",
+          "dica": "A outra fase tem duração fixa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Pico agudo de LH",
+          "cat": "O",
+          "dica": "Pico agudo de LH na ovulação.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Ocorre 10 a 12 horas após o pico de LH",
+          "cat": "O",
+          "dica": "Revisão, pág. 6.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Ocorre 24 a 36 horas após o pico de estrogênio",
+          "cat": "O",
+          "dica": "Revisão, pág. 6.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Plasmina digere o colágeno da parede do folículo",
+          "cat": "O",
+          "dica": "Principal fator da ruptura.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Liberação do oócito envolto pelo cumulus oophorus",
+          "cat": "O",
+          "dica": "É a ovulação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Formação do estigma ovariano",
+          "cat": "O",
+          "dica": "Local do ovário que ovulou, como uma cicatriz.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "texto": "Duração fixa de cerca de 14 dias",
+          "cat": "L",
+          "dica": "Fixa na maioria das mulheres.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        },
+        {
+          "texto": "Corpo lúteo produz progesterona, estrogênio, androgênio e inibina A",
+          "cat": "L",
+          "dica": "Principalmente progesterona.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        },
+        {
+          "texto": "A curva que só sobe depois do dia 14 no gráfico",
+          "cat": "L",
+          "dica": "É sempre a progesterona.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Com gravidez, o hCG mantém o corpo lúteo até a placenta assumir",
+          "cat": "L",
+          "dica": "Cerca de 10 semanas.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024) No gráfico do ciclo menstrual, qual hormônio tem a curva que só sobe depois do dia 14?",
+          "opcoes": [
+            "FSH",
+            "LH",
+            "Estradiol",
+            "Progesterona"
+          ],
+          "correta": 3,
+          "explicacao": "Ordem do gráfico: FSH no início, estradiol subindo e fazendo pico antes do LH, LH em pico agudo na ovulação e progesterona na segunda metade.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "No gráfico do ciclo, qual hormônio faz pico ANTES do LH e é o gatilho dele?",
+          "opcoes": [
+            "Estradiol",
+            "Progesterona",
+            "FSH",
+            "Inibina A"
+          ],
+          "correta": 0,
+          "explicacao": "O estradiol sobe e faz pico antes do LH. Cada hormônio se reconhece pelo momento e pelo formato do pico, não pela altura.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51) | PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "O pico de LH faz três coisas. Qual NÃO é uma delas?",
+          "opcoes": [
+            "Retoma a meiose do oócito",
+            "Luteiniza a granulosa",
+            "Rompe o folículo",
+            "Recruta novos folículos primordiais"
+          ],
+          "correta": 3,
+          "explicacao": "O pico de LH retoma a meiose, luteiniza a granulosa e rompe o folículo. O recrutamento inicial independe das gonadotrofinas.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "pergunta": "Segundo a revisão, quanto tempo depois do pico de LH ocorre a ovulação?",
+          "opcoes": [
+            "24 a 36 horas",
+            "48 a 72 horas",
+            "10 a 12 horas",
+            "1 a 2 horas"
+          ],
+          "correta": 2,
+          "explicacao": "Revisão: 10 a 12 h após o pico de LH e 24 a 36 h após o pico de estrogênio. Não troque os dois intervalos.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "pergunta": "Segundo a revisão, quanto tempo depois do pico de estrogênio ocorre a ovulação?",
+          "opcoes": [
+            "10 a 12 horas",
+            "24 a 36 horas",
+            "5 dias",
+            "14 dias"
+          ],
+          "correta": 1,
+          "explicacao": "24 a 36 h após o pico de estrogênio; 10 a 12 h após o pico de LH.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "pergunta": "Qual a principal substância que digere a parede do folículo na ovulação?",
+          "opcoes": [
+            "Prostaglandina E2",
+            "Plasmina",
+            "Progesterona",
+            "Ocitocina"
+          ],
+          "correta": 1,
+          "explicacao": "O pico de LH faz aparecer plasminogênio, que vira plasmina e digere o colágeno. A progesterona afina a parede e a PGE2 reduz a contração das fibras.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "pergunta": "Sem gravidez, por que o corpo lúteo regride e a mulher menstrua?",
+          "opcoes": [
+            "Porque a inibina A cai primeiro e provoca a luteólise",
+            "Porque o FSH sobe e destrói o corpo lúteo",
+            "Porque, sem hCG para sustentá-lo, o corpo lúteo regride sozinho",
+            "Porque o LH faz um segundo pico"
+          ],
+          "correta": 2,
+          "explicacao": "Sem hCG, o corpo lúteo regride sozinho (luteólise). Progesterona, estradiol e inibina A caem; a inibina cai como consequência, não é a causa.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual fase do ciclo explica a diferença de duração entre ciclos de mulheres diferentes?",
+          "opcoes": [
+            "Fase lútea",
+            "Fase folicular",
+            "Menstruação",
+            "Ovulação"
+          ],
+          "correta": 1,
+          "explicacao": "A fase lútea dura cerca de 14 dias na maioria das mulheres. A variação vem da fase folicular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Corpo lúteo",
+          "dica": "Estrutura formada pelo folículo depois da ovulação",
+          "explicacao": "Produz principalmente progesterona, além de inibina A.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        },
+        {
+          "palavra": "Plasmina",
+          "dica": "Enzima que digere o colágeno da parede folicular",
+          "explicacao": "Principal fator da ruptura do folículo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        },
+        {
+          "palavra": "Luteólise",
+          "dica": "Regressão do corpo lúteo quando não há hCG",
+          "explicacao": "Leva à queda hormonal e à menstruação.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "palavra": "Estigma ovariano",
+          "dica": "Cicatriz no local do ovário que ovulou",
+          "explicacao": "Marca deixada pela ovulação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Ciclo endometrial, muco cervical e mamas",
+      "categorias": {
+        "E": "Estrogênio (fase proliferativa / folicular)",
+        "P": "Progesterona (fase secretora / lútea)"
+      },
+      "itens": [
+        {
+          "texto": "Mitoses e desenvolvimento das glândulas do endométrio",
+          "cat": "E",
+          "dica": "Fase proliferativa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        },
+        {
+          "texto": "Endométrio com aspecto trilaminar na USG perto da ovulação",
+          "cat": "E",
+          "dica": "Fim da fase proliferativa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        },
+        {
+          "texto": "Endométrio sem proliferação, mais nutritivo para uma gravidez",
+          "cat": "P",
+          "dica": "Fase secretora.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        },
+        {
+          "texto": "Muco abundante e fluido, que ajuda o espermatozoide a subir",
+          "cat": "E",
+          "dica": "Fase folicular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Muco espesso, que barra espermatozoides e patógenos",
+          "cat": "P",
+          "dica": "Fase lútea.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Cristalização do muco em grumos ao microscópio",
+          "cat": "P",
+          "dica": "Fase lútea.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Mitoses no tecido mamário",
+          "cat": "E",
+          "dica": "Fase proliferativa das mamas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Dilatação dos ductos mamários e diferenciação das células alveolares",
+          "cat": "P",
+          "dica": "Fase secretora das mamas, preparando para a lactação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Muco filante, com cristalização em samambaia ao microscópio, indica:",
+          "opcoes": [
+            "Fase lútea",
+            "Menstruação",
+            "O período fértil (ovulação)",
+            "Gravidez inicial"
+          ],
+          "correta": 2,
+          "explicacao": "Muco filante e em samambaia = ovulação, período fértil. Na fase lútea, o muco é espesso e cristaliza em grumos.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "pergunta": "O que provoca a descamação do endométrio na menstruação?",
+          "opcoes": [
+            "Prostaglandinas causam vasoespasmo das artérias espiraladas, com isquemia",
+            "Aumento súbito de progesterona",
+            "Pico de LH",
+            "Proliferação excessiva da camada basal"
+          ],
+          "correta": 0,
+          "explicacao": "A queda hormonal do corpo lúteo libera prostaglandinas, que contraem as artérias espiraladas. A isquemia faz a camada funcional descamar.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "pergunta": "Qual camada do endométrio descama todo mês?",
+          "opcoes": [
+            "Basal",
+            "Funcional",
+            "Miométrio",
+            "Serosa"
+          ],
+          "correta": 1,
+          "explicacao": "A funcional (compacta por fora, esponjosa por dentro) descama; a basal reepiteliza todo mês.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "pergunta": "O endométrio com aspecto trilaminar na USG aparece em qual momento?",
+          "opcoes": [
+            "Na menstruação",
+            "No meio da fase secretora",
+            "No fim da fase proliferativa, perto da ovulação",
+            "Na pós-menopausa"
+          ],
+          "correta": 2,
+          "explicacao": "No fim da fase proliferativa, perto da ovulação, o endométrio fica trilaminar, pronto para receber a gestação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Trilaminar",
+          "dica": "Aspecto do endométrio na USG perto da ovulação",
+          "explicacao": "Característico do fim da fase proliferativa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 7"
+        },
+        {
+          "palavra": "Samambaia",
+          "dica": "Forma da cristalização do muco no período fértil",
+          "explicacao": "O muco fica filante na ovulação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "palavra": "Artérias espiraladas",
+          "dica": "Vasos do endométrio que sofrem vasoespasmo antes da menstruação",
+          "explicacao": "A isquemia leva à descamação.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Estrogênios: tipos, origem e conversões (caiu SES-PE 2022)",
+      "categorias": {
+        "D": "Estradiol (E2)",
+        "N": "Estrona (E1)",
+        "T": "Estriol (E3)"
+      },
+      "itens": [
+        {
+          "texto": "O estrogênio mais potente",
+          "cat": "D",
+          "dica": "E2 = Menacme, o mais forte.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "texto": "Principal estrogênio da menacme",
+          "cat": "D",
+          "dica": "E1, E2, E3 = Menopausa, Menacme, Maternidade.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Produzido pela granulosa a partir da testosterona",
+          "cat": "D",
+          "dica": "Testosterona → estradiol pela aromatase.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "texto": "Principal estrogênio da pós-menopausa",
+          "cat": "N",
+          "dica": "E1 = Menopausa.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Produzida no tecido adiposo a partir da androstenediona",
+          "cat": "N",
+          "dica": "Quem tem mais 'N' vira quem tem 'N': ANdrosteNediona → estroNa.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "texto": "Por isso a obesa na menopausa tem mais estrogênio",
+          "cat": "N",
+          "dica": "Gordura vira estrona: mais risco de câncer de endométrio.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "O estrogênio mais fraco",
+          "cat": "T",
+          "dica": "E3 é o mais fraco biologicamente.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "texto": "Principal estrogênio da gestação, produzido pela placenta",
+          "cat": "T",
+          "dica": "E3 = Maternidade.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Formado a partir da estrona, por conversão de mão única",
+          "cat": "T",
+          "dica": "E1 → E3 é irreversível.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "texto": "Converte-se em estrona e vice-versa",
+          "cat": "D",
+          "dica": "E2 ⇄ E1 é reversível.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2022) Sobre as conversões entre os estrogênios, é correto:",
+          "opcoes": [
+            "Estriol se converte de volta em estrona",
+            "Estradiol e estrona se convertem um no outro; a passagem de estrona para estriol é de mão única",
+            "Estradiol vem da androstenediona",
+            "Estrona vem da testosterona"
+          ],
+          "correta": 1,
+          "explicacao": "E2 ⇄ E1 é reversível; E1 → E3 é irreversível. A aromatase faz testosterona → estradiol e androstenediona → estrona.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "pergunta": "A androstenediona é:",
+          "opcoes": [
+            "Um estrogênio",
+            "Uma progestina",
+            "Um androgênio",
+            "Um corticoide"
+          ],
+          "correta": 2,
+          "explicacao": "Seu caderno corrigiu o material: androstenediona é androgênio. Após a menopausa, o estroma ovariano e a suprarrenal produzem androgênios que viram estrona na gordura.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o principal estrogênio da pós-menopausa e onde ele é produzido?",
+          "opcoes": [
+            "Estrona, no tecido adiposo",
+            "Estradiol, na granulosa",
+            "Estriol, na placenta",
+            "Estradiol, no fígado"
+          ],
+          "correta": 0,
+          "explicacao": "Estrona (E1), feita no tecido adiposo a partir da androstenediona.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "Onde os estrogênios são metabolizados?",
+          "opcoes": [
+            "Rim",
+            "Fígado",
+            "Tecido adiposo",
+            "Placenta"
+          ],
+          "correta": 1,
+          "explicacao": "Metabolismo no fígado; excreção renal e biliar, com circulação êntero-hepática.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a sequência de perda de carbonos na esteroidogênese?",
+          "opcoes": [
+            "Estrogênios (18C) → androgênios (19C) → progestagênios (21C)",
+            "Androgênios (19C) → progestagênios (21C) → estrogênios (18C)",
+            "Progestagênios (21C) → estrogênios (18C) → androgênios (19C)",
+            "Colesterol → progestagênios (21C) → androgênios (19C) → estrogênios (18C)"
+          ],
+          "correta": 3,
+          "explicacao": "Os esteroides sexuais seguem sempre a perda de carbonos: colesterol → progestagênios (21C) → androgênios (19C) → estrogênios (18C).",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Estrona",
+          "dica": "Estrogênio da pós-menopausa, feito na gordura",
+          "explicacao": "E1 = Menopausa; vem da androstenediona.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "palavra": "Estriol",
+          "dica": "Estrogênio mais fraco, principal da gestação",
+          "explicacao": "E3 = Maternidade; produzido pela placenta.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "palavra": "Estradiol",
+          "dica": "Estrogênio mais potente, principal da menacme",
+          "explicacao": "E2; produzido pela granulosa a partir da testosterona.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Ações extragenitais: estrogênio x progesterona (caiu SES-PE 2022)",
+      "categorias": {
+        "E": "Estrogênio",
+        "P": "Progesterona"
+      },
+      "itens": [
+        {
+          "texto": "Aumenta HDL e triglicerídeos e diminui colesterol total e LDL",
+          "cat": "E",
+          "dica": "Efeito lipídico do estrogênio.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Aumenta os fatores de coagulação",
+          "cat": "E",
+          "dica": "Efeito do estrogênio.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Aumenta a síntese hepática de SHBG",
+          "cat": "E",
+          "dica": "O estrogênio sobe a SHBG.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Diminui a síntese hepática de SHBG",
+          "cat": "P",
+          "dica": "A progesterona faz o contrário.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Favorece a retenção de água, sódio e cloretos nos túbulos renais",
+          "cat": "E",
+          "dica": "O estrogênio retém.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Inibe a retenção de água e sódio por bloquear a aldosterona",
+          "cat": "P",
+          "dica": "No fim, libera líquido e sódio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Hipertermia do SNC",
+          "cat": "P",
+          "dica": "Progesterona esquenta, estrogênio não.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Favorece a hipotermia do SNC",
+          "cat": "E",
+          "dica": "Progesterona esquenta, estrogênio não.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Protege o osso, estimulando os osteoblastos",
+          "cat": "E",
+          "dica": "Remodelação óssea.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Hiperventilação pulmonar",
+          "cat": "P",
+          "dica": "Efeito da progesterona.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Deposição periférica de gordura",
+          "cat": "P",
+          "dica": "Efeito da progesterona.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "texto": "Crescimento da pele e das mucosas (colágeno) e aumento da vasculatura cutânea",
+          "cat": "E",
+          "dica": "Efeito do estrogênio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2022) Qual destes efeitos NÃO é do estrogênio?",
+          "opcoes": [
+            "Aumento do HDL",
+            "Aumento dos fatores de coagulação",
+            "Hipertermia",
+            "Proteção óssea"
+          ],
+          "correta": 2,
+          "explicacao": "Quem causa hipertermia é a progesterona. 'Progesterona esquenta, estrogênio não.'",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "pergunta": "Qual o efeito final da progesterona sobre a água e o sódio?",
+          "opcoes": [
+            "Retenção intensa, por estímulo da aldosterona",
+            "Maior liberação de líquido e sódio, porque bloqueia a aldosterona",
+            "Nenhum efeito",
+            "Retenção apenas de potássio"
+          ],
+          "correta": 1,
+          "explicacao": "Isolada, ela tenderia a reabsorver líquido, mas inibe a aldosterona, que retém 100 vezes mais. No fim, sai mais líquido e sódio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "pergunta": "Efeito do estrogênio sobre o perfil lipídico:",
+          "opcoes": [
+            "Aumenta LDL e reduz HDL",
+            "Reduz HDL e triglicerídeos",
+            "Aumenta HDL e triglicerídeos e reduz colesterol total e LDL",
+            "Não altera os lípides"
+          ],
+          "correta": 2,
+          "explicacao": "Sobem HDL e triglicerídeos; caem colesterol total e LDL.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "pergunta": "No quadro de ações extragenitais da revisão, qual efeito aparece como título tanto do estrogênio quanto da progesterona?",
+          "opcoes": [
+            "Hipertermia",
+            "Efeito anabolizante",
+            "Aumento da SHBG",
+            "Hiperventilação pulmonar"
+          ],
+          "correta": 1,
+          "explicacao": "A revisão (pág. 8) traz 'efeito anabolizante' no quadro do estrogênio e no da progesterona. Hipertermia e hiperventilação são só da progesterona; aumento da SHBG é só do estrogênio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "pergunta": "Qual efeito é da progesterona?",
+          "opcoes": [
+            "Hiperventilação pulmonar",
+            "Aumento da SHBG",
+            "Aumento dos fatores de coagulação",
+            "Estímulo aos osteoblastos"
+          ],
+          "correta": 0,
+          "explicacao": "Progesterona: hiperventilação, hipertermia, deposição periférica de gordura, queda da SHBG e bloqueio da aldosterona.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Hipertermia",
+          "dica": "Efeito da progesterona sobre a temperatura central",
+          "explicacao": "Progesterona esquenta, estrogênio não.",
+          "fonte": "PDF 1 'Material - caderno de erros (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "palavra": "Aldosterona",
+          "dica": "Hormônio que a progesterona bloqueia nos túbulos renais",
+          "explicacao": "Retém 100 vezes mais que a progesterona; bloqueada, sai mais sódio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "palavra": "Efeito anabolizante",
+          "dica": "Título do quadro de ações extragenitais do estrogênio e também do da progesterona, na revisão",
+          "explicacao": "Aparece nos dois quadros da pág. 8.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        },
+        {
+          "palavra": "Osteoblastos",
+          "dica": "Células ósseas estimuladas pelo estrogênio",
+          "explicacao": "Por isso o estrogênio protege o osso.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Transporte dos esteroides: SHBG",
+      "categorias": {
+        "A": "Aumenta a SHBG",
+        "D": "Diminui a SHBG"
+      },
+      "itens": [
+        {
+          "texto": "Estrogênio",
+          "cat": "A",
+          "dica": "Estrogênio estimula a síntese hepática de SHBG.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Gravidez",
+          "cat": "A",
+          "dica": "Ambiente rico em estrogênio.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Hipertireoidismo",
+          "cat": "A",
+          "dica": "Está do lado que sobe.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Androgênios",
+          "cat": "D",
+          "dica": "Androgênio derruba a SHBG.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Corticoides",
+          "cat": "D",
+          "dica": "Diminuem.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Progestagênios",
+          "cat": "D",
+          "dica": "Diminuem.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Insulina",
+          "cat": "D",
+          "dica": "Diminui.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "Obesidade",
+          "cat": "D",
+          "dica": "Diminui.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "texto": "GH",
+          "cat": "D",
+          "dica": "Diminui.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Que fração dos esteroides sexuais circula ligada à SHBG?",
+          "opcoes": [
+            "30%",
+            "2%",
+            "70%",
+            "98%"
+          ],
+          "correta": 2,
+          "explicacao": "Cerca de 70% ligados à SHBG, 30% à albumina e só 2% livres, que são a fração ativa.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "pergunta": "Qual fração dos esteroides sexuais é biologicamente ativa?",
+          "opcoes": [
+            "A ligada à SHBG",
+            "A ligada à albumina",
+            "A livre (cerca de 2%)",
+            "Todas igualmente"
+          ],
+          "correta": 2,
+          "explicacao": "Ligados (à SHBG ou à albumina) são inativos. Só a fração livre age.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "pergunta": "Paciente obesa com resistência à insulina. O que acontece com a SHBG e com os androgênios livres?",
+          "opcoes": [
+            "SHBG cai e os androgênios livres aumentam",
+            "SHBG sobe e os androgênios livres caem",
+            "Nada muda",
+            "SHBG sobe e os androgênios livres aumentam"
+          ],
+          "correta": 0,
+          "explicacao": "Obesidade e insulina diminuem a SHBG. Menos SHBG, mais hormônio livre.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        },
+        {
+          "pergunta": "Onde a SHBG é produzida?",
+          "opcoes": [
+            "Ovário",
+            "Fígado",
+            "Adrenal",
+            "Tecido adiposo"
+          ],
+          "correta": 1,
+          "explicacao": "A SHBG é a proteína carreadora dos esteroides sexuais, produzida no fígado.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "SHBG",
+          "dica": "Proteína hepática que carrega os esteroides sexuais",
+          "explicacao": "70% dos esteroides circulam ligados a ela.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "palavra": "Albumina",
+          "dica": "Proteína que carrega cerca de 30% dos esteroides sexuais",
+          "explicacao": "Ligado a ela, o hormônio fica inativo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 3"
+        },
+        {
+          "palavra": "Fração livre",
+          "dica": "Os cerca de 2% de esteroide que agem de fato",
+          "explicacao": "Menos SHBG, mais hormônio nessa forma.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Ciclo menstrual normal: parâmetros",
+      "categorias": {
+        "N": "Dentro do normal",
+        "F": "Fora do normal"
+      },
+      "itens": [
+        {
+          "texto": "Ciclo de 28 dias",
+          "cat": "N",
+          "dica": "Normal: 24 a 38 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Ciclo de 25 dias",
+          "cat": "N",
+          "dica": "Dentro de 24 a 38 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Ciclo de 45 dias",
+          "cat": "F",
+          "dica": "Passa de 38 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Ciclo de 18 dias",
+          "cat": "F",
+          "dica": "Menos de 24 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Fluxo de 5 dias",
+          "cat": "N",
+          "dica": "Habitual: 2 a 6 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Fluxo de 10 dias",
+          "cat": "F",
+          "dica": "O normal vai até 8 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Perda de 40 mL de sangue",
+          "cat": "N",
+          "dica": "Normal: 20 a 60 mL.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Perda de 120 mL de sangue",
+          "cat": "F",
+          "dica": "Muito acima de 60 mL.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Diferença de 5 dias entre o ciclo mais longo e o mais curto",
+          "cat": "N",
+          "dica": "Regular: diferença menor que 9 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Diferença de 12 dias entre o ciclo mais longo e o mais curto",
+          "cat": "F",
+          "dica": "Irregular: 9 dias ou mais.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quando começa e quando termina um ciclo menstrual?",
+          "opcoes": [
+            "Começa na ovulação e termina na menstruação seguinte",
+            "Começa no último dia da menstruação",
+            "Começa no 1º dia da menstruação e termina um dia antes da menstruação seguinte",
+            "Começa no pico de LH"
+          ],
+          "correta": 2,
+          "explicacao": "O ciclo inicia no 1º dia da menstruação e se encerra um dia antes da próxima.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "O ciclo é considerado regular quando a diferença entre o mais longo e o mais curto é:",
+          "opcoes": [
+            "Menor que 9 dias",
+            "Menor que 14 dias",
+            "Menor que 3 dias",
+            "Igual a zero"
+          ],
+          "correta": 0,
+          "explicacao": "Regular: diferença menor que 9 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a perda sanguínea considerada normal em uma menstruação?",
+          "opcoes": [
+            "5 a 10 mL",
+            "20 a 60 mL",
+            "80 a 120 mL",
+            "150 a 200 mL"
+          ],
+          "correta": 1,
+          "explicacao": "20 a 60 mL. O volume, na prática, é avaliado de forma subjetiva: volumoso, normal ou discreto.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a duração normal do ciclo, segundo o resumo?",
+          "opcoes": [
+            "24 a 38 dias",
+            "28 dias exatos",
+            "14 a 21 dias",
+            "40 a 50 dias"
+          ],
+          "correta": 0,
+          "explicacao": "O resumo cita a faixa antiga de 21 a 35 dias e a atual de 24 a 38 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Regular",
+          "dica": "Ciclo com diferença menor que 9 dias entre o mais longo e o mais curto",
+          "explicacao": "Irregular: diferença de 9 dias ou mais.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "palavra": "Fase lútea",
+          "dica": "Parte do ciclo com duração fixa de cerca de 14 dias",
+          "explicacao": "A variação dos ciclos vem da fase folicular.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "palavra": "Oito dias",
+          "dica": "Duração máxima de um fluxo menstrual normal",
+          "explicacao": "O habitual é de 2 a 6 dias.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Hipotálamo e hipófise: quem produz o quê",
+      "categorias": {
+        "H": "Hipotálamo",
+        "A": "Adeno-hipófise (produz)",
+        "N": "Neuro-hipófise (só armazena)"
+      },
+      "itens": [
+        {
+          "texto": "GnRH",
+          "cat": "H",
+          "dica": "Liberador das gonadotrofinas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "CRH",
+          "cat": "H",
+          "dica": "Liberador da corticotrofina.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "TRH",
+          "cat": "H",
+          "dica": "Liberador da tireotrofina.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "GHRH",
+          "cat": "H",
+          "dica": "Liberador do GH.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Dopamina, principal reguladora da prolactina",
+          "cat": "H",
+          "dica": "Vem do hipotálamo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "FSH e LH",
+          "cat": "A",
+          "dica": "Gonadotrofinas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Prolactina",
+          "cat": "A",
+          "dica": "'A' de alguns hormônios produzidos.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "ACTH e TSH",
+          "cat": "A",
+          "dica": "Produzidos na adeno-hipófise.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Somatotrofina (GH)",
+          "cat": "A",
+          "dica": "Produzida na adeno-hipófise.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "texto": "Ocitocina",
+          "cat": "N",
+          "dica": "'N' de nenhum hormônio produzido: só armazena.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "texto": "ADH (hormônio antidiurético)",
+          "cat": "N",
+          "dica": "Armazenado, feito no hipotálamo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a principal função do FSH?",
+          "opcoes": [
+            "Produção hormonal ovariana",
+            "Foliculogênese",
+            "Contração uterina",
+            "Ejeção do leite"
+          ],
+          "correta": 1,
+          "explicacao": "FSH: principal responsável pela foliculogênese. LH: principal responsável pela produção hormonal ovariana.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "pergunta": "Sobre a neuro-hipófise, é correto:",
+          "opcoes": [
+            "Produz FSH e LH",
+            "Produz prolactina",
+            "Não produz hormônios: armazena ocitocina e ADH feitos no hipotálamo",
+            "Produz GnRH"
+          ],
+          "correta": 2,
+          "explicacao": "'N' de neuro, 'N' de nenhum hormônio produzido.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1 | PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual estrutura liga o hipotálamo à adeno-hipófise?",
+          "opcoes": [
+            "Sistema porta-hipofisário",
+            "Haste vagal",
+            "Seio cavernoso",
+            "Plexo coroide"
+          ],
+          "correta": 0,
+          "explicacao": "Hipotálamo → GnRH → sistema porta → adeno-hipófise → gonadotrofinas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual hormônio tem a meia-vida mais curta?",
+          "opcoes": [
+            "FSH",
+            "LH",
+            "GnRH",
+            "Prolactina"
+          ],
+          "correta": 2,
+          "explicacao": "GnRH: 2 a 4 minutos. LH: 20 a 40 minutos. FSH: 3 a 4 horas.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Dopamina",
+          "dica": "Principal reguladora hipotalâmica da prolactina",
+          "explicacao": "Produzida no hipotálamo.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        },
+        {
+          "palavra": "Sistema porta",
+          "dica": "Rede de capilares que leva o GnRH à adeno-hipófise",
+          "explicacao": "Comunicação entre hipotálamo e hipófise.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 2"
+        },
+        {
+          "palavra": "Ocitocina",
+          "dica": "Hormônio armazenado na neuro-hipófise que contrai o útero no parto",
+          "explicacao": "Também atua na ejeção do leite.",
+          "fonte": "PDF 2 'REVISAO - RESUMO UNIFICADO GO (Ciclo menstrual)' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Malformações müllerianas (caiu SES-PE 2024)",
+      "categorias": {
+        "D": "Útero didelfo",
+        "B": "Útero bicorno",
+        "S": "Útero septado"
+      },
+      "itens": [
+        {
+          "texto": "Dois corpos uterinos e dois colos",
+          "cat": "D",
+          "dica": "Conte os colos: dois colos = didelfo.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Ausência completa de fusão dos ductos de Müller",
+          "cat": "D",
+          "dica": "Sem fusão nenhuma.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Pode vir com septo vaginal longitudinal",
+          "cat": "D",
+          "dica": "Associação citada no didelfo.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "A ressonância mostra os dois colos",
+          "cat": "D",
+          "dica": "É o exame que mostra.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Um colo com dois cornos",
+          "cat": "B",
+          "dica": "Um colo, dois cornos.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Fusão parcial dos ductos de Müller",
+          "cat": "B",
+          "dica": "Fundiram em parte.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Contorno externo normal com septo por dentro",
+          "cat": "S",
+          "dica": "Por fora parece normal.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Falta de reabsorção do septo",
+          "cat": "S",
+          "dica": "Fundiram, mas o septo não foi absorvido.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024) Paciente com dois corpos uterinos e dois colos na ressonância. Diagnóstico:",
+          "opcoes": [
+            "Útero bicorno",
+            "Útero septado",
+            "Útero didelfo",
+            "Útero arqueado"
+          ],
+          "correta": 2,
+          "explicacao": "Dois corpos e dois colos = didelfo, por ausência completa de fusão (2024 Q59).",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Útero com um colo só e dois cornos, por fusão parcial:",
+          "opcoes": [
+            "Bicorno",
+            "Didelfo",
+            "Septado",
+            "Unicorno"
+          ],
+          "correta": 0,
+          "explicacao": "Um colo com dois cornos = bicorno.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Útero de contorno externo normal com septo interno resulta de:",
+          "opcoes": [
+            "Ausência de fusão",
+            "Falta de reabsorção do septo",
+            "Agenesia de Müller",
+            "Persistência do ducto de Wolff"
+          ],
+          "correta": 1,
+          "explicacao": "Septado: os ductos se fundiram, mas o septo não foi reabsorvido.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Qual estrutura NUNCA forma o útero?",
+          "opcoes": [
+            "Ducto de Müller",
+            "Ducto paramesonéfrico",
+            "Ductos fundidos na linha média",
+            "Ducto de Wolff"
+          ],
+          "correta": 3,
+          "explicacao": "Wolff nunca forma útero. Útero e vagina superior vêm de Müller.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Didelfo",
+          "dica": "Útero com dois corpos e dois colos",
+          "explicacao": "Ausência completa de fusão; pode ter septo vaginal longitudinal.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Bicorno",
+          "dica": "Útero com um colo e dois cornos",
+          "explicacao": "Fusão parcial dos ductos.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Septado",
+          "dica": "Útero de contorno normal com divisão interna",
+          "explicacao": "Falta de reabsorção do septo.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Embriologia da genitália e vascularização pélvica (caiu SES-PE 2024 e 2024.2)",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Sem androgênio, o tubérculo genital vira clitóris",
+          "cat": "V",
+          "dica": "2024 Q53.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "As pregas urogenitais viram os grandes lábios",
+          "cat": "F",
+          "dica": "Pregas urogenitais → pequenos lábios.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "As pregas labioescrotais viram os grandes lábios",
+          "cat": "V",
+          "dica": "Labioescrotais → grandes lábios.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Útero e vagina superior vêm dos ductos de Müller",
+          "cat": "V",
+          "dica": "Müller no sexo feminino.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "No sexo feminino, o útero vem do ducto de Wolff",
+          "cat": "F",
+          "dica": "Quem cita Wolff no sexo feminino está errado.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "O hímen fica na fronteira entre o seio urogenital e os ductos",
+          "cat": "V",
+          "dica": "Fronteira entre as duas origens.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "As artérias ovarianas nascem da aorta, abaixo das renais",
+          "cat": "V",
+          "dica": "O ovário se forma na região lombar e desce.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "As artérias ovarianas são ramos da ilíaca interna",
+          "cat": "F",
+          "dica": "Elas vêm da aorta.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "A veia ovariana direita drena na veia cava",
+          "cat": "V",
+          "dica": "Direita: cava.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "A veia ovariana esquerda drena na veia cava",
+          "cat": "F",
+          "dica": "Esquerda: veia renal esquerda, em ângulo reto.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "A artéria uterina é ramo da divisão anterior da ilíaca interna",
+          "cat": "V",
+          "dica": "2024.2 Q56.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024) Na genitália externa feminina, as pregas urogenitais dão origem a:",
+          "opcoes": [
+            "Grandes lábios",
+            "Clitóris",
+            "Pequenos lábios",
+            "Hímen"
+          ],
+          "correta": 2,
+          "explicacao": "Tubérculo genital → clitóris; pregas urogenitais → pequenos lábios; pregas labioescrotais → grandes lábios.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "(SES-PE 2024.2) A veia ovariana esquerda drena para:",
+          "opcoes": [
+            "Veia renal esquerda",
+            "Veia cava inferior",
+            "Veia ilíaca interna esquerda",
+            "Veia porta"
+          ],
+          "correta": 0,
+          "explicacao": "Esquerda: veia renal esquerda, em ângulo reto. Direita: veia cava.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "De onde nasce a artéria uterina?",
+          "opcoes": [
+            "Da aorta, abaixo das renais",
+            "Da divisão anterior da ilíaca interna",
+            "Da ilíaca externa",
+            "Da mesentérica inferior"
+          ],
+          "correta": 1,
+          "explicacao": "Uterina: divisão anterior da ilíaca interna. Ovariana: aorta, abaixo das renais.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Por que a artéria ovariana nasce tão alto, na aorta abaixo das renais?",
+          "opcoes": [
+            "Porque o ovário se forma na região lombar e desce",
+            "Porque o ovário vem do ducto de Wolff",
+            "Por variação anatômica rara",
+            "Porque acompanha o ureter desde a pelve"
+          ],
+          "correta": 0,
+          "explicacao": "O ovário se forma na região lombar e desce, trazendo a irrigação de cima.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Müller",
+          "dica": "Ductos que formam útero e vagina superior",
+          "explicacao": "Wolff nunca forma útero.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Tubérculo genital",
+          "dica": "Estrutura embrionária que, sem androgênio, vira clitóris",
+          "explicacao": "Embriologia da genitália externa feminina.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Veia renal esquerda",
+          "dica": "Onde drena a veia ovariana esquerda",
+          "explicacao": "Em ângulo reto; a direita drena na cava.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Síndrome pré-menstrual e transtorno disfórico (caiu SES-PE 2023.2 e 2026.2)",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Na síndrome pré-menstrual, os hormônios ovarianos estão normais",
+          "cat": "V",
+          "dica": "O defeito é a resposta do SNC.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "A síndrome pré-menstrual é causada por excesso de estrogênio",
+          "cat": "F",
+          "dica": "Culpar excesso ou falta de hormônio é teoria superada.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "O defeito está na resposta do SNC às flutuações hormonais fisiológicas",
+          "cat": "V",
+          "dica": "2026.2 Q55.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Envolve a neurotransmissão serotoninérgica e o sistema GABAérgico",
+          "cat": "V",
+          "dica": "Explica a resposta aos ISRS.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "A falta de progesterona é a causa aceita da síndrome",
+          "cat": "F",
+          "dica": "Teoria hormonal superada.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "O transtorno disfórico exige cinco sintomas na fase lútea",
+          "cat": "V",
+          "dica": "2023.2 Q52.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "O transtorno disfórico exige ao menos um critério maior afetivo",
+          "cat": "V",
+          "dica": "Labilidade, irritabilidade/raiva, humor deprimido ou ansiedade acentuada.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Mastalgia isolada já define o transtorno disfórico",
+          "cat": "F",
+          "dica": "Precisa de cinco sintomas, com um afetivo maior.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2026.2) Qual a explicação atual para a síndrome pré-menstrual?",
+          "opcoes": [
+            "Excesso de estrogênio na fase lútea",
+            "Deficiência de progesterona",
+            "Resposta anormal do SNC às flutuações hormonais normais, com papel da serotonina e do GABA",
+            "Hiperprolactinemia"
+          ],
+          "correta": 2,
+          "explicacao": "Os hormônios ovarianos estão normais. Isso explica a resposta aos inibidores seletivos da recaptação de serotonina.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "(SES-PE 2023.2) Qual destes é um critério maior afetivo do transtorno disfórico pré-menstrual?",
+          "opcoes": [
+            "Mastalgia",
+            "Irritabilidade ou raiva",
+            "Alteração do apetite",
+            "Fadiga"
+          ],
+          "correta": 1,
+          "explicacao": "Critérios maiores afetivos: labilidade, irritabilidade ou raiva, humor deprimido ou ansiedade acentuada.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Quantos sintomas na fase lútea o transtorno disfórico pré-menstrual exige?",
+          "opcoes": [
+            "Um",
+            "Três",
+            "Cinco",
+            "Dez"
+          ],
+          "correta": 2,
+          "explicacao": "Cinco sintomas, com pelo menos um critério maior afetivo.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Qual classe de remédio a fisiopatologia da síndrome pré-menstrual ajuda a explicar?",
+          "opcoes": [
+            "Inibidores seletivos da recaptação de serotonina",
+            "Agonistas dopaminérgicos",
+            "Progesterona isolada",
+            "Diuréticos de alça"
+          ],
+          "correta": 0,
+          "explicacao": "A neurotransmissão serotoninérgica explica a resposta aos ISRS.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Serotonina",
+          "dica": "Neurotransmissor central na fisiopatologia da síndrome pré-menstrual",
+          "explicacao": "Explica a resposta aos ISRS.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "GABAérgico",
+          "dica": "Sistema inibitório do SNC envolvido na síndrome pré-menstrual, ao lado da serotonina",
+          "explicacao": "Os hormônios estão normais; o defeito é a resposta central.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Irritabilidade",
+          "dica": "Critério maior afetivo, ao lado da labilidade e da ansiedade",
+          "explicacao": "Raiva e choro fácil puxam para o transtorno disfórico.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ]
+    }
+  ]
+}
