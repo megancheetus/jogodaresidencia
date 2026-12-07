@@ -1,0 +1,2022 @@
+{
+  "titulo": "Embriologia, Amenorreia e DDS - Ginecologia (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "forca"
+  ],
+  "blocos": [
+    {
+      "titulo": "Folhetos germinativos: de onde vem cada estrutura",
+      "categorias": {
+        "M": "Mesoderma (crista urogenital)",
+        "E": "Endoderma (seio urogenital)",
+        "C": "Ectoderma"
+      },
+      "itens": [
+        {
+          "texto": "Gônada indiferenciada",
+          "cat": "M",
+          "dica": "Vem da crista urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Rim",
+          "cat": "M",
+          "dica": "Reprodutor e urinário têm a mesma origem.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Ductos de Wolff e de Müller",
+          "cat": "M",
+          "dica": "A crista urogenital forma os dois ductos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Uretra feminina",
+          "cat": "E",
+          "dica": "Estrutura do seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Glândulas parauretrais (Skene)",
+          "cat": "E",
+          "dica": "Seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Terço inferior da vagina",
+          "cat": "E",
+          "dica": "Os 2/3 superiores vêm de Müller.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Epitélio vaginal",
+          "cat": "E",
+          "dica": "Seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Glândulas vestibulares maiores (Bartholin)",
+          "cat": "E",
+          "dica": "Seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Vestíbulo e hímen",
+          "cat": "E",
+          "dica": "O hímen fica na fronteira entre o seio urogenital e os ductos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Próstata e glândula bulbouretral",
+          "cat": "E",
+          "dica": "No homem, também vêm do seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Pele da genitália externa",
+          "cat": "C",
+          "dica": "O ectoderma forma a pele.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A vagina tem dupla origem embriológica. Qual a correta?",
+          "opcoes": [
+            "2/3 superiores do seio urogenital e 1/3 inferior de Müller",
+            "Toda a vagina vem dos ductos de Wolff",
+            "2/3 superiores de Müller e 1/3 inferior do seio urogenital",
+            "Toda a vagina vem do ectoderma"
+          ],
+          "correta": 2,
+          "explicacao": "Os 2/3 superiores vêm dos ductos de Müller; o 1/3 inferior vem do seio urogenital (endoderma).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "pergunta": "Por que o desenvolvimento do sistema reprodutor está ligado ao do sistema urinário?",
+          "opcoes": [
+            "Porque ambos vêm do ectoderma",
+            "Porque ambos têm a mesma origem embriológica (crista urogenital)",
+            "Porque o rim produz hormônios sexuais",
+            "Não há relação entre eles"
+          ],
+          "correta": 1,
+          "explicacao": "A crista urogenital (mesoderma) dá origem à gônada, ao rim e aos ductos. Por isso se pesquisam anomalias renais nas anomalias müllerianas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        },
+        {
+          "pergunta": "As glândulas de Bartholin derivam de:",
+          "opcoes": [
+            "Seio urogenital",
+            "Ductos de Müller",
+            "Ductos de Wolff",
+            "Ectoderma"
+          ],
+          "correta": 0,
+          "explicacao": "Seio urogenital: uretra, Skene, 1/3 inferior da vagina, epitélio vaginal, Bartholin, vestíbulo e hímen.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual folheto dá origem à crista urogenital?",
+          "opcoes": [
+            "Endoderma",
+            "Ectoderma",
+            "Trofoblasto",
+            "Mesoderma"
+          ],
+          "correta": 3,
+          "explicacao": "O mesoderma forma a crista urogenital, que origina o sistema reprodutor interno.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Seio urogenital",
+          "dica": "Estrutura do endoderma que forma uretra, vestíbulo e terço inferior da vagina",
+          "explicacao": "Também forma Skene, Bartholin, epitélio vaginal e hímen.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "palavra": "Crista urogenital",
+          "dica": "Estrutura do mesoderma que origina gônada, rim e ductos",
+          "explicacao": "Por isso reprodutor e urinário andam juntos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "palavra": "Bartholin",
+          "dica": "Glândulas vestibulares maiores",
+          "explicacao": "Derivam do seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Ductos genitais e genitália externa (caiu SES-PE 2024)",
+      "categorias": {
+        "W": "Ducto de Wolff (mesonéfrico)",
+        "M": "Ducto de Müller (paramesonéfrico)",
+        "T": "Tubérculo genital",
+        "P": "Pregas urogenitais",
+        "L": "Eminências labioescrotais"
+      },
+      "itens": [
+        {
+          "texto": "Ureter",
+          "cat": "W",
+          "dica": "A única parte do Wolff que persiste nos dois sexos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "texto": "Epidídimo e vaso deferente",
+          "cat": "W",
+          "dica": "Wolff = 'Lobo', homem.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Ductos ejaculatórios e vesícula seminal",
+          "cat": "W",
+          "dica": "Genitália interna masculina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Tubas uterinas",
+          "cat": "M",
+          "dica": "Müller = 'Mulher'.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Útero",
+          "cat": "M",
+          "dica": "Wolff nunca forma útero.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Dois terços superiores da vagina",
+          "cat": "M",
+          "dica": "O terço inferior é do seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1"
+        },
+        {
+          "texto": "Clitóris",
+          "cat": "T",
+          "dica": "Sem androgênio, o tubérculo vira clitóris.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Pênis",
+          "cat": "T",
+          "dica": "Com testosterona + DHT, o tubérculo vira pênis.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "texto": "Pequenos lábios",
+          "cat": "P",
+          "dica": "Pregas urogenitais → pequenos lábios.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Rafe peniana",
+          "cat": "P",
+          "dica": "No homem, as pregas urogenitais formam a rafe.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "texto": "Grandes lábios",
+          "cat": "L",
+          "dica": "Labioescrotais → grandes lábios.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Bolsa escrotal",
+          "cat": "L",
+          "dica": "No homem, as eminências viram o escroto.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024) No sexo feminino, as pregas urogenitais dão origem a:",
+          "opcoes": [
+            "Clitóris",
+            "Grandes lábios",
+            "Hímen",
+            "Pequenos lábios"
+          ],
+          "correta": 3,
+          "explicacao": "Tubérculo genital → clitóris; pregas urogenitais → pequenos lábios; eminências labioescrotais → grandes lábios.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Até quantas semanas de vida intrauterina a genitália interna é indiferenciada, com os dois ductos presentes?",
+          "opcoes": [
+            "6 semanas",
+            "12 semanas",
+            "20 semanas",
+            "4 semanas"
+          ],
+          "correta": 0,
+          "explicacao": "Até 6 semanas há os ductos de Wolff e de Müller nos dois sexos. A genitália externa também é indiferenciada até 6 semanas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "pergunta": "No sexo feminino, o que acontece com o ducto de Wolff?",
+          "opcoes": [
+            "Forma o útero",
+            "Regride, exceto a parte que forma o ureter",
+            "Forma os 2/3 superiores da vagina",
+            "Persiste inteiro"
+          ],
+          "correta": 1,
+          "explicacao": "Sem testosterona, o Wolff regride, menos a parte do ureter. Quem cita Wolff formando útero está errado.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Os ductos de Müller são chamados de paramesonéfricos porque:",
+          "opcoes": [
+            "São mediais ao mesonefro",
+            "Vêm do seio urogenital",
+            "São laterais ('para') aos mesonéfricos",
+            "Formam o rim"
+          ],
+          "correta": 2,
+          "explicacao": "'Para' = laterais. Os mesonéfricos são os de Wolff.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        },
+        {
+          "pergunta": "Qual estrutura indiferenciada forma o pênis no sexo masculino?",
+          "opcoes": [
+            "Pregas urogenitais",
+            "Eminências labioescrotais",
+            "Seio urogenital",
+            "Tubérculo genital"
+          ],
+          "correta": 3,
+          "explicacao": "Tubérculo genital → pênis (homem) ou clitóris (mulher).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Müller",
+          "dica": "Ducto que forma tubas, útero e 2/3 superiores da vagina",
+          "explicacao": "Dica do PDF: ductos de 'Mulher'.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "palavra": "Wolff",
+          "dica": "Ducto que forma epidídimo, deferente e vesícula seminal",
+          "explicacao": "Dica do PDF: ductos de 'Lobo', homem.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 1 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "palavra": "Pequenos lábios",
+          "dica": "Estrutura feminina que vem das pregas urogenitais",
+          "explicacao": "Grandes lábios vêm das eminências labioescrotais.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Tubérculo genital",
+          "dica": "Estrutura indiferenciada que forma clitóris ou pênis",
+          "explicacao": "Sem androgênio, vira clitóris.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        }
+      ]
+    },
+    {
+      "titulo": "Diferenciação sexual: quem determina o quê",
+      "categorias": {
+        "N": "Padrão feminino (se nada acontecer)",
+        "S": "SRY",
+        "T": "Testosterona",
+        "D": "DHT",
+        "A": "Hormônio anti-mülleriano"
+      },
+      "itens": [
+        {
+          "texto": "Gônada indiferenciada vira ovário",
+          "cat": "N",
+          "dica": "Somos programados para ser mulher se nada acontecer.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "texto": "Ductos de Müller formam tubas, útero e 2/3 superiores da vagina",
+          "cat": "N",
+          "dica": "Padrão feminino.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "texto": "Genitália externa feminina",
+          "cat": "N",
+          "dica": "Sem testosterona e DHT, ela é feminina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Gônada indiferenciada vira testículo",
+          "cat": "S",
+          "dica": "Fator determinante do testículo, no cromossomo Y.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "texto": "Fica no cromossomo Y",
+          "cat": "S",
+          "dica": "Fator determinante do testículo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "texto": "Ductos de Wolff se desenvolvem em epidídimo, deferente e vesícula seminal",
+          "cat": "T",
+          "dica": "Genitália interna masculina: SRY + testosterona.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "texto": "Produzida pelo testículo, desenvolve a genitália interna masculina",
+          "cat": "T",
+          "dica": "SRY + testosterona → genitália interna masculina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "texto": "Androgênio mais potente",
+          "cat": "D",
+          "dica": "DHT.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "texto": "Formada da testosterona pela 5-alfa-redutase",
+          "cat": "D",
+          "dica": "Conversão periférica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "texto": "Principal responsável pela diferenciação sexual secundária masculina e pelos pelos",
+          "cat": "D",
+          "dica": "Pubarca eficaz depende dela.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Faz regredir os ductos de Müller",
+          "cat": "A",
+          "dica": "Produzido pelo testículo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que faz a gônada indiferenciada de um embrião XY virar testículo?",
+          "opcoes": [
+            "Testosterona",
+            "SRY (fator determinante do testículo), no cromossomo Y",
+            "DHT",
+            "Hormônio anti-mülleriano"
+          ],
+          "correta": 1,
+          "explicacao": "O SRY determina a diferenciação em testículo. Depois, o testículo produz testosterona e anti-mülleriano.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "pergunta": "Para a genitália EXTERNA ficar masculina, é necessário:",
+          "opcoes": [
+            "Só o SRY",
+            "Só o anti-mülleriano",
+            "Testosterona + DHT",
+            "Estrogênio"
+          ],
+          "correta": 2,
+          "explicacao": "Genitália interna masculina: SRY + testosterona. Genitália externa masculina: testosterona + DHT.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "pergunta": "Qual enzima converte testosterona em DHT?",
+          "opcoes": [
+            "5-alfa-redutase",
+            "Aromatase",
+            "21-hidroxilase",
+            "11-beta-hidroxilase"
+          ],
+          "correta": 0,
+          "explicacao": "A DHT vem da conversão periférica da testosterona pela 5-alfa-redutase.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "pergunta": "Qual hormônio testicular faz regredir os ductos de Müller?",
+          "opcoes": [
+            "Testosterona",
+            "DHT",
+            "Inibina",
+            "Anti-mülleriano"
+          ],
+          "correta": 3,
+          "explicacao": "O testículo produz anti-mülleriano, que faz regredir os ductos de Müller.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "SRY",
+          "dica": "Fator determinante do testículo, no cromossomo Y",
+          "explicacao": "Transforma a gônada indiferenciada em testículo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "palavra": "Anti-mülleriano",
+          "dica": "Hormônio testicular que faz regredir os ductos femininos",
+          "explicacao": "Sem ele, Müller se desenvolve.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 2"
+        },
+        {
+          "palavra": "Diidrotestosterona",
+          "dica": "Androgênio mais potente, formado pela 5-alfa-redutase",
+          "explicacao": "Também chamada de DHT.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Malformações müllerianas: classificação (caiu SES-PE 2024)",
+      "categorias": {
+        "H": "Hipoplasia / agenesia",
+        "U": "Unicorno",
+        "D": "Didelfo",
+        "B": "Bicorno",
+        "S": "Septado"
+      },
+      "itens": [
+        {
+          "texto": "Pode faltar fundo uterino, tubas, colo, 2/3 superiores da vagina, ou tudo",
+          "cat": "H",
+          "dica": "Defeito do desenvolvimento.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8"
+        },
+        {
+          "texto": "Síndrome de Mayer-Rokitansky-Küster-Hauser",
+          "cat": "H",
+          "dica": "Agenesia mülleriana.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "texto": "Pode ter corno rudimentar comunicante ou não, funcional ou não",
+          "cat": "U",
+          "dica": "Defeito do desenvolvimento.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8"
+        },
+        {
+          "texto": "Falha total da fusão dos ductos de Müller",
+          "cat": "D",
+          "dica": "Os dois ductos existem, mas não se fundiram.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Dois corpos uterinos e dois colos",
+          "cat": "D",
+          "dica": "Conte os colos: dois colos = didelfo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Falha parcial da fusão, com um único colo",
+          "cat": "B",
+          "dica": "Uma ou duas cavidades, um colo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Fundo em coração na ressonância",
+          "cat": "B",
+          "dica": "Septado tem fundo liso.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "texto": "Entrada da serosa maior que 1 cm (ASRM 2021)",
+          "cat": "B",
+          "dica": "Critério objetivo do bicorno.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "texto": "Regressão inadequada dos segmentos mediais após a fusão",
+          "cat": "S",
+          "dica": "Defeito na reabsorção do septo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Fundo liso na ressonância, com duas cavidades",
+          "cat": "S",
+          "dica": "Contorno externo normal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "texto": "Septo maior que 1 cm com ângulo menor que 90 graus (ASRM 2021)",
+          "cat": "S",
+          "dica": "Septado parcial.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "texto": "Aborto de repetição",
+          "cat": "S",
+          "dica": "Complicação obstétrica citada.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024) Dois corpos uterinos e dois colos. Diagnóstico:",
+          "opcoes": [
+            "Útero bicorno",
+            "Útero didelfo",
+            "Útero septado",
+            "Útero unicorno"
+          ],
+          "correta": 1,
+          "explicacao": "Didelfo: falha total da fusão. Pode vir com septo vaginal longitudinal; a ressonância mostra os dois colos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "pergunta": "Na histeroscopia, septado completo e bicorno mostram duas cavidades. Como diferenciar?",
+          "opcoes": [
+            "Pela histeroscopia mesmo",
+            "Pela dosagem de FSH",
+            "Pela ressonância: bicorno tem fundo em coração, septado tem fundo liso",
+            "Pelo cariótipo"
+          ],
+          "correta": 2,
+          "explicacao": "As provas cobram essa diferença: o contorno externo (fundo) só aparece na ressonância.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "pergunta": "Qual o melhor exame para as anomalias müllerianas?",
+          "opcoes": [
+            "Histerossalpingografia",
+            "Ressonância magnética",
+            "Laparoscopia",
+            "USG abdominal"
+          ],
+          "correta": 1,
+          "explicacao": "A ressonância mostra a anatomia por dentro e por fora. É o melhor exame.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8"
+        },
+        {
+          "pergunta": "O útero arqueado é:",
+          "opcoes": [
+            "Um leve desvio do normal, com a parte final do septo não reabsorvida totalmente",
+            "Falha total da fusão",
+            "Ausência dos ductos de Müller",
+            "Um útero com dois colos"
+          ],
+          "correta": 0,
+          "explicacao": "Arqueado: leve desvio. Pela ASRM 2021, normal/arqueado tem comprimento ≤ 1 cm e ângulo > 90 graus.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "pergunta": "Os ductos de Müller se fundem em qual direção?",
+          "opcoes": [
+            "Cranial para caudal, sem reabsorção",
+            "Da porção caudal para a cranial, primeiro fusão e depois reabsorção do septo",
+            "Ao mesmo tempo em toda a extensão",
+            "Primeiro reabsorção do septo e depois fusão"
+          ],
+          "correta": 1,
+          "explicacao": "Fusão caudal → cranial: primeiro os ductos se fundem, depois o septo é reabsorvido.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        },
+        {
+          "pergunta": "Qual medicação usada em gestantes entre 1940 e 1960 se associou a anomalias müllerianas?",
+          "opcoes": [
+            "Talidomida",
+            "Progesterona",
+            "Ocitocina",
+            "Dietilestilbestrol"
+          ],
+          "correta": 3,
+          "explicacao": "Dietilestilbestrol, estrogênio sintético não esteroidal, usado para pré-eclâmpsia e parto prematuro.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Didelfo",
+          "dica": "Útero por falha total da fusão, com dois colos",
+          "explicacao": "Pode vir com septo vaginal longitudinal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 51)"
+        },
+        {
+          "palavra": "Bicorno",
+          "dica": "Útero com fundo em coração e um colo",
+          "explicacao": "Falha parcial da fusão; serosa entra mais de 1 cm.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8"
+        },
+        {
+          "palavra": "Septado",
+          "dica": "Útero de fundo liso com divisão interna",
+          "explicacao": "Defeito na reabsorção do septo; aborto de repetição.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 8 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "palavra": "Dietilestilbestrol",
+          "dica": "Estrogênio sintético ligado a anomalias müllerianas",
+          "explicacao": "Usado em gestantes entre 1940 e 1960.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Anomalias müllerianas e do seio urogenital: verdadeiro ou falso",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Anomalias renais aparecem em até 30% das anomalias müllerianas",
+          "cat": "V",
+          "dica": "Por isso sempre pesquisar o rim.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        },
+        {
+          "texto": "O hímen imperfurado é uma anomalia mülleriana",
+          "cat": "F",
+          "dica": "É anomalia do seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "O hímen imperfurado causa dor pélvica cíclica, que depois se torna acíclica",
+          "cat": "V",
+          "dica": "Pelo acúmulo de sangue.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "Hematocolpo é o acúmulo de sangue na cavidade endometrial",
+          "cat": "F",
+          "dica": "Hematocolpo é na vagina; hematometra é no útero.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "O tratamento do hímen imperfurado é a himenotomia",
+          "cat": "V",
+          "dica": "Drena o sangue e mantém o hímen aberto.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "O septo vaginal longitudinal vem do desenvolvimento dos ductos de Müller",
+          "cat": "V",
+          "dica": "Longitudinal = Müller.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "O septo vaginal transverso só pode vir do seio urogenital",
+          "cat": "F",
+          "dica": "Pode ser de Müller ou do seio urogenital.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "A agenesia vaginal é uma anomalia do seio urogenital",
+          "cat": "V",
+          "dica": "Listada junto com o hímen imperfurado.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "texto": "A classificação ASRM 2021 é a mais usada",
+          "cat": "F",
+          "dica": "Tem 9 grupos e 30 anomalias, mas não é a mais usada.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "texto": "A ASRM 2021 tem 9 grupos e 30 anomalias",
+          "cat": "V",
+          "dica": "Inclui septos, colo e anomalias complexas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "texto": "Anomalia mülleriana pode causar amenorreia primária por obstrução ou ausência de útero",
+          "cat": "V",
+          "dica": "Clínica das anomalias müllerianas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        },
+        {
+          "texto": "A relação sexual insatisfatória ocorre quando faltam os 2/3 superiores da vagina",
+          "cat": "V",
+          "dica": "Vagina em fundo cego.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Adolescente com dor pélvica cíclica e hímen fechado e abaulado. Conduta:",
+          "opcoes": [
+            "Himenotomia",
+            "Neovagina",
+            "Reposição hormonal",
+            "Histeroscopia"
+          ],
+          "correta": 0,
+          "explicacao": "Hímen imperfurado: a himenotomia drena o sangue e mantém o hímen aberto.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "pergunta": "Acúmulo de sangue na cavidade endometrial é chamado de:",
+          "opcoes": [
+            "Hematocolpo",
+            "Hematometra",
+            "Hematossalpinge",
+            "Hemoperitônio"
+          ],
+          "correta": 1,
+          "explicacao": "Hematocolpo: na vagina. Hematometra: na cavidade endometrial.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o septo vaginal que pode vir tanto de Müller quanto do seio urogenital?",
+          "opcoes": [
+            "Longitudinal",
+            "Nenhum",
+            "Transverso",
+            "Os dois igualmente"
+          ],
+          "correta": 2,
+          "explicacao": "Transverso: Müller ou seio urogenital. Longitudinal: só Müller.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "pergunta": "Diante de uma anomalia mülleriana, o que mais se deve pesquisar?",
+          "opcoes": [
+            "Anomalias renais",
+            "Cardiopatia congênita",
+            "Surdez",
+            "Hipotireoidismo"
+          ],
+          "correta": 0,
+          "explicacao": "Anomalias renais estão presentes em até 30% dos casos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 7"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Himenotomia",
+          "dica": "Tratamento do hímen imperfurado",
+          "explicacao": "Drena o sangue e mantém o hímen aberto.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "palavra": "Hematocolpo",
+          "dica": "Acúmulo de sangue na vagina",
+          "explicacao": "No útero, o nome é hematometra.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "palavra": "Hematometra",
+          "dica": "Acúmulo de sangue na cavidade endometrial",
+          "explicacao": "Na vagina, o nome é hematocolpo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Genitália ambígua: as três categorias",
+      "categorias": {
+        "F": "I - Pseudo-hermafroditismo feminino",
+        "M": "II - Pseudo-hermafroditismo masculino",
+        "G": "III - Distúrbio genético ou gonadal"
+      },
+      "itens": [
+        {
+          "texto": "Gônada é ovário, genitália externa masculina",
+          "cat": "F",
+          "dica": "Categoria I.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Principal causa: hiperplasia adrenal congênita",
+          "cat": "F",
+          "dica": "Principal causa de genitália ambígua em fetos femininos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Gônada é testículo, genitália externa feminina",
+          "cat": "M",
+          "dica": "Categoria II.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Principal causa: insensibilidade androgênica completa (síndrome de Morris)",
+          "cat": "M",
+          "dica": "Categoria II.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Síndrome de Turner",
+          "cat": "G",
+          "dica": "Categoria III.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Disgenesia gonadal pura",
+          "cat": "G",
+          "dica": "Categoria III.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Hermafroditismo verdadeiro (ovotéstis)",
+          "cat": "G",
+          "dica": "Tecido de testículo e de ovário.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Dois ovotéstis, ou ovotéstis + ovário, ou ovotéstis + testículo",
+          "cat": "G",
+          "dica": "Hermafroditismo verdadeiro, situação rara.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que diferencia o pseudo-hermafroditismo do hermafroditismo verdadeiro?",
+          "opcoes": [
+            "No pseudo há só 1 tipo de tecido gonadal, com genitália externa incompatível; no verdadeiro há tecido de testículo e de ovário",
+            "No pseudo há ovotéstis",
+            "O verdadeiro é a forma mais comum",
+            "Não há diferença"
+          ],
+          "correta": 0,
+          "explicacao": "Hermafroditismo verdadeiro é raro e tem ovotéstis. No pseudo, a gônada é de um tipo só.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "pergunta": "Feto com gônada feminina (ovário) e genitália externa masculinizada. Principal causa:",
+          "opcoes": [
+            "Síndrome de Morris",
+            "Síndrome de Turner",
+            "Hiperplasia adrenal congênita",
+            "Síndrome de Swyer"
+          ],
+          "correta": 2,
+          "explicacao": "Pseudo-hermafroditismo feminino (categoria I): principal causa é a HAC.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "pergunta": "Gônada é testículo e genitália externa é feminina. Categoria e principal causa:",
+          "opcoes": [
+            "Categoria I, HAC",
+            "Categoria II, insensibilidade androgênica completa",
+            "Categoria III, Turner",
+            "Categoria III, hermafroditismo verdadeiro"
+          ],
+          "correta": 1,
+          "explicacao": "Pseudo-hermafroditismo masculino: síndrome de Morris.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "pergunta": "Sobre a nomenclatura 'pseudo-hermafroditismo', o resumo afirma:",
+          "opcoes": [
+            "É a classificação mais recente",
+            "Foi abolida das provas",
+            "É obrigatória nos laudos atuais",
+            "É uma classificação antiga, mas ainda muito usada pelas bancas"
+          ],
+          "correta": 3,
+          "explicacao": "O resumo usa a classificação antiga por ser cobrada em prova; a mais recente evita esses termos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Ovotéstis",
+          "dica": "Gônada mista do hermafroditismo verdadeiro",
+          "explicacao": "Mistura de tecido de testículo e de ovário.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        },
+        {
+          "palavra": "Morris",
+          "dica": "Síndrome da insensibilidade androgênica completa",
+          "explicacao": "Principal causa de pseudo-hermafroditismo masculino.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "palavra": "Genitália ambígua",
+          "dica": "Situação dividida em categorias I, II e III",
+          "explicacao": "I feminino, II masculino, III distúrbio genético/gonadal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Hiperplasia adrenal congênita: formas clínicas",
+      "categorias": {
+        "P": "Clássica perdedora de sal",
+        "N": "Clássica não perdedora de sal",
+        "T": "Não clássica (tardia)"
+      },
+      "itens": [
+        {
+          "texto": "Falta de cortisol e de aldosterona",
+          "cat": "P",
+          "dica": "Perde sal porque falta aldosterona.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Acidose, hiponatremia e hipercalemia no RN",
+          "cat": "P",
+          "dica": "Distúrbio da falta de aldosterona.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "A forma mais grave, que pode levar ao óbito se não diagnosticada cedo",
+          "cat": "P",
+          "dica": "Perdedora de sal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Reposição de cortisol e aldosterona",
+          "cat": "P",
+          "dica": "Repõe os dois.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Falta só de cortisol, com aldosterona preservada",
+          "cat": "N",
+          "dica": "Por isso 'não perde sal'.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Genitália ambígua em feto feminino, sem distúrbio de sódio",
+          "cat": "N",
+          "dica": "Clássica sem perda de sal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Puberdade precoce heterossexual (antes dos 8 anos, com traços masculinos)",
+          "cat": "T",
+          "dica": "Forma tardia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Hirsutismo, clitoromegalia, oligo/amenorreia e infertilidade",
+          "cat": "T",
+          "dica": "Forma tardia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Diagnóstico diferencial com SOP, que tem androgenismo mais brando",
+          "cat": "T",
+          "dica": "Forma tardia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "texto": "Causa de anovulação no teste da progesterona",
+          "cat": "T",
+          "dica": "HAC de início tardio.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a enzima mais envolvida na hiperplasia adrenal congênita (cerca de 90%), triada no teste do pezinho?",
+          "opcoes": [
+            "11-beta-hidroxilase",
+            "3-beta-hidroxiesteroide-desidrogenase",
+            "21-hidroxilase",
+            "Aromatase"
+          ],
+          "correta": 2,
+          "explicacao": "21-hidroxilase (CYP21), em cerca de 90% dos casos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "pergunta": "Por que os androgênios sobem na HAC?",
+          "opcoes": [
+            "Porque o ovário produz mais testosterona",
+            "Porque, sem fazer cortisol, o colesterol é desviado para androgênios, e o ACTH alto estimula ainda mais a adrenal",
+            "Porque falta a 5-alfa-redutase",
+            "Porque a aldosterona vira androgênio"
+          ],
+          "correta": 1,
+          "explicacao": "Falta cortisol → ACTH sobe → a adrenal é hiperestimulada, mas só consegue fazer androgênio.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "pergunta": "Como se confirma a HAC?",
+          "opcoes": [
+            "Dosagem de 17-OHP aumentada (sobretudo > 1000) + androgênio adrenal aumentado",
+            "Cariótipo",
+            "Teste do GnRH",
+            "Dosagem de prolactina"
+          ],
+          "correta": 0,
+          "explicacao": "17-OHP alto, principalmente acima de 1000, com androgênio adrenal alto fecha o diagnóstico.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "pergunta": "Tratamento da HAC forma clássica NÃO perdedora de sal:",
+          "opcoes": [
+            "Cortisol e aldosterona",
+            "Estrogênio",
+            "Excisão das gônadas",
+            "Reposição de cortisol"
+          ],
+          "correta": 3,
+          "explicacao": "Repõe cortisol. Na forma perdedora de sal, cortisol e aldosterona.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "pergunta": "RN com acidose, hiponatremia e hipercalemia. Qual forma de HAC?",
+          "opcoes": [
+            "Não clássica",
+            "Clássica perdedora de sal",
+            "Clássica não perdedora de sal",
+            "Não é HAC"
+          ],
+          "correta": 1,
+          "explicacao": "Falta de cortisol e aldosterona: forma clássica perdedora de sal, a mais grave.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "21-hidroxilase",
+          "dica": "Enzima deficiente em cerca de 90% das HAC",
+          "explicacao": "Triada no teste do pezinho.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "palavra": "ACTH",
+          "dica": "Hormônio hipofisário que sobe na falta de cortisol e hiperestimula a adrenal",
+          "explicacao": "Aumenta ainda mais os androgênios.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        },
+        {
+          "palavra": "Hipercalemia",
+          "dica": "Distúrbio de potássio da forma perdedora de sal",
+          "explicacao": "Junto com acidose e hiponatremia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Amenorreia primária sem útero: Morris x Rokitansky",
+      "categorias": {
+        "M": "Síndrome de Morris (insensibilidade androgênica)",
+        "R": "Síndrome de Rokitansky (agenesia mülleriana)",
+        "A": "As duas"
+      },
+      "itens": [
+        {
+          "texto": "Cariótipo XY",
+          "cat": "M",
+          "dica": "Morris: XY com testículo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Cariótipo XX",
+          "cat": "R",
+          "dica": "Rokitansky: XX com ovário.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Gônada é testículo",
+          "cat": "M",
+          "dica": "Funcionante, produz androgênio e anti-mülleriano.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Gônada é ovário",
+          "cat": "R",
+          "dica": "Puberdade normal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Pelos pubianos e axilares escassos ou ausentes",
+          "cat": "M",
+          "dica": "Sem ação androgênica, sem pubarca eficaz.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Pelos pubianos e axilares normais",
+          "cat": "R",
+          "dica": "Função ovariana e adrenal normais.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Receptores de androgênio não reconhecem o hormônio",
+          "cat": "M",
+          "dica": "Como se o androgênio não existisse.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Excisão dos testículos pelo risco de câncer",
+          "cat": "M",
+          "dica": "Tratamento de Morris.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Mamas desenvolvidas",
+          "cat": "A",
+          "dica": "Morris: androgênio vira estrogênio na periferia. Rokitansky: ovário normal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Genitália interna ausente",
+          "cat": "A",
+          "dica": "Morris: anti-mülleriano age. Rokitansky: Müller não se desenvolveu.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Vagina em fundo cego, com queixa de amenorreia e relação insatisfatória",
+          "cat": "A",
+          "dica": "Faltam os 2/3 superiores da vagina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Dilatação vaginal ou neovagina",
+          "cat": "A",
+          "dica": "Tratamento das duas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente com amenorreia primária, mamas desenvolvidas, ausência de útero e pelos pubianos e axilares ausentes. Diagnóstico mais provável:",
+          "opcoes": [
+            "Síndrome de Rokitansky",
+            "Síndrome de Turner",
+            "Síndrome de Morris",
+            "Hímen imperfurado"
+          ],
+          "correta": 2,
+          "explicacao": "Pelos ausentes separam Morris (XY, insensibilidade androgênica) de Rokitansky (XX, pelos normais).",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "pergunta": "Na síndrome de Morris, por que a paciente tem mamas?",
+          "opcoes": [
+            "Porque o ovário funciona",
+            "Porque os androgênios produzidos são convertidos perifericamente em estrogênios",
+            "Porque recebe estrogênio desde a infância",
+            "Porque a DHT estimula a mama"
+          ],
+          "correta": 1,
+          "explicacao": "Os testículos produzem androgênios, que viram estrogênio na periferia e formam mamas e curvas femininas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "pergunta": "Na síndrome de Morris, por que é preciso retirar os testículos?",
+          "opcoes": [
+            "Pelo risco aumentado de câncer de testículo",
+            "Para permitir a menstruação",
+            "Para baixar a testosterona e fazer crescer os pelos",
+            "Para fazer a neovagina"
+          ],
+          "correta": 0,
+          "explicacao": "Excisão dos testículos pelo risco aumentado de câncer.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "pergunta": "Quando a neovagina pode ser feita na síndrome de Morris?",
+          "opcoes": [
+            "Logo ao nascimento",
+            "Na puberdade, antes de qualquer vida sexual",
+            "Nunca",
+            "Quando iniciar a vida sexual, pois a atividade sexual mantém a vagina patente"
+          ],
+          "correta": 3,
+          "explicacao": "Só quando a paciente iniciar a vida sexual.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "pergunta": "Na síndrome de Rokitansky, o que está ausente?",
+          "opcoes": [
+            "Ovários",
+            "Útero, tubas e 2/3 superiores da vagina",
+            "Mamas",
+            "Genitália externa"
+          ],
+          "correta": 1,
+          "explicacao": "Ausência de desenvolvimento dos ductos de Müller. Genitália externa feminina e puberdade normais.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Rokitansky",
+          "dica": "Síndrome XX de agenesia mülleriana com pelos normais",
+          "explicacao": "Mayer-Rokitansky-Küster-Hauser.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "palavra": "Neovagina",
+          "dica": "Procedimento para relação satisfatória em Morris e Rokitansky",
+          "explicacao": "Em Morris, só ao iniciar a vida sexual.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 9"
+        },
+        {
+          "palavra": "Fundo cego",
+          "dica": "Como termina a vagina sem os 2/3 superiores",
+          "explicacao": "Presente em Morris e em Rokitansky.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        }
+      ]
+    },
+    {
+      "titulo": "Disgenesias gonadais: Turner, Swyer e disgenesia XX",
+      "categorias": {
+        "T": "Síndrome de Turner",
+        "S": "Síndrome de Swyer (disgenesia pura XY)",
+        "X": "Disgenesia gonadal pura XX"
+      },
+      "itens": [
+        {
+          "texto": "Cariótipo 45,X0",
+          "cat": "T",
+          "dica": "Ausência do segundo X.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Principal causa de disgenesia gonadal",
+          "cat": "T",
+          "dica": "Turner.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Folículos produzidos normalmente, mas com apoptose muito acelerada",
+          "cat": "T",
+          "dica": "Chega à puberdade em falência ovariana.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Estrias gonadais (tecido fibrótico)",
+          "cat": "T",
+          "dica": "Gônada em fita.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Tórax largo, hipertelorismo mamário, pescoço alado e manchas café com leite",
+          "cat": "T",
+          "dica": "Estigmas da síndrome.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "texto": "Cariótipo XY com mutação do SRY",
+          "cat": "S",
+          "dica": "A gônada fica indiferenciada.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "Sem anti-mülleriano, os ductos de Müller se desenvolvem (genitália interna feminina) num XY",
+          "cat": "S",
+          "dica": "Swyer.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "Excisão dos 'testículos' pelo risco de câncer",
+          "cat": "S",
+          "dica": "Mesmo sendo gônada indiferenciada.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "Cariótipo XX, gônada que não recebeu estímulos",
+          "cat": "X",
+          "dica": "Disgenesia pura XX.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "texto": "Pode vir com surdez neurossensorial (síndrome de Perrault)",
+          "cat": "X",
+          "dica": "Um dos dois tipos.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na síndrome de Turner, a reposição hormonal (estrogênio e progesterona) deve começar:",
+          "opcoes": [
+            "Ao nascimento",
+            "Na puberdade, não antes",
+            "Só após os 30 anos",
+            "Não é indicada"
+          ],
+          "correta": 1,
+          "explicacao": "A TRH começa na puberdade. Sem ela, aumentam o risco cardiovascular e o de osteoporose.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "pergunta": "Paciente XY, genitália interna e externa femininas pré-púberes, pelos pubianos e estatura normais. Diagnóstico:",
+          "opcoes": [
+            "Síndrome de Morris",
+            "Síndrome de Turner",
+            "Síndrome de Swyer",
+            "Hiperplasia adrenal congênita"
+          ],
+          "correta": 2,
+          "explicacao": "Swyer: mutação no SRY, gônada indiferenciada. Pelos e estatura normais vêm do androgênio adrenal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "pergunta": "Por que pacientes com Swyer ou disgenesia XX têm pelos pubianos normais?",
+          "opcoes": [
+            "Pela produção de androgênios nas adrenais",
+            "Porque as gônadas funcionam",
+            "Porque recebem DHT",
+            "Porque têm ovotéstis"
+          ],
+          "correta": 0,
+          "explicacao": "A gônada não produz hormônio, mas a adrenal produz androgênio.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "pergunta": "Disgenesia gonadal pura XX com surdez neurossensorial é chamada de:",
+          "opcoes": [
+            "Síndrome de Kallmann",
+            "Síndrome de Savage",
+            "Síndrome de Sheehan",
+            "Síndrome de Perrault"
+          ],
+          "correta": 3,
+          "explicacao": "Perrault: disgenesia gonadal XX com surdez neurossensorial.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Turner",
+          "dica": "Síndrome 45,X0, principal causa de disgenesia gonadal",
+          "explicacao": "Estrias gonadais e falência ovariana precoce.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        },
+        {
+          "palavra": "Swyer",
+          "dica": "Disgenesia gonadal pura em paciente XY",
+          "explicacao": "Mutação no SRY; retirar a gônada pelo risco de câncer.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 6"
+        },
+        {
+          "palavra": "Estrias gonadais",
+          "dica": "Gônadas de tecido fibrótico da síndrome 45,X0",
+          "explicacao": "Característica de Turner.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Amenorreia: definição e quando investigar (FEBRASGO)",
+      "categorias": {
+        "P": "Amenorreia primária",
+        "S": "Amenorreia secundária"
+      },
+      "itens": [
+        {
+          "texto": "Mulher que nunca menstruou",
+          "cat": "P",
+          "dica": "Primária.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Investigar aos 15 anos, com caracteres sexuais secundários presentes",
+          "cat": "P",
+          "dica": "Critério FEBRASGO.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Investigar aos 13 anos, com caracteres sexuais secundários ausentes",
+          "cat": "P",
+          "dica": "Critério FEBRASGO.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Investigar 5 anos após a telarca, se ela ocorreu antes dos 10 anos",
+          "cat": "P",
+          "dica": "Critério FEBRASGO.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Investigar antes dos 15 anos se houver dor pélvica cíclica (sinal de obstrução)",
+          "cat": "P",
+          "dica": "Critério FEBRASGO.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Investigar a qualquer momento se houver estigmas genéticos ou alteração genital",
+          "cat": "P",
+          "dica": "Critério FEBRASGO.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Paciente que já menstruou antes",
+          "cat": "S",
+          "dica": "Secundária.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Ausência de menstruação por 3 meses consecutivos",
+          "cat": "S",
+          "dica": "Critério de secundária.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Menos de 9 menstruações no ano",
+          "cat": "S",
+          "dica": "Critério de secundária.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Síndrome de Savage (ovário que não responde às gonadotrofinas)",
+          "cat": "S",
+          "dica": "O resumo a cita como causa comum de amenorreia secundária.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Menina de 13 anos sem nenhum caractere sexual secundário. Segundo a FEBRASGO:",
+          "opcoes": [
+            "Aguardar até os 16 anos",
+            "Já está indicada a investigação de amenorreia primária",
+            "Investigar só aos 15 anos",
+            "É normal até os 18 anos"
+          ],
+          "correta": 1,
+          "explicacao": "Investigar aos 13 anos se caracteres ausentes; aos 15 se presentes.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "pergunta": "Qual a definição de amenorreia secundária?",
+          "opcoes": [
+            "Ausência de menstruação por 3 meses consecutivos ou menos de 9 menstruações no ano",
+            "Ausência por 1 mês",
+            "Nunca ter menstruado",
+            "Ausência por 12 meses"
+          ],
+          "correta": 0,
+          "explicacao": "Em paciente que já menstruou: 3 meses seguidos sem menstruar ou menos de 9 por ano.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "pergunta": "Na amenorreia primária, além de βhCG, TSH e prolactina, o que o resumo manda pedir?",
+          "opcoes": [
+            "Teste do GnRH",
+            "Histeroscopia",
+            "FSH e cariótipo (e USG)",
+            "Laparoscopia"
+          ],
+          "correta": 2,
+          "explicacao": "FSH e cariótipo para excluir distúrbio genético; USG para ver anomalia mülleriana ou ausência de útero.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "pergunta": "Adolescente de 14 anos com mamas desenvolvidas, sem menstruar e com dor pélvica cíclica. Conduta:",
+          "opcoes": [
+            "Aguardar até os 15 anos",
+            "Investigar já: sinal de obstrução ao fluxo",
+            "Iniciar anticoncepcional",
+            "Tranquilizar, é fisiológico"
+          ],
+          "correta": 1,
+          "explicacao": "Antes dos 15 anos, caracteres presentes com sinal de obstrução (dor pélvica cíclica) já indica investigação.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Telarca",
+          "dica": "Desenvolvimento mamário; investigar 5 anos depois se veio antes dos 10 anos",
+          "explicacao": "Um dos critérios da FEBRASGO.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "palavra": "Cariótipo",
+          "dica": "Exame pedido na amenorreia primária para excluir distúrbio genético",
+          "explicacao": "Junto com FSH e USG.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "palavra": "Três meses",
+          "dica": "Tempo sem menstruar que define amenorreia secundária",
+          "explicacao": "Ou menos de 9 menstruações no ano.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        }
+      ]
+    },
+    {
+      "titulo": "Investigação da amenorreia: as cinco etapas",
+      "categorias": {
+        "A": "1ª: βhCG, prolactina e TSH",
+        "B": "2ª: teste da progesterona",
+        "C": "3ª: teste do estrogênio + progesterona",
+        "D": "4ª: FSH e LH",
+        "E": "5ª: teste do GnRH"
+      },
+      "itens": [
+        {
+          "texto": "Excluir gravidez, a principal causa de amenorreia",
+          "cat": "A",
+          "dica": "Sempre o primeiro passo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Hiperprolactinemia alonga os ciclos ou causa amenorreia",
+          "cat": "A",
+          "dica": "Dosagem da 1ª etapa.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Progesterona por 7 a 10 dias",
+          "cat": "B",
+          "dica": "Sangrou na suspensão: teste positivo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "texto": "Teste positivo indica anovulação",
+          "cat": "B",
+          "dica": "SOP é a principal causa.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "texto": "Tem alto falso positivo e alto falso negativo, e é cada vez menos usado",
+          "cat": "B",
+          "dica": "Mas segue caindo em prova.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "texto": "Anticoncepcional combinado por 21 dias, seguido de pausa",
+          "cat": "C",
+          "dica": "Teste do estrogênio + progesterona.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "texto": "Teste negativo indica causa anatômica",
+          "cat": "C",
+          "dica": "Sem endométrio responsivo ou com obstrução.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "texto": "Teste positivo indica hipogonadismo",
+          "cat": "C",
+          "dica": "Não há estrogênio ovariano.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "texto": "O FSH é o melhor exame desta etapa",
+          "cat": "D",
+          "dica": "O LH é pouco sensível à reserva ovariana.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "texto": "Valores aumentados indicam hipogonadismo hipergonadotrófico",
+          "cat": "D",
+          "dica": "O ovário não responde.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "texto": "Valores diminuídos indicam hipogonadismo hipogonadotrófico",
+          "cat": "D",
+          "dica": "Problema na hipófise ou no hipotálamo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "texto": "GnRH venoso com dosagem de FSH e LH em 0, 15, 30, 45 e 60 minutos",
+          "cat": "E",
+          "dica": "Separa hipotálamo de hipófise.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Subida de FSH e LH indica causa hipotalâmica",
+          "cat": "E",
+          "dica": "A hipófise responde.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        },
+        {
+          "texto": "Sem subida de FSH e LH, a causa é hipofisária",
+          "cat": "E",
+          "dica": "A hipófise não responde.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12 | PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 13"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Teste da progesterona POSITIVO (sangrou na suspensão). O que isso indica?",
+          "opcoes": [
+            "Causa anatômica",
+            "Hipogonadismo",
+            "Anovulação",
+            "Gravidez"
+          ],
+          "correta": 2,
+          "explicacao": "Há estrogênio e endométrio responsivo, mas falta progesterona: a paciente não ovula. SOP é a principal causa.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "pergunta": "Teste do estrogênio + progesterona NEGATIVO. Diagnóstico:",
+          "opcoes": [
+            "Causa anatômica (obstrução ou endométrio não responsivo)",
+            "Hipogonadismo",
+            "Anovulação",
+            "Hiperprolactinemia"
+          ],
+          "correta": 0,
+          "explicacao": "Mesmo com os dois hormônios não sangrou: Rokitansky, Morris, septo, atresia cervical, hímen imperfurado, Asherman, estenose cervical.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "pergunta": "FSH e LH diminuídos. No teste do GnRH, FSH e LH sobem. Onde está o problema?",
+          "opcoes": [
+            "Ovário",
+            "Hipófise",
+            "Endométrio",
+            "Hipotálamo"
+          ],
+          "correta": 3,
+          "explicacao": "Se a hipófise responde ao GnRH, o defeito é a falta de GnRH: causa hipotalâmica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "pergunta": "Qual a principal causa de anovulação?",
+          "opcoes": [
+            "Síndrome de Cushing",
+            "Síndrome dos ovários policísticos",
+            "Hiperprolactinemia",
+            "Disfunção tireoidiana"
+          ],
+          "correta": 1,
+          "explicacao": "SOP é a principal causa; outras: HAC tardia, tumores, Cushing, tireoide, hiperprolactinemia.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "pergunta": "Na 4ª etapa, por que o FSH é melhor que o LH?",
+          "opcoes": [
+            "Porque o LH é pouco sensível às variações da reserva ovariana",
+            "Porque o FSH é mais barato",
+            "Porque o LH não é dosável",
+            "Porque o FSH tem meia-vida curta"
+          ],
+          "correta": 0,
+          "explicacao": "O melhor exame é o FSH: o LH varia pouco com a reserva ovariana.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Anovulação",
+          "dica": "O que indica um teste da progesterona positivo",
+          "explicacao": "SOP é a principal causa.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "palavra": "Hipogonadismo",
+          "dica": "O que indica o teste do estrogênio + progesterona positivo",
+          "explicacao": "Falta estrogênio ovariano: causa hipotalâmica, hipofisária ou ovariana.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        },
+        {
+          "palavra": "Asherman",
+          "dica": "Sinéquias endometriais após curetagem ou infecção",
+          "explicacao": "Causa anatômica: traves fibróticas que não respondem ao estrogênio.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 11"
+        }
+      ]
+    },
+    {
+      "titulo": "Hipogonadismo: hipotalâmico, hipofisário ou ovariano",
+      "categorias": {
+        "H": "Hipotalâmico (FSH/LH baixos, sobem com GnRH)",
+        "F": "Hipofisário (FSH/LH baixos, não sobem)",
+        "O": "Ovariano: hipergonadotrófico (FSH/LH altos)"
+      },
+      "itens": [
+        {
+          "texto": "Síndrome de Kallmann: amenorreia com alteração do olfato",
+          "cat": "H",
+          "dica": "Deficiência de GnRH.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Bailarina com estresse, dieta restrita e exercício extenuante",
+          "cat": "H",
+          "dica": "Amenorreia hipotalâmica funcional.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Estresse: CRH e cortisol altos bloqueiam o GnRH",
+          "cat": "H",
+          "dica": "Causa funcional.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Anorexia: leptina baixa aumenta o neuropeptídeo Y, que bloqueia o GnRH",
+          "cat": "H",
+          "dica": "Causa funcional.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Exercício intenso: betaendorfinas bloqueiam o GnRH",
+          "cat": "H",
+          "dica": "Causa funcional.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Prolactinoma (o principal adenoma hipofisário)",
+          "cat": "F",
+          "dica": "Causa hipofisária.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Síndrome de Sheehan: infarto da hipófise após hemorragia pós-parto",
+          "cat": "F",
+          "dica": "Pan-hipopituitarismo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Síndrome da sela túrcica vazia",
+          "cat": "F",
+          "dica": "Líquor na sela comprime a hipófise.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "FSH ≥ 25 em mulher com menos de 40 anos, confirmado após 4 semanas",
+          "cat": "O",
+          "dica": "Insuficiência ovariana prematura.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Síndrome de Savage",
+          "cat": "O",
+          "dica": "Receptores ovarianos não respondem às gonadotrofinas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Caxumba, galactosemia, quimioterapia, radioterapia e tabagismo",
+          "cat": "O",
+          "dica": "Causas de falência ovariana prematura.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "texto": "Síndromes de Turner e de Swyer",
+          "cat": "O",
+          "dica": "Defeitos genéticos que levam à falência ovariana.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a principal causa de insuficiência ovariana prematura?",
+          "opcoes": [
+            "Síndrome de Turner",
+            "Quimioterapia",
+            "Idiopática (cerca de 90%)",
+            "Caxumba"
+          ],
+          "correta": 2,
+          "explicacao": "Idiopática em cerca de 90%. Na paciente jovem sem causa óbvia, pedir cariótipo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "pergunta": "Puérpera que teve hemorragia grave no parto e evolui sem lactar, com perda de pelos, hipotireoidismo e insuficiência adrenal. Diagnóstico:",
+          "opcoes": [
+            "Síndrome de Sheehan",
+            "Síndrome de Asherman",
+            "Síndrome de Savage",
+            "Prolactinoma"
+          ],
+          "correta": 0,
+          "explicacao": "Sheehan: infarto da hipófise após hemorragia pós-parto, com pan-hipopituitarismo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "pergunta": "Amenorreia com anosmia (alteração do olfato). Diagnóstico:",
+          "opcoes": [
+            "Síndrome de Turner",
+            "Síndrome de Kallmann",
+            "Síndrome de Perrault",
+            "Síndrome de Sheehan"
+          ],
+          "correta": 1,
+          "explicacao": "Kallmann: deficiência de GnRH com alteração olfativa. Causa hipotalâmica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "pergunta": "Qual o critério de insuficiência ovariana prematura?",
+          "opcoes": [
+            "FSH ≥ 25 em mulher < 40 anos, repetido após no mínimo 4 semanas",
+            "FSH < 5",
+            "LH > FSH",
+            "Prolactina > 100"
+          ],
+          "correta": 0,
+          "explicacao": "FSH ≥ 25 antes dos 40 anos, confirmado com nova dosagem após no mínimo 4 semanas.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "pergunta": "Na anorexia, qual o mecanismo da amenorreia?",
+          "opcoes": [
+            "Excesso de prolactina",
+            "Excesso de estrogênio",
+            "Lesão ovariana",
+            "Leptina baixa → aumento do neuropeptídeo Y → bloqueio do GnRH"
+          ],
+          "correta": 3,
+          "explicacao": "Amenorreia hipotalâmica funcional: a leptina cai e o neuropeptídeo Y bloqueia o GnRH.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Kallmann",
+          "dica": "Síndrome de amenorreia com alteração olfativa",
+          "explicacao": "Deficiência de GnRH, causa hipotalâmica.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "palavra": "Sheehan",
+          "dica": "Infarto hipofisário após hemorragia pós-parto",
+          "explicacao": "Insuficiência láctica, perda de pelos, hipotireoidismo e insuficiência adrenal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "palavra": "Savage",
+          "dica": "Síndrome do ovário que não responde às gonadotrofinas",
+          "explicacao": "Evolui para falência ovariana prematura.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        },
+        {
+          "palavra": "Leptina",
+          "dica": "Hormônio que cai na anorexia e libera o neuropeptídeo Y",
+          "explicacao": "O neuropeptídeo Y bloqueia o GnRH.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 12"
+        }
+      ]
+    },
+    {
+      "titulo": "Hiperprolactinemia e prolactinoma",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Antes de pensar em prolactinoma, dosar TSH para afastar doença da tireoide",
+          "cat": "V",
+          "dica": "Passo da investigação.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Antidepressivos tricíclicos, antipsicóticos, metoclopramida e metildopa podem elevar a prolactina",
+          "cat": "V",
+          "dica": "Medicações a afastar.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "O exame de imagem é a RNM de sela túrcica com contraste",
+          "cat": "V",
+          "dica": "Para investigar tumor hipofisário.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Microadenoma tem menos de 1 cm; macroadenoma, 1 cm ou mais",
+          "cat": "V",
+          "dica": "Pela RNM.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Todo prolactinoma deve ser tratado, mesmo assintomático",
+          "cat": "F",
+          "dica": "Só trata se for sintomático.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "Galactorreia, amenorreia, infertilidade e sintomas compressivos indicam tratamento",
+          "cat": "V",
+          "dica": "Prolactinoma sintomático.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "A cabergolina é o remédio de escolha",
+          "cat": "V",
+          "dica": "Melhor posologia e menos efeitos colaterais.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "A bromocriptina tem menos efeitos colaterais que a cabergolina",
+          "cat": "F",
+          "dica": "Tem mais.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "A cirurgia transesfenoidal é a primeira linha",
+          "cat": "F",
+          "dica": "Só se não responder ao agonista dopaminérgico.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "texto": "O prolactinoma é o tumor hipofisário mais comum",
+          "cat": "V",
+          "dica": "Citado no resumo.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o remédio de escolha no prolactinoma sintomático?",
+          "opcoes": [
+            "Bromocriptina",
+            "Cabergolina",
+            "Metoclopramida",
+            "Haloperidol"
+          ],
+          "correta": 1,
+          "explicacao": "Cabergolina, agonista dopaminérgico, pela comodidade posológica e por ter menos efeitos colaterais.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "pergunta": "Prolactinoma que não responde ao agonista dopaminérgico. Conduta:",
+          "opcoes": [
+            "Radioterapia de primeira linha",
+            "Observação",
+            "Cirurgia transesfenoidal",
+            "Aumentar a metoclopramida"
+          ],
+          "correta": 2,
+          "explicacao": "Sem resposta ao agonista da dopamina, indica-se a cirurgia transesfenoidal.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "pergunta": "Qual destes medicamentos NÃO está na lista de causas de hiperprolactinemia do resumo?",
+          "opcoes": [
+            "Metoclopramida",
+            "Risperidona",
+            "Metildopa",
+            "Cabergolina"
+          ],
+          "correta": 3,
+          "explicacao": "A cabergolina trata a hiperprolactinemia. As outras estão na lista de medicações que elevam a prolactina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "pergunta": "Um adenoma hipofisário de 1,2 cm é classificado como:",
+          "opcoes": [
+            "Macroadenoma",
+            "Microadenoma",
+            "Picoadenoma",
+            "Não é adenoma"
+          ],
+          "correta": 0,
+          "explicacao": "Micro < 1 cm; macro ≥ 1 cm.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Cabergolina",
+          "dica": "Agonista dopaminérgico de escolha no prolactinoma",
+          "explicacao": "Menos efeitos colaterais que a bromocriptina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "palavra": "Transesfenoidal",
+          "dica": "Via da cirurgia do prolactinoma refratário",
+          "explicacao": "Indicada se não houver resposta ao agonista da dopamina.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        },
+        {
+          "palavra": "Macroadenoma",
+          "dica": "Adenoma hipofisário de 1 cm ou mais",
+          "explicacao": "Abaixo de 1 cm é microadenoma.",
+          "fonte": "PDF 1 'REVISAO - RESUMO UNIFICADO GO (Embriologia, amenorreia e DDS)' · pág. 10"
+        }
+      ]
+    }
+  ]
+}

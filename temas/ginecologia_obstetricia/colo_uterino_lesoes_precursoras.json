@@ -1,0 +1,2214 @@
+{
+  "titulo": "Câncer de Colo Uterino e Lesões Precursoras - Ginecologia (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "forca"
+  ],
+  "blocos": [
+    {
+      "titulo": "Colo uterino: anatomia, histologia e JEC",
+      "categorias": {
+        "N": "Endocérvice",
+        "C": "Ectocérvice",
+        "Z": "JEC / zona de transformação"
+      },
+      "itens": [
+        {
+          "texto": "Epitélio colunar simples, com uma camada de células glandulares",
+          "cat": "N",
+          "dica": "Fica dentro do canal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "texto": "Canal cervical",
+          "cat": "N",
+          "dica": "Endocérvice = canal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "texto": "Epitélio escamoso estratificado, de revestimento",
+          "cat": "C",
+          "dica": "Porção exposta na vagina.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "texto": "Porção do colo exposta na vagina, vista por fora no exame especular",
+          "cat": "C",
+          "dica": "Externamente: ectocérvice.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "texto": "Onde os dois epitélios se encontram",
+          "cat": "Z",
+          "dica": "Junção escamocolunar.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "texto": "Área de metaplasia, com células ricas em glicogênio",
+          "cat": "Z",
+          "dica": "Epitélio estratificado, mas não totalmente maduro.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "texto": "Clinicamente chamada de ectopia ou ectrópio, que é fisiológico",
+          "cat": "Z",
+          "dica": "Epitélio glandular exposto na vagina.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "texto": "Área vulnerável onde o HPV infecta",
+          "cat": "Z",
+          "dica": "A metaplasia facilita a infecção.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "texto": "Precisa ser representada para a citologia ser satisfatória",
+          "cat": "Z",
+          "dica": "É onde está a maioria dos cânceres.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que faz a JEC se exteriorizar (ectrópio)?",
+          "opcoes": [
+            "Queda do estrogênio na menopausa",
+            "Estímulo estrogênico: puberdade, anticoncepcional combinado e gestação",
+            "Infecção pelo HPV",
+            "Uso de preservativo"
+          ],
+          "correta": 1,
+          "explicacao": "O estrogênio da puberdade, o anticoncepcional (principalmente o combinado) e a gestação mudam a posição da JEC.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "pergunta": "Anos após a menopausa, onde costuma estar a JEC?",
+          "opcoes": [
+            "Dentro do canal cervical",
+            "Totalmente na ectocérvice",
+            "No fundo de saco vaginal",
+            "Na cavidade endometrial"
+          ],
+          "correta": 0,
+          "explicacao": "Com menos estrogênio, a JEC volta para perto do orifício e, anos depois da menopausa, fica dentro do canal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "pergunta": "Por que o epitélio glandular exposto sofre metaplasia?",
+          "opcoes": [
+            "Por ação direta do HPV",
+            "Por excesso de glicogênio",
+            "Porque, com uma camada só, é frágil demais para a acidez vaginal",
+            "Por falta de estrogênio"
+          ],
+          "correta": 2,
+          "explicacao": "Exposto à acidez do meio vaginal na menacme, ele é estimulado a virar epitélio escamoso (metaplasia).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "pergunta": "Na citologia oncótica, qual instrumento colhe as células endocervicais?",
+          "opcoes": [
+            "Espátula de Ayre",
+            "Pinça de biópsia",
+            "Espéculo",
+            "Escova endocervical (citobrush)"
+          ],
+          "correta": 3,
+          "explicacao": "Espátula de Ayre: ectocérvice. Escova endocervical: endocérvice.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Ectrópio",
+          "dica": "Nome clínico do epitélio glandular exposto na vagina, que é fisiológico",
+          "explicacao": "Também chamado de ectopia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1"
+        },
+        {
+          "palavra": "Metaplasia",
+          "dica": "Transformação do epitélio glandular em escamoso na zona de transformação",
+          "explicacao": "Ocorre pela acidez vaginal sobre o epitélio exposto.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "palavra": "Espátula de Ayre",
+          "dica": "Instrumento que colhe as células da ectocérvice",
+          "explicacao": "A escova endocervical colhe as do canal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Tipos de zona de transformação e de excisão (EZT)",
+      "categorias": {
+        "A": "Tipo 1",
+        "B": "Tipo 2",
+        "C": "Tipo 3"
+      },
+      "itens": [
+        {
+          "texto": "ZT totalmente visível, toda ectocervical",
+          "cat": "A",
+          "dica": "Tipo 1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "texto": "ZT com parte endocervical, mas totalmente visível",
+          "cat": "B",
+          "dica": "Tipo 2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "texto": "ZT com uma parte que não se vê na colposcopia, muito dentro do canal",
+          "cat": "C",
+          "dica": "Tipo 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "texto": "Excisão por cirurgia de alta frequência (CAF) de até 1 cm do canal",
+          "cat": "A",
+          "dica": "Excisão tipo 1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Excisão por CAF com profundidade de 1,5 a 2,0 cm do canal",
+          "cat": "B",
+          "dica": "Excisão tipo 2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Excisão com bisturi frio (cone ou conização) de 2,0 a 2,5 cm do canal",
+          "cat": "C",
+          "dica": "Excisão tipo 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Retira uma região maior, inclusive estruturas do canal cervical",
+          "cat": "C",
+          "dica": "Por isso serve para a ZT tipo 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "ZT tipo 3. Qual excisão está indicada?",
+          "opcoes": [
+            "CAF de até 1 cm",
+            "CAF de 1,5 a 2 cm",
+            "Conização com bisturi frio",
+            "Só biópsia"
+          ],
+          "correta": 2,
+          "explicacao": "ZT tipo 3 tem parte não visível no canal: conização com bisturi frio, de 2 a 2,5 cm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "pergunta": "Qual a diferença entre ZT tipo 2 e tipo 3?",
+          "opcoes": [
+            "Na tipo 2 a parte endocervical é totalmente visível; na tipo 3 uma parte não é visível",
+            "A tipo 2 é toda ectocervical",
+            "A tipo 3 é toda ectocervical",
+            "Não há diferença"
+          ],
+          "correta": 0,
+          "explicacao": "Tipo 1: toda visível e ectocervical. Tipo 2: parte no canal, mas toda visível. Tipo 3: parte não visível.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o instrumento da excisão tipo 1?",
+          "opcoes": [
+            "Bisturi frio",
+            "Laser",
+            "Pinça de biópsia",
+            "Cirurgia de alta frequência (CAF)"
+          ],
+          "correta": 3,
+          "explicacao": "Tipos 1 e 2: CAF. Tipo 3: bisturi frio (conização).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Conização",
+          "dica": "Excisão com bisturi frio usada na ZT tipo 3",
+          "explicacao": "Retira de 2,0 a 2,5 cm do canal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "palavra": "Alta frequência",
+          "dica": "Tipo de cirurgia (CAF) usada nas excisões tipo 1 e 2",
+          "explicacao": "Sigla CAF.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "palavra": "Zona de transformação",
+          "dica": "Área de metaplasia entre os dois epitélios do colo",
+          "explicacao": "Classificada em tipos 1, 2 e 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 1 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "HPV e patogênese: da infecção ao câncer",
+      "categorias": {
+        "B": "Lesão de baixo grau (NIC I)",
+        "A": "Lesão de alto grau (NIC II / III)",
+        "I": "Carcinoma invasor"
+      },
+      "itens": [
+        {
+          "texto": "Acomete o terço inferior do epitélio",
+          "cat": "B",
+          "dica": "NIC I.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Chamada de lesão intraepitelial de baixo grau",
+          "cat": "B",
+          "dica": "NIC I = LIEBG.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Tende a regredir na maioria dos casos",
+          "cat": "B",
+          "dica": "Por isso se acompanha com citologia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "texto": "Acomete dois terços do epitélio",
+          "cat": "A",
+          "dica": "NIC II.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Acomete o epitélio inteiro: carcinoma in situ",
+          "cat": "A",
+          "dica": "NIC III.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Tratada com exérese da zona de transformação",
+          "cat": "A",
+          "dica": "NIC II e III → EZT.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "texto": "Houve ruptura da membrana basal",
+          "cat": "I",
+          "dica": "A lesão passa a ser invasora.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Invasão do estroma menor que 3 mm",
+          "cat": "I",
+          "dica": "Estádio IA1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Que porcentagem dos cânceres de colo uterino está relacionada à infecção prévia pelo HPV?",
+          "opcoes": [
+            "50%",
+            "70%",
+            "99%",
+            "30%"
+          ],
+          "correta": 2,
+          "explicacao": "99%. É a maior atribuição de causa específica já relatada para um câncer.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        },
+        {
+          "pergunta": "Quais os sorotipos de HPV de alto risco mais ligados ao câncer de colo (cerca de 70% dos casos)?",
+          "opcoes": [
+            "16 e 18",
+            "6 e 11",
+            "31 e 33",
+            "45 e 52"
+          ],
+          "correta": 0,
+          "explicacao": "16 e 18: mais incorporação genética e persistência. 6 e 11 causam verrugas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "pergunta": "Qual a evolução habitual da infecção pelo HPV?",
+          "opcoes": [
+            "Sempre evolui para câncer",
+            "Sempre persiste",
+            "É autolimitada na maioria dos casos",
+            "Evolui direto para invasão"
+          ],
+          "correta": 2,
+          "explicacao": "Em geral o sistema imune elimina. Só nos casos de persistência surgem os clones anômalos e a NIC.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "pergunta": "NIC II e NIC III são classificadas como:",
+          "opcoes": [
+            "Lesões de baixo grau",
+            "Lesões intraepiteliais de alto grau",
+            "Carcinoma invasor",
+            "Alterações benignas"
+          ],
+          "correta": 1,
+          "explicacao": "NIC I = baixo grau. NIC II e III = alto grau.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Membrana basal",
+          "dica": "Estrutura cuja ruptura transforma a lesão em invasora",
+          "explicacao": "Antes dela, a lesão é intraepitelial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "palavra": "Carcinoma in situ",
+          "dica": "Lesão que acomete o epitélio inteiro, sem invasão",
+          "explicacao": "NIC III.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "palavra": "Persistência",
+          "dica": "O que a infecção pelo HPV precisa ter para formar lesão precursora",
+          "explicacao": "Na maioria dos casos ela é eliminada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Fatores de risco e HPV: verdadeiro ou falso",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Iniciação sexual precoce é fator de risco",
+          "cat": "V",
+          "dica": "Aumenta a exposição ao HPV.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Múltiplos parceiros e parceiros de alto risco são fatores de risco",
+          "cat": "V",
+          "dica": "Mais exposição ao HPV.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Primeiro filho antes dos 20 anos é fator de risco",
+          "cat": "V",
+          "dica": "Listado no resumo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "O anticoncepcional oral é um fator de risco verdadeiro",
+          "cat": "F",
+          "dica": "É falso fator: o verdadeiro é não usar preservativo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "O tabagismo altera a resposta imune do epitélio escamoso",
+          "cat": "V",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Imunossupressão é fator de risco",
+          "cat": "V",
+          "dica": "Listado no resumo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Baixo status socioeconômico é fator de risco",
+          "cat": "V",
+          "dica": "Afeta a imunidade.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "O sexo seguro, sozinho, é suficiente para prevenir",
+          "cat": "F",
+          "dica": "É importante, mas a vacinação é fundamental.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "HPV 6 e 11 causam a maioria das verrugas genitais",
+          "cat": "V",
+          "dica": "Não oncogênicos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "HPV 6 e 11 são os de maior risco oncogênico",
+          "cat": "F",
+          "dica": "Os de maior risco são 16 e 18.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 2 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "No Brasil, o câncer de colo é o 3º tumor mais comum na mulher",
+          "cat": "V",
+          "dica": "Depois de mama e colorretal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Norte e Nordeste são as regiões mais afetadas pela mortalidade",
+          "cat": "V",
+          "dica": "Menos acesso ao rastreio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que o anticoncepcional oral é considerado um 'falso fator de risco'?",
+          "opcoes": [
+            "Porque protege contra o HPV",
+            "Porque se associa ao não uso de preservativo, que é o fator verdadeiro",
+            "Porque só causa câncer de endométrio",
+            "Porque é usado só por mulheres sem vida sexual"
+          ],
+          "correta": 1,
+          "explicacao": "O fator verdadeiro é a atividade sexual desprotegida.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "pergunta": "No Brasil, o câncer de colo uterino é, na população feminina:",
+          "opcoes": [
+            "O 1º mais comum",
+            "O 2º mais comum",
+            "O 5º mais comum",
+            "O 3º mais comum, depois de mama e colorretal"
+          ],
+          "correta": 3,
+          "explicacao": "3º tumor na mulher e 4ª causa de morte por câncer em mulheres no Brasil.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Em qual faixa etária o câncer de colo uterino costuma aparecer?",
+          "opcoes": [
+            "2ª e 3ª décadas",
+            "4ª e 5ª décadas",
+            "7ª e 8ª décadas",
+            "Infância"
+          ],
+          "correta": 1,
+          "explicacao": "Em geral na 4ª e 5ª décadas de vida.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Preservativo",
+          "dica": "O não uso dele é o fator de risco verdadeiro por trás do anticoncepcional",
+          "explicacao": "O anticoncepcional é um falso fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "palavra": "Tabagismo",
+          "dica": "Fator de risco que modifica a resposta imune do epitélio escamoso",
+          "explicacao": "Listado entre os fatores de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "palavra": "Nordeste",
+          "dica": "Região em que o câncer de colo é o 2º tipo mais comum",
+          "explicacao": "Norte e Nordeste são os mais afetados.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Vacinação contra o HPV: quantas doses",
+      "categorias": {
+        "U": "1 dose",
+        "D": "2 doses",
+        "T": "3 doses"
+      },
+      "itens": [
+        {
+          "texto": "HPV4 dos 9 aos 14 anos",
+          "cat": "U",
+          "dica": "Meninas e meninos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "HPV4 de resgate dos 15 aos 19 anos",
+          "cat": "U",
+          "dica": "Vacinação de resgate.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Vítima de abuso sexual de 9 a 14 anos (0 e 6 meses)",
+          "cat": "D",
+          "dica": "Esquema especial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Vítima de abuso sexual de 15 a 45 anos (0, 2 e 6 meses)",
+          "cat": "T",
+          "dica": "Esquema especial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "HIV/AIDS",
+          "cat": "T",
+          "dica": "Imunossuprimidos: 3 doses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Transplantados de órgão sólido ou de medula óssea",
+          "cat": "T",
+          "dica": "3 doses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Pacientes com câncer",
+          "cat": "T",
+          "dica": "3 doses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Papilomatose respiratória recorrente",
+          "cat": "T",
+          "dica": "3 doses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Usuários de PrEP de 15 a 45 anos",
+          "cat": "T",
+          "dica": "3 doses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "Mulher tratada por NIC 2+ ou adenocarcinoma in situ",
+          "cat": "T",
+          "dica": "0, 2 e 6 meses, até 12 meses após o tratamento.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "texto": "HPV9 dos 9 aos 14 anos, sem HPV4 prévia (0 e 6 meses)",
+          "cat": "D",
+          "dica": "Intervalo mínimo de 5 meses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "HPV9 dos 15 aos 45 anos, sem HPV4 prévia (0, 2 e 6 meses)",
+          "cat": "T",
+          "dica": "Três doses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais sorotipos a vacina tetravalente (HPV4) cobre?",
+          "opcoes": [
+            "16, 18, 31 e 33",
+            "6, 11, 16 e 18",
+            "6, 11, 31 e 45",
+            "16 e 18 apenas"
+          ],
+          "correta": 1,
+          "explicacao": "16 e 18 (câncer) e 6 e 11 (verrugas).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "pergunta": "Quantos sorotipos de alto risco a nonavalente (HPV9) acrescentou?",
+          "opcoes": [
+            "5",
+            "2",
+            "9",
+            "3"
+          ],
+          "correta": 0,
+          "explicacao": "HPV9: 6, 11, 16, 18, 31, 33, 45, 52 e 58. Acrescentou 31, 33, 45, 52 e 58. Ainda não está no SUS.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Mulher tratada por lesão de alto grau (NIC 2+). Quando vacinar?",
+          "opcoes": [
+            "Nunca, já teve a doença",
+            "Só após 5 anos",
+            "No mesmo ano do procedimento: no perioperatório ou até 12 meses depois, 3 doses",
+            "Uma dose única antes da cirurgia"
+          ],
+          "correta": 2,
+          "explicacao": "3 doses (0, 2 e 6 meses), no perioperatório ou até 12 meses após o tratamento.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "pergunta": "Quem pode receber a vacina dos 9 aos 14 anos?",
+          "opcoes": [
+            "Só meninas",
+            "Só meninos",
+            "Só quem já iniciou a vida sexual",
+            "Meninas e meninos"
+          ],
+          "correta": 3,
+          "explicacao": "Agora meninos e meninas de 9 a 14 anos podem tomar a vacina.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Tetravalente",
+          "dica": "Vacina contra os HPV 6, 11, 16 e 18",
+          "explicacao": "Também chamada HPV4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        },
+        {
+          "palavra": "Nonavalente",
+          "dica": "Vacina HPV9, com cinco sorotipos de alto risco a mais",
+          "explicacao": "Ainda não disponível no SUS.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "palavra": "Resgate",
+          "dica": "Nome da vacinação dos 15 aos 19 anos, em dose única",
+          "explicacao": "HPV4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Vacina nonavalente (HPV9): esquema conforme o passado vacinal",
+      "categorias": {
+        "S": "Sem história de HPV4",
+        "U": "Uma dose de HPV4",
+        "D": "Duas doses de HPV4",
+        "T": "Três doses de HPV4"
+      },
+      "itens": [
+        {
+          "texto": "9 a 14 anos: Duas doses de HPV9 (0-6 meses) intervalo mínimo é de 5 meses",
+          "cat": "S",
+          "dica": "Nunca tomou HPV4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "9 a 14 anos: Seis meses após a dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses",
+          "cat": "U",
+          "dica": "Começa seis meses depois da dose única.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "9 a 14 anos: Doze meses após a segunda dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses.",
+          "cat": "D",
+          "dica": "Conta a partir da segunda dose.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "15 a 45 anos: Três doses de HPV9 (0-2-6 meses)",
+          "cat": "S",
+          "dica": "Nunca tomou HPV4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "15 a 45 anos: Dois meses após a dose de HPV9 iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+          "cat": "U",
+          "dica": "Texto exato da tabela.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "15 a 45 anos: Três meses após a dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+          "cat": "D",
+          "dica": "Texto exato da tabela.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "15 a 45 anos: Doze meses após a segunda dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+          "cat": "T",
+          "dica": "Só existe na faixa de 15 a 45 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Criança de 11 anos sem história de HPV4. Esquema de HPV9:",
+          "opcoes": [
+            "Uma dose",
+            "Duas doses de HPV9 (0-6 meses), intervalo mínimo de 5 meses",
+            "Três doses (0-2-6 meses)",
+            "Não vacinar"
+          ],
+          "correta": 1,
+          "explicacao": "Tabela da pág. 4: 9 a 14 anos, sem história de HPV4 → \"Duas doses de HPV9 (0-6 meses) intervalo mínimo é de 5 meses\".",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Criança de 12 anos que tomou uma dose de HPV4. Quando iniciar a HPV9?",
+          "opcoes": [
+            "Imediatamente",
+            "Doze meses após a dose de HPV4",
+            "Seis meses após a dose de HPV4, com duas doses de HPV9 (0-6 meses)",
+            "Dois meses após a dose de HPV4"
+          ],
+          "correta": 2,
+          "explicacao": "Tabela: \"Seis meses após a dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses\".",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Adolescente de 13 anos com duas doses de HPV4. Conduta pela tabela:",
+          "opcoes": [
+            "Doze meses após a segunda dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses)",
+            "Seis meses após a segunda dose, três doses de HPV9",
+            "Não precisa revacinar",
+            "Uma dose de HPV9 imediatamente"
+          ],
+          "correta": 0,
+          "explicacao": "Tabela: \"Doze meses após a segunda dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses.\"",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Mulher de 30 anos sem história de HPV4. Esquema de HPV9:",
+          "opcoes": [
+            "Duas doses (0-6 meses)",
+            "Uma dose",
+            "Não está indicada",
+            "Três doses de HPV9 (0-2-6 meses)"
+          ],
+          "correta": 3,
+          "explicacao": "Tabela: 15 a 45 anos, sem história de HPV4 → \"Três doses de HPV9 (0-2-6 meses)\".",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Mulher de 25 anos com duas doses de HPV4. Conduta pela tabela:",
+          "opcoes": [
+            "Doze meses após a segunda dose de HPV4",
+            "Três meses após a dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+            "Seis meses após, duas doses de HPV9",
+            "Não revacinar"
+          ],
+          "correta": 1,
+          "explicacao": "Tabela: 15 a 45 anos, duas doses de HPV4 → \"Três meses após a dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)\".",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Mulher de 35 anos com três doses de HPV4. Conduta pela tabela:",
+          "opcoes": [
+            "Doze meses após a segunda dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+            "Não revacinar",
+            "Uma dose de HPV9",
+            "Três meses após a terceira dose, duas doses de HPV9"
+          ],
+          "correta": 0,
+          "explicacao": "Tabela: 15 a 45 anos, três doses de HPV4 → \"Doze meses após a segunda dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)\".",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "SBIm",
+          "dica": "Sociedade que recomenda a nonavalente sempre que possível",
+          "explicacao": "Sociedade Brasileira de Imunizações; inclui revacinar quem tomou HPV2 e HPV4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "palavra": "Cinco meses",
+          "dica": "Intervalo mínimo entre as duas doses de HPV9 dos 9 aos 14 anos",
+          "explicacao": "Esquema 0-6 meses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "palavra": "Doze meses",
+          "dica": "Tempo após a segunda dose de HPV4 para iniciar a HPV9 em quem tem duas doses (9 a 14 anos)",
+          "explicacao": "Também vale para quem tem três doses (15 a 45 anos).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Verrugas genitais (condiloma acuminado)",
+      "categorias": {
+        "D": "Tratamento domiciliar",
+        "A": "Tratamento ambulatorial",
+        "G": "Na gestante"
+      },
+      "itens": [
+        {
+          "texto": "Imiquimode (imunomodulador)",
+          "cat": "D",
+          "dica": "Aplicado em casa; não usar em mucosas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Podofilotoxina como antimitótico de uso domiciliar",
+          "cat": "D",
+          "dica": "Não aplicar em mucosas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Ácido tricloroacético (ATA) 80 a 90%",
+          "cat": "A",
+          "dica": "Feito no consultório.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Podofilotoxina 10 - 25%",
+          "cat": "A",
+          "dica": "Também aparece na lista ambulatorial do material.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Eletrocauterização",
+          "cat": "A",
+          "dica": "Ambulatorial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Crioterapia com nitrogênio líquido",
+          "cat": "A",
+          "dica": "Ambulatorial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Exérese cirúrgica",
+          "cat": "A",
+          "dica": "Ambulatorial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Não pode usar imunomodulador nem antimitótico",
+          "cat": "G",
+          "dica": "Contraindicados na gestação.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Condilomas menores: ATA ou crioterapia",
+          "cat": "G",
+          "dica": "Opções seguras na gestação.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Condiloma gigante: exérese cirúrgica",
+          "cat": "G",
+          "dica": "Na gestação.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "texto": "Condiloma que obstrui o canal de parto (Buschke-Löwenstein): cesariana",
+          "cat": "G",
+          "dica": "Fora isso, a via de parto é obstétrica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Gestante com condilomas pequenos. Qual tratamento pode ser usado?",
+          "opcoes": [
+            "Imiquimode",
+            "Podofilotoxina",
+            "ATA ou crioterapia",
+            "Nenhum"
+          ],
+          "correta": 2,
+          "explicacao": "Na gestação não se usam imunomodulador nem antimitótico. ATA e crioterapia para os menores; exérese para os gigantes.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a via de parto em gestante com condiloma?",
+          "opcoes": [
+            "Sempre cesariana",
+            "Indicação obstétrica; cesárea só se o condiloma obstruir o canal de parto",
+            "Sempre parto vaginal",
+            "Fórceps"
+          ],
+          "correta": 1,
+          "explicacao": "Via obstétrica. Cesárea se houver obstrução (tumor de Buschke-Löwenstein).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o nome do condiloma das verrugas genitais?",
+          "opcoes": [
+            "Condiloma plano",
+            "Condiloma acuminado",
+            "Molusco contagioso",
+            "Cancro mole"
+          ],
+          "correta": 1,
+          "explicacao": "Condiloma acuminado (tem um cume), causado sobretudo pelos HPV 6 e 11.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Imiquimode",
+          "dica": "Imunomodulador de uso domiciliar para verrugas genitais",
+          "explicacao": "Não pode na gestação nem em mucosas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "palavra": "Buschke-Löwenstein",
+          "dica": "Condiloma gigante que pode obstruir o canal de parto",
+          "explicacao": "Indica cesariana.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        },
+        {
+          "palavra": "Acuminado",
+          "dica": "Tipo de condiloma das verrugas genitais, com um cume",
+          "explicacao": "Causado pelos HPV 6 e 11.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Rastreio por citologia (MS 2016)",
+      "categorias": {
+        "R": "Rastreio de rotina",
+        "E": "Esquema especial",
+        "D": "Dispensada / encerra"
+      },
+      "itens": [
+        {
+          "texto": "Citologia a partir dos 25 anos em quem tem ou teve atividade sexual",
+          "cat": "R",
+          "dica": "Início do rastreio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        },
+        {
+          "texto": "Dois primeiros exames anuais; se negativos, a cada 3 anos",
+          "cat": "R",
+          "dica": "Periodicidade.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        },
+        {
+          "texto": "Gestante",
+          "cat": "R",
+          "dica": "Rastreio como a população-alvo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        },
+        {
+          "texto": "Pessoas LGBTQIAP+",
+          "cat": "R",
+          "dica": "Mantém as mesmas indicações.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Até 64 anos, com dois exames negativos nos últimos 5 anos",
+          "cat": "D",
+          "dica": "Interrompe o rastreio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        },
+        {
+          "texto": "Histerectomia por doença benigna (mioma, pólipo, adenomiose)",
+          "cat": "D",
+          "dica": "Dispensada do rastreio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Mais de 64 anos sem exame: dois exames com intervalo de 1 a 3 anos",
+          "cat": "E",
+          "dica": "Se negativos, dispensada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        },
+        {
+          "texto": "HIV ou imunossupressão: semestral após o início da vida sexual; se negativo, anual",
+          "cat": "E",
+          "dica": "Esquema especial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "HIV com CD4 abaixo de 200: manter semestral",
+          "cat": "E",
+          "dica": "Não passa para anual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Gestante com lesão: biópsia só se houver suspeita de invasão",
+          "cat": "E",
+          "dica": "Senão, biópsia 90 dias após o puerpério.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Pelo MS 2016, a partir de quando se faz o rastreio por citologia?",
+          "opcoes": [
+            "Desde a sexarca, em qualquer idade",
+            "Aos 25 anos, em quem tem ou teve atividade sexual",
+            "Aos 21 anos",
+            "Aos 30 anos"
+          ],
+          "correta": 1,
+          "explicacao": "25 anos, com dois primeiros exames anuais e, se negativos, a cada 3 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        },
+        {
+          "pergunta": "Paciente HIV com CD4 de 150. Periodicidade do rastreio pelo MS 2016:",
+          "opcoes": [
+            "Trienal",
+            "Anual",
+            "A cada 5 anos",
+            "Semestral"
+          ],
+          "correta": 3,
+          "explicacao": "Imunossuprimida: semestral; se negativo, anual. Com CD4 < 200, mantém semestral.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Na coleta em homens trans, o que melhora o exame?",
+          "opcoes": [
+            "Estrogênio tópico e lubrificante à base de água",
+            "Testosterona",
+            "Coleta só com espátula",
+            "Dispensar a coleta"
+          ],
+          "correta": 0,
+          "explicacao": "A acurácia é pior pelo excesso de células parabasais (androgênio). Estrogênio tópico e lubrificante à base de água facilitam.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Qual a sequência do tripé do rastreio e diagnóstico?",
+          "opcoes": [
+            "Colposcopia → citologia → histopatologia",
+            "Histopatologia → citologia → colposcopia",
+            "Citologia → colposcopia → histopatologia",
+            "Citologia → histopatologia → colposcopia"
+          ],
+          "correta": 2,
+          "explicacao": "Não pule etapas: citopatologia → colposcopia → histopatologia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Vinte e cinco",
+          "dica": "Idade, em anos, de início do rastreio do câncer de colo",
+          "explicacao": "Para quem tem ou teve atividade sexual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        },
+        {
+          "palavra": "Semestral",
+          "dica": "Periodicidade do rastreio na imunossuprimida no início",
+          "explicacao": "Se negativo, passa para anual, a menos que CD4 < 200.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "palavra": "Papanicolau",
+          "dica": "Coloração usada na citologia oncótica",
+          "explicacao": "Analisa as lâminas da coleta.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Rastreio por DNA-HPV (MS 2025, versão preliminar)",
+      "categorias": {
+        "N": "HPV não detectado",
+        "O": "HPV 16 e/ou 18",
+        "T": "Outros HPV oncogênicos"
+      },
+      "itens": [
+        {
+          "texto": "Repetir o teste em 5 anos",
+          "cat": "N",
+          "dica": "Teste negativo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Encaminhar direto para colposcopia",
+          "cat": "O",
+          "dica": "16 e 18 vão direto.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Fazer citologia reflexa na mesma amostra",
+          "cat": "T",
+          "dica": "Para os não 16-18.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Citologia reflexa ASC-US ou pior: colposcopia",
+          "cat": "T",
+          "dica": "Reflexa alterada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Citologia reflexa normal: repetir o teste em 1 ano",
+          "cat": "T",
+          "dica": "Repete em 1 ano.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Repetindo após 24 meses: negativo volta ao habitual, positivo vai para colposcopia",
+          "cat": "T",
+          "dica": "Seguimento dos não 16-18.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Em mulher com 60 anos ou mais, libera do rastreio seguinte",
+          "cat": "N",
+          "dica": "O próximo já passaria dos 64 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Pelo MS 2025, qual a faixa etária do rastreio por DNA-HPV?",
+          "opcoes": [
+            "21 a 65 anos",
+            "25 a 64 anos",
+            "30 a 70 anos",
+            "18 a 60 anos"
+          ],
+          "correta": 1,
+          "explicacao": "DNA-HPV dos 25 aos 64 anos, em quem tem ou teve atividade sexual, independentemente da vacinação.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Mulher de 22 anos com DNA-HPV positivo. Conduta pelo MS 2025:",
+          "opcoes": [
+            "Colposcopia imediata",
+            "Repetir em 1 ano",
+            "Conização",
+            "Desconsiderar e reiniciar o rastreio aos 25 anos"
+          ],
+          "correta": 3,
+          "explicacao": "Se DNA-HPV positivo antes dos 25 anos, desconsidera e reinicia aos 25.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "pergunta": "No protocolo MS 2025, qual destas práticas NÃO se faz?",
+          "opcoes": [
+            "Co-teste (DNA-HPV + citologia juntos)",
+            "Citologia reflexa na mesma amostra",
+            "Autocoleta em populações vulneráveis",
+            "Genotipagem parcial ou estendida"
+          ],
+          "correta": 0,
+          "explicacao": "Não fazer co-teste. A citologia reflexa na mesma amostra é a preferida.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "pergunta": "Na imunossuprimida ou com HIV, pelo MS 2025:",
+          "opcoes": [
+            "Rastreio só até os 64 anos",
+            "Começa aos 25 anos",
+            "Começa após o início da atividade sexual e não se suspende",
+            "Dispensada"
+          ],
+          "correta": 2,
+          "explicacao": "Iniciar após o início da atividade sexual e não suspender.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "pergunta": "Histerectomizada por lesão precursora ou maligna, pelo MS 2025:",
+          "opcoes": [
+            "Dispensada",
+            "Mantém rastreio por mais 25 anos ou indefinidamente",
+            "Só um exame",
+            "Rastreio anual por 2 anos"
+          ],
+          "correta": 1,
+          "explicacao": "Por doença benigna com exames normais: dispensada. Por doença precursora ou maligna: mais 25 anos ou indefinidamente.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Citologia reflexa",
+          "dica": "Exame feito na mesma amostra quando o HPV é oncogênico não 16-18",
+          "explicacao": "É a forma preferencial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "palavra": "Autocoleta",
+          "dica": "Opção de coleta do DNA-HPV para LGBTQIAP+ ou vulneráveis",
+          "explicacao": "Se positiva, recoletar por profissional.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "palavra": "Cinco anos",
+          "dica": "Intervalo para repetir o DNA-HPV quando não detectado",
+          "explicacao": "Negativo a partir dos 60 anos encerra o rastreio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Resultado da citologia: qual a conduta (caiu 4x SES-PE)",
+      "categorias": {
+        "R": "Seguir rastreio de rotina",
+        "P": "Repetir a citologia",
+        "C": "Colposcopia direta"
+      },
+      "itens": [
+        {
+          "texto": "Alterações celulares benignas, reativas ou reparativas",
+          "cat": "R",
+          "dica": "Normal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Inflamação ou atrofia na pós-menopausa",
+          "cat": "R",
+          "dica": "Normal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Metaplasia escamosa imatura",
+          "cat": "R",
+          "dica": "Reparativa, normal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Lactobacilos (bacilos de Döderlein), cocos ou outros bacilos",
+          "cat": "R",
+          "dica": "Achado microbiológico, segue rotina.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "ASC-US em menor de 25 anos: repetir em 3 anos",
+          "cat": "P",
+          "dica": "Jovem: repetir mais tarde (sem o 2X).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "ASC-US entre 25 e 29 anos: repetir em 1 ano, por duas vezes",
+          "cat": "P",
+          "dica": "Faixa intermediária: 1 ano, 2X.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "ASC-US com 30 anos ou mais: repetir em 6 meses, por duas vezes",
+          "cat": "P",
+          "dica": "Mais velha: 6 meses, 2X.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "LSIL (LIEBG) em menor de 25 anos: repetir em 3 anos",
+          "cat": "P",
+          "dica": "Baixo grau na jovem.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "LSIL (LIEBG) com 25 anos ou mais: repetir em 6 meses, por duas vezes",
+          "cat": "P",
+          "dica": "Baixo grau: 6 meses, 2X.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "ASC-H",
+          "cat": "C",
+          "dica": "Não se pode afastar alto grau.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "HSIL (LIEAG)",
+          "cat": "C",
+          "dica": "Alto grau: colposcopia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Atipia glandular (AGC)",
+          "cat": "C",
+          "dica": "Glandular: colposcopia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "texto": "Atipia de origem indeterminada (AOI)",
+          "cat": "C",
+          "dica": "Indeterminada: colposcopia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Citologia com ASC-US em mulher de 32 anos. Conduta:",
+          "opcoes": [
+            "Colposcopia imediata",
+            "Repetir em 3 anos",
+            "Repetir a citologia em 6 meses",
+            "Conização"
+          ],
+          "correta": 2,
+          "explicacao": "ASC-US: < 25 anos repete em 3 anos; 25 a 29, em 1 ano por duas vezes; ≥ 30, em 6 meses por duas vezes. Depois, colposcopia: se anormal, biópsia; se normal, repetir citologia em 6 meses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Citologia com LSIL em mulher de 28 anos. Conduta inicial:",
+          "opcoes": [
+            "Colposcopia imediata",
+            "Repetir em 3 anos",
+            "Seguir rotina",
+            "Repetir a citologia em 6 meses, por duas vezes"
+          ],
+          "correta": 3,
+          "explicacao": "LSIL: < 25 anos repete em 3 anos; ≥ 25 anos, em 6 meses por duas vezes (o 2X do fluxograma). Depois, colposcopia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Mulher com ASC-US encaminhada à colposcopia, que veio normal. Próximo passo pelo fluxograma:",
+          "opcoes": [
+            "Biópsia",
+            "Repetir a citologia em 6 meses",
+            "Conização",
+            "Alta definitiva"
+          ],
+          "correta": 1,
+          "explicacao": "Colposcopia anormal → biópsia. Colposcopia normal → repetir citologia em 6 meses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Citologia com HSIL. Conduta:",
+          "opcoes": [
+            "Colposcopia",
+            "Repetir em 6 meses",
+            "Repetir em 1 ano",
+            "Seguir rotina"
+          ],
+          "correta": 0,
+          "explicacao": "ASC-H, HSIL, AGC e AOI vão direto para colposcopia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Atipia glandular em paciente de 40 anos. Além da colposcopia, o que fazer?",
+          "opcoes": [
+            "Nada mais",
+            "Avaliação endometrial",
+            "Repetir em 3 anos",
+            "Só tratar se sintomática"
+          ],
+          "correta": 1,
+          "explicacao": "Lesões glandulares ou indeterminadas: avaliação endometrial sempre acima de 35 anos, e abaixo de 35 se houver sangramento uterino anormal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "pergunta": "Citologia com Trichomonas vaginalis em paciente sintomática. Conduta:",
+          "opcoes": [
+            "Colposcopia",
+            "Repetir em 6 meses",
+            "Ignorar",
+            "Abordar como vulvovaginite"
+          ],
+          "correta": 3,
+          "explicacao": "A citologia não serve para diagnosticar vaginite, mas se houver sintomas, aborda-se como vulvovaginite.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "ASC-US",
+          "dica": "Células escamosas atípicas de significado indeterminado, possivelmente não neoplásicas",
+          "explicacao": "Conduta pela idade: 3 anos, 1 ano ou 6 meses.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "palavra": "Döderlein",
+          "dica": "Nome dos lactobacilos achados na citologia",
+          "explicacao": "Achado normal: segue a rotina.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        },
+        {
+          "palavra": "Avaliação endometrial",
+          "dica": "Exame associado nas atipias glandulares acima de 35 anos",
+          "explicacao": "Abaixo de 35, se houver sangramento anormal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Colposcopia: reagentes e achados",
+      "categorias": {
+        "A": "Ácido acético",
+        "L": "Lugol (teste de Schiller)",
+        "V": "Filtro de luz verde"
+      },
+      "itens": [
+        {
+          "texto": "Desnatura temporariamente as proteínas",
+          "cat": "A",
+          "dica": "Área com muita proteína fica branca.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Epitélio acetobranco denso nas áreas de displasia",
+          "cat": "A",
+          "dica": "Achado maior.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "texto": "Células normais, ricas em glicogênio, captam o iodo",
+          "cat": "L",
+          "dica": "Ficam coradas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Células displásicas não coram: teste positivo (iodo negativo)",
+          "cat": "L",
+          "dica": "Schiller positivo = iodo negativo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Identifica bem os vasos",
+          "cat": "V",
+          "dica": "Filtro verde.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "texto": "Vasos largos, anômalos ou neovascularização sugerem lesão suspeita",
+          "cat": "V",
+          "dica": "Vasos atípicos são achado maior.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Teste de Schiller positivo significa:",
+          "opcoes": [
+            "A área corou com iodo",
+            "A área não corou com iodo (iodo negativo)",
+            "A área ficou branca com ácido acético",
+            "Há vasos atípicos"
+          ],
+          "correta": 1,
+          "explicacao": "Schiller positivo é iodo negativo: células displásicas, sem glicogênio, não captam o iodo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "pergunta": "Qual destes é um achado colposcópico MAIOR?",
+          "opcoes": [
+            "Mosaico e pontilhado grosseiros",
+            "Epitélio que cora uniformemente com iodo",
+            "Ectrópio",
+            "Metaplasia escamosa imatura"
+          ],
+          "correta": 0,
+          "explicacao": "Achados maiores: mosaico e pontilhado grosseiros, acetobranco denso, vasos atípicos. Indicam biópsia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "pergunta": "Qual a conduta diante de um achado maior na colposcopia?",
+          "opcoes": [
+            "Repetir em 1 ano",
+            "Seguir rastreio",
+            "Biópsia",
+            "Histerectomia"
+          ],
+          "correta": 2,
+          "explicacao": "Achados maiores indicam biópsia com pinça.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Acetobranco",
+          "dica": "Epitélio que fica branco após o ácido acético",
+          "explicacao": "Denso e visível é achado maior.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "palavra": "Schiller",
+          "dica": "Teste do iodo em que 'positivo' significa área sem coloração",
+          "explicacao": "Iodo negativo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 7"
+        },
+        {
+          "palavra": "Mosaico",
+          "dica": "Achado maior semelhante a ladrilho",
+          "explicacao": "Pode vir com pontilhado grosseiro.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Biópsia e seguimento após o tratamento",
+      "categorias": {
+        "B": "NIC I na biópsia",
+        "M": "Após EZT: margens livres ou NIC I",
+        "C": "Após EZT: margem com NIC II/III"
+      },
+      "itens": [
+        {
+          "texto": "Citologia aos 6 e 12 meses, por até 24 meses",
+          "cat": "B",
+          "dica": "Tende a regredir.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "texto": "Se persistir LIEBG por mais de 24 meses: nova colposcopia",
+          "cat": "B",
+          "dica": "Reavaliar e biopsiar se indicado.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "texto": "Se a citologia piorar no seguimento: nova colposcopia imediata",
+          "cat": "B",
+          "dica": "Nova biópsia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "texto": "Citologia aos 6 meses, aos 12 meses e depois anual até completar 5 anos",
+          "cat": "M",
+          "dica": "Só citologia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "texto": "Citologia + colposcopia a cada 6 meses por 2 anos, depois anual até 5 anos",
+          "cat": "C",
+          "dica": "Seguimento mais intenso.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Biópsia com NIC I. Conduta:",
+          "opcoes": [
+            "EZT imediata",
+            "Histerectomia",
+            "Seguimento com citologia a cada 6 a 12 meses, por até 24 meses",
+            "Alta"
+          ],
+          "correta": 2,
+          "explicacao": "NIC I tende a regredir: acompanhar com citologia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "pergunta": "Biópsia com NIC III. Conduta:",
+          "opcoes": [
+            "Exérese da zona de transformação",
+            "Seguimento citológico",
+            "Radioterapia",
+            "Repetir biópsia em 1 ano"
+          ],
+          "correta": 0,
+          "explicacao": "NIC II e III (carcinoma in situ): EZT.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "pergunta": "EZT por NIC III com margem comprometida por NIC II. Seguimento:",
+          "opcoes": [
+            "Citologia anual",
+            "Alta",
+            "Citologia + colposcopia a cada 6 meses por 2 anos, depois anual até 5 anos",
+            "Repetir EZT imediatamente"
+          ],
+          "correta": 2,
+          "explicacao": "Margem com NIC II/III: citologia + colposcopia semestral por 2 anos, depois anual até 5 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "pergunta": "Após 5 anos de seguimento sem alterações depois da EZT:",
+          "opcoes": [
+            "Volta ao rastreio habitual",
+            "Segue semestral para sempre",
+            "Histerectomia",
+            "Dispensada do rastreio"
+          ],
+          "correta": 0,
+          "explicacao": "Após 5 anos, volta ao rastreio habitual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Regressão",
+          "dica": "Tendência da maioria das lesões NIC I",
+          "explicacao": "Por isso se acompanha com citologia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "palavra": "Margens livres",
+          "dica": "Resultado da EZT que permite seguimento só com citologia",
+          "explicacao": "Ou margem com NIC I.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        },
+        {
+          "palavra": "Biópsia",
+          "dica": "Próximo passo quando a colposcopia encontra lesão suspeita",
+          "explicacao": "Feita com pinça.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Estadiamento FIGO do câncer de colo uterino (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "Estádio I",
+        "B": "Estádio II",
+        "C": "Estádio III",
+        "D": "Estádio IV"
+      },
+      "itens": [
+        {
+          "texto": "IA1: invasão do estroma menor que 3 mm",
+          "cat": "A",
+          "dica": "Restrito ao colo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "IA2: invasão do estroma de 3 a menos de 5 mm",
+          "cat": "A",
+          "dica": "Restrito ao colo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "IB1: de 5 mm a menos de 2 cm",
+          "cat": "A",
+          "dica": "Restrito ao colo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "IB2: de 2 a menos de 4 cm",
+          "cat": "A",
+          "dica": "Restrito ao colo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "IB3: 4 cm ou mais, restrito ao colo",
+          "cat": "A",
+          "dica": "Restrito ao colo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Invade os 2/3 superiores da vagina, sem paramétrio",
+          "cat": "B",
+          "dica": "IIA.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Infiltra o paramétrio, sem chegar à parede pélvica",
+          "cat": "B",
+          "dica": "IIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Invade o terço inferior da vagina, sem parede pélvica",
+          "cat": "C",
+          "dica": "IIIA.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Atinge a parede pélvica, ou causa hidronefrose ou rim não funcionante",
+          "cat": "C",
+          "dica": "IIIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Metástase para linfonodos pélvicos ou para-aórticos, qualquer tamanho",
+          "cat": "C",
+          "dica": "IIIC1 pélvicos, IIIC2 para-aórticos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Invade a mucosa da bexiga ou do reto",
+          "cat": "D",
+          "dica": "IVA.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "Metástase à distância",
+          "cat": "D",
+          "dica": "IVB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tumor de colo com hidronefrose, sem outra causa conhecida. Estádio:",
+          "opcoes": [
+            "IIB",
+            "IIIA",
+            "IIIB",
+            "IVA"
+          ],
+          "correta": 2,
+          "explicacao": "Parede pélvica, hidronefrose ou rim não funcionante = IIIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "pergunta": "Câncer de colo com metástase em linfonodo para-aórtico. Estádio:",
+          "opcoes": [
+            "IIIC1",
+            "IIIC2",
+            "IVB",
+            "IIB"
+          ],
+          "correta": 1,
+          "explicacao": "IIIC1: linfonodos pélvicos. IIIC2: para-aórticos. Independe do tamanho do tumor.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "pergunta": "Tumor que infiltra o paramétrio sem atingir a parede pélvica:",
+          "opcoes": [
+            "IIB",
+            "IIA2",
+            "IIIB",
+            "IB3"
+          ],
+          "correta": 0,
+          "explicacao": "Paramétrio sem parede pélvica = IIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "pergunta": "Invasão do estroma de 4 mm, só no histológico:",
+          "opcoes": [
+            "IA1",
+            "IB1",
+            "IB2",
+            "IA2"
+          ],
+          "correta": 3,
+          "explicacao": "IA1 < 3 mm; IA2 de 3 a < 5 mm; IB1 de 5 mm a < 2 cm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "pergunta": "Como é feito o estadiamento do câncer de colo uterino?",
+          "opcoes": [
+            "Só cirúrgico",
+            "Clínico, com apoio de imagem e patologia",
+            "Só por marcador tumoral",
+            "Só por PET-CT"
+          ],
+          "correta": 1,
+          "explicacao": "Estadiamento clínico (+ imagem/patologia).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Paramétrio",
+          "dica": "Estrutura cuja infiltração define o estádio IIB",
+          "explicacao": "Sem atingir a parede pélvica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "palavra": "Hidronefrose",
+          "dica": "Achado renal que classifica o tumor como IIIB",
+          "explicacao": "Ou rim não funcionante.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "palavra": "Para-aórticos",
+          "dica": "Linfonodos cujo acometimento define IIIC2",
+          "explicacao": "Os pélvicos definem IIIC1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Tratamento do câncer de colo uterino (caiu 4x SES-PE)",
+      "categorias": {
+        "F": "Preservação da fertilidade",
+        "C": "Histerectomia",
+        "R": "Radioterapia + quimioterapia"
+      },
+      "itens": [
+        {
+          "texto": "Carcinoma in situ ou IA1 com desejo de gestar: conização ou traquelectomia",
+          "cat": "F",
+          "dica": "Preserva o útero.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IA2 ou IB1 com desejo de gestar: conização ou traquelectomia",
+          "cat": "F",
+          "dica": "Preserva o útero.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IB2 em casos selecionados: traquelectomia radical",
+          "cat": "F",
+          "dica": "Preserva o útero.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IA1: histerectomia simples (tipo A)",
+          "cat": "C",
+          "dica": "Sem desejo de gestar.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IA1 com invasão linfovascular ou IA2: histerectomia radical modificada (tipo B)",
+          "cat": "C",
+          "dica": "Com linfadenectomia pélvica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IB1, IB2 ou IIA1: histerectomia radical tipo C (Wertheim-Meigs)",
+          "cat": "C",
+          "dica": "Com retirada dos paramétrios e linfadenectomia pélvica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IB3 ou IIA2",
+          "cat": "R",
+          "dica": "Tumor de 4 cm ou mais.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IIB",
+          "cat": "R",
+          "dica": "Paramétrio invadido.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IIIA, IIIB ou IIIC",
+          "cat": "R",
+          "dica": "Doença localmente avançada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "IVA ou IVB",
+          "cat": "R",
+          "dica": "RT + QT.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "No tratamento cirúrgico do câncer de colo uterino, os ovários:",
+          "opcoes": [
+            "São sempre retirados",
+            "Não são retirados",
+            "São retirados só após os 30 anos",
+            "São irradiados"
+          ],
+          "correta": 1,
+          "explicacao": "A ooforectomia não faz parte do tratamento do câncer de colo uterino.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "pergunta": "Qual o papel da quimioterapia associada à radioterapia no câncer de colo?",
+          "opcoes": [
+            "É o tratamento principal",
+            "Substitui a cirurgia",
+            "É radiossensibilizante: melhora o resultado da radioterapia",
+            "Serve só para metástases"
+          ],
+          "correta": 2,
+          "explicacao": "A radioterapia é o tratamento clínico; a quimioterapia sensibiliza e melhora o resultado.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "pergunta": "Câncer de colo estádio IIB. Tratamento:",
+          "opcoes": [
+            "Radioterapia + quimioterapia",
+            "Histerectomia tipo C",
+            "Conização",
+            "Traquelectomia"
+          ],
+          "correta": 0,
+          "explicacao": "A partir de IIB (e IB3, IIA2), RT + QT.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "pergunta": "O que caracteriza a histerectomia tipo C (Wertheim-Meigs)?",
+          "opcoes": [
+            "Só retira o útero",
+            "Retira útero e ovários",
+            "Conização ampliada",
+            "Histerectomia extrafascial + metade superior da vagina + paramétrios + linfadenectomia pélvica"
+          ],
+          "correta": 3,
+          "explicacao": "Tipo C: extrafascial + 1/2 superior da vagina + ligamentos paracervicais e parametriais + linfadenectomia pélvica. Indicada em IB1, IB2 e IIA1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "pergunta": "Qual o sítio de metástase mais comum do câncer de colo uterino?",
+          "opcoes": [
+            "Pulmão",
+            "Fígado",
+            "Linfonodos",
+            "Osso"
+          ],
+          "correta": 2,
+          "explicacao": "Linfonodos, seguidos de pulmão e fígado. A disseminação é principalmente por contiguidade.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Wertheim-Meigs",
+          "dica": "Nome da histerectomia radical tipo C",
+          "explicacao": "Indicada em IB1, IB2 e IIA1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "palavra": "Traquelectomia",
+          "dica": "Retirada do colo que preserva a fertilidade",
+          "explicacao": "Radical em IB2 selecionados.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "palavra": "Radiossensibilizante",
+          "dica": "Papel da quimioterapia junto com a radioterapia",
+          "explicacao": "Melhora o resultado da radioterapia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de colo: clínica e histologia (verdadeiro ou falso)",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Sinusiorragia é o sangramento durante a relação sexual",
+          "cat": "V",
+          "dica": "Sintoma clássico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "A lesão exofítica sangra mais",
+          "cat": "V",
+          "dica": "A endofítica (em barril) sangra menos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "A lesão endofítica tem formato de barril",
+          "cat": "V",
+          "dica": "Barrel-shaped.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "A lesão ulcerativa dá corrimento purulento com mau odor",
+          "cat": "V",
+          "dica": "Ulcerativa.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "A lesão infiltrativa é amolecida",
+          "cat": "F",
+          "dica": "É pétrea, endurecida.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Cerca de 80% dos tumores vêm do epitélio escamoso",
+          "cat": "V",
+          "dica": "Ectocérvice.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "O adenocarcinoma responde pela maioria dos casos",
+          "cat": "F",
+          "dica": "Glandulares são cerca de 10%.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "A principal via de disseminação é a hematogênica",
+          "cat": "F",
+          "dica": "É por contiguidade, depois linfática.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "A fase pré-clínica é assintomática",
+          "cat": "V",
+          "dica": "Por isso o rastreio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "A invasão de ureter e nervos causa dor",
+          "cat": "V",
+          "dica": "E sintomas urinários ou fecais obstrutivos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o tipo histológico mais comum do câncer de colo uterino?",
+          "opcoes": [
+            "Adenocarcinoma",
+            "Carcinoma de células escamosas",
+            "Sarcoma",
+            "Linfoma"
+          ],
+          "correta": 1,
+          "explicacao": "Cerca de 80% são tumores escamosos; os glandulares são cerca de 10%.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "pergunta": "Qual a principal via de disseminação do câncer de colo uterino?",
+          "opcoes": [
+            "Contiguidade (reto, bexiga)",
+            "Hematogênica",
+            "Transcelômica",
+            "Implante cirúrgico"
+          ],
+          "correta": 0,
+          "explicacao": "Principalmente contiguidade, depois linfática (linfonodos pélvicos) e hematogênica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "pergunta": "Lesão de colo com corrimento purulento e mau odor. Qual o tipo macroscópico?",
+          "opcoes": [
+            "Exofítica",
+            "Endofítica",
+            "Infiltrativa",
+            "Ulcerativa"
+          ],
+          "correta": 3,
+          "explicacao": "Ulcerativa: corrimento purulento e mau odor.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Sinusiorragia",
+          "dica": "Sangramento durante a relação sexual",
+          "explicacao": "Sintoma do câncer de colo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "palavra": "Exofítica",
+          "dica": "Forma da lesão de colo que mais sangra",
+          "explicacao": "A endofítica, em barril, sangra menos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "palavra": "Contiguidade",
+          "dica": "Principal via de disseminação do câncer de colo",
+          "explicacao": "Atinge reto e bexiga.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Neoplasia intraepitelial vulvar (NIV)",
+      "categorias": {
+        "U": "NIV usual (HPV)",
+        "D": "NIV diferenciada"
+      },
+      "itens": [
+        {
+          "texto": "Induzida pelo HPV",
+          "cat": "U",
+          "dica": "Usual = HPV.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Não induzida pelo HPV",
+          "cat": "D",
+          "dica": "Diferenciada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Pacientes jovens, de 35 a 55 anos",
+          "cat": "U",
+          "dica": "Usual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Pacientes mais velhas, acima de 55 anos",
+          "cat": "D",
+          "dica": "Diferenciada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Multicêntrica",
+          "cat": "U",
+          "dica": "Usual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Unicêntrica",
+          "cat": "D",
+          "dica": "Diferenciada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Associada a tabagismo em 60 a 80%",
+          "cat": "U",
+          "dica": "Usual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Associada a líquen escleroso em 83%",
+          "cat": "D",
+          "dica": "Diferenciada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Responde por 80% dos casos de câncer de vulva",
+          "cat": "D",
+          "dica": "Diferenciada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Subtipos condilomatoso e basaloide",
+          "cat": "U",
+          "dica": "Usual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "texto": "Imiquimode 5% (3x por semana, 16 semanas) em paciente jovem",
+          "cat": "U",
+          "dica": "Usual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o sintoma mais frequente da NIV?",
+          "opcoes": [
+            "Sangramento",
+            "Dor",
+            "Prurido",
+            "Corrimento"
+          ],
+          "correta": 2,
+          "explicacao": "Prurido em 60 a 70%. Cerca de 20% são assintomáticas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "pergunta": "Como se faz o diagnóstico definitivo da NIV?",
+          "opcoes": [
+            "Teste de Collins",
+            "Biópsia",
+            "Vulvoscopia",
+            "Citologia"
+          ],
+          "correta": 1,
+          "explicacao": "A vulvoscopia identifica lesões; o teste de Collins (azul de toluidina) tem baixa acurácia; a biópsia dá o diagnóstico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "pergunta": "Paciente idosa com NIV diferenciada extensa. Tratamento:",
+          "opcoes": [
+            "Vulvectomia simples",
+            "Imiquimode",
+            "Seguimento clínico",
+            "Laser"
+          ],
+          "correta": 0,
+          "explicacao": "Vulvectomia simples em idosa com lesões extensas, para afastar neoplasia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "pergunta": "NIV I (LIEBG vulvar). Conduta:",
+          "opcoes": [
+            "Vulvectomia",
+            "Exérese ampla",
+            "Imiquimode",
+            "Seguimento clínico"
+          ],
+          "correta": 3,
+          "explicacao": "NIV I corresponde a infecção pelo HPV ou condiloma: seguimento clínico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Líquen escleroso",
+          "dica": "Doença associada em 83% à NIV diferenciada",
+          "explicacao": "A NIV diferenciada responde por 80% dos cânceres de vulva.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "palavra": "Prurido",
+          "dica": "Sintoma mais frequente da NIV",
+          "explicacao": "Presente em 60 a 70%.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        },
+        {
+          "palavra": "Vulvectomia",
+          "dica": "Cirurgia da NIV extensa, superficial na jovem e simples na idosa",
+          "explicacao": "Superficial com margem de 1 a 1,5 cm na jovem multifocal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        }
+      ]
+    }
+  ]
+}

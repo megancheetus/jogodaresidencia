@@ -1,0 +1,2070 @@
+{
+  "titulo": "Doenças da Mama e Neoplasia de Ovário - Ginecologia (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "forca"
+  ],
+  "blocos": [
+    {
+      "titulo": "Cistos mamários: simples, complicado ou complexo",
+      "categorias": {
+        "S": "Simples (BI-RADS 2)",
+        "C": "Complicado (BI-RADS 3)",
+        "X": "Complexo (BI-RADS 4/5)"
+      },
+      "itens": [
+        {
+          "texto": "Circunscrito, anecoico (sem ecos, componente sólido ou Doppler), com reforço acústico posterior",
+          "cat": "S",
+          "dica": "Cisto simples.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "texto": "PAAF se houver infecção, inflamação ou se incomodar",
+          "cat": "S",
+          "dica": "BI-RADS 2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "texto": "Circunscrito, com ecos internos, sem septo espesso, Doppler, componente sólido ou parede espessa",
+          "cat": "C",
+          "dica": "Cisto complicado.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "texto": "Seguimento com 6, 12 e 24 meses, se não for de alto risco nem quiser biópsia",
+          "cat": "C",
+          "dica": "BI-RADS 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "texto": "Biópsia se for paciente de alto risco, se desejar ou se não concordar com o seguimento",
+          "cat": "C",
+          "dica": "BI-RADS 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "texto": "Paredes espessas, componente cístico e sólido, septos > 0,5 mm",
+          "cat": "X",
+          "dica": "Cisto complexo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "texto": "Ausência de reforço acústico posterior",
+          "cat": "X",
+          "dica": "Cisto complexo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "texto": "Biópsia por agulha grossa (core biopsy) direto",
+          "cat": "X",
+          "dica": "BI-RADS 4/5.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Cisto simples puncionado (PAAF) que esvaziou ao exame físico e à USG. Conduta:",
+          "opcoes": [
+            "Core biopsy",
+            "Rotina",
+            "Mamotomia",
+            "Mastectomia"
+          ],
+          "correta": 1,
+          "explicacao": "Esvaziou: rotina. Persistiu: core biopsy.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "pergunta": "Qual destas NÃO é indicação de biópsia em um cisto mamário?",
+          "opcoes": [
+            "Fluido sanguinolento na PAAF",
+            "Massa intracística",
+            "Cisto que esvaziou com fluido claro",
+            "Massa após a PAAF"
+          ],
+          "correta": 2,
+          "explicacao": "Biópsia: ausência de fluido na PAAF, fluido sanguinolento ou espesso, cisto complexo, massa intracística, massa após PAAF.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "pergunta": "De onde se origina o cisto mamário?",
+          "opcoes": [
+            "Da unidade ducto-lobular terminal",
+            "Do tecido adiposo",
+            "Da pele",
+            "Do músculo peitoral"
+          ],
+          "correta": 0,
+          "explicacao": "Coleção de líquido da unidade ducto-lobular terminal, por obstrução do ducto terminal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Reforço acústico",
+          "dica": "Achado posterior presente no cisto simples e ausente no complexo",
+          "explicacao": "Cisto simples: circunscrito, anecoico, com esse achado.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "palavra": "Core biopsy",
+          "dica": "Biópsia por agulha grossa, indicada no cisto complexo",
+          "explicacao": "Também no cisto que persiste após PAAF.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        },
+        {
+          "palavra": "PAAF",
+          "dica": "Punção aspirativa por agulha fina do cisto simples sintomático",
+          "explicacao": "Se esvaziar, rotina.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Mastalgia: cíclica x acíclica",
+      "categorias": {
+        "C": "Cíclica (mastodínea)",
+        "A": "Acíclica"
+      },
+      "itens": [
+        {
+          "texto": "A mais comum",
+          "cat": "C",
+          "dica": "Cíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Piora na fase lútea",
+          "cat": "C",
+          "dica": "Relacionada ao ciclo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Bilateral, em peso, com ingurgitamento e dor à palpação",
+          "cat": "C",
+          "dica": "Cíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Menacme, entre 30 e 50 anos",
+          "cat": "C",
+          "dica": "Cíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Melhora com ACO e piora com terapia hormonal",
+          "cat": "C",
+          "dica": "Cíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Menos frequente",
+          "cat": "A",
+          "dica": "Acíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Sem relação com o ciclo",
+          "cat": "A",
+          "dica": "Acíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Unilateral, de características diversas",
+          "cat": "A",
+          "dica": "Acíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Fim da menacme ou menopausa",
+          "cat": "A",
+          "dica": "Acíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Tratar a causa específica",
+          "cat": "A",
+          "dica": "Acíclica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tratamento inicial da mastalgia cíclica:",
+          "opcoes": [
+            "Tamoxifeno",
+            "Danazol",
+            "Medidas comportamentais (sutiã esportivo, exercício), analgésicos e AINE",
+            "Cirurgia"
+          ],
+          "correta": 2,
+          "explicacao": "Orientação e AINE com reavaliação. Sem melhora: tamoxifeno. Ainda sem melhora: danazol, antidepressivos, ansiolíticos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "pergunta": "Mastalgia cíclica sem melhora com orientação e AINE. Próximo passo:",
+          "opcoes": [
+            "Tamoxifeno",
+            "Mastectomia",
+            "Antibiótico",
+            "Biópsia"
+          ],
+          "correta": 0,
+          "explicacao": "Tamoxifeno, modulador seletivo do receptor de estrogênio (bloqueia o receptor na mama).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "pergunta": "Paciente em uso de ACO ou terapia hormonal com mastalgia. O que fazer com o hormônio?",
+          "opcoes": [
+            "Aumentar a dose",
+            "Avaliar suspensão ou redução da dose de estrogênio",
+            "Trocar por tamoxifeno direto",
+            "Nada"
+          ],
+          "correta": 1,
+          "explicacao": "Em uso de ACO ou TRH: avaliar suspensão ou redução do estrogênio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Mastodínea",
+          "dica": "Outro nome da mastalgia cíclica",
+          "explicacao": "A forma mais comum, na fase lútea.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "palavra": "Tamoxifeno",
+          "dica": "Modulador seletivo do receptor de estrogênio usado na mastalgia refratária",
+          "explicacao": "Bloqueia o receptor na mama.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "palavra": "Sutiã esportivo",
+          "dica": "Orientação comportamental da mastalgia cíclica",
+          "explicacao": "Junto com exercício físico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Lesões benignas da mama",
+      "categorias": {
+        "F": "Fibroadenoma",
+        "T": "Tumor filoides",
+        "E": "Esteatonecrose",
+        "M": "Doença de Mondor",
+        "D": "Ectasia ductal"
+      },
+      "itens": [
+        {
+          "texto": "Tumor benigno mais comum da mama",
+          "cat": "F",
+          "dica": "Fibroadenoma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Mais comum entre 20 e 35 anos",
+          "cat": "F",
+          "dica": "Fibroadenoma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Nódulo fibroelástico, móvel, de aspecto bocelado",
+          "cat": "F",
+          "dica": "Não adere aos planos profundos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Estabiliza com 2 a 3 cm; retirar se crescer rápido ou passar de 3 cm",
+          "cat": "F",
+          "dica": "Fibroadenoma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "texto": "Nódulo estável que de repente cresce para tamanhos expressivos",
+          "cat": "T",
+          "dica": "Filoides.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Variantes benigna, borderline e maligna",
+          "cat": "T",
+          "dica": "Por isso excisão ampla.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Excisão local ampla com margens livres",
+          "cat": "T",
+          "dica": "Filoides.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Massa que imita carcinoma, com história de trauma, cirurgia ou radiação",
+          "cat": "E",
+          "dica": "Esteatonecrose: biopsiar para descartar câncer.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Tromboflebite superficial com cordão fibroso palpável e eritema",
+          "cat": "M",
+          "dica": "Mondor: AINE e compressas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Descarga acastanhada ou esverdeada na perimenopausa, com retração mamilar",
+          "cat": "D",
+          "dica": "Ectasia ductal: benigna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O fibroadenoma aumenta o risco de câncer de mama?",
+          "opcoes": [
+            "Sim, muito",
+            "Não está associado a aumento do risco",
+            "Só acima de 3 cm",
+            "Só na gestação"
+          ],
+          "correta": 1,
+          "explicacao": "Fibroadenoma não está associado a aumento do risco de câncer.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "pergunta": "Nódulo mamário estável que subitamente cresce muito. Hipótese e conduta:",
+          "opcoes": [
+            "Fibroadenoma, observar",
+            "Lipoma, nada",
+            "Tumor filoides, excisão local ampla com margens livres",
+            "Cisto, PAAF"
+          ],
+          "correta": 2,
+          "explicacao": "Filoides: crescimento rápido; pode ser maligno ou borderline.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "pergunta": "Como diferenciar hamartoma de lipoma?",
+          "opcoes": [
+            "Pela biópsia",
+            "Pela mamografia",
+            "Pelo exame físico",
+            "Pela idade"
+          ],
+          "correta": 0,
+          "explicacao": "Hamartoma (fibroadenolipoma) é muito parecido com o lipoma; a diferença vem da biópsia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "pergunta": "Tratamento da doença de Mondor:",
+          "opcoes": [
+            "Anticoagulação plena",
+            "Cirurgia",
+            "Antibiótico",
+            "AINE e compressas"
+          ],
+          "correta": 3,
+          "explicacao": "Tromboflebite superficial da mama: AINE e compressas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Fibroadenoma",
+          "dica": "Tumor benigno mais comum da mama",
+          "explicacao": "Mais comum entre 20 e 35 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 2"
+        },
+        {
+          "palavra": "Filoides",
+          "dica": "Tumor com histologia em folhas que cresce rápido",
+          "explicacao": "Excisão local ampla com margens livres.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "palavra": "Mondor",
+          "dica": "Doença da tromboflebite superficial da mama",
+          "explicacao": "Cordão fibroso palpável com eritema.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "palavra": "Esteatonecrose",
+          "dica": "Lesão após trauma que imita carcinoma",
+          "explicacao": "Biópsia para descartar câncer.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Descarga papilar",
+      "categorias": {
+        "S": "Sanguinolenta",
+        "V": "Verde / acastanhada",
+        "L": "Leitosa",
+        "T": "Serosa / transparente"
+      },
+      "itens": [
+        {
+          "texto": "Papiloma intraductal",
+          "cat": "S",
+          "dica": "Descarga sanguinolenta.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Pode ser câncer",
+          "cat": "S",
+          "dica": "Sanguinolenta ou serosa.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Alterações fibrocísticas (AFBM)",
+          "cat": "V",
+          "dica": "Verde ou acastanhada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Ectasia ductal na perimenopausa",
+          "cat": "V",
+          "dica": "Acastanhada/esverdeada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Aumento da prolactina",
+          "cat": "L",
+          "dica": "Leitosa.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "texto": "Uso de contraceptivos",
+          "cat": "T",
+          "dica": "Serosa ou transparente.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual característica de descarga papilar dá MAIOR risco de câncer?",
+          "opcoes": [
+            "Bilateral e provocada",
+            "Multiductal",
+            "Leitosa",
+            "Espontânea, unilateral e uniductal"
+          ],
+          "correta": 3,
+          "explicacao": "Maior risco: espontânea, unilateral, uniductal. Em geral, a descarga raramente é câncer (4 a 10%).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "pergunta": "Descarga sanguinolenta isolada, sem nódulo. Conduta:",
+          "opcoes": [
+            "Ductografia",
+            "Citologia da descarga",
+            "Excisão dos ductos acometidos e envio para histologia",
+            "Observar"
+          ],
+          "correta": 2,
+          "explicacao": "Só descarga: excisão de ductos (provável papiloma). Com nódulo: core biopsy.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "pergunta": "O que NÃO fazer diante de descarga sanguinolenta?",
+          "opcoes": [
+            "Ductografia e citologia da descarga",
+            "Exame físico",
+            "Mamografia",
+            "USG"
+          ],
+          "correta": 0,
+          "explicacao": "Ductografia e citologia da descarga têm baixa acurácia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Papiloma intraductal",
+          "dica": "Causa provável da descarga sanguinolenta isolada",
+          "explicacao": "Tratada com excisão dos ductos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "palavra": "Uniductal",
+          "dica": "Característica da descarga que aumenta o risco de câncer, ao lado de espontânea e unilateral",
+          "explicacao": "Maior risco de câncer.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        },
+        {
+          "palavra": "Ductografia",
+          "dica": "Exame de baixa acurácia que não se deve fazer na descarga sanguinolenta",
+          "explicacao": "Nem citologia da descarga.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de mama: fatores de risco e de proteção",
+      "categorias": {
+        "R": "Fator de risco",
+        "P": "Fator de proteção"
+      },
+      "itens": [
+        {
+          "texto": "Menarca antes dos 12 anos ou menopausa depois dos 55",
+          "cat": "R",
+          "dica": "Mais ciclos ovulatórios.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Primeira gravidez após 30 anos e nuliparidade",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Obesidade após a menopausa",
+          "cat": "R",
+          "dica": "Gordura converte androgênio em estrona.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Terapia de reposição hormonal e uso de anticoncepcional",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Mamas densas e alta densidade óssea",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Tabagismo, etilismo e exposição à radiação",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Mutação BRCA1 e BRCA2",
+          "cat": "R",
+          "dica": "Hereditário.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Hiperplasias ductais",
+          "cat": "R",
+          "dica": "Maior relação com câncer: 'ducto: diagnosticou = tratou'.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Amamentação",
+          "cat": "P",
+          "dica": "Proteção.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Atividade física",
+          "cat": "P",
+          "dica": "Proteção.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "texto": "Perda de peso e dieta pobre em gordura após a menopausa",
+          "cat": "P",
+          "dica": "Proteção.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Que porcentagem dos cânceres de mama é hereditária?",
+          "opcoes": [
+            "50%",
+            "5 a 10%",
+            "75 a 80%",
+            "1%"
+          ],
+          "correta": 1,
+          "explicacao": "5 a 10% hereditários; 75 a 80% esporádicos, em mulheres sem fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "pergunta": "Sobre as hiperplasias, é correto:",
+          "opcoes": [
+            "As lobulares têm mais relação com câncer que as ductais",
+            "Nenhuma aumenta o risco",
+            "As ductais têm maior relação com câncer; as lobulares são marcadores de risco menos intensos",
+            "Só as lobulares exigem tratamento"
+          ],
+          "correta": 2,
+          "explicacao": "Dica: 'Ducto: diagnosticou = tratou. Lóbulo: low, baixo risco.'",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o câncer mais comum na mulher brasileira (fora o de pele não melanoma)?",
+          "opcoes": [
+            "Mama",
+            "Colo do útero",
+            "Cólon e reto",
+            "Pulmão"
+          ],
+          "correta": 0,
+          "explicacao": "Mama (30,1%), depois cólon e reto (9,7%), colo do útero (7,0%) e pulmão (6,0%).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Estrona",
+          "dica": "Estrogênio que a gordura produz e explica o risco da obesidade pós-menopausa",
+          "explicacao": "Conversão de androgênios.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "palavra": "Amamentação",
+          "dica": "Fator de proteção contra o câncer de mama",
+          "explicacao": "Ao lado de atividade física.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        },
+        {
+          "palavra": "Nuliparidade",
+          "dica": "Fator de risco: nunca ter tido filhos",
+          "explicacao": "Assim como primeira gestação após 30 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Rastreio do câncer de mama: risco habitual",
+      "categorias": {
+        "M": "INCA/MS 2025",
+        "S": "SBM, CBR e Febrasgo (2023)",
+        "A": "As duas recomendações"
+      },
+      "itens": [
+        {
+          "texto": "Mamografia bienal dos 40 aos 74 anos",
+          "cat": "M",
+          "dica": "MS: bienal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "Entre 40 e 49 anos, rastreio opcional após informar riscos e benefícios",
+          "cat": "M",
+          "dica": "MS.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "Mamografia anual dos 40 aos 74 anos",
+          "cat": "S",
+          "dica": "Sociedades: anual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "Tomossíntese, se disponível, junto com a mamografia",
+          "cat": "S",
+          "dica": "Sociedades.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "USG não recomendada como rastreio; considerar em mamas densas ou risco intermediário",
+          "cat": "S",
+          "dica": "Sociedades.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "RNM não recomendada no risco habitual",
+          "cat": "S",
+          "dica": "Sociedades.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "Acima de 75 anos, manter se a expectativa de vida for maior que 7 anos",
+          "cat": "A",
+          "dica": "Igual nas duas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Rastreio do câncer de mama em risco habitual pelo INCA/MS 2025:",
+          "opcoes": [
+            "Mamografia anual dos 40 aos 74 anos",
+            "Mamografia bienal dos 40 aos 74 anos",
+            "USG anual a partir dos 30",
+            "Autoexame mensal"
+          ],
+          "correta": 1,
+          "explicacao": "MS 2025: bienal, 40 a 74 anos; dos 40 aos 49 é opcional após informação. As sociedades recomendam anual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "pergunta": "O autoexame das mamas é:",
+          "opcoes": [
+            "Método de rastreio",
+            "Substituto da mamografia",
+            "Método de autoconhecimento, não de rastreio",
+            "Contraindicado"
+          ],
+          "correta": 2,
+          "explicacao": "Em geral só lesões maiores que 1 cm são palpáveis.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "pergunta": "A USG das mamas no risco habitual é:",
+          "opcoes": [
+            "Exame auxiliar, não método de rastreio",
+            "O método de rastreio de escolha",
+            "Obrigatória anual",
+            "Melhor que a mamografia para microcalcificações"
+          ],
+          "correta": 0,
+          "explicacao": "USG é auxiliar: útil em mamas jovens e lesões císticas, onde a mamografia perde resolução.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Bienal",
+          "dica": "Periodicidade da mamografia de rastreio pelo INCA/MS 2025",
+          "explicacao": "As sociedades recomendam anual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "palavra": "Tomossíntese",
+          "dica": "Método a considerar junto com a mamografia, se disponível",
+          "explicacao": "Recomendação das sociedades.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "palavra": "Mamografia",
+          "dica": "Exame de rastreio do câncer de mama",
+          "explicacao": "Dos 40 aos 74 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Alto risco para câncer de mama, BRCA e rastreio especial (V ou F)",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Pelo MS, parente de 1º grau com câncer de mama antes dos 50 anos é alto risco",
+          "cat": "V",
+          "dica": "Critério do MS.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "Pelo MS, câncer de mama em homem é critério de alto risco",
+          "cat": "V",
+          "dica": "Critério do MS.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "Pelo MS, o rastreio de alto risco é anual, com mamografia, dos 35 aos 69 anos",
+          "cat": "V",
+          "dica": "MS.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "BRCA são oncogenes",
+          "cat": "F",
+          "dica": "São genes supressores tumorais.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "No homem, BRCA aumenta o risco de câncer de mama e de próstata",
+          "cat": "V",
+          "dica": "E pâncreas e melanoma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "Salpingo-ooforectomia redutora de risco: BRCA1 aos 35-40 anos, BRCA2 aos 40-45, com prole completa",
+          "cat": "V",
+          "dica": "Redução de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "BRCA1: mamografia anual nunca antes dos 35 anos e RNM anual nunca antes dos 25",
+          "cat": "V",
+          "dica": "SBM/Febrasgo/CBR 2023.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "BRCA2: mamografia anual nunca antes dos 25 anos",
+          "cat": "F",
+          "dica": "BRCA2: mamografia nunca antes dos 30.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Radioterapia torácica antes dos 30 anos: mamografia anual a partir do 8º ano pós-RT, nunca antes dos 30",
+          "cat": "V",
+          "dica": "RNM a partir do 8º ano, nunca antes dos 25.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Pela SBM, irradiação do tórax entre 10 e 30 anos define alto risco",
+          "cat": "V",
+          "dica": "Critério SBM.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "texto": "No homem com BRCA, exame físico e mamografia aos 50 anos ou 10 anos antes do caso familiar",
+          "cat": "V",
+          "dica": "Principalmente BRCA2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Mulher com BRCA1 sem mastectomia. Quando começar a RNM anual?",
+          "opcoes": [
+            "Nunca antes dos 40",
+            "A partir do diagnóstico da mutação, nunca antes dos 25 anos",
+            "Só após a menopausa",
+            "Aos 50 anos"
+          ],
+          "correta": 1,
+          "explicacao": "BRCA1: MMG nunca < 35 anos; RNM nunca < 25 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "pergunta": "Mulher com BRCA sem salpingo-ooforectomia. O resumo sugere:",
+          "opcoes": [
+            "USTV e CA-125 a cada 6 meses a partir dos 30-35 anos (falta evidência)",
+            "Nada",
+            "Laparoscopia anual",
+            "TC anual"
+          ],
+          "correta": 0,
+          "explicacao": "USTV + CA-125 de 6/6 meses a partir dos 30-35 anos ou 10 anos antes do caso mais jovem, com pouca evidência.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "pergunta": "Quais cânceres a mutação BRCA aumenta na mulher?",
+          "opcoes": [
+            "Colo e endométrio",
+            "Tireoide e pulmão",
+            "Mama e ovário",
+            "Só mama"
+          ],
+          "correta": 2,
+          "explicacao": "Mulher: mama e ovário. Homem: mama e próstata. Outros: pâncreas e melanoma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "BRCA",
+          "dica": "Genes supressores tumorais ligados a câncer de mama e ovário",
+          "explicacao": "BRCA1 e BRCA2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "palavra": "Li-Fraumeni",
+          "dica": "Síndrome hereditária que entra nos critérios de alto risco da SBM",
+          "explicacao": "Ao lado de Cowden.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        },
+        {
+          "palavra": "Supressores tumorais",
+          "dica": "Tipo de gene que os BRCA são",
+          "explicacao": "A mutação aumenta o risco de câncer.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "BI-RADS: categoria e conduta",
+      "categorias": {
+        "Z": "0 (inconclusivo)",
+        "R": "1 e 2 (rotina)",
+        "T": "3 (repetir em 6 meses)",
+        "B": "4 e 5 (biópsia)",
+        "S": "6 (câncer comprovado)"
+      },
+      "itens": [
+        {
+          "texto": "O exame não avaliou bem a mama; outros exames devem ser feitos",
+          "cat": "Z",
+          "dica": "BI-RADS 0.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Calcificações vasculares",
+          "cat": "R",
+          "dica": "BR 2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Calcificação em pipoca (fibroadenoma)",
+          "cat": "R",
+          "dica": "BR 2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "Linfonodo intramamário",
+          "cat": "R",
+          "dica": "BR 2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Microcalcificações isodensas agrupadas",
+          "cat": "T",
+          "dica": "BR 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "Nódulo não palpável, não calcificado, redondo ou oval, regular",
+          "cat": "T",
+          "dica": "BR 3 (fibroadenoma).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "Microcalcificações pleomórficas, puntiformes ou em 'grão de sal'",
+          "cat": "B",
+          "dica": "BR 4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Nódulo de aspecto BR 3, porém palpável, lobulado ou irregular",
+          "cat": "B",
+          "dica": "BR 4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Distorção focal da arquitetura (lesão espiculada)",
+          "cat": "B",
+          "dica": "BR 4.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Microcalcificações irregulares lineares",
+          "cat": "B",
+          "dica": "BR 5.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "texto": "Nódulo denso e espiculado, com alteração de pele",
+          "cat": "B",
+          "dica": "BR 5: lesão clássica do câncer.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "Mamografia feita para planejar a cirurgia de câncer já comprovado",
+          "cat": "S",
+          "dica": "BI-RADS 6.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Conduta no BI-RADS 3 (o mais cobrado):",
+          "opcoes": [
+            "Biópsia",
+            "Rotina",
+            "Repetir o exame em 6 meses, durante 2 a 3 anos",
+            "Mastectomia"
+          ],
+          "correta": 2,
+          "explicacao": "BI-RADS 3: provavelmente benigno, repetir após 6 meses por 2 a 3 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6"
+        },
+        {
+          "pergunta": "Distorção na mamografia. Para diferenciar distorção de nódulo, o que fazer?",
+          "opcoes": [
+            "Ampliação",
+            "Aumentar a compressão",
+            "RNM",
+            "Biópsia direta"
+          ],
+          "correta": 1,
+          "explicacao": "Distorção: aumentar a compressão. Microcalcificação: técnica de ampliação.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a diferença entre distorção e nódulo?",
+          "opcoes": [
+            "Distorção tem 2 dimensões; nódulo tem 3",
+            "Nódulo tem 2 dimensões",
+            "Não há diferença",
+            "Distorção é sempre benigna"
+          ],
+          "correta": 0,
+          "explicacao": "A distorção só tem 2 dimensões; o nódulo tem 3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "pergunta": "Microcalcificações pleomórficas agrupadas sugerem qual lesão precursora?",
+          "opcoes": [
+            "Carcinoma lobular in situ",
+            "Fibroadenoma",
+            "Papiloma",
+            "Carcinoma ductal in situ"
+          ],
+          "correta": 3,
+          "explicacao": "CDIS é a lesão precursora do carcinoma ductal invasivo; suspeitar quando o enunciado fala em calcificações pleomórficas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Pipoca",
+          "dica": "Forma da calcificação do fibroadenoma (BI-RADS 2)",
+          "explicacao": "Calcificação grosseira benigna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 6 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "palavra": "Espiculado",
+          "dica": "Aspecto do nódulo denso clássico do câncer (BI-RADS 5)",
+          "explicacao": "Pode alterar a pele.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "palavra": "Compressão",
+          "dica": "Técnica aumentada na mamografia para diferenciar distorção de nódulo",
+          "explicacao": "Para microcalcificação usa-se a ampliação.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de mama: tipos histológicos e formas especiais",
+      "categorias": {
+        "D": "Carcinoma ductal",
+        "L": "Carcinoma lobular",
+        "P": "Doença de Paget",
+        "I": "Carcinoma inflamatório"
+      },
+      "itens": [
+        {
+          "texto": "O mais comum, 70 a 80%",
+          "cat": "D",
+          "dica": "Carcinoma ductal invasivo (não especial).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "Lesão precursora in situ com calcificações pleomórficas",
+          "cat": "D",
+          "dica": "CDIS.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "Cerca de 15% dos casos",
+          "cat": "L",
+          "dica": "Carcinoma lobular invasivo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "A forma in situ é fator de risco, não lesão precursora",
+          "cat": "L",
+          "dica": "CLIS = fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 7"
+        },
+        {
+          "texto": "Eczema de aréola e mamilo que não responde ao corticoide",
+          "cat": "P",
+          "dica": "Malignidade subjacente.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "texto": "Diagnóstico por biópsia incisional ou punção do mamilo",
+          "cat": "P",
+          "dica": "Paget.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "texto": "Eritema difuso e edema da pele em casca de laranja",
+          "cat": "I",
+          "dica": "Localmente avançado.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "texto": "Câncer de mama localmente avançado",
+          "cat": "I",
+          "dica": "Inflamatório.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Eczema do mamilo que não melhora com corticoide. Hipótese:",
+          "opcoes": [
+            "Dermatite de contato",
+            "Doença de Paget",
+            "Ectasia ductal",
+            "Mondor"
+          ],
+          "correta": 1,
+          "explicacao": "Paget: eczema de aréola/mamilo associado a malignidade subjacente.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "pergunta": "Ordem das metástases mais comuns do câncer de mama:",
+          "opcoes": [
+            "Pulmão > fígado > osso",
+            "Fígado > osso > pulmão",
+            "Cérebro > osso > fígado",
+            "Osso > fígado > pulmão"
+          ],
+          "correta": 3,
+          "explicacao": "Osso > fígado > pulmão.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "pergunta": "Qual o método de biópsia mais usado no câncer de mama?",
+          "opcoes": [
+            "Core biopsy (agulha grossa)",
+            "PAAF",
+            "Biópsia cirúrgica",
+            "Citologia de descarga"
+          ],
+          "correta": 0,
+          "explicacao": "Core biopsy, guiada por MMG ou USG. Mamotomia guiada por MMG é melhor para microcalcificações.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Paget",
+          "dica": "Doença do eczema mamilar que não responde ao corticoide",
+          "explicacao": "Associada a câncer subjacente.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "palavra": "Casca de laranja",
+          "dica": "Aspecto da pele no carcinoma inflamatório",
+          "explicacao": "Eritema difuso e edema.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "palavra": "Mamotomia",
+          "dica": "Biópsia que retira fragmento maior, útil em microcalcificações",
+          "explicacao": "Guiada por MMG.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Subtipos moleculares (imuno-histoquímica)",
+      "categorias": {
+        "A": "Luminal A",
+        "B": "Luminal B",
+        "H": "HER2",
+        "T": "Triplo negativo"
+      },
+      "itens": [
+        {
+          "texto": "RE+ e RP+, HER2-, Ki67 abaixo de 14%",
+          "cat": "A",
+          "dica": "O mais benigno.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "O de melhor prognóstico (mais benigno)",
+          "cat": "A",
+          "dica": "Luminal A.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "RE e/ou RP+, HER2-, Ki67 de 14% ou mais",
+          "cat": "B",
+          "dica": "O Ki67 separa A de B.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "HER2 hiperexpresso, com RE/RP positivos ou negativos",
+          "cat": "H",
+          "dica": "Qualquer Ki67.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Tratado com trastuzumabe",
+          "cat": "H",
+          "dica": "Anticorpo contra o HER2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "RE e RP negativos e HER2 negativo",
+          "cat": "T",
+          "dica": "Sem nenhum receptor.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "O de pior prognóstico",
+          "cat": "T",
+          "dica": "Triplo negativo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Quimioterapia indicada a partir de 0,5 cm",
+          "cat": "T",
+          "dica": "Adjuvância.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que diferencia luminal A de luminal B?",
+          "opcoes": [
+            "O HER2",
+            "O receptor de progesterona",
+            "O tamanho do tumor",
+            "O índice de proliferação Ki67"
+          ],
+          "correta": 3,
+          "explicacao": "Luminal A: Ki67 < 14%. Luminal B: Ki67 ≥ 14%.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "pergunta": "A hiperexpressão de HER2 está associada a:",
+          "opcoes": [
+            "Pior prognóstico",
+            "Melhor prognóstico",
+            "Sem efeito",
+            "Só a tumores benignos"
+          ],
+          "correta": 0,
+          "explicacao": "HER2 hiperexpresso confere maior agressividade.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 8"
+        },
+        {
+          "pergunta": "Tumor RE-, RP-, HER2-. Classificação:",
+          "opcoes": [
+            "Luminal A",
+            "Luminal B",
+            "Triplo negativo",
+            "HER2"
+          ],
+          "correta": 2,
+          "explicacao": "Sem receptores hormonais nem HER2: triplo negativo, pior prognóstico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Ki67",
+          "dica": "Marcador de proliferação que separa luminal A de B",
+          "explicacao": "Corte em 14%.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "palavra": "Trastuzumabe",
+          "dica": "Anticorpo monoclonal contra o HER2",
+          "explicacao": "Indicado em HER2+ com tumor > 1 cm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "palavra": "Triplo negativo",
+          "dica": "Subtipo sem RE, RP e HER2",
+          "explicacao": "Pior prognóstico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Cirurgia do câncer de mama: mama e axila",
+      "categorias": {
+        "C": "Cirurgia conservadora",
+        "M": "Indica mastectomia",
+        "S": "Linfonodo sentinela",
+        "E": "Esvaziamento axilar"
+      },
+      "itens": [
+        {
+          "texto": "Segmentectomia ou quadrantectomia: de escolha sempre que possível",
+          "cat": "C",
+          "dica": "Conservadora.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Precisa sempre de radioterapia associada para equivaler à mastectomia",
+          "cat": "C",
+          "dica": "Sem RT possível, mastectomia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Tumor muito grande para uma mama pequena",
+          "cat": "M",
+          "dica": "Contraindica a conservadora.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Doença multicêntrica ou microcalcificações difusas",
+          "cat": "M",
+          "dica": "Contraindica a conservadora.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Margens comprometidas após tentativa de conservadora",
+          "cat": "M",
+          "dica": "Indica mastectomia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Gestação, porque contraindica a radioterapia",
+          "cat": "M",
+          "dica": "Indica mastectomia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Radioterapia prévia no tórax",
+          "cat": "M",
+          "dica": "Distorce a pele.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Axila clinicamente negativa",
+          "cat": "S",
+          "dica": "Confirmar que não há acometimento.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Primeiro linfonodo da cadeia de drenagem, achado com corante ou radioisótopo",
+          "cat": "S",
+          "dica": "Sentinela.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Axila clinicamente positiva (linfonodo suspeito)",
+          "cat": "E",
+          "dica": "Esvaziamento axilar.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Nível II da dissecção axilar fica:",
+          "opcoes": [
+            "Lateral ao peitoral menor",
+            "Medial ao peitoral menor",
+            "Atrás (no nível) do peitoral menor",
+            "No peitoral maior"
+          ],
+          "correta": 2,
+          "explicacao": "Nível 1: lateral ao peitoral menor. Nível 2: atrás/no nível. Nível 3: medial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "pergunta": "Mastectomia que retira só o peitoral menor:",
+          "opcoes": [
+            "Patey",
+            "Halsted",
+            "Madden",
+            "Wertheim"
+          ],
+          "correta": 0,
+          "explicacao": "Halsted: retira peitoral maior e menor. Patey: só o menor. Madden: preserva os peitorais.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "pergunta": "Qual a classificação dos tumores iniciais de mama?",
+          "opcoes": [
+            "> 5 cm com outra cadeia linfonodal",
+            "Estádios I, IIA e parte do IIB, até 5 cm, linfonodo axilar ipsilateral móvel",
+            "Qualquer M1",
+            "Só carcinoma in situ"
+          ],
+          "correta": 1,
+          "explicacao": "Iniciais: cirurgia ± RT + adjuvância.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Linfonodo sentinela",
+          "dica": "Primeiro linfonodo da drenagem, biopsiado na axila clinicamente negativa",
+          "explicacao": "Identificado com corante ou radioisótopo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "palavra": "Quadrantectomia",
+          "dica": "Cirurgia conservadora da mama, ao lado da segmentectomia",
+          "explicacao": "Sempre com radioterapia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "palavra": "Halsted",
+          "dica": "Mastectomia antiga que retirava os dois peitorais",
+          "explicacao": "Patey retira só o menor; Madden preserva.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de mama: tratamento sistêmico e redução de risco",
+      "categorias": {
+        "H": "Hormonioterapia",
+        "Q": "Quimioterapia",
+        "T": "Trastuzumabe"
+      },
+      "itens": [
+        {
+          "texto": "Adjuvância em RE/RP positivos: Tamoxifeno ou Danazol/Anastrazol",
+          "cat": "H",
+          "dica": "Depende da IHQ.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Prevenção em alto risco, HDA ou CLIS, por 5 anos",
+          "cat": "H",
+          "dica": "SERM ou inibidor da aromatase.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Inibidores da aromatase em mulheres sem ovário ou menopausadas",
+          "cat": "H",
+          "dica": "Anastrozol, letrozol, exemestano.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "texto": "Adjuvância em tumor maior que 2 cm, grau nuclear alto ou linfonodo positivo",
+          "cat": "Q",
+          "dica": "Além da hormonioterapia, se indicada.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Adjuvância no triplo negativo a partir de 0,5 cm",
+          "cat": "Q",
+          "dica": "Triplo negativo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Metastático triplo negativo",
+          "cat": "Q",
+          "dica": "Só QT.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Adjuvância em HER2 positivo com tumor maior que 1 cm",
+          "cat": "T",
+          "dica": "Anticorpo anti-HER2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Neoadjuvância em HER2 positivo, associado à QT",
+          "cat": "T",
+          "dica": "HER2 negativo: só QT.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o efeito adverso de destaque dos SERM (tamoxifeno, raloxifeno) na redução de risco?",
+          "opcoes": [
+            "Risco endometrial",
+            "Cardiotoxicidade",
+            "Neuropatia",
+            "Alopecia"
+          ],
+          "correta": 0,
+          "explicacao": "SERM → risco endometrial.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "pergunta": "Por quanto tempo se usa hormonioterapia no tratamento do câncer de mama hormônio-responsivo?",
+          "opcoes": [
+            "1 ano",
+            "2 anos",
+            "5 a 10 anos",
+            "Toda a vida"
+          ],
+          "correta": 2,
+          "explicacao": "Prevenção e CDIS: 5 anos. Tratamento do hormônio-responsivo e homens: 5 a 10 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        },
+        {
+          "pergunta": "Câncer de mama metastático (M1). Conduta:",
+          "opcoes": [
+            "Mastectomia radical",
+            "Tratamento sistêmico",
+            "Só radioterapia",
+            "Observação"
+          ],
+          "correta": 1,
+          "explicacao": "Metástase à distância: sem indicação cirúrgica, tratamento sistêmico conforme o status hormonal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "pergunta": "Tumor localmente avançado (> 5 cm, sem metástase). Sequência:",
+          "opcoes": [
+            "Cirurgia e depois nada",
+            "Só hormonioterapia",
+            "Neoadjuvância + cirurgia + adjuvância",
+            "Radioterapia exclusiva"
+          ],
+          "correta": 2,
+          "explicacao": "Neoadjuvância também se indica em tumores iniciais triplo negativos ou HER2+.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Neoadjuvância",
+          "dica": "Tratamento sistêmico antes da cirurgia",
+          "explicacao": "Localmente avançados, triplo negativos e HER2+.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "palavra": "Adjuvância",
+          "dica": "Tratamento após cirurgia e radioterapia para reduzir recidiva",
+          "explicacao": "Depende da IHQ.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "palavra": "Anastrozol",
+          "dica": "Inibidor da aromatase usado em mulheres menopausadas",
+          "explicacao": "Ao lado de letrozol e exemestano.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Massas ovarianas na USG: benigna x maligna",
+      "categorias": {
+        "B": "Sugere benigna",
+        "M": "Sugere maligna"
+      },
+      "itens": [
+        {
+          "texto": "Volume menor que 8 a 10 cm",
+          "cat": "B",
+          "dica": "Benigna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Volume maior que 8 a 10 cm",
+          "cat": "M",
+          "dica": "Maligna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Parede interna regular",
+          "cat": "B",
+          "dica": "Benigna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Parede interna irregular",
+          "cat": "M",
+          "dica": "Maligna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Unilocular e cística",
+          "cat": "B",
+          "dica": "Benigna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Multilocular, conteúdo misto",
+          "cat": "M",
+          "dica": "Maligna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Septações grossas, maiores que 3 mm",
+          "cat": "M",
+          "dica": "Maligna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Projeções papilares ou vegetações",
+          "cat": "M",
+          "dica": "Maligna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Doppler de baixa resistência (neovascularização)",
+          "cat": "M",
+          "dica": "Maligna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Sem vascularização ou alta resistência",
+          "cat": "B",
+          "dica": "Benigna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Ascite",
+          "cat": "M",
+          "dica": "Maligna.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Reforço acústico",
+          "cat": "B",
+          "dica": "Benigna; maligna tem sombra posterior.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual achado no Doppler sugere malignidade em massa anexial?",
+          "opcoes": [
+            "Alta resistência",
+            "Ausência de fluxo",
+            "Baixa resistência",
+            "Reforço acústico"
+          ],
+          "correta": 2,
+          "explicacao": "Baixa resistência indica neovascularização.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "pergunta": "Septações de qual espessura sugerem malignidade?",
+          "opcoes": [
+            "Finas",
+            "Maiores que 3 mm",
+            "Menores que 1 mm",
+            "Qualquer septação"
+          ],
+          "correta": 1,
+          "explicacao": "Grosseiras e espessas, maiores que 3 mm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "pergunta": "Para o diagnóstico diferencial dos tumores benignos de ovário pela USG, o resumo destaca que:",
+          "opcoes": [
+            "A clínica é fundamental",
+            "Basta o CA-125",
+            "A clínica é irrelevante",
+            "Só a RNM decide"
+          ],
+          "correta": 0,
+          "explicacao": "A clínica é fundamental.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Neovascularização",
+          "dica": "O que o Doppler de baixa resistência indica",
+          "explicacao": "Sinal de malignidade.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "palavra": "Ascite",
+          "dica": "Líquido livre que sugere malignidade ovariana",
+          "explicacao": "Presente nas massas malignas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "palavra": "Multilocular",
+          "dica": "Aspecto do conteúdo das massas malignas",
+          "explicacao": "As benignas são uniloculares.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        }
+      ]
+    },
+    {
+      "titulo": "Lesões benignas de ovário na USG",
+      "categorias": {
+        "F": "Cisto funcional",
+        "L": "Cisto de corpo lúteo",
+        "H": "Cisto hemorrágico",
+        "E": "Endometrioma",
+        "T": "Teratoma cístico maduro"
+      },
+      "itens": [
+        {
+          "texto": "Líquido anecoico, contornos definidos, paredes delgadas",
+          "cat": "F",
+          "dica": "Cisto funcional.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "'Anel de fogo', debris e traves",
+          "cat": "L",
+          "dica": "Corpo lúteo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Conteúdo ecogênico heterogêneo linear de aspecto reticular, com anel de fogo",
+          "cat": "L",
+          "dica": "Corpo lúteo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Aspecto reticular",
+          "cat": "H",
+          "dica": "Cisto hemorrágico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "'Vidro fosco'",
+          "cat": "E",
+          "dica": "Endometrioma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "texto": "Pode conter cabelo, dente e gordura",
+          "cat": "T",
+          "dica": "Células germinativas totipotentes.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Massa gordurosa e ecogênica, sem vascularização, com calcificações",
+          "cat": "T",
+          "dica": "Teratoma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Mais comum em pacientes jovens",
+          "cat": "T",
+          "dica": "Teratoma cístico maduro.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Cisto anexial com aspecto em 'vidro fosco' na USG:",
+          "opcoes": [
+            "Teratoma",
+            "Endometrioma",
+            "Cisto funcional",
+            "Cistoadenoma"
+          ],
+          "correta": 1,
+          "explicacao": "Vidro fosco = endometrioma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "pergunta": "Sinal do 'anel de fogo' no Doppler:",
+          "opcoes": [
+            "Cisto de corpo lúteo",
+            "Endometrioma",
+            "Teratoma",
+            "Câncer de ovário"
+          ],
+          "correta": 0,
+          "explicacao": "Corpo lúteo: anel de fogo, debris e traves.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "pergunta": "Fibroma + ascite + derrame pleural:",
+          "opcoes": [
+            "Tumor de Krukenberg",
+            "Pseudomixoma",
+            "Síndrome de Meigs",
+            "Teratoma"
+          ],
+          "correta": 2,
+          "explicacao": "Síndrome de Meigs.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "pergunta": "Tumor ovariano com células em 'anel de sinete', metástase do TGI ou da mama:",
+          "opcoes": [
+            "Krukenberg",
+            "Meigs",
+            "Disgerminoma",
+            "Teratoma"
+          ],
+          "correta": 0,
+          "explicacao": "Krukenberg: metástase (TGI, mama). O pseudomixoma vem do cistoadenoma mucinoso, de ovário ou apêndice.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Vidro fosco",
+          "dica": "Aspecto do endometrioma na USG",
+          "explicacao": "Aspecto típico do endometrioma.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "palavra": "Anel de fogo",
+          "dica": "Sinal do cisto de corpo lúteo no Doppler",
+          "explicacao": "Com debris e traves.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 10"
+        },
+        {
+          "palavra": "Krukenberg",
+          "dica": "Tumor ovariano metastático com células em anel de sinete",
+          "explicacao": "Origem no TGI ou na mama.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "palavra": "Meigs",
+          "dica": "Síndrome de fibroma com ascite e derrame pleural",
+          "explicacao": "Fibroma + ascite + derrame pleural.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de ovário: fatores de risco e de proteção",
+      "categorias": {
+        "R": "Fator de risco",
+        "P": "Fator de proteção"
+      },
+      "itens": [
+        {
+          "texto": "Menarca precoce e menopausa tardia",
+          "cat": "R",
+          "dica": "Mais divisões do epitélio ovariano.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Idade",
+          "cat": "R",
+          "dica": "Idade média ao diagnóstico: 63 anos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Obesidade",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Tabagismo (tipo mucinoso)",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "BRCA1, BRCA2 e síndrome de Lynch",
+          "cat": "R",
+          "dica": "Genético.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Infertilidade",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Endometriose (células claras e endometrioide)",
+          "cat": "R",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Gravidez anterior",
+          "cat": "P",
+          "dica": "Menos ovulação.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Amamentação",
+          "cat": "P",
+          "dica": "Proteção.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Anticoncepcional oral",
+          "cat": "P",
+          "dica": "Proteção.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "Laqueadura tubária ou salpingectomia",
+          "cat": "P",
+          "dica": "Risco reduzido em estudos epidemiológicos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Sobre o rastreio do câncer de ovário:",
+          "opcoes": [
+            "É feito com CA-125 anual",
+            "Não existe rastreio",
+            "É feito com USTV anual",
+            "Começa aos 40 anos"
+          ],
+          "correta": 1,
+          "explicacao": "Não existe rastreio. 70% são diagnosticados já com disseminação peritoneal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "pergunta": "O anticoncepcional oral, para o câncer de ovário, é:",
+          "opcoes": [
+            "Fator de proteção",
+            "Fator de risco",
+            "Neutro",
+            "Causa direta"
+          ],
+          "correta": 0,
+          "explicacao": "Gravidez, amamentação, ACO e laqueadura/salpingectomia protegem.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "pergunta": "Que proporção dos cânceres de ovário é do tipo epitelial?",
+          "opcoes": [
+            "50%",
+            "70%",
+            "80%",
+            "95%"
+          ],
+          "correta": 3,
+          "explicacao": "95% epiteliais; dentro deles, serosos são 80%.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Endometriose",
+          "dica": "Fator de risco para os tipos células claras e endometrioide",
+          "explicacao": "Câncer de ovário.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "palavra": "Salpingectomia",
+          "dica": "Cirurgia tubária ligada a menor risco de câncer de ovário",
+          "explicacao": "Assim como a laqueadura.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "palavra": "Lynch",
+          "dica": "Síndrome genética de risco para câncer de ovário, ao lado do BRCA",
+          "explicacao": "Ao lado de BRCA1 e BRCA2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de ovário: tipos, marcadores e manejo",
+      "categorias": {
+        "E": "Tumor epitelial",
+        "G": "Células germinativas / estroma / cordão sexual",
+        "M": "Metástase ou outro órgão"
+      },
+      "itens": [
+        {
+          "texto": "Seroso (80% dos epiteliais)",
+          "cat": "E",
+          "dica": "O mais comum.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "texto": "Mucinoso, endometrioide, células claras, células transicionais",
+          "cat": "E",
+          "dica": "Epiteliais.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "texto": "CA-125 como marcador (também sobe em doenças benignas)",
+          "cat": "E",
+          "dica": "Útil no contexto e no seguimento.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "texto": "CA 19-9 nos tumores mucinosos",
+          "cat": "E",
+          "dica": "Mucinoso.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "texto": "Alfafetoproteína e βhCG",
+          "cat": "G",
+          "dica": "Subtipos embrionários/germinativos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "texto": "Tumor da granulosa",
+          "cat": "G",
+          "dica": "Cordão sexual.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "texto": "Disgerminoma",
+          "cat": "G",
+          "dica": "Germinativo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "texto": "Krukenberg: células em anel de sinete",
+          "cat": "M",
+          "dica": "Metástase de TGI ou mama.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11"
+        },
+        {
+          "texto": "CEA alto, que sugere tumor intestinal no diferencial",
+          "cat": "M",
+          "dica": "Intestinal.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como são feitos o diagnóstico e o estadiamento do câncer de ovário?",
+          "opcoes": [
+            "Por USG",
+            "Por CA-125",
+            "Cirúrgicos (laparoscopia ou laparotomia)",
+            "Por TC"
+          ],
+          "correta": 2,
+          "explicacao": "Diagnóstico e estadiamento são cirúrgicos.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 11 | PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "pergunta": "Na cirurgia, a congelação veio maligna. Conduta:",
+          "opcoes": [
+            "Encerrar e aguardar o anatomopatológico",
+            "Ampliar para citorredução completa",
+            "Só ooforectomia",
+            "Quimioterapia e reoperar em 6 meses"
+          ],
+          "correta": 1,
+          "explicacao": "Maligno: citorredução completa, com no mínimo histerectomia + salpingo-ooforectomia bilateral + linfadenectomia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "pergunta": "Os tumores borderline de ovário são:",
+          "opcoes": [
+            "Benignos, mas com comportamento agressivo",
+            "Sempre metastáticos",
+            "Epiteliais malignos de alto grau",
+            "Germinativos"
+          ],
+          "correta": 0,
+          "explicacao": "Segundo o resumo: benignos, mas com comportamento agressivo.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "pergunta": "Por que a citorredução completa é importante?",
+          "opcoes": [
+            "Evita a quimioterapia",
+            "Retirar o máximo de doença visível melhora o prognóstico",
+            "Permite preservar o útero",
+            "É só diagnóstica"
+          ],
+          "correta": 1,
+          "explicacao": "Retirar a maior quantidade possível de doença visível melhora o prognóstico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Citorredução",
+          "dica": "Cirurgia que retira o máximo de doença visível no câncer de ovário",
+          "explicacao": "Melhora o prognóstico.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "palavra": "Congelação",
+          "dica": "Biópsia feita durante a cirurgia que define ampliar ou não",
+          "explicacao": "Benigno encerra; maligno amplia.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        },
+        {
+          "palavra": "Seroso",
+          "dica": "Tipo histológico de 80% dos tumores epiteliais de ovário",
+          "explicacao": "Os epiteliais são 95%.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 2 - Mama e ovário)' · pág. 12"
+        }
+      ]
+    }
+  ]
+}
