@@ -539,15 +539,15 @@
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
         },
         {
-          "texto": "Vítima de abuso sexual de 9 a 14 anos (0 e 6 meses)",
+          "texto": "Vítima de abuso sexual de 9 a 14 anos",
           "cat": "D",
-          "dica": "Esquema especial.",
+          "dica": "Esquema especial: 0 e 6 meses.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
         },
         {
-          "texto": "Vítima de abuso sexual de 15 a 45 anos (0, 2 e 6 meses)",
+          "texto": "Vítima de abuso sexual de 15 a 45 anos",
           "cat": "T",
-          "dica": "Esquema especial.",
+          "dica": "Esquema especial: 0, 2 e 6 meses.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
         },
         {
@@ -587,15 +587,15 @@
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 3"
         },
         {
-          "texto": "HPV9 dos 9 aos 14 anos, sem HPV4 prévia (0 e 6 meses)",
+          "texto": "HPV9 dos 9 aos 14 anos, sem HPV4 prévia",
           "cat": "D",
-          "dica": "Intervalo mínimo de 5 meses.",
+          "dica": "0 e 6 meses; intervalo mínimo de 5 meses.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         },
         {
-          "texto": "HPV9 dos 15 aos 45 anos, sem HPV4 prévia (0, 2 e 6 meses)",
+          "texto": "HPV9 dos 15 aos 45 anos, sem HPV4 prévia",
           "cat": "T",
-          "dica": "Três doses.",
+          "dica": "0, 2 e 6 meses.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         }
       ],
@@ -680,21 +680,21 @@
       },
       "itens": [
         {
-          "texto": "9 a 14 anos: Duas doses de HPV9 (0-6 meses) intervalo mínimo é de 5 meses",
+          "texto": "9 a 14 anos: Duas doses de HPV9 (0-6 meses), intervalo mínimo de 5 meses",
           "cat": "S",
           "dica": "Nunca tomou HPV4.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         },
         {
-          "texto": "9 a 14 anos: Seis meses após a dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses",
+          "texto": "9 a 14 anos: esperar seis meses e iniciar esquema de duas doses de HPV9 (0-6 meses), intervalo mínimo de 5 meses",
           "cat": "U",
-          "dica": "Começa seis meses depois da dose única.",
+          "dica": "Texto da tabela: “Seis meses após a dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses.”",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         },
         {
-          "texto": "9 a 14 anos: Doze meses após a segunda dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses.",
+          "texto": "9 a 14 anos: esperar doze meses e iniciar esquema de duas doses de HPV9 (0-6 meses), intervalo mínimo de 5 meses",
           "cat": "D",
-          "dica": "Conta a partir da segunda dose.",
+          "dica": "Texto da tabela: “Doze meses após a segunda dose de HPV4, iniciar esquema de duas doses de HPV9 (0-6 meses). O intervalo mínimo é de 5 meses.”",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         },
         {
@@ -704,21 +704,21 @@
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         },
         {
-          "texto": "15 a 45 anos: Dois meses após a dose de HPV9 iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+          "texto": "15 a 45 anos: esperar dois meses e iniciar esquema de três doses de HPV9 (0-2-6 meses)",
           "cat": "U",
-          "dica": "Texto exato da tabela.",
+          "dica": "Texto da tabela: “Dois meses após a dose de HPV9 iniciar esquema de três doses de HPV9 (0-2-6 meses).”",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         },
         {
-          "texto": "15 a 45 anos: Três meses após a dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+          "texto": "15 a 45 anos: esperar três meses e iniciar esquema de três doses de HPV9 (0-2-6 meses)",
           "cat": "D",
-          "dica": "Texto exato da tabela.",
+          "dica": "Texto da tabela: “Três meses após a dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses).”",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         },
         {
-          "texto": "15 a 45 anos: Doze meses após a segunda dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses)",
+          "texto": "15 a 45 anos: esperar doze meses e iniciar esquema de três doses de HPV9 (0-2-6 meses)",
           "cat": "T",
-          "dica": "Só existe na faixa de 15 a 45 anos.",
+          "dica": "Texto da tabela: “Doze meses após a segunda dose de HPV4, iniciar esquema de três doses de HPV9 (0-2-6 meses).”",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 4"
         }
       ],
@@ -1229,7 +1229,9 @@
       "titulo": "★ Resultado da citologia: qual a conduta (caiu 4x SES-PE)",
       "categorias": {
         "R": "Seguir rastreio de rotina",
-        "P": "Repetir a citologia",
+        "T": "Repetir a citologia em 3 anos",
+        "A": "Repetir em 1 ano, por duas vezes",
+        "S": "Repetir em 6 meses, por duas vezes",
         "C": "Colposcopia direta"
       },
       "itens": [
@@ -1258,33 +1260,33 @@
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
         },
         {
-          "texto": "ASC-US em menor de 25 anos: repetir em 3 anos",
-          "cat": "P",
-          "dica": "Jovem: repetir mais tarde (sem o 2X).",
+          "texto": "ASC-US em menor de 25 anos",
+          "cat": "T",
+          "dica": "Jovem: repetir em 3 anos (sem o 2X).",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
         },
         {
-          "texto": "ASC-US entre 25 e 29 anos: repetir em 1 ano, por duas vezes",
-          "cat": "P",
-          "dica": "Faixa intermediária: 1 ano, 2X.",
+          "texto": "ASC-US entre 25 e 29 anos",
+          "cat": "A",
+          "dica": "Faixa intermediária: repetir em 1 ano, 2X.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
         },
         {
-          "texto": "ASC-US com 30 anos ou mais: repetir em 6 meses, por duas vezes",
-          "cat": "P",
-          "dica": "Mais velha: 6 meses, 2X.",
+          "texto": "ASC-US com 30 anos ou mais",
+          "cat": "S",
+          "dica": "Mais velha: repetir em 6 meses, 2X.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
         },
         {
-          "texto": "LSIL (LIEBG) em menor de 25 anos: repetir em 3 anos",
-          "cat": "P",
-          "dica": "Baixo grau na jovem.",
+          "texto": "LSIL (LIEBG) em menor de 25 anos",
+          "cat": "T",
+          "dica": "Baixo grau na jovem: repetir em 3 anos.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
         },
         {
-          "texto": "LSIL (LIEBG) com 25 anos ou mais: repetir em 6 meses, por duas vezes",
-          "cat": "P",
-          "dica": "Baixo grau: 6 meses, 2X.",
+          "texto": "LSIL (LIEBG) com 25 anos ou mais",
+          "cat": "S",
+          "dica": "Baixo grau a partir de 25 anos: repetir em 6 meses, 2X.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 6"
         },
         {
@@ -1789,45 +1791,47 @@
     {
       "titulo": "★ Tratamento do câncer de colo uterino (caiu 4x SES-PE)",
       "categorias": {
-        "F": "Preservação da fertilidade",
-        "C": "Histerectomia",
+        "F": "Conização ou traquelectomia (preserva a fertilidade)",
+        "A": "Histerectomia simples (tipo A)",
+        "B": "Histerectomia radical modificada (tipo B)",
+        "W": "Histerectomia radical tipo C (Wertheim-Meigs)",
         "R": "Radioterapia + quimioterapia"
       },
       "itens": [
         {
-          "texto": "Carcinoma in situ ou IA1 com desejo de gestar: conização ou traquelectomia",
+          "texto": "Carcinoma in situ ou IA1 com desejo de gestar",
           "cat": "F",
-          "dica": "Preserva o útero.",
+          "dica": "Preservação da fertilidade: conização ou traquelectomia.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
         },
         {
-          "texto": "IA2 ou IB1 com desejo de gestar: conização ou traquelectomia",
+          "texto": "IA2 ou IB1 com desejo de gestar",
           "cat": "F",
-          "dica": "Preserva o útero.",
+          "dica": "Preservação da fertilidade: conização ou traquelectomia.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
         },
         {
-          "texto": "IB2 em casos selecionados: traquelectomia radical",
+          "texto": "IB2 com desejo de gestar, em casos selecionados",
           "cat": "F",
-          "dica": "Preserva o útero.",
+          "dica": "Preservação da fertilidade: traquelectomia radical.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
         },
         {
-          "texto": "IA1: histerectomia simples (tipo A)",
-          "cat": "C",
-          "dica": "Sem desejo de gestar.",
+          "texto": "IA1 sem desejo de gestar",
+          "cat": "A",
+          "dica": "Histerectomia simples (tipo A).",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
         },
         {
-          "texto": "IA1 com invasão linfovascular ou IA2: histerectomia radical modificada (tipo B)",
-          "cat": "C",
-          "dica": "Com linfadenectomia pélvica.",
+          "texto": "IA1 com invasão linfovascular, ou IA2, sem desejo de gestar",
+          "cat": "B",
+          "dica": "Tipo B: retira o terço superior da vagina e os ligamentos paracervicais e uterossacros, com linfadenectomia pélvica.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
         },
         {
-          "texto": "IB1, IB2 ou IIA1: histerectomia radical tipo C (Wertheim-Meigs)",
-          "cat": "C",
-          "dica": "Com retirada dos paramétrios e linfadenectomia pélvica.",
+          "texto": "IB1, IB2 ou IIA1, sem desejo de gestar",
+          "cat": "W",
+          "dica": "Tipo C (Wertheim-Meigs): retira a metade superior da vagina e os paramétrios, com linfadenectomia pélvica.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
         },
         {

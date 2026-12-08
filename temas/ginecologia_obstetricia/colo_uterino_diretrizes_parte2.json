@@ -1,0 +1,1731 @@
+{
+  "titulo": "Rastreio do Colo Uterino Parte II: conduta após HPV positivo (MS 2026) - Ginecologia (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "forca"
+  ],
+  "blocos": [
+    {
+      "titulo": "Parte II: conceitos e nomenclatura (verdadeiro ou falso)",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "A Parte II orienta o cuidado das mulheres com DNA-HPV oncogênico positivo no rastreamento",
+          "cat": "V",
+          "dica": "A Parte I define quem rastrear, quando e com qual método; a Parte II, como cuidar das positivas.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 3"
+        },
+        {
+          "texto": "A genotipagem parcial identifica isoladamente o HPV 16 e o 18 (ou 18/45) e agrupa os demais oncogênicos",
+          "cat": "V",
+          "dica": "A estendida identifica outros tipos individualmente ou em subgrupos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 3"
+        },
+        {
+          "texto": "Os tipos oncogênicos do grupo 1 da IARC são 16, 18, 31, 33, 35, 39, 45, 51, 52, 56, 58 e 59",
+          "cat": "V",
+          "dica": "Alguns testes também incluem 66 e 68.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 3"
+        },
+        {
+          "texto": "Testes que também detectam HPV de baixo risco são recomendados para o rastreamento",
+          "cat": "F",
+          "dica": "Não se recomendam: reduzem a especificidade e geram encaminhamentos desnecessários.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 4"
+        },
+        {
+          "texto": "A citologia reflexa é feita quando o HPV detectado é diferente de 16/18",
+          "cat": "V",
+          "dica": "É feita na mesma amostra do teste de DNA-HPV.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 5"
+        },
+        {
+          "texto": "HPV oncogênico diferente de 16/18 persistente por 24 meses vai à colposcopia mesmo com citologia reflexa normal",
+          "cat": "V",
+          "dica": "Nota f do fluxo geral (Figura 2).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 12"
+        },
+        {
+          "texto": "Onde o teste de DNA-HPV ainda não existe, seguem valendo as diretrizes de 2016",
+          "cat": "V",
+          "dica": "Foram revogadas, mas são a referência na indisponibilidade do teste molecular.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 13"
+        },
+        {
+          "texto": "A LSIL (NIC1) histológica é considerada precursora do câncer e deve ser tratada",
+          "cat": "F",
+          "dica": "Não é considerada precursora; a conduta expectante geralmente é preferível.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 19"
+        },
+        {
+          "texto": "Carcinoma superficialmente invasivo corresponde ao FIGO IA1 (invasão de até 3 mm)",
+          "cat": "V",
+          "dica": "O termo microinvasivo fica reservado para o IA2 (de 3 a 5 mm).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 8"
+        },
+        {
+          "texto": "O termo microinvasivo é usado para o estádio FIGO IA1",
+          "cat": "F",
+          "dica": "Microinvasivo é IA2; o IA1 é o superficialmente invasivo.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 8"
+        },
+        {
+          "texto": "O p16 ajuda a diferenciar LSIL de HSIL em casos morfologicamente duvidosos",
+          "cat": "V",
+          "dica": "Não é necessário nos casos típicos de HSIL.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 8"
+        },
+        {
+          "texto": "Biópsia de lesão visível no colo com sinal de invasão indica, no mínimo, carcinoma estádio IB",
+          "cat": "V",
+          "dica": "A medida de IA1/IA2 só vale para peça de excisão de colo clinicamente normal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 50"
+        },
+        {
+          "texto": "Biópsias aleatórias devem ser feitas quando o HPV persiste, mesmo sem achado colposcópico ou citológico",
+          "cat": "F",
+          "dica": "Não devem ser feitas na ausência de anormalidade.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 93"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Pela Parte II, qual o termo correto para o estádio FIGO IA1?",
+          "opcoes": [
+            "Carcinoma microinvasivo",
+            "Carcinoma in situ",
+            "Carcinoma superficialmente invasivo",
+            "HSIL (NIC3)"
+          ],
+          "correta": 2,
+          "explicacao": "IA1 (até 3 mm) = superficialmente invasivo. Microinvasivo fica para o IA2 (a partir de 3 até 5 mm).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 8"
+        },
+        {
+          "pergunta": "Mulher com DNA-HPV positivo para tipo diferente de 16/18. O que acontece com a amostra?",
+          "opcoes": [
+            "Faz citologia reflexa na mesma amostra",
+            "Vai direto para colposcopia",
+            "Repete o teste em 5 anos",
+            "Faz biópsia às cegas"
+          ],
+          "correta": 0,
+          "explicacao": "Nos tipos diferentes de 16/18 a citologia reflexa é feita no mesmo material do teste.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 12"
+        },
+        {
+          "pergunta": "Qual tipo de HPV NÃO pertence ao grupo 1 (carcinogênico) da IARC?",
+          "opcoes": [
+            "31",
+            "45",
+            "58",
+            "6"
+          ],
+          "correta": 3,
+          "explicacao": "Grupo 1: 16, 18, 31, 33, 35, 39, 45, 51, 52, 56, 58 e 59. O 6 é de baixo risco.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 3"
+        },
+        {
+          "pergunta": "Sobre a LSIL (NIC1) histológica, a diretriz afirma que:",
+          "opcoes": [
+            "É precursora e exige excisão",
+            "Não é considerada precursora; prefere-se a conduta expectante",
+            "Exige histerectomia após 24 meses",
+            "Deve ser tratada com crioterapia"
+          ],
+          "correta": 1,
+          "explicacao": "A LSIL não é considerada precursora do câncer; a conduta expectante geralmente é preferível.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 19"
+        },
+        {
+          "pergunta": "Na ausência do teste de DNA-HPV no município, qual referência usar?",
+          "opcoes": [
+            "Nenhuma, aguardar o teste",
+            "Diretrizes americanas da ASCCP",
+            "As diretrizes de 2016",
+            "Somente a colposcopia anual"
+          ],
+          "correta": 2,
+          "explicacao": "As diretrizes de 2016 seguem como base onde o teste molecular não está disponível.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 13"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Genotipagem",
+          "dica": "Identificação do tipo de HPV no teste molecular, parcial ou estendida",
+          "explicacao": "A parcial separa 16 e 18 (ou 18/45) dos demais oncogênicos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 3"
+        },
+        {
+          "palavra": "Citologia reflexa",
+          "dica": "Feita no mesmo material do teste, quando o HPV não é 16/18",
+          "explicacao": "Define a conduta dos tipos diferentes de 16/18.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 12"
+        },
+        {
+          "palavra": "p16",
+          "dica": "Imunomarcador usado em casos duvidosos entre baixo e alto grau",
+          "explicacao": "Não é necessário nos casos típicos de HSIL.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Achados colposcópicos: classificação IFCPC",
+      "categorias": {
+        "N": "Achado normal",
+        "M": "Grau 1 (menor)",
+        "G": "Grau 2 (maior)",
+        "I": "Suspeita de invasão",
+        "X": "Inespecífico"
+      },
+      "itens": [
+        {
+          "texto": "Epitélio acetobranco tênue, de borda irregular ou geográfica",
+          "cat": "M",
+          "dica": "Grau 1 (menor).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Mosaico fino",
+          "cat": "M",
+          "dica": "Grau 1 (menor).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Pontilhado fino",
+          "cat": "M",
+          "dica": "Grau 1 (menor).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Epitélio acetobranco denso",
+          "cat": "G",
+          "dica": "Grau 2 (maior).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Acetobranqueamento de aparecimento rápido",
+          "cat": "G",
+          "dica": "Grau 2 (maior).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Orifícios glandulares espessados",
+          "cat": "G",
+          "dica": "Grau 2 (maior).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Mosaico grosseiro",
+          "cat": "G",
+          "dica": "Grau 2 (maior).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Sinal da margem interna",
+          "cat": "G",
+          "dica": "Grau 2 (maior).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Sinal da crista (sobrelevação)",
+          "cat": "G",
+          "dica": "Grau 2 (maior).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Vasos atípicos",
+          "cat": "I",
+          "dica": "Suspeita de invasão.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Vasos frágeis, superfície irregular, lesão exofítica, necrose ou ulceração",
+          "cat": "I",
+          "dica": "Sinais adicionais de suspeita de invasão.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Leucoplasia (queratose, hiperqueratose)",
+          "cat": "X",
+          "dica": "Achado inespecífico, assim como erosão e captação do lugol.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Cistos de Naboth e orifícios glandulares abertos",
+          "cat": "N",
+          "dica": "Epitélio escamoso metaplásico: achado normal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "texto": "Deciduose na gravidez",
+          "cat": "N",
+          "dica": "Achado normal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual achado colposcópico é de grau 2 (maior)?",
+          "opcoes": [
+            "Sinal da margem interna",
+            "Mosaico fino",
+            "Pontilhado fino",
+            "Acetobranco tênue de borda geográfica"
+          ],
+          "correta": 0,
+          "explicacao": "Margem interna, crista, acetobranco denso ou rápido, orifícios espessados, mosaico e pontilhado grosseiros são maiores.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "pergunta": "Vasos atípicos à colposcopia são classificados como:",
+          "opcoes": [
+            "Achado menor",
+            "Achado inespecífico",
+            "Miscelânea",
+            "Suspeita de invasão"
+          ],
+          "correta": 3,
+          "explicacao": "Vasos atípicos entram em suspeita de invasão.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "pergunta": "A captação do lugol (teste de Schiller) é classificada como:",
+          "opcoes": [
+            "Achado maior",
+            "Achado inespecífico",
+            "Achado normal",
+            "Suspeita de invasão"
+          ],
+          "correta": 1,
+          "explicacao": "Leucoplasia, erosão e captação do lugol são inespecíficos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "pergunta": "Qual concentração de ácido acético a diretriz recomenda?",
+          "opcoes": [
+            "1% a 2%",
+            "10%",
+            "3% a 5%",
+            "Lugol puro"
+          ],
+          "correta": 2,
+          "explicacao": "Ácido acético de 3% a 5%, usando sempre a mesma concentração.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 87"
+        },
+        {
+          "pergunta": "Como a ZT tipo 3 é descrita na avaliação geral?",
+          "opcoes": [
+            "JEC não completamente visível, dentro do canal",
+            "JEC completamente visível",
+            "Ausência de metaplasia",
+            "Ectopia extensa"
+          ],
+          "correta": 0,
+          "explicacao": "A ZT tipo 3 tem a JEC não completamente visível no canal endocervical.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Mosaico grosseiro",
+          "dica": "Padrão vascular em ladrilhos de grau 2",
+          "explicacao": "Achado maior; o fino é menor.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "palavra": "Sinal da crista",
+          "dica": "Sobrelevação do epitélio acetobranco",
+          "explicacao": "Achado maior.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "palavra": "Naboth",
+          "dica": "Cistos do epitélio metaplásico, achado normal",
+          "explicacao": "Achado colposcópico normal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "palavra": "Vasos atípicos",
+          "dica": "Achado que levanta suspeita de invasão",
+          "explicacao": "Pedem biópsia antes de qualquer excisão.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Colposcopia normal ou com achados menores: qual a conduta",
+      "categorias": {
+        "R": "Repetir o DNA-HPV em 12 meses",
+        "E": "Escovado endocervical",
+        "S": "Seguimento criterioso (colposcopia e citologia aos 6, 12 e 18 meses; DNA-HPV aos 12 e 24)",
+        "X": "Excisão tipo 3"
+      },
+      "itens": [
+        {
+          "texto": "HPV 16/18, ZT tipo 1 ou 2, biópsia normal ou LSIL",
+          "cat": "R",
+          "dica": "Recomendação 1.2.1. Se negativo, volta ao rastreio de 5 anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 14"
+        },
+        {
+          "texto": "HPV 16/18, ZT tipo 3: primeiro passo",
+          "cat": "E",
+          "dica": "Recomendação 1.3.1: investigar o canal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 15"
+        },
+        {
+          "texto": "HPV 16/18, ZT tipo 3, escovado negativo, ASC-US ou LSIL",
+          "cat": "R",
+          "dica": "Recomendação 1.3.2. Se negativo, repete aos 24 meses e depois rastreio de 5 anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "texto": "HPV 16/18, ZT tipo 3, escovado AGC-SOE",
+          "cat": "S",
+          "dica": "Recomendação 1.3.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "texto": "HPV 16/18, ZT tipo 3, escovado ASC-H ou pior",
+          "cat": "X",
+          "dica": "Recomendação 1.3.5, qualquer que seja a biópsia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "texto": "HPV não 16/18, reflexa ASC-US ou LSIL, ZT tipo 1 ou 2, biópsia normal ou LSIL",
+          "cat": "R",
+          "dica": "Recomendação 1.4.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 18"
+        },
+        {
+          "texto": "HPV não 16/18, reflexa AGC-SOE, ZT tipo 1 ou 2: primeiro passo",
+          "cat": "E",
+          "dica": "Recomendação 1.5.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 20"
+        },
+        {
+          "texto": "HPV não 16/18, reflexa ASC-H ou HSIL, ZT tipo 1 ou 2, biópsia normal ou LSIL",
+          "cat": "S",
+          "dica": "Recomendação 1.6.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 23"
+        },
+        {
+          "texto": "HPV não 16/18, reflexa HSIL não podendo excluir microinvasão, AGC-FN ou AIS, ZT tipo 1 ou 2",
+          "cat": "X",
+          "dica": "Recomendação 1.7.1, mesmo com biópsia negativa.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 24"
+        },
+        {
+          "texto": "HPV não 16/18, reflexa ASC-US ou LSIL, ZT tipo 3: primeiro passo",
+          "cat": "E",
+          "dica": "Recomendação 1.8.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 25"
+        },
+        {
+          "texto": "HPV não 16/18, reflexa ASC-H ou HSIL, ZT tipo 3, escovado negativo, ASC-US ou LSIL",
+          "cat": "S",
+          "dica": "Recomendação 1.9.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 27"
+        },
+        {
+          "texto": "HPV não 16/18, reflexa AGC-SOE, ZT tipo 3, escovado AGC-SOE",
+          "cat": "X",
+          "dica": "Recomendação 1.10.4 (AGC ou ASC-H+ no escovado).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 29"
+        },
+        {
+          "texto": "Em seguimento criterioso com ZT tipo 3, nova citologia ASC-US ou pior",
+          "cat": "X",
+          "dica": "Recomendações 1.3.3d e 1.8.3d, mesmo com colposcopia normal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "HPV 16 positivo, colposcopia sem achados, JEC totalmente visível. Conduta:",
+          "opcoes": [
+            "Excisão tipo 1",
+            "Repetir o DNA-HPV em 5 anos",
+            "Biópsia aleatória",
+            "Repetir o DNA-HPV em 12 meses"
+          ],
+          "correta": 3,
+          "explicacao": "Com ZT 1 ou 2 e sem achados maiores, o risco imediato está abaixo do limiar: repetir o teste em 12 meses.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 14"
+        },
+        {
+          "pergunta": "HPV 18 positivo, colposcopia normal, ZT tipo 3, escovado endocervical HSIL. Conduta:",
+          "opcoes": [
+            "Repetir em 12 meses",
+            "Excisão tipo 3",
+            "Seguimento semestral",
+            "Histerectomia"
+          ],
+          "correta": 1,
+          "explicacao": "Escovado ASC-H ou pior com ZT 3: excisão tipo 3, independentemente da biópsia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "pergunta": "No seguimento criterioso, quando a mulher pode voltar ao rastreio de 5 anos?",
+          "opcoes": [
+            "Após um DNA-HPV negativo",
+            "Após duas citologias normais",
+            "Após tudo negativo nos 24 meses e novo DNA-HPV negativo 12 meses depois",
+            "Nunca mais volta"
+          ],
+          "correta": 2,
+          "explicacao": "Tudo negativo nos primeiros 24 meses, mais um DNA-HPV negativo após 12 meses.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "pergunta": "No seguimento criterioso, o DNA-HPV volta positivo, mas colposcopia e citologia estão normais. Conduta:",
+          "opcoes": [
+            "Manter colposcopia e citologia anuais até cumprir os critérios",
+            "Excisão imediata",
+            "Alta para a APS",
+            "Histerectomia"
+          ],
+          "correta": 0,
+          "explicacao": "HPV positivo em qualquer momento mantém a vigilância anual com colposcopia e citologia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "pergunta": "Quando se aceita a excisão tipo 3 imediata em vez do seguimento criterioso com escovado AGC-SOE?",
+          "opcoes": [
+            "Sempre, em qualquer caso",
+            "Somente em gestantes",
+            "Somente abaixo dos 25 anos",
+            "Quando não se pode garantir a adesão ao seguimento, em decisão compartilhada"
+          ],
+          "correta": 3,
+          "explicacao": "Alternativa aceita quando não há garantia de adesão (opinião de especialistas).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "pergunta": "Citologia reflexa ou escovado com atipia glandular, colposcopia normal, 38 anos. O que acrescentar?",
+          "opcoes": [
+            "Nada",
+            "Avaliação endometrial",
+            "Repetir em 5 anos",
+            "Vacina HPV"
+          ],
+          "correta": 1,
+          "explicacao": "Atipia glandular com 35 anos ou mais: avaliação endometrial.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 14"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Escovado endocervical",
+          "dica": "Método preferido para investigar o canal quando a JEC não é vista",
+          "explicacao": "Preferível à curetagem endocervical.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 15"
+        },
+        {
+          "palavra": "Seguimento criterioso",
+          "dica": "Colposcopia e citologia aos 6, 12 e 18 meses, com DNA-HPV aos 12 e 24",
+          "explicacao": "Usado quando o risco não justifica excisão imediata.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        },
+        {
+          "palavra": "Excisão tipo 3",
+          "dica": "Procedimento que retira mais de 15 mm do canal endocervical",
+          "explicacao": "Indicada com escovado ASC-H ou pior, por exemplo.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 16"
+        }
+      ]
+    },
+    {
+      "titulo": "Colposcopia com achados anormais maiores: qual a conduta",
+      "categorias": {
+        "T": "Tratamento excisional expedito (triar e tratar)",
+        "B": "Biópsia antes de decidir",
+        "V": "Vigilância (colposcopia e citologia semestrais; DNA-HPV aos 12 e 24 meses)",
+        "E": "Excisão após o resultado"
+      },
+      "itens": [
+        {
+          "texto": "Achado maior com HPV 16/18",
+          "cat": "T",
+          "dica": "Recomendação 2.1.1, conforme o tipo de ZT.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 31"
+        },
+        {
+          "texto": "Achado maior com HPV não 16/18 e reflexa HSIL ou ASC-H",
+          "cat": "T",
+          "dica": "Recomendação 2.3.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 37"
+        },
+        {
+          "texto": "Achado maior com HPV não 16/18, reflexa ausente, sem dúvida quanto ao achado",
+          "cat": "T",
+          "dica": "Recomendação 2.2.2; colher a citologia na mesma visita, de preferência antes.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 37"
+        },
+        {
+          "texto": "Achado maior com HPV não 16/18 e reflexa ASC-US ou LSIL",
+          "cat": "B",
+          "dica": "Recomendação 2.4.1: biópsia dirigida (e escovado se ZT 3).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 37"
+        },
+        {
+          "texto": "Dúvida se o achado é menor ou sugestivo de invasão",
+          "cat": "B",
+          "dica": "Recomendação 2.1.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 33"
+        },
+        {
+          "texto": "Achado sugestivo de invasão",
+          "cat": "B",
+          "dica": "Exige biópsia antes de qualquer excisão, para não comprometer o estadiamento.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        },
+        {
+          "texto": "Achado maior com HPV 16/18 em mulher de 28 anos preocupada com o futuro obstétrico",
+          "cat": "B",
+          "dica": "Recomendação 2.1.3: biópsia na perspectiva de abordagem conservadora.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        },
+        {
+          "texto": "Biópsia HSIL (NIC2), ZT tipo 1 ou 2, 27 anos, seguimento garantido",
+          "cat": "V",
+          "dica": "Recomendações 2.1.4 e 2.1.5.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        },
+        {
+          "texto": "Biópsia negativa ou LSIL após achado maior com reflexa ASC-US ou LSIL",
+          "cat": "V",
+          "dica": "Recomendação 2.4.3, até duas avaliações completas negativas.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 38"
+        },
+        {
+          "texto": "Biópsia HSIL (NIC3)",
+          "cat": "E",
+          "dica": "Recomendação 2.1.10, conforme o tipo de ZT.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        },
+        {
+          "texto": "HSIL (NIC2) que persiste por 24 meses",
+          "cat": "E",
+          "dica": "Recomendação 2.1.15.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 35"
+        },
+        {
+          "texto": "Biópsia HSIL (NIC2) em mulher jovem com ZT tipo 3",
+          "cat": "E",
+          "dica": "A abordagem conservadora não é aceitável na ZT tipo 3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        },
+        {
+          "texto": "Achado maior, HPV não 16/18, reflexa ASC-US ou LSIL, ZT 3, escovado AGC-SOE",
+          "cat": "E",
+          "dica": "Recomendação 2.4.7: excisão tipo 3, qualquer que seja a biópsia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 38"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "HPV 16 positivo e colposcopia com epitélio acetobranco denso, sem suspeita de invasão. Conduta:",
+          "opcoes": [
+            "Biópsia e aguardar",
+            "Repetir em 12 meses",
+            "Tratamento excisional expedito conforme a ZT",
+            "Histerectomia"
+          ],
+          "correta": 2,
+          "explicacao": "HPV 16/18 + achado maior: triar e tratar, sem biópsia prévia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 31"
+        },
+        {
+          "pergunta": "Quais condições permitem a abordagem conservadora da HSIL (NIC2)?",
+          "opcoes": [
+            "Biópsia NIC2, JEC visível, sem suspeita no canal e seguimento garantido",
+            "ZT tipo 3 e qualquer idade",
+            "Biópsia NIC3 em jovem",
+            "Qualquer HSIL acima de 30 anos"
+          ],
+          "correta": 0,
+          "explicacao": "Recomendação 2.1.4. Não é aceitável na ZT tipo 3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        },
+        {
+          "pergunta": "Na HSIL (NIC2) não tratada, qual a taxa aproximada de regressão em mulheres até 30 anos?",
+          "opcoes": [
+            "10%",
+            "30%",
+            "90%",
+            "60%"
+          ],
+          "correta": 3,
+          "explicacao": "Cerca de 50% regridem no geral, e até 60% em mulheres até 30 anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 35"
+        },
+        {
+          "pergunta": "HPV 31 positivo, reflexa LSIL e colposcopia com achado maior. Por que não tratar direto?",
+          "opcoes": [
+            "Porque o HPV 31 não é oncogênico",
+            "Porque o ver e tratar com ASC-US/LSIL leva a cerca de 29% de sobretratamento",
+            "Porque a excisão é contraindicada",
+            "Porque precisa de histerectomia"
+          ],
+          "correta": 1,
+          "explicacao": "Com ASC-US/LSIL, indica-se biópsia dirigida; o tratamento expedito sobretrata cerca de 29%.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 38"
+        },
+        {
+          "pergunta": "Na abordagem conservadora da NIC2, após duas avaliações completas negativas, a mulher:",
+          "opcoes": [
+            "Faz DNA-HPV anual para sempre",
+            "Volta ao rastreio a cada 3 anos",
+            "Volta ao rastreio com DNA-HPV em 5 anos",
+            "Faz histerectomia"
+          ],
+          "correta": 2,
+          "explicacao": "Recomendação 2.1.6: retorno ao rastreamento com o teste em cinco anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Triar e tratar",
+          "dica": "Excisão sem biópsia prévia quando teste primário e triagem são positivos",
+          "explicacao": "Em 2016 era chamado de ver e tratar.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 31"
+        },
+        {
+          "palavra": "Abordagem conservadora",
+          "dica": "Opção na NIC2 de mulheres até 30 anos ou com preocupação obstétrica",
+          "explicacao": "Não é aceitável na ZT tipo 3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 34"
+        },
+        {
+          "palavra": "Biópsia dirigida",
+          "dica": "Conduta com achado maior quando a reflexa é ASC-US ou LSIL",
+          "explicacao": "Na ZT tipo 3 associa-se o escovado endocervical.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 37"
+        }
+      ]
+    },
+    {
+      "titulo": "Doença glandular: AGC e adenocarcinoma in situ (AIS)",
+      "categorias": {
+        "A": "AGC-SOE na citologia",
+        "F": "AGC-FN ou AIS na citologia",
+        "H": "AIS confirmado na peça (tratamento)"
+      },
+      "itens": [
+        {
+          "texto": "Colposcopia com biópsia de todo achado anormal e escovado endocervical",
+          "cat": "A",
+          "dica": "Recomendação 3.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 40"
+        },
+        {
+          "texto": "Colposcopia normal e canal negativo: coteste em 6 e 18 meses",
+          "cat": "A",
+          "dica": "Recomendação 3.2; depois DNA-HPV aos 30 meses.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 40"
+        },
+        {
+          "texto": "Quando a origem é endometrial, prioriza-se a investigação do endométrio",
+          "cat": "A",
+          "dica": "Recomendação 3.5.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 43"
+        },
+        {
+          "texto": "Excisão tipo 3 diagnóstica obrigatória, mesmo com histerectomia planejada",
+          "cat": "F",
+          "dica": "Recomendação 3.6.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 44"
+        },
+        {
+          "texto": "Biópsia durante a colposcopia só se houver suspeita de invasão",
+          "cat": "F",
+          "dica": "Recomendação 3.6.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 44"
+        },
+        {
+          "texto": "Risco de lesão glandular de 13% a 21%, bem maior que no AGC-SOE",
+          "cat": "F",
+          "dica": "No AGC-SOE o risco é de 2,9% a 5,2%.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 44"
+        },
+        {
+          "texto": "Histerectomia simples quando a excisão teve margens livres",
+          "cat": "H",
+          "dica": "Recomendação 3.13.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 46"
+        },
+        {
+          "texto": "Margens positivas: segunda excisão, mesmo com histerectomia planejada",
+          "cat": "H",
+          "dica": "Recomendação 3.12.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 45"
+        },
+        {
+          "texto": "Com desejo de gestar: excisão de toda a ZT com pelo menos 15 mm de canal",
+          "cat": "H",
+          "dica": "Recomendação 3.10; sem desejo reprodutivo, no mínimo 20 mm.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 45"
+        },
+        {
+          "texto": "Sem histerectomia: DNA-HPV e citologia aos 6, 18 e 30 meses, depois rastreio a cada 3 anos",
+          "cat": "H",
+          "dica": "Recomendação 3.15.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 46"
+        },
+        {
+          "texto": "Após histerectomia: DNA-HPV na cúpula aos 6, 18 e 30 meses, depois a cada 3 anos por pelo menos 25 anos",
+          "cat": "H",
+          "dica": "Recomendação 3.17.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 48"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Citologia reflexa com AGC-FN, colposcopia normal e biópsias negativas. Conduta:",
+          "opcoes": [
+            "Excisão tipo 3 diagnóstica",
+            "Repetir em 6 meses",
+            "Alta para a APS",
+            "Histerectomia direta sem excisão"
+          ],
+          "correta": 0,
+          "explicacao": "AGC-FN ou AIS exigem excisão tipo 3 diagnóstica, mesmo com histerectomia planejada.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 44"
+        },
+        {
+          "pergunta": "A partir de que idade toda atipia glandular exige avaliação da cavidade uterina?",
+          "opcoes": [
+            "25 anos",
+            "30 anos",
+            "45 anos",
+            "35 anos"
+          ],
+          "correta": 3,
+          "explicacao": "35 anos ou mais; abaixo disso, se houver obesidade, SOP ou sangramento uterino anormal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 43"
+        },
+        {
+          "pergunta": "Citologia reflexa com células endometriais em mulher assintomática de 47 anos. Conduta:",
+          "opcoes": [
+            "Nada, se o HPV for negativo",
+            "Investigar a cavidade uterina",
+            "Encurtar o rastreio para 1 ano",
+            "Colposcopia imediata"
+          ],
+          "correta": 1,
+          "explicacao": "Células endometriais com 45 anos ou mais: investigar a cavidade, independentemente de sintomas.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 49"
+        },
+        {
+          "pergunta": "Qual o tratamento preferencial do AIS após a conclusão da prole?",
+          "opcoes": [
+            "Nova conização a cada 5 anos",
+            "Histerectomia radical tipo C",
+            "Histerectomia simples",
+            "Radioterapia"
+          ],
+          "correta": 2,
+          "explicacao": "A histerectomia simples é o tratamento preferencial após a prole completa.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 46"
+        },
+        {
+          "pergunta": "Qual técnica de excisão NÃO é recomendada na doença glandular?",
+          "opcoes": [
+            "Excisão em dois tempos (top-hat)",
+            "Bisturi a frio em peça única",
+            "Eletrocirurgia em peça única",
+            "Excisão tipo 3"
+          ],
+          "correta": 0,
+          "explicacao": "Excisões em dois tempos comprometem a avaliação das margens.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 44"
+        },
+        {
+          "pergunta": "Após tratamento conservador do AIS com testes negativos, o rastreio passa a ser:",
+          "opcoes": [
+            "A cada 5 anos",
+            "Anual",
+            "Dispensado",
+            "A cada 3 anos"
+          ],
+          "correta": 3,
+          "explicacao": "Após o AIS, o DNA-HPV é feito a cada três anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 46"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "AGC-FN",
+          "dica": "Atipia glandular que favorece neoplasia",
+          "explicacao": "Exige excisão tipo 3 diagnóstica.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 44"
+        },
+        {
+          "palavra": "Pipelle",
+          "dica": "Dispositivo de biópsia endometrial ambulatorial",
+          "explicacao": "Alternativa à curetagem ou histeroscopia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 43"
+        },
+        {
+          "palavra": "Histerectomia simples",
+          "dica": "Tratamento de eleição do AIS após prole completa",
+          "explicacao": "Indicada também com margens livres.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 46"
+        }
+      ]
+    },
+    {
+      "titulo": "Tratamento das lesões precursoras: tipo de excisão",
+      "categorias": {
+        "U": "Excisão tipo 1",
+        "D": "Excisão tipo 2",
+        "T": "Excisão tipo 3",
+        "N": "Não aceitável como tratamento"
+      },
+      "itens": [
+        {
+          "texto": "Melhor indicada para ZT tipo 1",
+          "cat": "U",
+          "dica": "Recomendação 5.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Não ultrapassa 10 mm de profundidade",
+          "cat": "U",
+          "dica": "Recomendação 5.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Melhor indicada para ZT tipo 2",
+          "cat": "D",
+          "dica": "Recomendação 5.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Não excede 15 mm de profundidade",
+          "cat": "D",
+          "dica": "Recomendação 5.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Mais de 15 mm, de preferência 20 mm",
+          "cat": "T",
+          "dica": "Recomendação 5.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Doença escamosa com ZT tipo 3",
+          "cat": "T",
+          "dica": "Recomendação 5.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Suspeita de microinvasão",
+          "cat": "T",
+          "dica": "Recomendações 5.2.4 e 4.1.2, em peça única.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Doença glandular comprovada ou suspeita",
+          "cat": "T",
+          "dica": "Recomendação 5.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "texto": "Eletrocauterização",
+          "cat": "N",
+          "dica": "Recomendação 5.2.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 53"
+        },
+        {
+          "texto": "Crioterapia",
+          "cat": "N",
+          "dica": "Recomendação 5.2.2. Exceção: método ablativo em comunidades isoladas, em mulheres elegíveis (5.2.6).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 53"
+        },
+        {
+          "texto": "Histerectomia como terapia primária da HSIL",
+          "cat": "N",
+          "dica": "Recomendação 5.2.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 53"
+        },
+        {
+          "texto": "Agentes tópicos e vacinas terapêuticas",
+          "cat": "N",
+          "dica": "Recomendação 5.2.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 53"
+        },
+        {
+          "texto": "Excisão complementar do canal pela técnica top-hat",
+          "cat": "N",
+          "dica": "Recomendação 5.2.5.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Decidido o tratamento, em quanto tempo ele deve ser feito quando não for no primeiro atendimento?",
+          "opcoes": [
+            "Até 1 mês",
+            "Até 3 meses",
+            "Até 1 ano",
+            "Não há prazo"
+          ],
+          "correta": 1,
+          "explicacao": "De preferência no primeiro atendimento; se não, em até três meses.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 52"
+        },
+        {
+          "pergunta": "O tratamento não foi feito em até seis meses. O que fazer antes?",
+          "opcoes": [
+            "Nada, tratar direto",
+            "Repetir só a citologia",
+            "Repetir a colposcopia",
+            "Fazer histerectomia"
+          ],
+          "correta": 2,
+          "explicacao": "Recomendação 5.1.2: repetir a colposcopia antes do tratamento.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 52"
+        },
+        {
+          "pergunta": "Gestante com indicação de tratar HSIL. Boa prática:",
+          "opcoes": [
+            "Adiar para 12 semanas após o parto, com nova avaliação",
+            "Tratar no 2º trimestre",
+            "Cesariana com conização",
+            "Tratar logo após o parto, na mesma internação"
+          ],
+          "correta": 0,
+          "explicacao": "Recomendação 5.1.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 52"
+        },
+        {
+          "pergunta": "Em comunidades isoladas sem acesso à excisão, qual método é aceito em mulheres elegíveis?",
+          "opcoes": [
+            "Eletrocauterização",
+            "Agentes tópicos",
+            "Histerectomia",
+            "Termoablação (método ablativo)"
+          ],
+          "correta": 3,
+          "explicacao": "Recomendação 5.2.6: método ablativo, se a mulher preencher os critérios de elegibilidade.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 56"
+        },
+        {
+          "pergunta": "Qual NÃO é critério de elegibilidade para termoablação?",
+          "opcoes": [
+            "ZT tipo 1 ou 2",
+            "ZT tipo 3",
+            "Toda a lesão visível",
+            "Sem suspeita de câncer ou doença glandular"
+          ],
+          "correta": 1,
+          "explicacao": "Exige ZT visível (1 ou 2), lesão toda visível e ausência de suspeita de câncer ou doença glandular.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 83"
+        },
+        {
+          "pergunta": "Qual o tratamento padrão do carcinoma superficialmente invasivo (IA1) sem invasão linfovascular?",
+          "opcoes": [
+            "Radioterapia",
+            "Histerectomia radical tipo C",
+            "Histerectomia total extrafascial (Piver I, Querleu A)",
+            "Somente vigilância"
+          ],
+          "correta": 2,
+          "explicacao": "Recomendação 4.2.1; o tratamento conservador é aceitável se a excisão tiver margens livres.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 51"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Termoablação",
+          "dica": "Método ablativo por calor, opção em áreas isoladas",
+          "explicacao": "Exige ZT 1 ou 2 e lesão toda visível.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 83"
+        },
+        {
+          "palavra": "Top-hat",
+          "dica": "Técnica de excisão em dois tempos, não recomendada",
+          "explicacao": "Fragmenta a peça e prejudica as margens.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        },
+        {
+          "palavra": "Peça única",
+          "dica": "Como deve sair o espécime da excisão",
+          "explicacao": "Garante margens interpretáveis.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 54"
+        }
+      ]
+    },
+    {
+      "titulo": "Vigilância pós-tratamento e teste de cura",
+      "categorias": {
+        "C": "Volta ao rastreio a cada 5 anos",
+        "T": "Volta ao rastreio a cada 3 anos",
+        "A": "Segue com DNA-HPV anual até o teste de cura",
+        "P": "Nova colposcopia"
+      },
+      "itens": [
+        {
+          "texto": "HSIL tratada, DNA-HPV negativo aos 6 e aos 18 meses",
+          "cat": "C",
+          "dica": "Recomendação 5.3.3: teste de cura atingido.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 57"
+        },
+        {
+          "texto": "HSIL tratada que ainda não atingiu o teste de cura",
+          "cat": "A",
+          "dica": "Recomendação 5.3.3, na média complexidade.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 57"
+        },
+        {
+          "texto": "DNA-HPV positivo no pós-tratamento, de qualquer tipo",
+          "cat": "P",
+          "dica": "Recomendação 5.3.6, independentemente da citologia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 58"
+        },
+        {
+          "texto": "Imunossuprimida tratada com três DNA-HPV negativos (6, 18 e 30 meses)",
+          "cat": "T",
+          "dica": "Recomendações 5.3.7 e 6c.5.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 61"
+        },
+        {
+          "texto": "Histerectomia por AIS com três DNA-HPV negativos",
+          "cat": "T",
+          "dica": "Recomendação 5.3.7, por pelo menos 25 anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 61"
+        },
+        {
+          "texto": "IA1 tratado com excisão tipo 3 (conservador), três visitas negativas",
+          "cat": "T",
+          "dica": "Recomendação 5.3.8.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 61"
+        },
+        {
+          "texto": "IA1 tratado com histerectomia, três DNA-HPV negativos",
+          "cat": "T",
+          "dica": "Recomendação 4.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 51"
+        },
+        {
+          "texto": "Histerectomia por HSIL, dois DNA-HPV negativos (6 e 18 meses)",
+          "cat": "C",
+          "dica": "Recomendação 6a.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 68"
+        },
+        {
+          "texto": "Histerectomia sem lesão na peça, HSIL tratada antes e DNA-HPV negativo pré-cirurgia",
+          "cat": "C",
+          "dica": "Recomendação 6a.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 68"
+        },
+        {
+          "texto": "AIS em tratamento conservador, três DNA-HPV negativos",
+          "cat": "T",
+          "dica": "Recomendação 3.15.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 46"
+        },
+        {
+          "texto": "Histerectomizada em seguimento com DNA-HPV positivo",
+          "cat": "P",
+          "dica": "Recomendação 6a.5, independentemente da citologia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 68"
+        },
+        {
+          "texto": "IA1 tratado com DNA-HPV positivo no seguimento",
+          "cat": "P",
+          "dica": "Recomendação 4.2.7.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 51"
+        },
+        {
+          "texto": "HIV, colposcopia normal, ZT 1 ou 2, dois DNA-HPV anuais negativos",
+          "cat": "T",
+          "dica": "Recomendação 6c.2.2: rastreio trienal.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quando é feito o primeiro DNA-HPV após tratar uma lesão de alto grau?",
+          "opcoes": [
+            "6 meses",
+            "1 mês",
+            "3 meses",
+            "12 meses"
+          ],
+          "correta": 0,
+          "explicacao": "Primeira visita aos seis meses; se negativo, novo teste 12 meses depois (18 meses).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 57"
+        },
+        {
+          "pergunta": "O que é o teste de cura após tratamento de HSIL?",
+          "opcoes": [
+            "Uma citologia normal",
+            "Margens livres na peça",
+            "Colposcopia normal aos 6 meses",
+            "Dois DNA-HPV negativos com 12 meses de intervalo (6 e 18 meses)"
+          ],
+          "correta": 3,
+          "explicacao": "Recomendação 5.3.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 57"
+        },
+        {
+          "pergunta": "Margem comprometida por HSIL após excisão. Quando uma nova excisão é aceitável?",
+          "opcoes": [
+            "Nunca",
+            "Especialmente acima de 50 anos, margem endocervical ou risco de não aderir",
+            "Somente abaixo de 25 anos",
+            "Sempre, de rotina"
+          ],
+          "correta": 1,
+          "explicacao": "Recomendação 5.3.5.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 57"
+        },
+        {
+          "pergunta": "Doença de alto grau após tratamento ablativo. Como tratar?",
+          "opcoes": [
+            "Nova ablação",
+            "Histerectomia radical",
+            "Por excisão",
+            "Só vigiar"
+          ],
+          "correta": 2,
+          "explicacao": "Recomendação 5.3.10.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 66"
+        },
+        {
+          "pergunta": "Quando se indica histerectomia total para doença de alto grau após excisão de HSIL?",
+          "opcoes": [
+            "Só quando nova excisão não for viável",
+            "Sempre",
+            "Quando a mulher tem mais de 40 anos",
+            "Nunca"
+          ],
+          "correta": 0,
+          "explicacao": "Recomendação 5.3.9.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 65"
+        },
+        {
+          "pergunta": "Sem teste de DNA-HPV disponível, margens livres ou com LSIL: como vigiar?",
+          "opcoes": [
+            "Colposcopia anual por 5 anos",
+            "Nenhuma vigilância",
+            "Histerectomia",
+            "Citologia aos 6 e 12 meses"
+          ],
+          "correta": 3,
+          "explicacao": "Recomendação 5.3.11; com margem HSIL, citologia e colposcopia semestrais por 2 anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 66"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Teste de cura",
+          "dica": "Dois resultados moleculares negativos aos 6 e 18 meses após tratar",
+          "explicacao": "Permite voltar ao rastreio de cinco anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 57"
+        },
+        {
+          "palavra": "Contrarreferência",
+          "dica": "Documento que a mulher leva à APS ao voltar ao rastreio",
+          "explicacao": "Traz o momento e a periodicidade do próximo teste.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 57"
+        },
+        {
+          "palavra": "Trienal",
+          "dica": "Periodicidade do rastreio após AIS, IA1 ou imunossupressão",
+          "explicacao": "Em vez de cinco anos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 61"
+        }
+      ]
+    },
+    {
+      "titulo": "Gestante: o que pode e o que não pode",
+      "categorias": {
+        "S": "Pode na gestação",
+        "N": "Não pode na gestação"
+      },
+      "itens": [
+        {
+          "texto": "Colposcopia em qualquer trimestre",
+          "cat": "S",
+          "dica": "De preferência o mais cedo possível, por profissional experiente.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 74"
+        },
+        {
+          "texto": "Escovado endocervical",
+          "cat": "S",
+          "dica": "Recomendação 6d.2.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 75"
+        },
+        {
+          "texto": "Curetagem endocervical",
+          "cat": "N",
+          "dica": "Recomendação 6d.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 75"
+        },
+        {
+          "texto": "Biópsia endometrial",
+          "cat": "N",
+          "dica": "Recomendação 6d.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 75"
+        },
+        {
+          "texto": "Triar e tratar (tratamento sem biópsia prévia)",
+          "cat": "N",
+          "dica": "Recomendação 6d.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 75"
+        },
+        {
+          "texto": "Biópsia cervical com achado suspeito de invasão estromal",
+          "cat": "S",
+          "dica": "Recomendação 6d.2.5: só nessa situação.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 76"
+        },
+        {
+          "texto": "Tratamento da HSIL ou do AIS",
+          "cat": "N",
+          "dica": "Recomendação 6d.2.7: reavaliar até 12 semanas após o parto.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 76"
+        },
+        {
+          "texto": "Parto vaginal com LSIL, HSIL ou AIS",
+          "cat": "S",
+          "dica": "Recomendação 6d.2.10: não há contraindicação.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 77"
+        },
+        {
+          "texto": "Tratamento ablativo",
+          "cat": "N",
+          "dica": "Não deve ser feito em grávidas.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 84"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Gestante com HPV 16/18, colposcopia normal e ZT tipo 1. Conduta:",
+          "opcoes": [
+            "Biópsia",
+            "Repetir o DNA-HPV 12 meses após o teste anterior",
+            "Conização",
+            "Colposcopia mensal"
+          ],
+          "correta": 1,
+          "explicacao": "Recomendação 6d.2.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 75"
+        },
+        {
+          "pergunta": "Gestante com HPV 16/18, colposcopia normal, ZT tipo 3 e escovado HSIL. Conduta:",
+          "opcoes": [
+            "Excisão tipo 3 na gestação",
+            "Cesariana obrigatória",
+            "Repetir a colposcopia 12 semanas após o parto",
+            "Histerectomia no parto"
+          ],
+          "correta": 2,
+          "explicacao": "Recomendação 6d.2.2; só o carcinoma invasor vai ao centro oncológico.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 75"
+        },
+        {
+          "pergunta": "Gestante com biópsia HSIL (NIC3). Quando reavaliar?",
+          "opcoes": [
+            "Em até 12 semanas após o parto",
+            "No 3º trimestre",
+            "Um ano após o parto",
+            "Na hora do parto"
+          ],
+          "correta": 0,
+          "explicacao": "Recomendação 6d.2.8.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 76"
+        },
+        {
+          "pergunta": "12 semanas após o parto, NIC2-3 da gestação com achado maior persistente. Conduta:",
+          "opcoes": [
+            "Citologia em 6 meses",
+            "DNA-HPV em 12 meses",
+            "Alta",
+            "Excisão conforme o tipo de ZT"
+          ],
+          "correta": 3,
+          "explicacao": "Achado menor: citologia em 6 meses; sem lesão: DNA-HPV em 12 meses.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 77"
+        },
+        {
+          "pergunta": "Gestante com lesão invasora na biópsia. Conduta:",
+          "opcoes": [
+            "Aguardar o parto",
+            "Encaminhar logo à alta complexidade em oncologia ginecológica",
+            "Conização imediata",
+            "Repetir em 12 semanas"
+          ],
+          "correta": 1,
+          "explicacao": "Recomendação 6d.2.6: equipe interdisciplinar.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 76"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Deciduose",
+          "dica": "Achado colposcópico normal típico da gravidez",
+          "explicacao": "Classificado como normal pela IFCPC.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 9"
+        },
+        {
+          "palavra": "Doze semanas",
+          "dica": "Prazo após o parto para reavaliar lesão de alto grau da gestação",
+          "explicacao": "Recomendação 6d.2.8.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 76"
+        },
+        {
+          "palavra": "Parto vaginal",
+          "dica": "Via que não é contraindicada por LSIL, HSIL ou AIS",
+          "explicacao": "Recomendação 6d.2.10.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 77"
+        }
+      ]
+    },
+    {
+      "titulo": "HIV/aids e imunossupressão (verdadeiro ou falso)",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "CD4, carga viral ou uso de TARV não modificam a conduta com DNA-HPV positivo",
+          "cat": "V",
+          "dica": "Recomendação 6c.1.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        },
+        {
+          "texto": "A conduta é a mesma qualquer que seja o genótipo (16, 18 ou outros)",
+          "cat": "V",
+          "dica": "Recomendação 6c.1.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        },
+        {
+          "texto": "HPV 16/18 e HPV não 16/18 têm condutas diferentes nas imunossuprimidas",
+          "cat": "F",
+          "dica": "A conduta é equivalente para qualquer genótipo.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        },
+        {
+          "texto": "Métodos ablativos são opção de tratamento nas imunossuprimidas",
+          "cat": "F",
+          "dica": "Termoablação e laser não são recomendados (6c.5.2).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 74"
+        },
+        {
+          "texto": "Após excisão, DNA-HPV aos 6, 18 e 30 meses",
+          "cat": "V",
+          "dica": "Recomendação 6c.5.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 74"
+        },
+        {
+          "texto": "Após o seguimento negativo, voltam ao rastreio a cada 5 anos",
+          "cat": "F",
+          "dica": "O rastreio é trienal nessas mulheres.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        },
+        {
+          "texto": "Voltam ao rastreio só após dois DNA-HPV negativos com intervalo de um ano",
+          "cat": "V",
+          "dica": "Recomendação 6c.2.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        },
+        {
+          "texto": "ZT tipo 3 com citologia ou escovado ASC-H ou pior: excisão tipo 3",
+          "cat": "V",
+          "dica": "Recomendação 6c.3.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 72"
+        },
+        {
+          "texto": "ZT tipo 3 com escovado negativo: excisão excepcional aceita a partir dos 25 anos",
+          "cat": "F",
+          "dica": "Só com 30 anos ou mais, sem garantia de adesão ou em vulnerabilidade.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 72"
+        },
+        {
+          "texto": "ZT tipo 3 com ASC-US ou LSIL persistente por 24 meses: excisão tipo 3",
+          "cat": "V",
+          "dica": "Recomendação 6c.3.6.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 73"
+        },
+        {
+          "texto": "Colposcopia normal com ASC-US ou LSIL: citologia e colposcopia semestrais e DNA-HPV anual",
+          "cat": "V",
+          "dica": "Recomendação 6c.2.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 72"
+        },
+        {
+          "texto": "Sem citologia reflexa e colposcopia normal, colhe-se citologia durante a colposcopia",
+          "cat": "V",
+          "dica": "Recomendação 6c.1.4.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Mulher com HIV, DNA-HPV positivo para tipo 52, colposcopia normal, ZT 1, citologia negativa. Conduta:",
+          "opcoes": [
+            "Excisão",
+            "Repetir em 5 anos",
+            "Repetir DNA-HPV em 12 meses",
+            "Biópsia aleatória"
+          ],
+          "correta": 2,
+          "explicacao": "Recomendação 6c.2.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        },
+        {
+          "pergunta": "Mulher com HIV, colposcopia normal, ZT 2, citologia ASC-H. Conduta:",
+          "opcoes": [
+            "Procedimento excisional conforme a ZT",
+            "Repetir em 12 meses",
+            "Seguimento semestral",
+            "Termoablação"
+          ],
+          "correta": 0,
+          "explicacao": "Recomendação 6c.2.4: ASC-H ou pior, excisão.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 72"
+        },
+        {
+          "pergunta": "Em imunossuprimidas, o rastreio após seguimento negativo é:",
+          "opcoes": [
+            "Anual",
+            "Quinquenal",
+            "Dispensado",
+            "Trienal"
+          ],
+          "correta": 3,
+          "explicacao": "Rastreio trienal, após dois testes anuais negativos.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        },
+        {
+          "pergunta": "Qual tratamento NÃO é recomendado para lesão precursora em mulher vivendo com HIV?",
+          "opcoes": [
+            "Excisão tipo 1",
+            "Termoablação",
+            "Excisão tipo 3",
+            "Excisão em peça única"
+          ],
+          "correta": 1,
+          "explicacao": "Métodos ablativos não são recomendados nessas mulheres.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 74"
+        },
+        {
+          "pergunta": "Imunossuprimida com DNA-HPV ainda positivo e colposcopia e citologia normais. Conduta:",
+          "opcoes": [
+            "Excisão",
+            "Alta",
+            "Vigilância com DNA-HPV anual",
+            "Histerectomia"
+          ],
+          "correta": 2,
+          "explicacao": "Recomendação 6c.2.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 72"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Imunossupressão",
+          "dica": "Situação de transplantadas e de quem usa drogas que reduzem a imunidade",
+          "explicacao": "Mesmas recomendações das mulheres vivendo com HIV.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 70"
+        },
+        {
+          "palavra": "Ablação",
+          "dica": "Método não recomendado nas imunossuprimidas",
+          "explicacao": "Recomendação 6c.5.2.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 74"
+        },
+        {
+          "palavra": "Genótipo",
+          "dica": "Na imunossupressão, não muda a conduta",
+          "explicacao": "16, 18 ou outros: conduta equivalente.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 71"
+        }
+      ]
+    },
+    {
+      "titulo": "Boas práticas em colposcopia, pós-menopausa e sangramento",
+      "categorias": {
+        "V": "Verdadeiro",
+        "F": "Falso"
+      },
+      "itens": [
+        {
+          "texto": "Pós-menopausa: estriol 1 mg/g, 0,5 mg por 14 noites, e colposcopia 3 a 7 dias após parar",
+          "cat": "V",
+          "dica": "Recomendação 6b.1.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 69"
+        },
+        {
+          "texto": "Sem estrogenização prévia, a colposcopia da pós-menopausa deve ser adiada",
+          "cat": "F",
+          "dica": "Deve ser feita assim mesmo; repete-se após o preparo se houver dúvida.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 69"
+        },
+        {
+          "texto": "A citologia na colposcopia é colhida, de preferência, antes do ácido acético",
+          "cat": "V",
+          "dica": "Recomendação 7.1.7.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 87"
+        },
+        {
+          "texto": "O escovado endocervical é colhido antes das biópsias",
+          "cat": "V",
+          "dica": "Recomendação 7.1.8.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 88"
+        },
+        {
+          "texto": "A curetagem endocervical é preferível ao escovado para avaliar o canal",
+          "cat": "F",
+          "dica": "O escovado é preferível: menos material inadequado e menos desconforto.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 89"
+        },
+        {
+          "texto": "Laminária ou misoprostol ajudam a expor a JEC",
+          "cat": "F",
+          "dica": "Não são recomendados (7.1.24).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 91"
+        },
+        {
+          "texto": "Pelo menos dois fragmentos de biópsia aumentam a sensibilidade",
+          "cat": "V",
+          "dica": "Recomendação 7.1.18.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 90"
+        },
+        {
+          "texto": "Discordância entre biópsia e escovado: considerar o diagnóstico mais grave",
+          "cat": "V",
+          "dica": "Recomendação 7.1.32.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 93"
+        },
+        {
+          "texto": "Com inflamação que atrapalha o exame, repete-se a colposcopia 30 a 60 dias após tratar",
+          "cat": "V",
+          "dica": "Recomendação 7.1.25.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 91"
+        },
+        {
+          "texto": "Sangramento contraindica a colposcopia",
+          "cat": "F",
+          "dica": "O exame pode ser feito após remoção cuidadosa do sangue.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 91"
+        },
+        {
+          "texto": "Suspeita clínica de câncer: encaminhar ao serviço especializado em até duas semanas",
+          "cat": "V",
+          "dica": "Recomendação 7.4.6.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 100"
+        },
+        {
+          "texto": "Sangramento pós-coito único, colo normal e DNA-HPV não detectado exige colposcopia",
+          "cat": "F",
+          "dica": "Não é necessário encaminhar (7.4.2).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 98"
+        },
+        {
+          "texto": "Sangramento na pós-menopausa exige avaliação ginecológica imediata",
+          "cat": "V",
+          "dica": "Recomendação 7.4.5, independentemente do rastreio.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 99"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a posologia do estriol antes da colposcopia na atrofia?",
+          "opcoes": [
+            "1 aplicador (0,5 mg) por 14 noites",
+            "1 aplicador por 3 noites",
+            "2 aplicadores por 30 noites",
+            "Estrogênio oral por 7 dias"
+          ],
+          "correta": 0,
+          "explicacao": "Estriol 1 mg/g, um aplicador (0,5 mg) por 14 noites; colposcopia 3 a 7 dias após parar.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 69"
+        },
+        {
+          "pergunta": "Para expor a JEC na ZT tipo 3, qual recurso NÃO é recomendado?",
+          "opcoes": [
+            "Espéculo endocervical (Mencken ou Kogan)",
+            "Cotonete com ácido acético",
+            "Maior abertura do espéculo",
+            "Misoprostol"
+          ],
+          "correta": 3,
+          "explicacao": "Laminária e misoprostol não são recomendados.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 91"
+        },
+        {
+          "pergunta": "Pólipo endocervical sem outros achados. Conduta:",
+          "opcoes": [
+            "Colposcopia obrigatória",
+            "Considerar a remoção ambulatorial com histopatológico",
+            "Histerectomia",
+            "Ignorar sempre"
+          ],
+          "correta": 1,
+          "explicacao": "Recomendação 7.4.9: não requer colposcopia.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 101"
+        },
+        {
+          "pergunta": "Qual situação de sangramento NÃO exige teste nem colposcopia, se o rastreio estiver em dia?",
+          "opcoes": [
+            "Pós-menopausa",
+            "Pós-coito persistente na pré-menopausa",
+            "Sangramento por atrofia",
+            "Suspeita clínica de câncer"
+          ],
+          "correta": 2,
+          "explicacao": "Atrofia, escape por contraceptivo, sangramento na coleta, IST, entre outros (7.4.8).",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 100"
+        },
+        {
+          "pergunta": "Pré-menopausa com sangramento pós-coito recorrente e DNA-HPV negativo. Conduta:",
+          "opcoes": [
+            "Avaliação ginecológica, que pode incluir colposcopia e USG transvaginal",
+            "Nada, o HPV é negativo",
+            "Repetir o teste em 5 anos",
+            "Histerectomia"
+          ],
+          "correta": 0,
+          "explicacao": "Recomendação 7.4.3.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 98"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Estriol",
+          "dica": "Estrogênio tópico usado antes da colposcopia na atrofia",
+          "explicacao": "1 mg/g, 0,5 mg por 14 noites.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 69"
+        },
+        {
+          "palavra": "Filtro verde",
+          "dica": "Recurso que realça os vasos atípicos",
+          "explicacao": "Complementa a luz branca.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 85"
+        },
+        {
+          "palavra": "Pozzi",
+          "dica": "Pinça usada para tracionar o colo na estenose",
+          "explicacao": "Recomendação 7.1.27.",
+          "fonte": "PDF 'Câncer de Colo do Útero - Diretrizes MS Parte II (Portaria SAES/SCTIE 105/2026)' · pág. 92"
+        }
+      ]
+    }
+  ]
+}
