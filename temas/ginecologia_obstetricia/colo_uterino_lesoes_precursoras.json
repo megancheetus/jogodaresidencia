@@ -1624,85 +1624,86 @@
       ]
     },
     {
-      "titulo": "★ Estadiamento FIGO do câncer de colo uterino (caiu 4x SES-PE)",
+      "titulo": "★ Estadiamento FIGO: estádio I exato (caiu 4x SES-PE)",
       "categorias": {
-        "A": "Estádio I",
-        "B": "Estádio II",
-        "C": "Estádio III",
-        "D": "Estádio IV"
+        "A": "IA1",
+        "B": "IA2",
+        "C": "IB1",
+        "D": "IB2",
+        "E": "IB3"
       },
       "itens": [
         {
-          "texto": "IA1: invasão do estroma menor que 3 mm",
+          "texto": "Invasão do estroma menor que 3 mm",
           "cat": "A",
-          "dica": "Restrito ao colo.",
+          "dica": "IA1: carcinoma pré-clínico, só diagnóstico histológico.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "texto": "IA2: invasão do estroma de 3 a menos de 5 mm",
+          "texto": "Carcinoma visto só na histologia, com invasão de 2 mm",
           "cat": "A",
-          "dica": "Restrito ao colo.",
+          "dica": "IA1: menos de 3 mm.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "texto": "IB1: de 5 mm a menos de 2 cm",
-          "cat": "A",
-          "dica": "Restrito ao colo.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
-        },
-        {
-          "texto": "IB2: de 2 a menos de 4 cm",
-          "cat": "A",
-          "dica": "Restrito ao colo.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
-        },
-        {
-          "texto": "IB3: 4 cm ou mais, restrito ao colo",
-          "cat": "A",
-          "dica": "Restrito ao colo.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
-        },
-        {
-          "texto": "Invade os 2/3 superiores da vagina, sem paramétrio",
+          "texto": "Invasão do estroma de 3 mm a menos de 5 mm",
           "cat": "B",
-          "dica": "IIA.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+          "dica": "IA2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "texto": "Infiltra o paramétrio, sem chegar à parede pélvica",
+          "texto": "Invasão do estroma de exatamente 3 mm",
           "cat": "B",
-          "dica": "IIB.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+          "dica": "IA2 começa em 3 mm (≥ 3 mm).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "texto": "Invade o terço inferior da vagina, sem parede pélvica",
+          "texto": "Carcinoma visto só na histologia, com invasão de 4 mm",
+          "cat": "B",
+          "dica": "IA2: de 3 a menos de 5 mm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Invasão do estroma de 5 mm a menos de 2 cm",
           "cat": "C",
-          "dica": "IIIA.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+          "dica": "IB1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "texto": "Atinge a parede pélvica, ou causa hidronefrose ou rim não funcionante",
+          "texto": "Lesão de 1,5 cm restrita ao colo",
           "cat": "C",
-          "dica": "IIIB.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+          "dica": "IB1: de 5 mm a menos de 2 cm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "texto": "Metástase para linfonodos pélvicos ou para-aórticos, qualquer tamanho",
-          "cat": "C",
-          "dica": "IIIC1 pélvicos, IIIC2 para-aórticos.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
-        },
-        {
-          "texto": "Invade a mucosa da bexiga ou do reto",
+          "texto": "Carcinoma invasivo de 2 cm a menos de 4 cm, restrito ao colo",
           "cat": "D",
-          "dica": "IVA.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+          "dica": "IB2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "texto": "Metástase à distância",
+          "texto": "Tumor de exatamente 2 cm restrito ao colo",
           "cat": "D",
-          "dica": "IVB.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+          "dica": "IB2 começa em 2 cm (≥ 2 cm).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Tumor de 3 cm restrito ao colo",
+          "cat": "D",
+          "dica": "IB2: de 2 a menos de 4 cm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Carcinoma invasivo de 4 cm ou mais, restrito ao colo",
+          "cat": "E",
+          "dica": "IB3.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
+        },
+        {
+          "texto": "Tumor de exatamente 4 cm restrito ao colo",
+          "cat": "E",
+          "dica": "IB3 começa em 4 cm (≥ 4 cm).",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         }
       ],
       "quiz": [
@@ -1769,22 +1770,22 @@
       ],
       "forca": [
         {
-          "palavra": "Paramétrio",
-          "dica": "Estrutura cuja infiltração define o estádio IIB",
-          "explicacao": "Sem atingir a parede pélvica.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+          "palavra": "Estroma",
+          "dica": "Tecido cuja profundidade de invasão separa IA1 de IA2",
+          "explicacao": "IA1 < 3 mm; IA2 de 3 a < 5 mm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "palavra": "Hidronefrose",
-          "dica": "Achado renal que classifica o tumor como IIIB",
-          "explicacao": "Ou rim não funcionante.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+          "palavra": "Pré-clínico",
+          "dica": "Carcinoma IA, com diagnóstico só histológico",
+          "explicacao": "O IB já inclui lesões clínicas.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         },
         {
-          "palavra": "Para-aórticos",
-          "dica": "Linfonodos cujo acometimento define IIIC2",
-          "explicacao": "Os pélvicos definem IIIC1.",
-          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+          "palavra": "Restrito ao colo",
+          "dica": "Situação que define todo o estádio I",
+          "explicacao": "Passou do colo, já é estádio II ou mais.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         }
       ]
     },
@@ -2211,6 +2212,289 @@
           "dica": "Cirurgia da NIV extensa, superficial na jovem e simples na idosa",
           "explicacao": "Superficial com margem de 1 a 1,5 cm na jovem multifocal.",
           "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 12"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Estadiamento FIGO: estádios II e III exatos (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "IIA1",
+        "B": "IIA2",
+        "C": "IIB",
+        "D": "IIIA",
+        "E": "IIIB"
+      },
+      "itens": [
+        {
+          "texto": "Envolve os 2/3 superiores da vagina, sem paramétrio, lesão visível menor que 4 cm",
+          "cat": "A",
+          "dica": "IIA1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Tumor de 3 cm que atinge o terço superior da vagina, paramétrios livres",
+          "cat": "A",
+          "dica": "IIA1: menor que 4 cm, sem paramétrio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Envolve os 2/3 superiores da vagina, sem paramétrio, lesão visível de 4 cm ou mais",
+          "cat": "B",
+          "dica": "IIA2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Tumor de 5 cm que atinge o terço superior da vagina, paramétrios livres",
+          "cat": "B",
+          "dica": "IIA2: 4 cm ou mais, sem paramétrio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Infiltra o paramétrio, sem atingir a parede pélvica",
+          "cat": "C",
+          "dica": "IIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Paramétrio infiltrado, vagina só no terço superior, parede pélvica livre",
+          "cat": "C",
+          "dica": "IIB: o paramétrio pesa mais que a vagina superior.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Invade o terço inferior da vagina, sem atingir a parede pélvica",
+          "cat": "D",
+          "dica": "IIIA.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Tumor que chega ao terço inferior da vagina, paramétrios livres",
+          "cat": "D",
+          "dica": "IIIA.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Extensão à parede pélvica",
+          "cat": "E",
+          "dica": "IIIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Hidronefrose sem outra causa conhecida",
+          "cat": "E",
+          "dica": "IIIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Rim não funcionante pelo tumor",
+          "cat": "E",
+          "dica": "IIIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tumor visível de 4,5 cm que atinge o terço superior da vagina, sem paramétrio. Estádio:",
+          "opcoes": [
+            "IB3",
+            "IIA1",
+            "IIB",
+            "IIA2"
+          ],
+          "correta": 3,
+          "explicacao": "IIA: 2/3 superiores da vagina sem paramétrio. IIA1 < 4 cm; IIA2 ≥ 4 cm.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "pergunta": "Infiltração do paramétrio que chega à parede pélvica. Estádio:",
+          "opcoes": [
+            "IIB",
+            "IIIB",
+            "IIIA",
+            "IVA"
+          ],
+          "correta": 1,
+          "explicacao": "Paramétrio sem parede = IIB; chegou à parede pélvica = IIIB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "pergunta": "Tumor que invade o terço inferior da vagina, sem atingir a parede pélvica. Estádio:",
+          "opcoes": [
+            "IIIA",
+            "IIA2",
+            "IIB",
+            "IIIB"
+          ],
+          "correta": 0,
+          "explicacao": "Terço inferior da vagina sem parede pélvica = IIIA.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "pergunta": "O que diferencia o IIA1 do IIA2?",
+          "opcoes": [
+            "Invasão do paramétrio",
+            "Acometimento linfonodal",
+            "Tamanho da lesão (4 cm)",
+            "Terço inferior da vagina"
+          ],
+          "correta": 2,
+          "explicacao": "IIA1: lesão visível < 4 cm; IIA2: ≥ 4 cm. Nos dois, sem paramétrio.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Paramétrio",
+          "dica": "Estrutura cuja infiltração define o estádio IIB",
+          "explicacao": "Sem atingir a parede pélvica.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "palavra": "Hidronefrose",
+          "dica": "Achado renal que classifica o tumor como IIIB",
+          "explicacao": "Ou rim não funcionante, se não houver outra causa.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "palavra": "Parede pélvica",
+          "dica": "Estrutura que, atingida pelo tumor, define o IIIB",
+          "explicacao": "O IIB infiltra o paramétrio sem chegar até ela.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Estadiamento FIGO: estádios IIIC e IV exatos (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "IIIC1",
+        "B": "IIIC2",
+        "C": "IVA",
+        "D": "IVB"
+      },
+      "itens": [
+        {
+          "texto": "Metástase para linfonodos pélvicos",
+          "cat": "A",
+          "dica": "IIIC1, independentemente do tamanho do tumor.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Tumor de 1,5 cm restrito ao colo, com linfonodo pélvico comprometido",
+          "cat": "A",
+          "dica": "IIIC1: o linfonodo define o estádio, qualquer que seja o tamanho.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Metástase para linfonodos para-aórticos",
+          "cat": "B",
+          "dica": "IIIC2.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Tumor pequeno restrito ao colo, com linfonodo para-aórtico comprometido",
+          "cat": "B",
+          "dica": "IIIC2, independentemente do tamanho do tumor.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "texto": "Invade a mucosa da bexiga",
+          "cat": "C",
+          "dica": "IVA: locorregional.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "Invade a mucosa do reto",
+          "cat": "C",
+          "dica": "IVA: locorregional.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "Metástase à distância",
+          "cat": "D",
+          "dica": "IVB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "Metástase pulmonar",
+          "cat": "D",
+          "dica": "IVB: metástase à distância.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "texto": "Metástase hepática",
+          "cat": "D",
+          "dica": "IVB: metástase à distância.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tumor de 1 cm restrito ao colo com linfonodo pélvico positivo. Estádio:",
+          "opcoes": [
+            "IB1",
+            "IIIC1",
+            "IIIC2",
+            "IVB"
+          ],
+          "correta": 1,
+          "explicacao": "Linfonodo pélvico = IIIC1, independentemente do tamanho do tumor.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "pergunta": "Tumor que invade a mucosa da bexiga, sem metástase à distância. Estádio:",
+          "opcoes": [
+            "IIIB",
+            "IVB",
+            "IIIC1",
+            "IVA"
+          ],
+          "correta": 3,
+          "explicacao": "Mucosa da bexiga ou do reto = IVA.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "pergunta": "Câncer de colo com metástase pulmonar. Estádio:",
+          "opcoes": [
+            "IVB",
+            "IVA",
+            "IIIC2",
+            "IIIB"
+          ],
+          "correta": 0,
+          "explicacao": "Metástase à distância = IVB.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "pergunta": "O acometimento de linfonodos define o IIIC independentemente de:",
+          "opcoes": [
+            "Tipo histológico",
+            "Tamanho do tumor",
+            "Idade",
+            "Sintomas"
+          ],
+          "correta": 1,
+          "explicacao": "IIIC: linfonodos pélvicos ou para-aórticos, independente do tamanho do tumor.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        }
+      ],
+      "forca": [
+        {
+          "palavra": "Para-aórticos",
+          "dica": "Linfonodos cujo acometimento define IIIC2",
+          "explicacao": "Os pélvicos definem IIIC1.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 10"
+        },
+        {
+          "palavra": "Mucosa",
+          "dica": "Camada da bexiga ou do reto cuja invasão define o IVA",
+          "explicacao": "Invasão locorregional.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 11"
+        },
+        {
+          "palavra": "Metástase",
+          "dica": "Disseminação para órgãos distantes, que define o IVB",
+          "explicacao": "Sítio mais comum: linfonodos, depois pulmão e fígado.",
+          "fonte": "PDF 'REVISAO - RESUMO UNIFICADO GO (Neoplasias 1 - Colo uterino)' · pág. 9"
         }
       ]
     }

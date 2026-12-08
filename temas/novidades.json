@@ -2,6 +2,12 @@
   {
     "data": "2026-12-08",
     "area": "ginecologia_obstetricia",
+    "titulo": "Ajuste: estadiamento FIGO com o subestádio exato",
+    "texto": "No tema Câncer de Colo Uterino, o estadiamento virou 3 blocos (estádio I; estádios II e III; IIIC e IV). Agora você escolhe o subestádio exato (IA1, IB2, IIA1, IIIC2, IVA...), como cai na prova."
+  },
+  {
+    "data": "2026-12-08",
+    "area": "ginecologia_obstetricia",
     "titulo": "Novo tema: Rastreio do Colo Uterino Parte II (MS 2026)",
     "texto": "10 blocos sobre a conduta após DNA-HPV positivo (Portaria 105/2026): conceitos, achados colposcópicos IFCPC, colposcopia normal ou com achados menores, achados maiores, doença glandular, tipos de excisão, teste de cura, gestante, HIV e boas práticas."
   },
