@@ -1,5 +1,10 @@
 [
   {
+    "data": "2026-12-09",
+    "titulo": "Nova página: Correção de simulados",
+    "texto": "Card novo na tela inicial (tecla S) com as questões que você errou em cada simulado, separadas por grande área. Primeiro: Simulado Autoral SES-PE Novembro, 28 questões em 41 blocos. Cirurgia: Goldman, dumping, trauma de bexiga, DRGE refratária, hematúria, hemorroida e estenose do sleeve. GO: TPP, ameaça de aborto, rastreio de pré-eclâmpsia, CIUR (ISUOG e Barcelona), Robson, corrimentos, úlceras genitais, infertilidade, adenomiose e endometriose. Pediatria: bradicardia (PALS), teste do coraçãozinho, epiglotite e vacinas aos 12 meses. Saúde Coletiva: odds ratio, morte materna, Era Vargas e atributos da APS."
+  },
+  {
     "data": "2026-12-08",
     "area": "ginecologia_obstetricia",
     "titulo": "Ajuste: estadiamento FIGO com o subestádio exato",

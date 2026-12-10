@@ -1,0 +1,304 @@
+{
+  "titulo": "Simulado Autoral SES-PE Novembro - Cirurgia Geral (correção)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Q22 · Índice de Goldman: quanto vale cada item",
+      "categorias": {"A": "11 pontos", "B": "10 pontos", "C": "7 pontos", "D": "5 pontos", "E": "3 pontos"},
+      "itens": [
+        {"texto": "B3 na ausculta", "cat": "A", "dica": "B3 ou turgência jugular (IC descompensada) é o item que mais pontua: 11.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Turgência jugular", "cat": "A", "dica": "Mesmo peso da B3: insuficiência cardíaca descompensada, 11 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "IAM nos últimos 6 meses", "cat": "B", "dica": "Vale 10, um ponto a menos que B3/turgência jugular. Foi o erro da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Ritmo não sinusal no ECG", "cat": "C", "dica": "Arritmia atrial: 7 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Extrassístoles atriais no ECG", "cat": "C", "dica": "Entra junto com o ritmo não sinusal: 7 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Mais de 5 extrassístoles ventriculares por minuto", "cat": "C", "dica": "Arritmia ventricular: também 7 pontos (7 + 7).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Idade acima de 70 anos", "cat": "D", "dica": "\"Velho\" vale 5.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Estenose aórtica importante", "cat": "E", "dica": "\"O resto vale 3\": estenose aórtica é 3.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Cirurgia intraperitoneal, intratorácica ou de aorta", "cat": "E", "dica": "Cirurgia grande: 3 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "PaO2 abaixo de 60 ou PaCO2 acima de 50 mmHg", "cat": "E", "dica": "Critério de estado geral ruim: 3 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Potássio abaixo de 3 ou bicarbonato abaixo de 20", "cat": "E", "dica": "Critério de estado geral ruim: 3 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Ureia/BUN acima de 50 ou creatinina acima de 3", "cat": "E", "dica": "Critério de estado geral ruim: 3 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Paciente acamado por causa não cardíaca", "cat": "E", "dica": "Critério de estado geral ruim: 3 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "quiz": [
+        {"pergunta": "No índice de Goldman, qual item tem a maior pontuação?", "opcoes": ["B3 ou turgência jugular", "Idade acima de 70 anos", "IAM nos últimos 6 meses", "Cirurgia de emergência"], "correta": 0, "explicacao": "B3/turgência jugular vale 11; IAM < 6 meses vale 10; idade > 70 vale 5; emergência vale 4.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Quanto vale a cirurgia de emergência no índice de Goldman?", "opcoes": ["7 pontos", "3 pontos", "5 pontos", "4 pontos"], "correta": 3, "explicacao": "Ordem: 11 (falha), 10 (infarto), 7 + 7 (arritmia), 5 (velho), 4 (urgente) e o resto vale 3.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual achado NÃO faz parte do critério \"estado geral ruim\" de Goldman?", "opcoes": ["TGO alterada ou hepatopatia crônica", "Potássio abaixo de 3", "Diabetes em uso de insulina", "Paciente acamado por causa não cardíaca"], "correta": 2, "explicacao": "Diabetes em uso de insulina é item do índice de Lee (RCRI), não de Goldman.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual a pontuação máxima do índice de Goldman, com seus 9 itens?", "opcoes": ["26 pontos", "53 pontos", "45 pontos", "6 pontos"], "correta": 1, "explicacao": "São 9 itens e no máximo 53 pontos. 26 é o corte da classe IV; 6 é o total do índice de Lee.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "forca": [
+        {"palavra": "Turgência jugular", "dica": "Achado de IC descompensada que vale 11 pontos, junto com a B3", "explicacao": "Com a B3, é o item de maior peso do Goldman (11).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Estado geral ruim", "dica": "Agrupa PaO2, potássio, creatinina, hepatopatia e paciente acamado (3 pontos)", "explicacao": "Qualquer um dos critérios já conta 3 pontos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Estenose aórtica", "dica": "Valvopatia importante que soma 3 pontos", "explicacao": "\"O resto vale 3\": estenose aórtica, cirurgia grande e estado geral ruim.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ]
+    },
+    {
+      "titulo": "Q22 · Índice de Goldman: classes e risco",
+      "categorias": {"A": "Classe I", "B": "Classe II", "C": "Classe III", "D": "Classe IV"},
+      "itens": [
+        {"texto": "0 a 5 pontos", "cat": "A", "dica": "Corte das classes: 5, 12, 25. Até 5 é I.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "6 a 12 pontos", "cat": "B", "dica": "Até 12 é II.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "13 a 25 pontos", "cat": "C", "dica": "Até 25 é III.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "26 pontos ou mais", "cat": "D", "dica": "26 ou mais é IV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Complicações cardíacas graves em 0,7%", "cat": "A", "dica": "Classe I: 0,7%.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Complicações cardíacas graves em 5%", "cat": "B", "dica": "Classe II: 5%.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Complicações cardíacas graves em 11%", "cat": "C", "dica": "Classe III: 11%.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Complicações cardíacas graves em 22%", "cat": "D", "dica": "Classe IV: 22% e a maior mortalidade cardíaca.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Maior mortalidade cardíaca", "cat": "D", "dica": "A classe IV tem 22% de complicações graves e a maior mortalidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Idoso de 75 anos em cirurgia de emergência, sem outros achados", "cat": "B", "dica": "5 (idade) + 4 (emergência) = 9 pontos: classe II.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Paciente com B3, acima de 70 anos, em cirurgia intraperitoneal", "cat": "C", "dica": "11 + 5 + 3 = 19 pontos: classe III.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Paciente com B3, IAM há 3 meses e mais de 5 extrassístoles ventriculares por minuto", "cat": "D", "dica": "11 + 10 + 7 = 28 pontos: classe IV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente de 72 anos, com IAM há 4 meses, vai a cirurgia eletiva extraperitoneal. Qual a classe de Goldman?", "opcoes": ["Classe III", "Classe II", "Classe IV", "Classe I"], "correta": 0, "explicacao": "Idade > 70 (5) + IAM < 6 meses (10) = 15 pontos. De 13 a 25 é classe III.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual o risco de complicações cardíacas graves na classe IV de Goldman?", "opcoes": ["11%", "0,7%", "5%", "22%"], "correta": 3, "explicacao": "Classe IV (26 ou mais pontos): 22%, com a maior mortalidade cardíaca.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Quais são os cortes de pontuação entre as classes de Goldman?", "opcoes": ["4, 10 e 20", "3, 7 e 11", "5, 12 e 25", "10, 20 e 30"], "correta": 2, "explicacao": "Até 5 é I; até 12 é II; até 25 é III; 26 ou mais é IV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual item faz parte do índice de Lee (RCRI), e não do Goldman?", "opcoes": ["Idade acima de 70 anos", "Creatinina acima de 2", "Estenose aórtica importante", "Ritmo não sinusal"], "correta": 1, "explicacao": "Lee: cirurgia de alto risco, cardiopatia isquêmica, IC, AVC/AIT, diabetes em uso de insulina e creatinina > 2, 1 ponto cada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "forca": [
+        {"palavra": "Lee", "dica": "Índice com 6 itens de 1 ponto, o mais usado hoje na prática", "explicacao": "Índice de Lee (RCRI): cirurgia de alto risco, isquemia, IC, AVC/AIT, insulina e creatinina > 2.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Classe IV", "dica": "Faixa de 26 pontos ou mais, com 22% de complicações graves", "explicacao": "A classe de maior risco do Goldman.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Insulina", "dica": "No escore mais usado hoje, o diabetes só pontua se o paciente usar este remédio", "explicacao": "Diabetes em uso de insulina é um dos 6 itens do índice de Lee.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ]
+    },
+    {
+      "titulo": "Q26 · Síndrome de dumping: precoce x tardio",
+      "categorias": {"P": "Dumping precoce", "T": "Dumping tardio"},
+      "itens": [
+        {"texto": "Sintomas de 15 a 30 minutos após a refeição", "cat": "P", "dica": "Precoce = pouco tempo, até 30 minutos. Foi o erro da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Sintomas de 1 a 3 horas após a refeição", "cat": "T", "dica": "O intervalo de 1 a 3 horas é do tardio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Alimento hiperosmolar chega rápido ao delgado e puxa água para a luz", "cat": "P", "dica": "Mecanismo osmótico: \"Precoce = Pressão osmótica\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Hipovolemia relativa", "cat": "P", "dica": "A água puxada para a luz intestinal gera hipovolemia relativa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Carboidrato absorvido rápido, hiperglicemia e pico de insulina", "cat": "T", "dica": "Mecanismo insulínico: o pico de insulina derruba a glicose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Hipoglicemia de rebote", "cat": "T", "dica": "\"Tardio = Tombo de glicose\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Cólica, distensão e diarreia", "cat": "P", "dica": "Sintomas gastrointestinais são do precoce.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Sintomas gastrointestinais com sudorese, palpitação e rubor", "cat": "P", "dica": "Gastrointestinais + vasomotores = precoce.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Tremor, sudorese, confusão e fraqueza", "cat": "T", "dica": "Sintomas de hipoglicemia = tardio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "É a forma mais comum", "cat": "P", "dica": "O precoce é mais comum que o tardio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Acarbose como opção de tratamento", "cat": "T", "dica": "Acarbose entra no dumping tardio, depois da dieta.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente pós-gastrectomia tem cólica, diarreia, palpitação e rubor 20 minutos após comer. Qual o mecanismo?", "opcoes": ["Alimento hiperosmolar puxando água para a luz do delgado", "Pico de insulina com hipoglicemia", "Obstrução da alça aferente", "Deficiência de vitamina B12"], "correta": 0, "explicacao": "Até 30 minutos, com sintomas gastrointestinais e vasomotores: dumping precoce, mecanismo osmótico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual a causa da síndrome de dumping?", "opcoes": ["Refluxo biliar", "Supercrescimento bacteriano na alça cega", "Estenose da anastomose", "Perda da função do piloro, com esvaziamento gástrico rápido"], "correta": 3, "explicacao": "O piloro deixa de segurar o alimento, e o esvaziamento fica rápido.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Em qual cirurgia o dumping é mais frequente?", "opcoes": ["Billroth I", "Gastrectomia vertical (sleeve)", "Billroth II", "Fundoplicatura"], "correta": 2, "explicacao": "Billroth II > Billroth I. Na bariátrica, bypass > sleeve, porque o sleeve preserva o piloro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual a ordem do tratamento do dumping?", "opcoes": ["Octreotida, acarbose, dieta e cirurgia", "Dieta, acarbose, octreotida e cirurgia", "Acarbose, dieta, cirurgia e octreotida", "Cirurgia, dieta, acarbose e octreotida"], "correta": 1, "explicacao": "Dieta resolve a maioria; acarbose no tardio; octreotida nos refratários; cirurgia (conversão para Y de Roux) é rara.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual orientação de dieta faz parte do tratamento do dumping?", "opcoes": ["Separar os líquidos dos sólidos, tomando o líquido 30 minutos depois", "Tomar os líquidos junto com a refeição", "Refeições grandes e espaçadas", "Aumentar o carboidrato simples"], "correta": 0, "explicacao": "Refeições pequenas e frequentes, cortar carboidrato simples, líquido longe da comida, mais fibra e proteína, deitar após comer.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "forca": [
+        {"palavra": "Piloro", "dica": "Estrutura cuja perda de função acelera o esvaziamento gástrico", "explicacao": "Sem ele, o alimento chega rápido ao delgado: é a causa do dumping.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Octreotida", "dica": "Opção para os casos refratários à dieta", "explicacao": "Terceiro degrau, depois da dieta e da acarbose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Hipoglicemia", "dica": "O que o pico de insulina provoca no dumping tardio", "explicacao": "Tardio = tombo de glicose, de rebote.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ]
+    },
+    {
+      "titulo": "Q28 · Trauma de bexiga: intraperitoneal x extraperitoneal",
+      "categorias": {"I": "Intraperitoneal", "E": "Extraperitoneal"},
+      "itens": [
+        {"texto": "Impacto direto na bexiga cheia", "cat": "I", "dica": "\"Bexiga cheia + soco = domo rompe = intraperitoneal\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Rotura do domo vesical", "cat": "I", "dica": "O domo é a parte que rompe no impacto com a bexiga cheia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Fratura de pelve, por fragmento ósseo ou cisalhamento", "cat": "E", "dica": "\"Pelve quebrada = extraperitoneal\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "É o tipo mais comum (cerca de 60%)", "cat": "E", "dica": "A extraperitoneal é a mais comum.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Na cistografia, o contraste contorna as alças", "cat": "I", "dica": "O contraste vai para a cavidade peritoneal e desenha as alças.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Na cistografia, contraste em \"chama de vela\" ao redor da bexiga, na pelve", "cat": "E", "dica": "Contraste fica na pelve, em volta da bexiga.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Ureia e creatinina sobem", "cat": "I", "dica": "O peritônio reabsorve a urina que vazou.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Urina livre no peritônio que, sem tratamento, leva a peritonite e sepse", "cat": "I", "dica": "Essa era a alternativa verdadeira que foi marcada como falsa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Tratamento habitual com sonda vesical por 2 a 3 semanas", "cat": "E", "dica": "Extraperitoneal simples: sonda e cistografia antes de retirar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Tratamento cirúrgico (sutura) como regra", "cat": "I", "dica": "Intraperitoneal = opera.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual o volume mínimo de contraste na cistografia retrógrada do adulto?", "opcoes": ["100 mL", "50 mL", "200 mL", "300 mL"], "correta": 3, "explicacao": "No mínimo 300 a 350 mL. A alternativa com 100 mL era a incorreta da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Por que a cistografia precisa de imagem após o esvaziamento da bexiga?", "opcoes": ["Para medir o resíduo pós-miccional", "Para avaliar a uretra", "Porque o extravasamento posterior pode ficar escondido atrás da bexiga cheia", "Para afastar refluxo vesicoureteral"], "correta": 2, "explicacao": "A bexiga cheia pode esconder o contraste que vazou por trás dela.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Paciente com bexiga cheia leva um soco no abdome. Cistografia mostra contraste contornando alças. Qual a conduta?", "opcoes": ["Sonda vesical por 2 a 3 semanas", "Cirurgia com sutura da bexiga", "Observação clínica", "Cistostomia percutânea isolada"], "correta": 1, "explicacao": "Domo rompido, lesão intraperitoneal: tratamento cirúrgico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Qual achado laboratorial sugere lesão intraperitoneal de bexiga?", "opcoes": ["Ureia e creatinina elevadas", "Hiponatremia isolada", "Leucocitose acima de 20 mil", "Amilase elevada"], "correta": 0, "explicacao": "O peritônio reabsorve a urina, e ureia e creatinina sobem.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "forca": [
+        {"palavra": "Chama de vela", "dica": "Imagem do contraste em volta da bexiga, na pelve, na lesão mais comum", "explicacao": "Padrão da lesão extraperitoneal na cistografia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Domo", "dica": "Parte da bexiga que rompe no impacto com ela cheia", "explicacao": "Rotura do domo = intraperitoneal = opera.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"palavra": "Cistografia", "dica": "Exame indicado na hematúria macroscópica com fratura de pelve", "explicacao": "Retrógrada ou por TC, com 300 mL e imagem pós-esvaziamento.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ]
+    },
+    {
+      "titulo": "Q28 · Trauma de bexiga: conduta",
+      "categorias": {"A": "Cistografia", "B": "Uretrografia antes da sonda", "C": "Cirurgia", "D": "Sonda vesical por 2 a 3 semanas"},
+      "itens": [
+        {"texto": "Hematúria macroscópica com fratura de pelve", "cat": "A", "dica": "Hematúria macroscópica + fratura de pelve = cistografia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Sangue no meato uretral, antes de passar a sonda", "cat": "B", "dica": "Pode haver lesão de uretra: uretrografia primeiro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Lesão intraperitoneal", "cat": "C", "dica": "Intraperitoneal = sutura cirúrgica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Lesão extraperitoneal sem complicadores", "cat": "D", "dica": "Sonda por 2 a 3 semanas e cistografia antes de retirar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"texto": "Lesão extraperitoneal com lesão do colo vesical", "cat": "C", "dica": "Lesão do colo vesical leva a extraperitoneal para a cirurgia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Lesão extraperitoneal com fragmento ósseo dentro da bexiga", "cat": "C", "dica": "Fragmento ósseo na bexiga é indicação cirúrgica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Lesão extraperitoneal com lesão associada de reto ou vagina", "cat": "C", "dica": "Lesão associada de reto ou vagina: cirurgia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Lesão extraperitoneal em paciente que já vai à laparotomia ou à fixação da pelve", "cat": "C", "dica": "Se já vai operar por outro motivo, aproveita e sutura.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Antes de retirar a sonda, na lesão extraperitoneal", "cat": "A", "dica": "Faz nova cistografia antes de tirar a sonda.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ],
+      "quiz": [
+        {"pergunta": "Politraumatizado com fratura de pelve tem sangue no meato uretral. Qual o próximo passo?", "opcoes": ["Passar sonda vesical de demora", "Cistografia retrógrada", "Cistostomia de rotina", "Uretrografia retrógrada"], "correta": 3, "explicacao": "Sangue no meato: uretrografia antes da sonda, porque pode haver lesão de uretra.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual situação NÃO leva a lesão extraperitoneal de bexiga para a cirurgia?", "opcoes": ["Fragmento ósseo dentro da bexiga", "Lesão do colo vesical", "Hematúria macroscópica isolada", "Lesão associada de reto"], "correta": 2, "explicacao": "Hematúria é o sinal que pede cistografia; as outras são indicações cirúrgicas da extraperitoneal.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Lesão extraperitoneal simples de bexiga: como é o tratamento?", "opcoes": ["Sutura por laparotomia", "Sonda vesical por 2 a 3 semanas e cistografia antes de retirar", "Sonda por 48 horas", "Cistostomia definitiva"], "correta": 1, "explicacao": "\"Pelve quebrada = extraperitoneal = sonda\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"},
+        {"pergunta": "Paciente com lesão extraperitoneal de bexiga vai à laparotomia por lesão de baço. O que fazer com a bexiga?", "opcoes": ["Suturar a bexiga na mesma cirurgia", "Manter só a sonda vesical", "Fazer cistografia no pós-operatório e decidir", "Nada, a lesão fecha sozinha"], "correta": 0, "explicacao": "Se o paciente já vai à cirurgia por outro motivo, a lesão extraperitoneal é suturada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "forca": [
+        {"palavra": "Uretrografia", "dica": "Exame que vem antes da sonda quando há sangue no meato", "explicacao": "Afasta lesão de uretra antes de passar a sonda.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Colo vesical", "dica": "Local de lesão que leva a extraperitoneal para a cirurgia", "explicacao": "Indicação cirúrgica da lesão extraperitoneal.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Sonda vesical", "dica": "Tratamento da extraperitoneal simples, por 2 a 3 semanas", "explicacao": "Retirada só depois de cistografia de controle.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 1"}
+      ]
+    },
+    {
+      "titulo": "Q30 · DRGE: quando a endoscopia já confirma",
+      "categorias": {"A": "Confirmada pela endoscopia (sem pHmetria para diagnóstico)", "B": "pHmetria sem IBP", "C": "ImpedanciopHmetria com IBP"},
+      "itens": [
+        {"texto": "Esofagite Los Angeles B", "cat": "A", "dica": "Lyon: LA B, C ou D confirmam DRGE.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Esofagite Los Angeles C", "cat": "A", "dica": "Prova definitiva de DRGE. Era o caso da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Esofagite Los Angeles D", "cat": "A", "dica": "Esofagite grave já confirma o diagnóstico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Esôfago de Barrett", "cat": "A", "dica": "Barrett confirma DRGE pela endoscopia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Estenose péptica", "cat": "A", "dica": "Estenose péptica confirma DRGE pela endoscopia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Sintomas típicos com endoscopia normal", "cat": "B", "dica": "Para confirmar DRGE, a pHmetria é feita sem IBP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Endoscopia duvidosa", "cat": "B", "dica": "Sem IBP, para confirmar o diagnóstico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "DRGE já confirmada, querendo entender por que não responde ao tratamento", "cat": "C", "dica": "Com IBP: estuda a refratariedade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente com esofagite Los Angeles C persiste com sintomas apesar de IBP. Qual atitude está errada?", "opcoes": ["Manter o tratamento da esofagite", "Confirmar adesão e horário do IBP", "Considerar vonoprazana", "Suspender o IBP para fazer pHmetria diagnóstica"], "correta": 3, "explicacao": "A DRGE já está provada pela endoscopia. Suspender o remédio numa esofagite grave só piora o paciente.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Pelo consenso de Lyon, qual achado endoscópico NÃO confirma DRGE sozinho?", "opcoes": ["Esofagite Los Angeles C", "Esôfago de Barrett", "Endoscopia normal com sintomas típicos", "Estenose péptica"], "correta": 2, "explicacao": "Confirmam: LA B, C ou D, Barrett e estenose péptica. Endoscopia normal pede pHmetria sem IBP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Quando a pHmetria é feita em uso de IBP?", "opcoes": ["Para confirmar DRGE com endoscopia normal", "Para entender a refratariedade quando a DRGE já está confirmada", "Antes de toda endoscopia", "Nunca"], "correta": 1, "explicacao": "Com IBP (impedanciopHmetria): DRGE confirmada, investigando refratariedade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "O que define DRGE refratária ao IBP?", "opcoes": ["Sintomas apesar de IBP em dose dobrada por 8 a 12 semanas, com adesão e horário corretos", "Sintomas após 2 semanas de IBP em dose padrão", "Qualquer sintoma noturno", "Esofagite LA A"], "correta": 0, "explicacao": "Dose dobrada por 8 a 12 semanas, tomado 30 a 60 minutos antes das refeições.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "forca": [
+        {"palavra": "Lyon", "dica": "Consenso que lista os achados endoscópicos que confirmam DRGE", "explicacao": "LA B, C ou D, Barrett e estenose péptica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Barrett", "dica": "Achado endoscópico que confirma DRGE, junto com a estenose péptica", "explicacao": "Dispensa pHmetria para o diagnóstico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "pHmetria", "dica": "Exame feito sem IBP para confirmar DRGE com endoscopia normal", "explicacao": "Com IBP, vira impedanciopHmetria para estudar refratariedade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ]
+    },
+    {
+      "titulo": "Q30 · DRGE refratária: vonoprazana",
+      "categorias": {"V": "Vonoprazana", "I": "IBP", "N": "Não fazer na refratária"},
+      "itens": [
+        {"texto": "Bloqueador ácido competitivo do potássio", "cat": "V", "dica": "É a classe da vonoprazana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Não depende de ácido nem do horário da refeição para agir", "cat": "V", "dica": "Vantagem sobre o IBP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Supressão ácida mais rápida, mais potente e mais duradoura", "cat": "V", "dica": "Por isso é o próximo passo quando o IBP falha.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Benefício maior nas esofagites graves (C e D)", "cat": "V", "dica": "Esofagite grave refratária: vonoprazana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Precisa ser tomado 30 a 60 minutos antes das refeições", "cat": "I", "dica": "Horário errado do IBP é causa de falsa refratariedade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Dobrar a dose por 8 a 12 semanas antes de chamar de refratário", "cat": "I", "dica": "Critério de refratariedade ao IBP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Os melhores candidatos à cirurgia são os que respondem a ele", "cat": "I", "dica": "Cirurgia é para quem responde ao IBP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Domperidona (procinético)", "cat": "N", "dica": "Sem benefício comprovado na DRGE.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Trocar o IBP por bloqueador H2", "cat": "N", "dica": "Bloqueador H2 é mais fraco: seria um retrocesso.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Cirurgia antirrefluxo imediata", "cat": "N", "dica": "Quem não responde ao IBP não é o melhor candidato.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Suspender o IBP para fazer pHmetria diagnóstica", "cat": "N", "dica": "A endoscopia já confirmou a DRGE.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "quiz": [
+        {"pergunta": "Esofagite Los Angeles C sem melhora após IBP em dose dobrada por 12 semanas, com boa adesão. Qual o próximo passo?", "opcoes": ["Associar domperidona", "Trocar por ranitidina", "Fundoplicatura imediata", "Vonoprazana"], "correta": 3, "explicacao": "IBP falhou na esofagite grave: vonoprazana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual a vantagem da vonoprazana sobre o IBP?", "opcoes": ["Tem efeito procinético", "É um bloqueador H2 de nova geração", "Age sem depender do ácido nem do horário da refeição", "Só funciona em esofagite leve"], "correta": 2, "explicacao": "Bloqueador ácido competitivo do potássio: supressão mais rápida, potente e duradoura.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Por que a cirurgia antirrefluxo não é a resposta para quem não respondeu ao IBP?", "opcoes": ["Porque a cirurgia é contraindicada em esofagite", "Porque os melhores candidatos à cirurgia são os que respondem ao IBP", "Porque a cirurgia só é feita depois dos 60 anos", "Porque a vonoprazana tem que ser usada por 5 anos antes"], "correta": 1, "explicacao": "Cirurgia é para quem responde ao IBP, não para quem não responde.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual conduta é um retrocesso na DRGE erosiva refratária?", "opcoes": ["Trocar o IBP por bloqueador H2", "Conferir horário de tomada do IBP", "Usar vonoprazana", "Manter o tratamento da esofagite"], "correta": 0, "explicacao": "O bloqueador H2 é mais fraco que o IBP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "forca": [
+        {"palavra": "Vonoprazana", "dica": "Próximo passo quando o IBP falha na esofagite grave", "explicacao": "Bloqueador ácido competitivo do potássio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Domperidona", "dica": "Procinético sem benefício comprovado na DRGE", "explicacao": "Não faz parte do tratamento da refratária.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Potássio", "dica": "Íon do nome da classe do bloqueador ácido competitivo", "explicacao": "Bloqueador ácido competitivo do potássio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ]
+    },
+    {
+      "titulo": "Q31 · Hematúria: glomerular x urológica",
+      "categorias": {"G": "Glomerular (nefrologia)", "U": "Urológica (urologia)"},
+      "itens": [
+        {"texto": "Hemácias dismórficas", "cat": "G", "dica": "Hemácia dismórfica = rim (nefro).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Cilindros hemáticos", "cat": "G", "dica": "Cilindro = origem glomerular.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Proteinúria", "cat": "G", "dica": "Proteinúria acompanha a hematúria glomerular.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Aumento da creatinina", "cat": "G", "dica": "Sinal de doença renal: nefrologia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Jovem com suspeita de nefropatia por IgA", "cat": "G", "dica": "Pensar em nefropatia por IgA no jovem.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Paciente com menos de 40 anos", "cat": "G", "dica": "Abaixo de 40 anos, maior chance de causa glomerular.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Hemácias de forma normal", "cat": "U", "dica": "Hemácia normal = via urinária (uro).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Coágulos na urina", "cat": "U", "dica": "Coágulo = via urinária.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Carcinoma urotelial de bexiga", "cat": "U", "dica": "O tumor que mais sangra.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Carcinoma de células renais", "cat": "U", "dica": "Segundo tumor que mais sangra, investigado pela urologia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Homem tabagista acima de 50 anos com hematúria macroscópica", "cat": "U", "dica": "Maior risco de câncer: investigação urológica completa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual achado aponta para hematúria glomerular?", "opcoes": ["Coágulos", "Hemácias de forma normal", "Dor lombar em cólica", "Cilindros hemáticos"], "correta": 3, "explicacao": "Hemácia dismórfica + cilindro = rim. Coágulo e hemácia normal = via urinária.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual o tumor que mais causa hematúria?", "opcoes": ["Carcinoma de próstata", "Tumor de Wilms", "Carcinoma urotelial de bexiga", "Carcinoma de células renais"], "correta": 2, "explicacao": "Carcinoma urotelial de bexiga é o principal; o de células renais vem depois.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual fator NÃO aumenta o risco de câncer na hematúria?", "opcoes": ["Tabagismo", "Idade abaixo de 40 anos", "Exposição ocupacional a corantes e borracha", "Hematúria macroscópica"], "correta": 1, "explicacao": "Risco maior: homem, acima de 40 a 50 anos, tabagista, exposição ocupacional, hematúria macroscópica. Abaixo de 40, pensa em glomerular.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual o exame de escolha na suspeita de cálculo ureteral?", "opcoes": ["TC sem contraste", "Urografia excretora", "Cistoscopia", "Ultrassonografia de vias urinárias"], "correta": 0, "explicacao": "TC sem contraste. Essa era a alternativa verdadeira que foi marcada como falsa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "forca": [
+        {"palavra": "Dismórficas", "dica": "Forma das hemácias que sugere origem no glomérulo", "explicacao": "Hemácia dismórfica + cilindro = nefrologia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Nefropatia por IgA", "dica": "Causa glomerular para lembrar no jovem com hematúria", "explicacao": "Hematúria glomerular no jovem.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Urotelial", "dica": "Tipo de carcinoma de bexiga que mais sangra", "explicacao": "Principal tumor causador de hematúria.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ]
+    },
+    {
+      "titulo": "Q31 · Hematúria: quando e como investigar",
+      "categorias": {"A": "Afastar causa transitória e repetir", "B": "Confirmar na microscopia do sedimento", "C": "Já indica avaliação", "D": "Cistoscopia + urotomografia", "E": "TC sem contraste"},
+      "itens": [
+        {"texto": "Hematúria durante a menstruação", "cat": "A", "dica": "Causa transitória: afastar antes de investigar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Hematúria após exercício intenso", "cat": "A", "dica": "Causa transitória.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Hematúria com infecção urinária", "cat": "A", "dica": "Tratar a ITU e repetir o exame.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Hematúria logo após trauma ou procedimento", "cat": "A", "dica": "Causa transitória.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Fita reagente positiva, como único achado", "cat": "B", "dica": "A fita sozinha não basta: confirmar no sedimento.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Um único exame com 3 ou mais hemácias por campo na microscopia", "cat": "C", "dica": "AUA 2020: um único exame confirmado já define e indica avaliação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Um episódio único de hematúria macroscópica", "cat": "D", "dica": "Mesmo uma vez: investigação urológica completa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Fumante que teve urina vermelha uma vez", "cat": "D", "dica": "\"Fumante + urina vermelha = cistoscopia + urotomografia\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Suspeita de cálculo ureteral", "cat": "E", "dica": "TC sem contraste é o exame de escolha.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "quiz": [
+        {"pergunta": "Pelas diretrizes atuais (AUA 2020), quantos exames com hematúria microscópica confirmada são necessários para indicar avaliação?", "opcoes": ["Dois exames", "Três exames seguidos", "Dois exames com intervalo de 6 meses", "Um único exame"], "correta": 3, "explicacao": "Um único exame com hematúria microscópica confirmada já define o quadro. Era a alternativa incorreta da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual o critério de hematúria microscópica?", "opcoes": ["Fita reagente positiva", "10 ou mais hemácias por campo", "3 ou mais hemácias por campo no sedimento", "Urina avermelhada"], "correta": 2, "explicacao": "A fita positiva precisa de confirmação na microscopia do sedimento (≥ 3 hemácias por campo), no mesmo exame.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Homem de 62 anos, tabagista, teve um episódio de urina vermelha. Qual a investigação?", "opcoes": ["Repetir urina em 6 meses", "Cistoscopia + urotomografia", "Só ultrassonografia", "Citologia urinária isolada"], "correta": 1, "explicacao": "Hematúria macroscópica, mesmo um único episódio: investigação urológica completa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Mulher com hematúria e quadro de cistite. Qual a conduta antes de investigar?", "opcoes": ["Tratar a infecção e repetir o exame", "Urotomografia", "Cistoscopia imediata", "Biópsia renal"], "correta": 0, "explicacao": "ITU é causa transitória: tratar e repetir.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "forca": [
+        {"palavra": "Cistoscopia", "dica": "Exame que, com a urotomografia, investiga a hematúria macroscópica", "explicacao": "Investigação urológica completa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Sedimento", "dica": "Onde a fita positiva precisa ser confirmada ao microscópio", "explicacao": "≥ 3 hemácias por campo no sedimento urinário.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Urotomografia", "dica": "Exame de imagem da investigação urológica completa da hematúria", "explicacao": "Junto com a cistoscopia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ]
+    },
+    {
+      "titulo": "Q36 · Doença hemorroidária: conduta",
+      "categorias": {"A": "Excisão do mamilo trombosado (anestesia local)", "B": "Conservador (banho de assento, analgesia, laxante e fibras)", "C": "Ligadura elástica", "D": "Hemorroidectomia", "E": "Dieta e fibras"},
+      "itens": [
+        {"texto": "Hemorroida externa trombosada há 24 horas, com dor intensa", "cat": "A", "dica": "Antes de 72h com muita dor, corta. Excisão > trombectomia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Hemorroida externa trombosada há 5 dias", "cat": "B", "dica": "Depois de 72h, espera: o trombo se reabsorve sozinho.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Hemorroida externa trombosada com dor leve a moderada", "cat": "B", "dica": "Dor leve ou moderada: conservador.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"texto": "Hemorroida interna que não prolapsa (Goligher I)", "cat": "E", "dica": "Goligher I: dieta e fibras.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Hemorroida interna que prolapsa e volta sozinha (Goligher II)", "cat": "C", "dica": "Goligher II: ligadura elástica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Hemorroida interna que não reduz (Goligher IV)", "cat": "D", "dica": "Goligher IV: hemorroidectomia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Hemorroida interna que sangra, sem dor, e volta sozinha após prolapsar", "cat": "C", "dica": "Grau II: ligadura.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Hemorroida interna prolapsada que não volta nem com redução manual", "cat": "D", "dica": "Não reduz = grau IV = cirurgia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente com dor anal súbita após esforço, nódulo azulado e endurecido na borda anal, há 36 horas, com dor intensa. Qual a melhor conduta?", "opcoes": ["Trombectomia (retirada só do coágulo)", "Ligadura elástica", "Banho de assento e observação", "Excisão do mamilo trombosado com anestesia local"], "correta": 3, "explicacao": "Antes de 72h com dor intensa: excisão. Alivia mais rápido e recidiva menos que a trombectomia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Por que a hemorroida externa trombosada dói tanto?", "opcoes": ["Por isquemia do esfíncter interno", "Porque fica acima da linha pectínea", "Porque fica abaixo da linha pectínea, região com inervação sensitiva", "Por infecção associada"], "correta": 2, "explicacao": "Abaixo da linha pectínea dói (externa); acima sangra sem dor (interna).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"pergunta": "Qual a conduta na hemorroida interna Goligher III?", "opcoes": ["Dieta e fibras apenas", "Ligadura (ou cirurgia)", "Excisão com anestesia local", "Banho de assento"], "correta": 1, "explicacao": "Grau III (volta só com redução manual): ligadura ou cirurgia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Em qual situação a ligadura elástica NUNCA deve ser feita?", "opcoes": ["Hemorroida externa", "Hemorroida interna grau III", "Hemorroida interna que sangra", "Hemorroida interna grau II"], "correta": 0, "explicacao": "Elástico só em interna, acima da linha pectínea.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ],
+      "forca": [
+        {"palavra": "Linha pectínea", "dica": "Limite entre a hemorroida que dói e a que sangra sem dor", "explicacao": "Abaixo dói (externa); acima sangra sem dor (interna).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"},
+        {"palavra": "Goligher", "dica": "Classificação da hemorroida interna pelo prolapso", "explicacao": "I não prolapsa; II volta sozinha; III só com redução manual; IV não reduz.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Excisão", "dica": "Melhor que a trombectomia na externa trombosada precoce", "explicacao": "Alivia mais rápido e recidiva menos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 2"}
+      ]
+    },
+    {
+      "titulo": "Q38 · Após gastrectomia vertical (sleeve): estenose x fístula",
+      "categorias": {"S": "Estenose", "F": "Fístula"},
+      "itens": [
+        {"texto": "Disfagia progressiva, primeiro para sólidos e depois para líquidos", "cat": "S", "dica": "Quadro típico da estenose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Vômitos, sem febre e sem taquicardia", "cat": "S", "dica": "Estenose dá disfagia sem sinais sistêmicos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Taquicardia", "cat": "F", "dica": "Fístula dá taquicardia, febre e dor.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Febre e dor", "cat": "F", "dica": "Sinais sistêmicos falam a favor da fístula.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Local típico na incisura angularis", "cat": "S", "dica": "Ponto mais estreito do tubo gástrico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Torção do eixo do tubo gástrico", "cat": "S", "dica": "Uma das formas de estenose (a outra é a fixa, cicatricial).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Local típico no ângulo de His", "cat": "F", "dica": "A estenose na incisura aumenta a pressão a montante e piora a fístula no ângulo de His.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Primeira escolha: dilatação endoscópica com balão, em sessões seriadas", "cat": "S", "dica": "Primeiro balão, bypass só no fim.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente 2 meses após sleeve tem disfagia progressiva, vômitos, sem febre e sem taquicardia. Endoscopia mostra estenose na incisura angularis. Qual a primeira conduta?", "opcoes": ["Conversão para bypass em Y de Roux", "Seromiotomia", "Stent como primeira opção", "Dilatação endoscópica com balão, seriada"], "correta": 3, "explicacao": "Tratamento em degraus: balão seriado, stent se falhar, cirurgia nos refratários. Ir direto ao bypass foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Quando a conversão para bypass em Y de Roux entra no tratamento da estenose do sleeve?", "opcoes": ["Sempre, como primeira escolha", "Só quando há febre", "Na estenose refratária ou com refluxo grave associado", "Nunca"], "correta": 2, "explicacao": "É reservada para estenose refratária ou com refluxo grave associado.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Qual o ponto mais estreito do tubo gástrico após o sleeve?", "opcoes": ["Ângulo de His", "Incisura angularis", "Piloro", "Cárdia"], "correta": 1, "explicacao": "Incisura angularis = ponto fraco do sleeve.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Qual achado diferencia a fístula da estenose após o sleeve?", "opcoes": ["Taquicardia e febre", "Vômitos", "Disfagia", "Intolerância a sólidos"], "correta": 0, "explicacao": "Fístula dá taquicardia, febre e dor; estenose dá disfagia sem sinais sistêmicos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ],
+      "forca": [
+        {"palavra": "Incisura angularis", "dica": "Ponto mais estreito do tubo gástrico após o sleeve", "explicacao": "Local típico da estenose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Balão", "dica": "Dilatação endoscópica com ele é a primeira escolha na estenose do sleeve", "explicacao": "Em sessões seriadas, antes do stent e da cirurgia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Stent", "dica": "Segundo degrau do tratamento da estenose, quando a dilatação falha", "explicacao": "Antes da conversão para bypass.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ]
+    }
+  ]
+}

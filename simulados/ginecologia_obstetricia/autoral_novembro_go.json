@@ -1,0 +1,413 @@
+{
+  "titulo": "Simulado Autoral SES-PE Novembro - Ginecologia e Obstetrícia (correção)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Q42 · Trabalho de parto prematuro: conduta de agora",
+      "categorias": {"T": "Tocólise", "C": "Corticoide", "M": "Sulfato de magnésio", "A": "Antibiótico (profilaxia para GBS)", "P": "Prevenção (não trata o TPP instalado)"},
+      "itens": [
+        {"texto": "Nifedipina", "cat": "T", "dica": "Tocolítico de escolha, junto com o atosibano.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Atosibano", "cat": "T", "dica": "Tocolítico, junto com a nifedipina.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Indometacina, só antes de 32 semanas", "cat": "T", "dica": "Tocolítico com restrição de idade gestacional.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Objetivo de ganhar 48 horas", "cat": "T", "dica": "A tocólise só serve para dar 48h ao corticoide agir.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Betametasona 12 mg IM, 2 doses com intervalo de 24 horas", "cat": "C", "dica": "Corticoide entre 24 e 34 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Neuroproteção fetal, reduz paralisia cerebral", "cat": "M", "dica": "Magnésio < 32 semanas = cérebro protegido.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Penicilina quando a cultura para estreptococo do grupo B é positiva ou desconhecida", "cat": "A", "dica": "Não é antibiótico de rotina para todas: é a profilaxia para GBS.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Progesterona", "cat": "P", "dica": "É prevenção; não inibe o trabalho de parto já instalado.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Cerclagem", "cat": "P", "dica": "Só com colo curto documentado ou história clássica de insuficiência istmocervical.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "AAS para quem teve pré-eclâmpsia grave", "cat": "P", "dica": "Estava indicado, mas é prevenção, não conduta para o TPP de agora.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ],
+      "quiz": [
+        {"pergunta": "Gestante de 31 semanas em trabalho de parto prematuro, bolsa íntegra, sem infecção e sem sofrimento fetal. Qual a conduta mais completa?", "opcoes": ["Tocólise, corticoide, antibiótico para GBS e sulfato de magnésio", "Progesterona vaginal e repouso", "Cerclagem de urgência", "Apenas corticoide"], "correta": 0, "explicacao": "TPP antes de 32 semanas = TCAM: Tocólise, Corticoide, Antibiótico (GBS), Magnésio. Focar na prevenção foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Qual o esquema de corticoide no trabalho de parto prematuro?", "opcoes": ["Dexametasona 4 mg dose única", "Betametasona 6 mg, 4 doses", "Hidrocortisona 100 mg", "Betametasona 12 mg IM, 2 doses com intervalo de 24h"], "correta": 3, "explicacao": "Betametasona 12 mg IM, 2 doses, 24h de intervalo, entre 24 e 34 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Qual situação contraindica a tocólise?", "opcoes": ["Cultura para GBS desconhecida", "Gestação de 31 semanas", "Pré-eclâmpsia grave", "Colo modificado com contrações regulares"], "correta": 2, "explicacao": "Contraindicações: bolsa rota, corioamnionite, sofrimento fetal, descolamento de placenta, pré-eclâmpsia grave, malformação incompatível com a vida.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Quando o antibiótico entra na conduta do trabalho de parto prematuro?", "opcoes": ["Para todas as gestantes, de rotina", "Como profilaxia para GBS, quando a cultura é positiva ou desconhecida", "Só se houver febre", "Só depois do parto"], "correta": 1, "explicacao": "É a profilaxia para estreptococo do grupo B (penicilina).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ],
+      "forca": [
+        {"palavra": "Atosibano", "dica": "Tocolítico que é alternativa à nifedipina", "explicacao": "Junto com a nifedipina, é o tocolítico do TPP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Neuroproteção", "dica": "Efeito fetal do sulfato de magnésio antes de 32 semanas", "explicacao": "Reduz paralisia cerebral.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Betametasona", "dica": "Corticoide feito em 2 doses de 12 mg IM", "explicacao": "Intervalo de 24h, entre 24 e 34 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ]
+    },
+    {
+      "titulo": "Q42 · Trabalho de parto prematuro: janelas de idade gestacional",
+      "categorias": {"A": "22 a 37 semanas", "B": "24 a 34 semanas", "C": "Antes de 32 semanas", "D": "Início entre 12 e 16 semanas"},
+      "itens": [
+        {"texto": "Diagnóstico de trabalho de parto prematuro (contrações regulares + modificação do colo)", "cat": "A", "dica": "TPP: entre 22 e 37 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Tocólise", "cat": "B", "dica": "Tocólise entre 24 e 34 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Corticoide para maturação pulmonar", "cat": "B", "dica": "Corticoide entre 24 e 34 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Sulfato de magnésio para neuroproteção", "cat": "C", "dica": "Magnésio < 32 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Indometacina como tocolítico", "cat": "C", "dica": "Indometacina só antes de 32 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "AAS para prevenir pré-eclâmpsia", "cat": "D", "dica": "Começa entre 12 e 16 semanas, e não \"desde a 16ª\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3 | Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "quiz": [
+        {"pergunta": "A alternativa dizia \"AAS desde a 16ª semana\". Quando o AAS deve começar?", "opcoes": ["Entre 12 e 16 semanas", "Depois de 20 semanas", "Só no 3º trimestre", "A partir da 28ª semana"], "correta": 0, "explicacao": "AAS entre 12 e 16 semanas, mantido até 36 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3 | Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Até que idade gestacional o sulfato de magnésio é indicado para neuroproteção?", "opcoes": ["Até 34 semanas", "Até 37 semanas", "Até 28 semanas", "Antes de 32 semanas"], "correta": 3, "explicacao": "Magnésio < 32 semanas = cérebro protegido.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Sobre o cálcio na prevenção da pré-eclâmpsia, o que diz a correção?", "opcoes": ["É contraindicado na gestação", "Substitui o AAS", "A OMS e o Ministério da Saúde recomendam para alto risco com baixa ingestão", "Só é usado após 36 semanas"], "correta": 2, "explicacao": "O material da banca diz que não tem evidência, mas OMS e MS recomendam cálcio para alto risco com baixa ingestão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Quando a cerclagem é indicada?", "opcoes": ["Em todo trabalho de parto prematuro", "Colo curto documentado ou história clássica de insuficiência istmocervical", "Com bolsa rota", "Em toda gestação gemelar"], "correta": 1, "explicacao": "Insuficiência istmocervical: perdas no 2º trimestre sem contração.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ],
+      "forca": [
+        {"palavra": "Cerclagem", "dica": "Previne, mas não trata, e exige colo curto documentado", "explicacao": "Ou história clássica de insuficiência istmocervical.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Indometacina", "dica": "Tocolítico restrito a menos de 32 semanas", "explicacao": "Os outros (nifedipina, atosibano) vão até 34 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Bolsa rota", "dica": "Contraindica a tocólise (liga com as questões de gemelares)", "explicacao": "Junto com corioamnionite, sofrimento fetal, DPP e pré-eclâmpsia grave.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"}
+      ]
+    },
+    {
+      "titulo": "Q45 · Ameaça de abortamento: progesterona, anti-D e anticoagulação",
+      "categorias": {"S": "Indicado", "N": "Não indicado"},
+      "itens": [
+        {"texto": "Progesterona vaginal: sangramento + 1 aborto prévio", "cat": "S", "dica": "\"Sangrou + já perdeu antes = progesterona\" (PRISM).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Progesterona vaginal: aborto prévio, sem sangramento agora", "cat": "N", "dica": "Sem sangramento não há indicação, mesmo com aborto prévio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Progesterona vaginal: sangramento na primeira gestação, sem perdas anteriores", "cat": "N", "dica": "Primeira gestação sem perdas: não indicada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"texto": "Anti-D: gestante Rh negativo, Coombs indireto negativo, ameaça de aborto com 9 semanas", "cat": "N", "dica": "Linha atual: dispensável antes de 12 semanas na ameaça.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Anti-D: gestante Rh negativo com sangramento com 14 semanas", "cat": "S", "dica": "A partir de 12 semanas com sangramento: indicada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Anti-D: gestante Rh negativo que abortou com 13 semanas", "cat": "S", "dica": "≥ 12 semanas com aborto: indicada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Anti-D: gestante Rh negativo que fará procedimento com 15 semanas", "cat": "S", "dica": "≥ 12 semanas com procedimento: indicada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Heparina empírica com 1 aborto prévio, sem trombofilia", "cat": "N", "dica": "Anticoagulação só com trombofilia diagnosticada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "AAS + heparina na síndrome antifosfolípide", "cat": "S", "dica": "Trombofilia diagnosticada: anticoagula.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Investigar aborto de repetição após 1 perda", "cat": "N", "dica": "Investigação a partir de 2 ou 3 perdas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Investigar SAF, cariótipo do casal, útero, tireoide e diabetes após 3 perdas", "cat": "S", "dica": "Aborto de repetição: ≥ 2 ou 3 perdas, conforme a fonte.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "quiz": [
+        {"pergunta": "Gestante de 8 semanas, com sangramento, colo fechado, embrião vivo e 1 aborto prévio. Pelas evidências atuais, qual a conduta?", "opcoes": ["Progesterona micronizada vaginal", "Heparina profilática", "Nada, a progesterona não tem benefício", "Investigar aborto de repetição"], "correta": 0, "explicacao": "PRISM: sangramento + ≥ 1 aborto prévio = progesterona 400 mg 2x/dia até 16 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Gestante Rh negativo, Coombs indireto negativo, com ameaça de aborto com 9 semanas. Pela linha atual (OMS, NICE, ACOG 2024), e a anti-D?", "opcoes": ["Obrigatória em qualquer sangramento", "Fazer dose dobrada", "Indicada só se o pai for Rh positivo", "Dispensável antes de 12 semanas"], "correta": 3, "explicacao": "Protocolos brasileiros antigos indicam em qualquer sangramento; quando a questão fala em \"evidências mais atuais\", é sem anti-D antes de 12 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Qual a dose de progesterona do estudo PRISM?", "opcoes": ["200 mg/dia via oral", "100 mg IM semanal", "400 mg vaginal 2x/dia até 16 semanas", "400 mg vaginal até 36 semanas"], "correta": 2, "explicacao": "Progesterona micronizada vaginal, 400 mg 2x/dia até 16 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"pergunta": "Quando a anticoagulação entra na ameaça de abortamento?", "opcoes": ["Em toda gestante com aborto prévio", "Só com trombofilia diagnosticada, como a síndrome antifosfolípide", "Em toda ameaça de aborto", "Após 1 aborto prévio"], "correta": 1, "explicacao": "Não se usa de forma empírica. Na SAF: AAS + heparina.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "forca": [
+        {"palavra": "Progesterona", "dica": "Hormônio que ajuda quem sangra e já teve aborto", "explicacao": "Estudo PRISM, micronizada vaginal.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 3"},
+        {"palavra": "Doze semanas", "dica": "Antes desse marco, a anti-D é dispensável na ameaça de aborto", "explicacao": "Linha atual: OMS, NICE, ACOG 2024.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"palavra": "Antifosfolípide", "dica": "Síndrome em que se usa AAS com heparina", "explicacao": "Trombofilia que justifica anticoagulação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ]
+    },
+    {
+      "titulo": "Q46 · Rastreio de pré-eclâmpsia: o que entra e quando",
+      "categorias": {"A": "Rastreio do 1º trimestre (11 a 13+6 semanas)", "B": "Após 20 semanas, na suspeita clínica", "C": "Restrição de crescimento fetal (2º/3º trimestre)", "D": "Conduta no rastreio positivo"},
+      "itens": [
+        {"texto": "História materna (fatores de risco)", "cat": "A", "dica": "1º pilar do rastreio combinado da FMF.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Pressão arterial média", "cat": "A", "dica": "2º pilar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Doppler das artérias uterinas", "cat": "A", "dica": "3º pilar: IP alto = placentação ruim.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "PlGF (fator de crescimento placentário)", "cat": "A", "dica": "4º pilar: achar que não fazia parte foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Relação sFlt-1/PlGF", "cat": "B", "dica": "Prevê ou afasta pré-eclâmpsia em quem tem suspeita clínica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Doppler da artéria umbilical", "cat": "C", "dica": "Olha o feto (restrição de crescimento), não o risco materno. Era o intruso.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Diástole zero ou reversa na umbilical", "cat": "C", "dica": "Marca de gravidade na restrição de crescimento.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "AAS 150 mg à noite", "cat": "D", "dica": "Iniciado entre 12 e 16 semanas, mantido até 36.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Cálcio se a ingestão for baixa", "cat": "D", "dica": "Entra junto com o AAS no alto risco.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual exame NÃO faz parte do rastreio combinado de pré-eclâmpsia no 1º trimestre?", "opcoes": ["Doppler da artéria umbilical", "Doppler das artérias uterinas", "Pressão arterial média", "PlGF"], "correta": 0, "explicacao": "Os quatro pilares: história, PAM, Doppler das uterinas e PlGF. A umbilical avalia o feto, mais tarde.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "No rastreio de pré-eclâmpsia, o que indica PlGF baixo?", "opcoes": ["Erro de datação", "Risco baixo", "Feto pequeno constitucional", "Risco alto"], "correta": 3, "explicacao": "PlGF baixo = risco alto. IP alto das uterinas = placentação ruim.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Rastreio positivo para pré-eclâmpsia no 1º trimestre. Qual a conduta?", "opcoes": ["AAS 100 mg pela manhã a partir de 20 semanas", "Heparina profilática", "AAS 150 mg à noite, de 12–16 até 36 semanas, + cálcio se ingestão baixa", "Sulfato de magnésio"], "correta": 2, "explicacao": "Risco alto = AAS antes de 16 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Sobre o Doppler da artéria oftálmica materna, é correto:", "opcoes": ["Substituiu o Doppler das uterinas", "É método novo e promissor, ainda complementar", "Avalia a restrição de crescimento", "Só é feito após 36 semanas"], "correta": 1, "explicacao": "Uterina e oftálmica olham a mãe; umbilical olha o feto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "forca": [
+        {"palavra": "PlGF", "dica": "Marcador placentário que, baixo, indica risco alto", "explicacao": "Um dos quatro pilares do rastreio do 1º trimestre.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"palavra": "Artérias uterinas", "dica": "Doppler que entra no 1º trimestre, com IP alto indicando placentação ruim", "explicacao": "Olham a mãe, não o feto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"palavra": "Umbilical", "dica": "Artéria cujo Doppler olha o feto, e não o risco materno", "explicacao": "Acompanha a restrição de crescimento.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ]
+    },
+    {
+      "titulo": "Q48 · Restrição de crescimento precoce: quando interromper (ISUOG)",
+      "categorias": {"A": "A partir de 26 semanas (imediato)", "B": "A partir de 30 semanas", "C": "A partir de 32 semanas", "D": "36 a 37 semanas"},
+      "itens": [
+        {"texto": "Ducto venoso com onda \"a\" zero", "cat": "A", "dica": "Descompensação cardíaca e acidose fetal: parto imediato. Era a chave da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Ducto venoso com onda \"a\" reversa", "cat": "A", "dica": "Último degrau, já é acidose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Cardiotocografia com variabilidade muito reduzida", "cat": "A", "dica": "Entra junto com o ducto venoso.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Cardiotocografia com desacelerações repetidas", "cat": "A", "dica": "Mesmo grupo: 26 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Artéria umbilical com diástole reversa", "cat": "B", "dica": "Reversa na umbilical: 30.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Artéria umbilical com diástole zero (ausente)", "cat": "C", "dica": "Zero na umbilical: 32.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Índice de pulsatilidade da umbilical acima do p95", "cat": "D", "dica": "Forma tardia: 36 a 37 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Relação cerebroplacentária alterada", "cat": "D", "dica": "Forma tardia: 36 a 37 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "quiz": [
+        {"pergunta": "Feto de 28 semanas com restrição de crescimento, ducto venoso com onda \"a\" na linha de base e perfil biofísico 4/10. Qual a conduta?", "opcoes": ["Parto imediato", "Doppler semanal", "Corticoide e reavaliar em 48h", "Aguardar 30 semanas"], "correta": 0, "explicacao": "Onda \"a\" zero no ducto venoso: parto a partir de 26 semanas. Com PBF 4/10, não há tempo para esperar o corticoide.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Qual a sequência de piora do Doppler na restrição de crescimento?", "opcoes": ["Ducto venoso, diástole reversa, diástole zero, umbilical", "Cerebral média, ducto venoso, umbilical", "Diástole reversa, diástole zero, ducto venoso, umbilical", "Umbilical alterada, diástole zero, diástole reversa, ducto venoso alterado"], "correta": 3, "explicacao": "O ducto venoso alterado é o último degrau: já é acidose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Na hora do parto de um feto com restrição de crescimento de 29 semanas, o que fazer?", "opcoes": ["Induzir o parto com ocitocina", "Adiar o parto para completar o corticoide em sofrimento agudo", "Sulfato de magnésio para neuroproteção", "Tocólise"], "correta": 2, "explicacao": "< 32 semanas = magnésio. Corticoide só se houver tempo; em sofrimento agudo não se adia o parto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Qual a via de parto quando há sofrimento fetal (ducto venoso alterado, PBF baixo)?", "opcoes": ["Indução com misoprostol", "Cesárea", "Fórcipe", "Vaginal espontâneo"], "correta": 1, "explicacao": "Sofrimento fetal = cesárea, não indução.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "forca": [
+        {"palavra": "Ducto venoso", "dica": "Vaso cuja onda \"a\" zero indica coração fetal falhando", "explicacao": "Parto imediato a partir de 26 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"palavra": "Diástole reversa", "dica": "Achado da umbilical que manda interromper com 30 semanas", "explicacao": "Zero é 32; reversa é 30.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"palavra": "ISUOG", "dica": "Sociedade cujos critérios definem o momento do parto na restrição precoce", "explicacao": "Zero na umbilical 32, reversa 30, ducto venoso 26.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ]
+    },
+    {
+      "titulo": "Q48 · Restrição de crescimento: classificação de Barcelona (para comparar)",
+      "categorias": {"A": "Estágio I: parto com 37 semanas", "B": "Estágio II: 34 semanas", "C": "Estágio III: 30 semanas", "D": "Estágio IV: 26 semanas, cesárea"},
+      "itens": [
+        {"texto": "Peso fetal abaixo do p3", "cat": "A", "dica": "Barcelona I: 37 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Relação cerebroplacentária alterada", "cat": "A", "dica": "Barcelona I.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Artérias uterinas alteradas", "cat": "A", "dica": "Barcelona I.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Umbilical com diástole zero", "cat": "B", "dica": "Barcelona II: 34 semanas (na ISUOG é 32).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Umbilical com diástole reversa", "cat": "C", "dica": "Barcelona III: 30 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Ducto venoso com IP acima do p95", "cat": "C", "dica": "Barcelona III: 30 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Ducto venoso com onda \"a\" reversa", "cat": "D", "dica": "Barcelona IV: 26 semanas, cesárea.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Cardiotocografia alterada", "cat": "D", "dica": "Barcelona IV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "quiz": [
+        {"pergunta": "Na classificação de Barcelona, quando interromper com umbilical em diástole zero?", "opcoes": ["34 semanas", "32 semanas", "30 semanas", "37 semanas"], "correta": 0, "explicacao": "Barcelona II: 34 semanas. Na ISUOG, diástole zero é 32. Cuidado para não trocar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Qual achado coloca o feto no estágio III de Barcelona?", "opcoes": ["Peso abaixo do p3", "Diástole zero na umbilical", "Cardiotocografia alterada", "Ducto venoso com IP acima do p95"], "correta": 3, "explicacao": "III: umbilical com diástole reversa ou ducto venoso com IP > p95 → 30 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "Estágio IV de Barcelona: qual a conduta?", "opcoes": ["Parto com 30 semanas, via vaginal", "Parto com 34 semanas", "Parto com 26 semanas, cesárea", "Conduta expectante até 37 semanas"], "correta": 2, "explicacao": "IV: ducto venoso com onda \"a\" reversa ou CTG alterada → 26 semanas, cesárea.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "forca": [
+        {"palavra": "Barcelona", "dica": "Classificação em 4 estágios da restrição de crescimento, \"a mais comum\"", "explicacao": "I 37, II 34, III 30, IV 26 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"palavra": "Diástole zero", "dica": "Na umbilical, é estágio II (34 semanas) numa classificação e 32 semanas na outra", "explicacao": "Barcelona 34; ISUOG 32.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"palavra": "Cesárea", "dica": "Via de parto do estágio IV", "explicacao": "Sofrimento fetal = cesárea, não indução.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ]
+    },
+    {
+      "titulo": "Q50 · Classificação de Robson: critérios",
+      "categorias": {"E": "Entra na classificação de Robson", "N": "Não entra"},
+      "itens": [
+        {"texto": "Paridade (nulípara, multípara, cesárea prévia)", "cat": "E", "dica": "1º critério.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Número de fetos", "cat": "E", "dica": "Define o grupo 8 (gestação múltipla). Achar que não entrava foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4 | Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Idade gestacional (termo ou pré-termo)", "cat": "E", "dica": "3º critério.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Apresentação (cefálica, pélvica, transversa)", "cat": "E", "dica": "4º critério.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Início do trabalho de parto (espontâneo, induzido ou cesárea antes do trabalho de parto)", "cat": "E", "dica": "5º critério.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Vitalidade fetal", "cat": "N", "dica": "Robson classifica a mulher, não a condição do feto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Indicação da cesárea", "cat": "N", "dica": "Robson não classifica pela indicação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"texto": "Condição do feto", "cat": "N", "dica": "Não entra: o critério é obstétrico, da gestante.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual critério NÃO faz parte da classificação de Robson?", "opcoes": ["Número de fetos", "Vitalidade fetal", "Apresentação", "Início do trabalho de parto"], "correta": 1, "explicacao": "Paridade, Fetos, Idade, Apresentação, Início (PFIAI). Vitalidade fetal não entra.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"},
+        {"pergunta": "No Brasil, qual grupo de Robson costuma contribuir mais para a taxa de cesáreas?", "opcoes": ["Grupo 5", "Grupo 1", "Grupo 10", "Grupo 8"], "correta": 0, "explicacao": "Grupo 5 (cesárea prévia, único cefálico, ≥ 37 semanas) = campeão de cesáreas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Por que algumas fontes falam em 6 critérios de Robson?", "opcoes": ["Porque incluem a vitalidade fetal", "Porque incluem a idade materna", "Porque incluem o peso fetal", "Porque separam a cesárea prévia da paridade"], "correta": 3, "explicacao": "A banca usou a versão com 5.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ],
+      "forca": [
+        {"palavra": "Robson", "dica": "Classificação em 10 grupos usada para analisar as taxas de cesárea", "explicacao": "Classifica a gestante por características obstétricas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Paridade", "dica": "Primeiro critério, que separa nulípara, multípara e cesárea prévia", "explicacao": "PFIAI: Paridade, Fetos, Idade, Apresentação, Início.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Vitalidade fetal", "dica": "Critério que a banca usou como intruso", "explicacao": "Robson classifica a mulher, não a indicação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 4"}
+      ]
+    },
+    {
+      "titulo": "Q50 · Robson: grupos 1 a 5 (único, cefálico, termo)",
+      "categorias": {"A": "Grupo 1", "B": "Grupo 2", "C": "Grupo 3", "D": "Grupo 4", "E": "Grupo 5"},
+      "itens": [
+        {"texto": "Nulípara, feto único cefálico, 39 semanas, trabalho de parto espontâneo", "cat": "A", "dica": "Nulípara + espontâneo = 1.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Nulípara, feto único cefálico, 40 semanas, trabalho de parto induzido", "cat": "B", "dica": "Nulípara induzida = 2a.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Nulípara, feto único cefálico, 39 semanas, cesárea antes do trabalho de parto", "cat": "B", "dica": "Nulípara com cesárea antes do TP = 2b.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Multípara sem cesárea prévia, feto único cefálico, 38 semanas, trabalho de parto espontâneo", "cat": "C", "dica": "Multípara + espontâneo = 3.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Multípara sem cesárea prévia, feto único cefálico, 41 semanas, trabalho de parto induzido", "cat": "D", "dica": "Multípara induzida = 4a.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Multípara sem cesárea prévia, feto único cefálico, 39 semanas, cesárea antes do trabalho de parto", "cat": "D", "dica": "Multípara com cesárea antes do TP = 4b.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Cesárea prévia, feto único cefálico, 39 semanas", "cat": "E", "dica": "Cesárea prévia, único cefálico, termo = 5.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Duas cesáreas prévias, feto único cefálico, 38 semanas, trabalho de parto espontâneo", "cat": "E", "dica": "Com cesárea prévia, o início do parto não muda: grupo 5.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "quiz": [
+        {"pergunta": "Nulípara, feto único cefálico, 40 semanas, com indução do parto. Qual o grupo de Robson?", "opcoes": ["Grupo 1", "Grupo 3", "Grupo 2", "Grupo 4"], "correta": 2, "explicacao": "Nulípara induzida = 2a; cesárea antes do TP = 2b.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Multípara sem cesárea prévia, feto único cefálico, 39 semanas, em trabalho de parto espontâneo. Qual o grupo?", "opcoes": ["Grupo 1", "Grupo 3", "Grupo 5", "Grupo 4"], "correta": 1, "explicacao": "Multípara sem cesárea prévia + espontâneo = 3.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "O que diferencia o grupo 2a do 2b?", "opcoes": ["Indução (2a) x cesárea antes do trabalho de parto (2b)", "Apresentação fetal", "Idade gestacional", "Número de fetos"], "correta": 0, "explicacao": "O mesmo vale para o grupo 4 (4a induzido, 4b cesárea antes do TP).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "forca": [
+        {"palavra": "Cesárea prévia", "dica": "Antecedente que define o grupo 5, o que mais contribui para a taxa de partos operatórios no Brasil", "explicacao": "Grupo 5: cesárea prévia, único cefálico, ≥ 37 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Induzido", "dica": "Início do parto que leva a nulípara ao grupo 2a", "explicacao": "2a induzido; 2b cesárea antes do TP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Nulípara", "dica": "Mulher dos grupos 1 e 2", "explicacao": "Grupo 1 espontâneo; grupo 2 induzido ou cesárea antes do TP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ]
+    },
+    {
+      "titulo": "Q50 · Robson: grupos 6 a 10",
+      "categorias": {"A": "Grupo 6", "B": "Grupo 7", "C": "Grupo 8", "D": "Grupo 9", "E": "Grupo 10"},
+      "itens": [
+        {"texto": "Nulípara com feto pélvico", "cat": "A", "dica": "Nulípara + pélvico = 6.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Multípara com feto pélvico", "cat": "B", "dica": "Multípara + pélvico = 7.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Gestação gemelar", "cat": "C", "dica": "Gestação múltipla = 8. O número de fetos entra em Robson.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Gestação trigemelar", "cat": "C", "dica": "Qualquer gestação múltipla = 8.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Feto em situação transversa", "cat": "D", "dica": "Transverso ou oblíquo = 9.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Feto em situação oblíqua", "cat": "D", "dica": "Transverso ou oblíquo = 9.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Feto único cefálico com 34 semanas", "cat": "E", "dica": "Único cefálico pré-termo (< 37 semanas) = 10.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Nulípara, feto único cefálico, 35 semanas, trabalho de parto espontâneo", "cat": "E", "dica": "Pré-termo cefálico único vai para o 10, não para o 1.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "quiz": [
+        {"pergunta": "Gestação gemelar com 38 semanas. Qual o grupo de Robson?", "opcoes": ["Grupo 10", "Grupo 9", "Grupo 1", "Grupo 8"], "correta": 3, "explicacao": "Gestação múltipla = grupo 8. É o grupo que prova que o número de fetos entra.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Feto único cefálico com 33 semanas. Qual o grupo?", "opcoes": ["Grupo 1", "Grupo 3", "Grupo 10", "Grupo 9"], "correta": 2, "explicacao": "Único cefálico pré-termo = 10.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Multípara com feto pélvico a termo. Qual o grupo?", "opcoes": ["Grupo 6", "Grupo 7", "Grupo 4", "Grupo 9"], "correta": 1, "explicacao": "Nulípara pélvico = 6; multípara pélvico = 7.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "forca": [
+        {"palavra": "Pélvico", "dica": "Apresentação dos grupos 6 e 7", "explicacao": "6 nulípara; 7 multípara.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Transverso", "dica": "Situação fetal do grupo 9, junto com a oblíqua", "explicacao": "Grupo 9: transverso ou oblíquo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Pré-termo", "dica": "Idade gestacional do feto único cefálico do grupo 10", "explicacao": "Abaixo de 37 semanas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ]
+    },
+    {
+      "titulo": "Q52 · Corrimentos: vaginose x candidíase x tricomoníase",
+      "categorias": {"V": "Vaginose bacteriana", "C": "Candidíase", "T": "Tricomoníase"},
+      "itens": [
+        {"texto": "Corrimento branco-acinzentado, homogêneo e fino", "cat": "V", "dica": "Critério de Amsel.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Corrimento grumoso, em \"leite coalhado\"", "cat": "C", "dica": "Típico da candidíase.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Corrimento amarelo-esverdeado e bolhoso", "cat": "T", "dica": "Típico da tricomoníase.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "pH vaginal normal (abaixo de 4,5)", "cat": "C", "dica": "Candidíase é a única com pH normal.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Odor de peixe, pior após a relação e a menstruação", "cat": "V", "dica": "Sêmen e sangue são alcalinos e liberam as aminas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Prurido como sintoma principal", "cat": "C", "dica": "Sintoma-chave da candidíase.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Colo em \"framboesa\"", "cat": "T", "dica": "Sinal da tricomoníase.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Clue cells na microscopia", "cat": "V", "dica": "Critério de Amsel.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Hifas e leveduras na microscopia", "cat": "C", "dica": "Microscopia da candidíase.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Protozoário móvel na microscopia", "cat": "T", "dica": "Trichomonas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "É IST e o parceiro deve ser tratado", "cat": "T", "dica": "Só a tricomoníase trata o parceiro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Queda dos lactobacilos e proliferação de anaeróbios (Gardnerella)", "cat": "V", "dica": "Não é IST e o parceiro não precisa ser tratado.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Escore de Nugent como padrão-ouro", "cat": "V", "dica": "Diagnóstico pelo Gram.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "quiz": [
+        {"pergunta": "Quantos critérios de Amsel são necessários para o diagnóstico de vaginose bacteriana?", "opcoes": ["3 de 4", "Todos os 4", "2 de 4", "1 de 4"], "correta": 0, "explicacao": "≥ 3 de 4: corrimento branco-acinzentado fino, pH > 4,5, teste das aminas positivo, clue cells.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Qual o tratamento da vaginose bacteriana?", "opcoes": ["Fluconazol 150 mg dose única", "Não tratar na gestante", "Tratar a paciente e o parceiro com azitromicina", "Metronidazol 500 mg VO de 12/12h por 7 dias"], "correta": 3, "explicacao": "Metronidazol 7 dias (ou gel vaginal), também na gestante sintomática, sem álcool durante o uso.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Qual complicação NÃO está associada à vaginose bacteriana, segundo a correção?", "opcoes": ["Parto prematuro", "Infecção pós-operatória em cirurgia ginecológica", "Diabetes gestacional", "Maior risco de ISTs"], "correta": 2, "explicacao": "Associada a parto prematuro, rotura de membranas, corioamnionite, endometrite, infecção pós-operatória e maior risco de ISTs.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Por que o odor da vaginose piora após a relação sexual?", "opcoes": ["Porque o sêmen é ácido", "Porque o sêmen é alcalino", "Por trauma da mucosa", "Por reinfecção pelo parceiro"], "correta": 1, "explicacao": "Sêmen e sangue menstrual são alcalinos e liberam as aminas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "forca": [
+        {"palavra": "Clue cells", "dica": "Achado da microscopia que entra nos critérios de Amsel", "explicacao": "Células-guia da vaginose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Nugent", "dica": "Escore pelo Gram, padrão-ouro da vaginose", "explicacao": "Diagnóstico laboratorial da vaginose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Metronidazol", "dica": "Tratamento da vaginose por 7 dias, sem álcool", "explicacao": "500 mg VO de 12/12h.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ]
+    },
+    {
+      "titulo": "Q53 · Úlceras genitais: as cinco clássicas",
+      "categorias": {"S": "Sífilis primária", "H": "Herpes", "M": "Cancro mole", "L": "Linfogranuloma venéreo", "D": "Donovanose"},
+      "itens": [
+        {"texto": "Úlcera única, indolor, de fundo limpo e borda endurecida", "cat": "S", "dica": "Cancro duro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Vesículas que viram úlceras pequenas, agrupadas e dolorosas", "cat": "H", "dica": "Herpes.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Várias úlceras dolorosas, de fundo purulento e sujo", "cat": "M", "dica": "Cancro mole.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Bubão inguinal que fistuliza por um orifício", "cat": "M", "dica": "Cancro mole: um orifício.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Bubão inguinal que fistuliza por vários orifícios", "cat": "L", "dica": "Linfogranuloma: vários orifícios.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Úlcera indolor e passageira, seguida de bubão inguinal", "cat": "L", "dica": "No linfogranuloma a úlcera some e o bubão domina.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Doença de Nicolas-Favre", "cat": "L", "dica": "Outro nome do linfogranuloma venéreo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Úlcera crônica, indolor, vermelho-viva, que sangra fácil", "cat": "D", "dica": "Donovanose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Lesão em espelho por autoinoculação, com úlceras dolorosas e fundo sujo", "cat": "M", "dica": "Cancro mole também pode fazer lesão em espelho.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual úlcera genital é indolor, crônica, vermelho-viva e sangra fácil?", "opcoes": ["Donovanose", "Herpes", "Cancro mole", "Úlcera de Lipschütz"], "correta": 0, "explicacao": "Donovanose = indolor, crônica, sangra.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Bubão inguinal que fistuliza por vários orifícios sugere:", "opcoes": ["Cancro mole", "Herpes", "Sífilis primária", "Linfogranuloma venéreo"], "correta": 3, "explicacao": "Vários orifícios = linfogranuloma; um orifício = cancro mole.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Quais úlceras genitais doem?", "opcoes": ["Sífilis, donovanose e linfogranuloma", "Só o herpes", "Herpes, cancro mole e Lipschütz", "Sífilis e cancro mole"], "correta": 2, "explicacao": "\"HCL doem\": herpes, cancro mole, Lipschütz.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Qual a lesão da sífilis primária?", "opcoes": ["Várias úlceras dolorosas de fundo sujo", "Úlcera única, indolor, fundo limpo, borda endurecida", "Vesículas agrupadas", "Úlcera vermelho-viva que sangra fácil"], "correta": 1, "explicacao": "Cancro duro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "forca": [
+        {"palavra": "Cancro mole", "dica": "Úlceras dolorosas de fundo sujo, com bubão que fistuliza por um orifício", "explicacao": "Também pode fazer lesão em espelho.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Donovanose", "dica": "Úlcera crônica, indolor, que sangra fácil", "explicacao": "Indolor e crônica: o oposto da Lipschütz.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Nicolas-Favre", "dica": "Outro nome da doença que fistuliza por vários orifícios", "explicacao": "Linfogranuloma venéreo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ]
+    },
+    {
+      "titulo": "Q53 · Úlcera de Lipschütz x donovanose",
+      "categorias": {"L": "Úlcera de Lipschütz", "D": "Donovanose"},
+      "itens": [
+        {"texto": "Úlceras dolorosas", "cat": "L", "dica": "Lipschütz dói; donovanose não.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Início súbito, agudo", "cat": "L", "dica": "Lipschütz é aguda; donovanose é crônica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Adolescente, muitas vezes sem atividade sexual", "cat": "L", "dica": "Perfil típico da Lipschütz.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Após faringoamigdalite ou outra virose recente", "cat": "L", "dica": "\"Garganta inflamou, vulva ulcerou\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Gatilho por Epstein-Barr, CMV ou influenza", "cat": "L", "dica": "Reação imunológica a infecção viral.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Úlcera profunda, maior que 1 cm, bordas vermelho-violáceas e fundo acinzentado", "cat": "L", "dica": "Lesão típica da Lipschütz.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Resolve sozinha em 2 a 6 semanas", "cat": "L", "dica": "Tratamento de suporte.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Úlcera indolor", "cat": "D", "dica": "Donovanose = indolor.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Evolução crônica", "cat": "D", "dica": "Donovanose = crônica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"texto": "Lesão vermelho-viva que sangra fácil", "cat": "D", "dica": "Donovanose sangra.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "quiz": [
+        {"pergunta": "Adolescente sem atividade sexual, com faringoamigdalite há 1 semana, apresenta úlceras vulvares dolorosas, profundas e em espelho, de início súbito. Qual o diagnóstico?", "opcoes": ["Úlcera de Lipschütz", "Donovanose", "Sífilis primária", "Linfogranuloma venéreo"], "correta": 0, "explicacao": "O conjunto define: adolescente + início súbito + úlceras dolorosas + virose recente. Ir pela lesão em espelho levou à donovanose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "A lesão em espelho fecha o diagnóstico de donovanose?", "opcoes": ["Sim, é exclusiva dela", "Só se houver bubão", "Sim, se for indolor", "Não: aparece também no cancro mole e na Lipschütz"], "correta": 3, "explicacao": "Lesão em espelho não fecha diagnóstico: donovanose, cancro mole e Lipschütz podem ter.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"pergunta": "Qual o tratamento da úlcera de Lipschütz?", "opcoes": ["Penicilina benzatina", "Azitromicina para a paciente e o parceiro", "Suporte: analgesia, higiene e às vezes corticoide tópico", "Aciclovir por 10 dias"], "correta": 2, "explicacao": "Resolve sozinha em 2 a 6 semanas. É diagnóstico de exclusão: afastar herpes, sífilis e outras ISTs.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ],
+      "forca": [
+        {"palavra": "Lipschütz", "dica": "Úlcera vulvar aguda e não sexualmente transmissível da adolescente", "explicacao": "Gatilho viral: Epstein-Barr, CMV, influenza.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Epstein-Barr", "dica": "Vírus que pode desencadear a úlcera vulvar aguda da adolescente", "explicacao": "Gatilho da úlcera de Lipschütz.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"},
+        {"palavra": "Exclusão", "dica": "Tipo de diagnóstico da Lipschütz: afastar herpes, sífilis e outras ISTs", "explicacao": "Diagnóstico de exclusão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 5"}
+      ]
+    },
+    {
+      "titulo": "Q55 · Infertilidade: investigação básica do casal",
+      "categorias": {"O": "Ovulação", "T": "Tubas", "E": "Fator masculino", "R": "Reserva ovariana"},
+      "itens": [
+        {"texto": "Ciclos menstruais regulares", "cat": "O", "dica": "Já sugerem que ela ovula.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "\"Dor do meio\" no ciclo", "cat": "O", "dica": "Sugere ovulação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Muco cervical do período fértil", "cat": "O", "dica": "Sugere ovulação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Histerossalpingografia", "cat": "T", "dica": "Avalia as tubas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Prova de Cotte", "cat": "T", "dica": "Passagem de contraste para o peritônio na HSG.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Espermograma", "cat": "E", "dica": "Avalia o parceiro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Hormônio antimülleriano (AMH)", "cat": "R", "dica": "Marcador de reserva ovariana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Contagem de folículos antrais", "cat": "R", "dica": "Reserva ovariana no ultrassom.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente com hidrossalpinge bilateral na histerossalpingografia deseja engravidar. Qual a melhor conduta?", "opcoes": ["Lise de aderências e tentar engravidar naturalmente", "Salpingectomia bilateral e FIV", "Indução da ovulação", "FIV sem mexer nas tubas"], "correta": 1, "explicacao": "Tuba destruída: retirar as tubas e partir para FIV. Liberar aderências foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Por que retirar as tubas com hidrossalpinge antes da FIV?", "opcoes": ["Porque o líquido reflui para o útero, é tóxico para o embrião e reduz a implantação pela metade", "Para evitar gravidez ectópica apenas", "Para melhorar a reserva ovariana", "Para facilitar a punção dos óvulos"], "correta": 0, "explicacao": "A salpingectomia (ou a oclusão proximal, se a retirada for difícil) dobra as chances da FIV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Qual a causa mais comum de hidrossalpinge?", "opcoes": ["Endometriose", "Cirurgia abdominal prévia", "Tuberculose genital", "Sequela de DIP, principalmente por clamídia"], "correta": 3, "explicacao": "Hidrossalpinge = cicatriz de DIP (clamídia, muitas vezes silenciosa).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Quando a cirurgia reparadora das tubas (lise de aderências) tem lugar?", "opcoes": ["Na hidrossalpinge bilateral", "Sempre antes da FIV", "Em lesão tubária leve, mulher jovem e sem outros fatores", "Em mulheres acima de 40 anos"], "correta": 2, "explicacao": "Com tuba destruída, a conduta é salpingectomia + FIV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "forca": [
+        {"palavra": "Hidrossalpinge", "dica": "Tuba dilatada e cheia de líquido, sem passagem para o peritônio", "explicacao": "\"Tuba cheia de água = tuba fora + FIV\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "Salpingectomia", "dica": "Cirurgia que dobra as chances da FIV quando a tuba está cheia de líquido", "explicacao": "Retirada das tubas antes da FIV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "Clamídia", "dica": "Agente da DIP silenciosa que mais deixa a tuba destruída", "explicacao": "Principal causa de hidrossalpinge.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ]
+    },
+    {
+      "titulo": "Q55 · Infertilidade: quando começar a investigar",
+      "categorias": {"A": "Após 12 meses de tentativa", "B": "Após 6 meses de tentativa", "C": "Investigação imediata"},
+      "itens": [
+        {"texto": "Mulher de 28 anos", "cat": "A", "dica": "Abaixo de 35 anos: 12 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Mulher de 33 anos", "cat": "A", "dica": "Abaixo de 35 anos: 12 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Mulher de 35 anos", "cat": "B", "dica": "A partir de 35 anos: 6 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Mulher de 38 anos", "cat": "B", "dica": "Entre 35 e 40 anos: 6 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Mulher de 41 anos", "cat": "C", "dica": "Acima de 40 anos: investigação imediata.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Mulher de 43 anos", "cat": "C", "dica": "Acima de 40 anos: investigação imediata.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "quiz": [
+        {"pergunta": "Mulher de 36 anos tenta engravidar há 7 meses, sem sucesso. Qual a conduta?", "opcoes": ["Aguardar completar 12 meses", "Iniciar investigação de infertilidade", "Aguardar 2 anos", "Indicar FIV direto"], "correta": 1, "explicacao": "≥ 35 anos: investigar após 6 meses de tentativa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Qual a definição de infertilidade em mulher de 30 anos?", "opcoes": ["12 meses de tentativa sem gestação", "6 meses de tentativa sem gestação", "24 meses de tentativa", "Qualquer tempo, se houver vontade"], "correta": 0, "explicacao": "Abaixo de 35 anos: 12 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Mulher de 42 anos quer engravidar. Quando investigar?", "opcoes": ["Após 12 meses", "Após 6 meses", "Após 3 meses", "Imediatamente"], "correta": 3, "explicacao": "Acima de 40 anos: investigação imediata.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "forca": [
+        {"palavra": "Seis meses", "dica": "Tempo de tentativa para investigar a partir dos 35 anos", "explicacao": "≥ 35 anos: investigar após esse tempo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "Imediata", "dica": "Como é a investigação acima dos 40 anos", "explicacao": "Não espera o tempo de tentativa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "Espermograma", "dica": "Exame do parceiro na investigação básica", "explicacao": "Junto com ovulação, tubas e reserva ovariana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ]
+    },
+    {
+      "titulo": "Q56 · Adenomiose: sinais ultrassonográficos (MUSA)",
+      "categorias": {"D": "Sinal direto", "I": "Sinal indireto"},
+      "itens": [
+        {"texto": "Cistos miometriais", "cat": "D", "dica": "Diretos = \"Cisto, Ilha, Broto\": o endométrio aparece no músculo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Ilhas hiperecogênicas", "cat": "D", "dica": "Sinal direto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Linhas e brotos subendometriais ecogênicos", "cat": "D", "dica": "Sinal direto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Útero globoso", "cat": "I", "dica": "O músculo se deforma: indireto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Assimetria das paredes (posterior maior que anterior)", "cat": "I", "dica": "Sinal indireto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Sombra acústica \"em leque\"", "cat": "I", "dica": "Leque é sombra, sombra é indireto. Foi o erro da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Vascularização atravessando a lesão (translesional)", "cat": "I", "dica": "Sinal indireto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Zona juncional irregular ou interrompida", "cat": "I", "dica": "Sinal indireto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "quiz": [
+        {"pergunta": "Pelo consenso MUSA revisado, qual é um sinal direto de adenomiose?", "opcoes": ["Sombra acústica em leque", "Útero globoso", "Cistos miometriais", "Assimetria das paredes"], "correta": 2, "explicacao": "Diretos: cistos miometriais, ilhas hiperecogênicas, linhas e brotos subendometriais.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Qual o perfil típico da paciente com adenomiose?", "opcoes": ["Nulípara de 20 anos com dor pélvica cíclica", "Multípara de 40 a 50 anos com dismenorreia, sangramento aumentado e útero aumentado e amolecido", "Pós-menopausa com sangramento", "Adolescente com amenorreia"], "correta": 1, "explicacao": "Endométrio dentro do miométrio, em multípara de 40 a 50 anos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Paciente G5P5 com adenomiose sintomática e prole completa. Qual o tratamento definitivo?", "opcoes": ["Histerectomia", "Dienogeste", "DIU de levonorgestrel", "Anticoncepcional contínuo"], "correta": 0, "explicacao": "Clínico: DIU-LNG, dienogeste, anticoncepcional contínuo. Definitivo: histerectomia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "O que diferencia um sinal direto de um indireto de adenomiose?", "opcoes": ["Não há diferença", "O direto é visto só na ressonância", "O indireto é mais específico", "O direto mostra o próprio endométrio dentro do músculo; o indireto mostra o músculo reagindo"], "correta": 3, "explicacao": "\"Vejo o endométrio no músculo\" x \"vejo o músculo reagindo\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "forca": [
+        {"palavra": "Em leque", "dica": "Forma da sombra acústica, um sinal indireto", "explicacao": "Leque é sombra, sombra é indireto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "Zona juncional", "dica": "Região irregular ou interrompida, sinal indireto", "explicacao": "Um dos sinais indiretos do MUSA.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "MUSA", "dica": "Consenso que separa os sinais ultrassonográficos em diretos e indiretos", "explicacao": "Diretos: cisto, ilha, broto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ]
+    },
+    {
+      "titulo": "Q59 · Endometriose: tratamento sem desejo de gestar",
+      "categorias": {"A": "Tratamento inicial", "B": "Segunda linha", "C": "Cirurgia (videolaparoscopia)", "N": "Não indicado"},
+      "itens": [
+        {"texto": "Anticoncepcional combinado contínuo", "cat": "A", "dica": "Primeira linha, sem desejo de gestar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Dienogeste", "cat": "A", "dica": "Progestagênio isolado de primeira linha.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Desogestrel", "cat": "A", "dica": "Progestagênio isolado de primeira linha.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "DIU de levonorgestrel", "cat": "A", "dica": "Progestagênio de primeira linha.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Análogo de GnRH com add-back", "cat": "B", "dica": "Segunda linha, com reposição para proteger o osso.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Falha do tratamento clínico", "cat": "C", "dica": "Cirurgia é para quem falhou no remédio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Endometrioma volumoso", "cat": "C", "dica": "Indicação cirúrgica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Lesão profunda com obstrução de intestino ou ureter", "cat": "C", "dica": "Indicação cirúrgica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "CA-125 para diagnosticar", "cat": "N", "dica": "Baixa sensibilidade e especificidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Ressonância depois de USG transvaginal com preparo normal, feito por especialista", "cat": "N", "dica": "USG com preparo bem feito = ressonância. Pedir mais exame foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"texto": "Laparoscopia obrigatória para confirmar o diagnóstico", "cat": "N", "dica": "ESHRE 2022: diagnóstico clínico + imagem.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "quiz": [
+        {"pergunta": "Mulher com dismenorreia e dispareunia típicas, USG transvaginal com preparo intestinal normal, sem desejo de gestar. Qual a conduta?", "opcoes": ["Ressonância de pelve", "Videolaparoscopia diagnóstica", "Tratamento empírico com anticoncepcional contínuo ou progestagênio", "Dosar CA-125"], "correta": 2, "explicacao": "\"Dor típica + imagem negativa + sem desejo de gestar = pílula contínua\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "A imagem normal exclui endometriose?", "opcoes": ["Sim, se for ressonância", "Não: lesões superficiais não aparecem no USG nem na ressonância", "Sim, se o USG tiver preparo", "Sim, se o CA-125 for normal"], "correta": 1, "explicacao": "Por isso o tratamento empírico é aceito.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Qual é a segunda linha do tratamento clínico da endometriose?", "opcoes": ["Análogos de GnRH com add-back", "AINE isolado", "Danazol como primeira escolha", "Cirurgia"], "correta": 0, "explicacao": "Agonista ou antagonista do GnRH, com reposição hormonal para proteger o osso.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"pergunta": "Se a paciente com endometriose quisesse engravidar, o que mudaria?", "opcoes": ["Nada, manteria a pílula contínua", "Usaria análogo de GnRH até engravidar", "Usaria dienogeste em dose dobrada", "Hormônio não serve; investigar infertilidade e considerar cirurgia ou FIV"], "correta": 3, "explicacao": "Os hormônios do tratamento são anticoncepcionais.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ],
+      "forca": [
+        {"palavra": "Add-back", "dica": "Reposição hormonal usada junto com o análogo de GnRH", "explicacao": "Protege o osso.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "Dienogeste", "dica": "Progestagênio de primeira linha na endometriose", "explicacao": "Também usado na adenomiose.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"},
+        {"palavra": "CA-125", "dica": "Marcador que não serve para diagnosticar endometriose", "explicacao": "Baixa sensibilidade e especificidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 6"}
+      ]
+    }
+  ]
+}

@@ -31,7 +31,7 @@ ABRIR_NAVEGADOR = "--sem-navegador" not in sys.argv
 REDE = "--rede" in sys.argv
 
 # Só isto é entregue ao navegador. O resto da pasta (PDFs, banco, scripts) nunca sai.
-PASTAS_PUBLICAS = ("/web", "/temas", "/caderno")
+PASTAS_PUBLICAS = ("/web", "/temas", "/caderno", "/simulados")
 ARQUIVOS_PUBLICOS = ("/recordes.json", "/erros.json")  # progresso antigo, lido uma vez na migração
 
 
@@ -78,7 +78,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             super().do_HEAD()
 
     def liberado(self):
-        """Só serve web/, temas/ e caderno/; a raiz leva ao jogo; o resto dá 404."""
+        """Só serve web/, temas/, caderno/ e simulados/; a raiz leva ao jogo; o resto dá 404."""
         caminho = posixpath.normpath(unquote(urlsplit(self.path).path))
         if caminho == "/":
             self.send_response(302)

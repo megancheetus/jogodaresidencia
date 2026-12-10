@@ -1,11 +1,11 @@
-// Roda na Vercel a cada publicação: cria temas/index.json e caderno/index.json
-// com a lista de arquivos de cada coleção (temas gerais e caderno de erros).
+// Roda na Vercel a cada publicação: cria temas/index.json, caderno/index.json e
+// simulados/index.json com a lista de arquivos de cada coleção.
 // (No computador o servidor local lista a pasta sozinho, então isto não é necessário lá.)
 import { existsSync, readdirSync, writeFileSync } from "node:fs";
 
 const RESERVADOS = ["index.json", "areas.json", "novidades.json"];
 
-for (const raiz of ["temas", "caderno"]) {
+for (const raiz of ["temas", "caderno", "simulados"]) {
   const lista = [];
   if (existsSync(raiz)) {
     for (const item of readdirSync(raiz, { withFileTypes: true })) {

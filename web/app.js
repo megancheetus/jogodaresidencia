@@ -13,19 +13,35 @@ const MODOS = [resumo, classificar, quiz, sobrevivencia, forca];
 
 const TECLAS = "123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 /**
- * Duas coleções de conteúdo, cada uma com a sua página:
- * - temas/   → página inicial (estudo dos temas gerais)
- * - caderno/ → página "Caderno de erros" (assuntos que vieram das questões erradas)
- * As duas usam o mesmo formato de JSON e as mesmas grandes áreas (temas/areas.json).
- * prefixo: entra na chave do progresso, para um arquivo do caderno nunca dividir
- * recordes e erros com um tema de mesmo nome.
+ * Três coleções de conteúdo, cada uma com a sua página:
+ * - temas/     → página inicial (estudo dos temas gerais)
+ * - caderno/   → página "Caderno de erros" (assuntos que vieram das questões erradas)
+ * - simulados/ → página "Correção de simulados" (questões erradas de cada simulado)
+ * Todas usam o mesmo formato de JSON e as mesmas grandes áreas (temas/areas.json).
+ * prefixo: entra na chave do progresso, para um arquivo de uma coleção nunca dividir
+ * recordes e erros com um arquivo de mesmo nome de outra.
+ * As páginas extras (caderno e simulados) têm um card na página inicial (tecla própria)
+ * e um endereço (#caderno, #simulados) para recarregar no mesmo lugar.
  */
 const COLECOES = {
-  temas: { id: "temas", raiz: "temas", nome: "Temas gerais", prefixo: "", temas: [], areas: [] },
-  caderno: { id: "caderno", raiz: "caderno", nome: "Caderno de erros", prefixo: "caderno/", temas: [], areas: [] },
+  temas: { id: "temas", raiz: "temas", nome: "Temas gerais", prefixo: "", temas: [], areas: [],
+    icone: "camadas", termo: ["tema", "temas"] },
+  caderno: { id: "caderno", raiz: "caderno", nome: "Caderno de erros", prefixo: "caderno/", temas: [], areas: [],
+    icone: "caderno", termo: ["assunto", "assuntos"], hash: "#caderno", tecla: "K", classe: "",
+    sub: "Os assuntos das questões que você errou, separados por grande área.",
+    subVazio: "Os assuntos das questões que você errou vão aparecer aqui, separados por grande área.",
+    cardVazio: "Ainda sem assuntos. Eles entram aqui a partir do seu caderno de erros.",
+    areaVazia: "Nenhum assunto do caderno de erros nesta área ainda." },
+  simulados: { id: "simulados", raiz: "simulados", nome: "Correção de simulados", prefixo: "simulados/", temas: [], areas: [],
+    icone: "simulado", termo: ["simulado", "simulados"], hash: "#simulados", tecla: "S", classe: "simulados",
+    sub: "As questões que você errou em cada simulado, separadas por grande área.",
+    subVazio: "As questões erradas dos seus simulados vão aparecer aqui, separadas por grande área.",
+    cardVazio: "Ainda sem simulados. As questões erradas de cada simulado entram aqui.",
+    areaVazia: "Nenhuma questão de simulado nesta área ainda." },
 };
+const PAGINAS_EXTRAS = [COLECOES.caderno, COLECOES.simulados];
 const temasGerais = () => COLECOES.temas.temas;
-const todosOsTemas = () => [...COLECOES.temas.temas, ...COLECOES.caderno.temas];
+const todosOsTemas = () => Object.values(COLECOES).flatMap((c) => c.temas);
 let avisos = [];
 let novidades = []; // temas/novidades.json, da mais recente para a mais antiga
 
@@ -211,10 +227,10 @@ async function jogar(modo, { bloco, blocos = [bloco], voltar }) {
   voltar();
 }
 
-/** Cartões das grandes áreas de uma coleção (temas gerais ou caderno de erros). */
+/** Cartões das grandes áreas de uma coleção (temas gerais, caderno de erros ou simulados). */
 function itensAreas(colecao) {
-  const vazio = colecao.id === "caderno" ? "Nenhum assunto ainda" : "Nenhum tema ainda";
-  const nomeTema = colecao.id === "caderno" ? ["assunto", "assuntos"] : ["tema", "temas"];
+  const nomeTema = colecao.termo;
+  const vazio = `Nenhum ${nomeTema[0]} ainda`;
   return colecao.areas.map((a) => {
     const nQuestoes = a.temas.reduce((s, t) => s + contarQuestoes(t), 0);
     const nErros = pendentes(a.temas.flatMap((t) => t.blocos)).length;
@@ -237,7 +253,7 @@ function rodapeInicio() {
     h("p", { class: "atalhos" }, icone("teclado"), "Números e letras escolhem · Enter continua · Esc volta"));
 }
 
-/** Guarda a página atual no endereço (#caderno), para recarregar no mesmo lugar. */
+/** Guarda a página atual no endereço (#caderno, #simulados), para recarregar no mesmo lugar. */
 function marcarPagina(hash) {
   if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
 }
@@ -256,20 +272,17 @@ function menuTemas() {
     tituloLista: "Grandes áreas",
     itens: itensAreas(COLECOES.temas),
     rodape: rodapeInicio(),
-    extra: juntarExtras(cardNovidades(), cardCaderno(), cardRevisao(COLECOES.temas)),
+    extra: juntarExtras(cardNovidades(), ...PAGINAS_EXTRAS.map(cardColecao), cardRevisao(COLECOES.temas)),
   });
 }
 
-/** Página do caderno de erros: assuntos das questões erradas, nas mesmas grandes áreas. */
-function menuCaderno() {
-  marcarPagina("#caderno");
-  const c = COLECOES.caderno;
+/** Página de uma coleção extra (caderno de erros ou simulados), nas mesmas grandes áreas. */
+function menuColecao(c) {
+  marcarPagina(c.hash);
   menu({
-    rotulo: "Caderno de erros",
-    titulo: "Caderno de erros",
-    sub: c.temas.length
-      ? "Os assuntos das questões que você errou, separados por grande área."
-      : "Os assuntos das questões que você errou vão aparecer aqui, separados por grande área.",
+    rotulo: c.nome,
+    titulo: c.nome,
+    sub: c.temas.length ? c.sub : c.subVazio,
     voltar: menuTemas,
     rotuloVoltar: "Início",
     grade: true,
@@ -280,24 +293,22 @@ function menuCaderno() {
   });
 }
 
-/** Card da página inicial que leva ao caderno de erros. */
-function cardCaderno() {
-  const c = COLECOES.caderno;
+/** Card da página inicial que leva a uma coleção extra (caderno de erros ou simulados). */
+function cardColecao(c) {
   const nQuestoes = c.temas.reduce((s, t) => s + contarQuestoes(t), 0);
   const nErros = pendentes(c.temas.flatMap((t) => t.blocos)).length;
   const desc = c.temas.length
-    ? [`${c.temas.length} assunto${c.temas.length > 1 ? "s" : ""} · ${nQuestoes} questões`,
+    ? [`${c.temas.length} ${c.termo[c.temas.length > 1 ? 1 : 0]} · ${nQuestoes} questões`,
        nErros ? `${nErros} erro${nErros > 1 ? "s" : ""} pendente${nErros > 1 ? "s" : ""}` : null].filter(Boolean).join(" · ")
-    : "Ainda sem assuntos. Eles entram aqui a partir do seu caderno de erros.";
-  const tecla = "K";
+    : c.cardVazio;
   const el = h("button", { class: "item-caderno" },
-    h("span", { class: "cc-icone" }, icone("caderno")),
+    h("span", { class: "cc-icone" }, icone(c.icone)),
     h("span", { class: "im-texto" },
-      h("span", { class: "im-nome" }, "Caderno de erros"),
+      h("span", { class: "im-nome" }, c.nome),
       h("span", { class: "im-desc" }, desc)),
     h("span", { class: "cc-seta" }, icone("seta")),
-    h("kbd", {}, tecla));
-  return { el: h("section", { class: "card-caderno" }, el), opcoes: [{ teclas: [tecla], el, valor: menuCaderno }] };
+    h("kbd", {}, c.tecla));
+  return { el: h("section", { class: `card-caderno ${c.classe}` }, el), opcoes: [{ teclas: [c.tecla], el, valor: () => menuColecao(c) }] };
 }
 
 /** Vários blocos "extra" (cards) acima da lista do menu, cada um com suas teclas. */
@@ -372,28 +383,28 @@ function cardNovidades() {
 
 const contarQuestoes = (t) => t.blocos.reduce((s, b) => s + b.itens.length + b.quiz.length + b.forca.length, 0);
 
-/** Página de onde a coleção começa: inicial (temas) ou caderno de erros. */
-const inicioDa = (colecao) => (colecao.id === "caderno" ? menuCaderno : menuTemas);
+/** Página de onde a coleção começa: inicial (temas), caderno de erros ou simulados. */
+const inicioDa = (colecao) => (colecao.hash ? () => menuColecao(colecao) : menuTemas);
 
 function menuArea(area) {
   const voltarAqui = () => menuArea(area);
   const itens = area.temas.map((t) => ({
     nome: t.curto,
-    icone: area.colecao.id === "caderno" ? "caderno" : "camadas",
+    icone: area.colecao.icone,
     desc: `${t.blocos.length} bloco${t.blocos.length > 1 ? "s" : ""} · ${contarQuestoes(t)} questões`,
     acao: () => menuTema(t),
   }));
   if (area.temas.length) itens.push(itemTreino(area.temas.flatMap((t) => t.blocos), voltarAqui, area.nome));
   menu({
-    rotulo: area.colecao.id === "caderno" ? "Caderno de erros" : "Grande área",
+    rotulo: area.colecao.hash ? area.colecao.nome : "Grande área",
     titulo: area.nome,
-    sub: area.temas.length ? (area.colecao.id === "caderno" ? "Escolha um assunto" : "Escolha um tema") : null,
+    sub: area.temas.length ? `Escolha um ${area.colecao.termo[0]}` : null,
     voltar: inicioDa(area.colecao),
     grade: true,
     itens,
     rodape: area.temas.length ? null : h("p", { class: "vazio" },
-      area.colecao.id === "caderno"
-        ? "Nenhum assunto do caderno de erros nesta área ainda."
+      area.colecao.hash
+        ? area.colecao.areaVazia
         : `Nenhum tema nesta área ainda. Coloque os arquivos .json na pasta temas/${area.pasta || ""}.`),
   });
 }
@@ -617,7 +628,10 @@ async function iniciar() {
     return;
   }
   try {
-    if (await retomarSessao()) return location.hash === "#caderno" ? menuCaderno() : menuTemas();
+    if (await retomarSessao()) {
+      const extra = PAGINAS_EXTRAS.find((c) => c.hash === location.hash);
+      return extra ? menuColecao(extra) : menuTemas();
+    }
   } catch (e) {
     return erroServidor(e);
   }

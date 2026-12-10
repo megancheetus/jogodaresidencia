@@ -668,6 +668,15 @@ button.link:hover:not(:disabled) { background: none; color: var(--texto); }
 .cc-seta .ic { width: 18px; height: 18px; }
 .item-caderno > kbd:last-child { margin-left: 0; background: rgb(45 212 191 / .12); color: var(--c3); border-color: transparent; }
 
+/* card da correção de simulados: mesmo desenho, outra cor */
+.card-caderno.simulados {
+  background: linear-gradient(180deg, rgb(251 146 60 / .07), transparent 70%), var(--painel);
+  border-color: rgb(251 146 60 / .25);
+}
+.card-caderno.simulados .cc-icone,
+.card-caderno.simulados .item-caderno > kbd:last-child { color: var(--c5); background: rgb(251 146 60 / .12); }
+.card-caderno.simulados .cc-seta { color: var(--c5); }
+
 /* ---------------------------------------------------------- novidades */
 
 .cards-inicio { display: flex; flex-direction: column; gap: 16px; margin-bottom: 34px; }

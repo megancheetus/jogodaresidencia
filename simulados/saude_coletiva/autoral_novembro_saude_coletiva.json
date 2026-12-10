@@ -1,0 +1,224 @@
+{
+  "titulo": "Simulado Autoral SES-PE Novembro - Saúde Coletiva (correção)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Q86 · Medida de associação de cada desenho de estudo",
+      "categorias": {"O": "Odds ratio (razão de chances)", "R": "Risco relativo", "P": "Razão de prevalências"},
+      "itens": [
+        {"texto": "Estudo caso-controle", "cat": "O", "dica": "No caso-controle não dá para calcular incidência: a medida é a OR.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Estudo de coorte", "cat": "R", "dica": "Coorte olha para frente: risco relativo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Ensaio clínico", "cat": "R", "dica": "Como a coorte: risco relativo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Estudo transversal", "cat": "P", "dica": "Razão de prevalências (ou OR de prevalência).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Parte da doença e olha para trás, em busca da exposição", "cat": "O", "dica": "Caso-controle olha para trás.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Parte da exposição e acompanha até a doença aparecer", "cat": "R", "dica": "Coorte olha para frente.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "O pesquisador escolhe quantos doentes e quantos controles vai estudar", "cat": "O", "dica": "Por isso não dá para calcular incidência nem RR.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Incidência nos expostos dividida pela incidência nos não expostos", "cat": "R", "dica": "Definição do risco relativo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Produto cruzado da tabela 2x2: (a × d) ÷ (b × c)", "cat": "O", "dica": "Diagonal principal ÷ diagonal secundária.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "quiz": [
+        {"pergunta": "Caso-controle sobre câncer e tabagismo: fumantes a = 150 casos e b = 100 controles; não fumantes c = 50 casos e d = 300 controles. Qual a medida de associação?", "opcoes": ["Odds ratio de 9", "Odds ratio de 3,0", "Risco relativo de 3,0", "Risco relativo de 9"], "correta": 0, "explicacao": "OR = (150 × 300) ÷ (100 × 50) = 9. Calcular risco relativo num caso-controle foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "No mesmo estudo, o que representa o valor 3,0 (150 ÷ 50)?", "opcoes": ["A odds ratio", "A prevalência de tabagismo", "O risco relativo", "Só a chance de exposição entre os casos"], "correta": 3, "explicacao": "Pegadinha do 3,0: é a chance de exposição entre os casos, não a OR.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Quando a odds ratio fica próxima do risco relativo?", "opcoes": ["Nunca", "Quando a doença é muito comum", "Quando a doença é rara", "Quando a amostra é pequena"], "correta": 2, "explicacao": "Doença rara: OR ≈ RR.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Como interpretar uma OR de 9 para tabagismo em caso-controle de câncer?", "opcoes": ["O risco de câncer é 9% nos fumantes", "A chance de ter fumado entre os doentes é 9 vezes a chance entre os controles", "9 em cada 10 fumantes terão câncer", "O tabagismo protege"], "correta": 1, "explicacao": "A OR compara a chance de exposição entre casos e controles.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "forca": [
+        {"palavra": "Odds ratio", "dica": "Medida de associação do estudo que parte da doença", "explicacao": "Razão de chances do caso-controle.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Produto cruzado", "dica": "Nome da conta (a × d) ÷ (b × c)", "explicacao": "Diagonal principal ÷ diagonal secundária.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Risco relativo", "dica": "Medida da coorte e do ensaio clínico", "explicacao": "Incidência nos expostos ÷ incidência nos não expostos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ]
+    },
+    {
+      "titulo": "Q86 · Interpretando a odds ratio",
+      "categorias": {"S": "Sem associação", "R": "Fator de risco", "P": "Fator de proteção"},
+      "itens": [
+        {"texto": "OR = 1", "cat": "S", "dica": "OR = 1: sem associação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "OR = 9", "cat": "R", "dica": "OR > 1: fator de risco.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "OR = 1,8", "cat": "R", "dica": "Acima de 1: fator de risco.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "OR = 0,5", "cat": "P", "dica": "OR < 1: fator de proteção.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "OR = 0,7", "cat": "P", "dica": "Abaixo de 1: proteção.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Chance de exposição igual entre casos e controles", "cat": "S", "dica": "Se as chances são iguais, a razão é 1.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "quiz": [
+        {"pergunta": "Um caso-controle encontra OR = 0,6 para atividade física e infarto. Como interpretar?", "opcoes": ["Fator de proteção", "Sem associação", "Fator de risco", "Não dá para interpretar OR abaixo de 1"], "correta": 0, "explicacao": "OR < 1: fator de proteção.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Qual o valor de OR que indica ausência de associação?", "opcoes": ["0", "0,5", "100", "1"], "correta": 3, "explicacao": "OR = 1: sem associação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Num estudo transversal, qual a medida de associação?", "opcoes": ["Risco relativo", "Odds ratio de incidência", "Razão de prevalências", "Risco atribuível"], "correta": 2, "explicacao": "Transversal: razão de prevalências (ou OR de prevalência).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "forca": [
+        {"palavra": "Proteção", "dica": "O que indica uma OR abaixo de 1", "explicacao": "OR < 1: fator de proteção.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Caso-controle", "dica": "Desenho em que o pesquisador escolhe quantos doentes vai estudar", "explicacao": "Medida: odds ratio.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Prevalências", "dica": "A razão delas é a medida do estudo transversal", "explicacao": "Razão de prevalências.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ]
+    },
+    {
+      "titulo": "Q92 · Morte materna, tardia ou não materna",
+      "categorias": {"M": "Morte materna", "T": "Morte materna tardia", "N": "Não é morte materna (causa acidental ou incidental)"},
+      "itens": [
+        {"texto": "Óbito no 20º dia do puerpério por causa ligada à gravidez", "cat": "M", "dica": "Dentro dos 42 dias: morte materna. Achar que era tardia foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Óbito durante a gestação por eclâmpsia", "cat": "M", "dica": "Durante a gestação, por causa obstétrica.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Óbito no 42º dia após o parto por infecção puerperal", "cat": "M", "dica": "Até 42 dias = materna.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Óbito no 43º dia após o parto por complicação da gravidez", "cat": "T", "dica": "De 43 dias a menos de 1 ano = tardia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Óbito 5 meses após o parto por causa ligada à gravidez", "cat": "T", "dica": "Tardia: de 43 dias até menos de 1 ano.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Gestante que morre em acidente de trânsito", "cat": "N", "dica": "Causa acidental não é morte materna.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "quiz": [
+        {"pergunta": "Puérpera com estenose mitral morre no 20º dia do puerpério por congestão pulmonar. Como classificar?", "opcoes": ["Morte materna tardia, obstétrica indireta", "Morte materna, obstétrica indireta", "Morte materna, obstétrica direta", "Morte não materna"], "correta": 1, "explicacao": "Dentro dos 42 dias = materna. Cardiopatia agravada pela gestação = indireta.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "A morte materna tardia entra no cálculo da razão de mortalidade materna?", "opcoes": ["Não", "Sim", "Só se for obstétrica direta", "Só no primeiro mês"], "correta": 0, "explicacao": "Morte materna tardia não entra no cálculo da RMM.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Como se calcula a razão de mortalidade materna?", "opcoes": ["Óbitos maternos ÷ gestantes × 1.000", "Óbitos maternos ÷ mulheres em idade fértil × 1.000", "Óbitos maternos ÷ total de óbitos × 100", "Óbitos maternos ÷ nascidos vivos × 100.000"], "correta": 3, "explicacao": "Óbitos maternos ÷ nascidos vivos × 100.000.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "forca": [
+        {"palavra": "Quarenta e dois", "dica": "Número de dias que divide a morte materna da tardia", "explicacao": "\"42 é o divisor\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Tardia", "dica": "Morte materna de 43 dias a menos de 1 ano do fim da gestação", "explicacao": "Não entra no cálculo da RMM.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Nascidos vivos", "dica": "Denominador da razão de mortalidade materna", "explicacao": "× 100.000.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ]
+    },
+    {
+      "titulo": "Q92 · Morte materna: obstétrica direta x indireta",
+      "categorias": {"D": "Obstétrica direta", "I": "Obstétrica indireta", "N": "Não obstétrica (não materna)"},
+      "itens": [
+        {"texto": "Hemorragia", "cat": "D", "dica": "Complicação da própria gravidez, parto ou puerpério.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Pré-eclâmpsia ou eclâmpsia", "cat": "D", "dica": "Direta: a gravidez causou.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Infecção puerperal", "cat": "D", "dica": "Direta.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Embolia amniótica", "cat": "D", "dica": "Direta.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Aborto", "cat": "D", "dica": "Direta.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Estenose mitral que descompensa na gestação", "cat": "I", "dica": "Doença prévia agravada pela fisiologia da gravidez.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Diabetes", "cat": "I", "dica": "Indireta: a gravidez piorou o que já existia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Lúpus", "cat": "I", "dica": "Indireta.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Anemia falciforme", "cat": "I", "dica": "Indireta.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Acidente de trânsito", "cat": "N", "dica": "Causa acidental: não entra como morte materna.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "quiz": [
+        {"pergunta": "Por que a estenose mitral descompensa na gestação?", "opcoes": ["A gestação reduz o volume sanguíneo", "Por embolia amniótica", "A gestação aumenta volume e frequência cardíaca, e o átrio esquerdo não esvazia pela valva estreita", "Por queda da pressão arterial"], "correta": 2, "explicacao": "Resultado: congestão pulmonar. O puerpério imediato é crítico pela autotransfusão do útero.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Óbito por embolia amniótica é morte obstétrica:", "opcoes": ["Indireta", "Direta", "Não obstétrica", "Tardia"], "correta": 1, "explicacao": "Direta = a gravidez causou.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Gestante com lúpus que piora na gravidez e morre. Classificação:", "opcoes": ["Obstétrica indireta", "Não obstétrica", "Obstétrica direta", "Morte materna tardia"], "correta": 0, "explicacao": "Indireta = a gravidez piorou o que já existia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "forca": [
+        {"palavra": "Indireta", "dica": "Tipo de morte obstétrica da cardiopata que descompensa na gestação", "explicacao": "A gravidez piorou o que já existia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Autotransfusão", "dica": "Fenômeno do útero que torna o puerpério imediato crítico na estenose mitral", "explicacao": "O puerpério imediato é momento crítico na estenose mitral.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Embolia amniótica", "dica": "Causa de morte obstétrica direta, ao lado de hemorragia e infecção puerperal", "explicacao": "Complicação da própria gravidez.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ]
+    },
+    {
+      "titulo": "Q93 · Políticas de saúde: de 1920 a 1953",
+      "categorias": {"A": "1920", "B": "1923", "C": "1930", "D": "1933 em diante", "E": "1953"},
+      "itens": [
+        {"texto": "DNSP", "cat": "A", "dica": "Departamento Nacional de Saúde Pública: 1920.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Reforma de Carlos Chagas", "cat": "A", "dica": "Criou o DNSP, em 1920.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "CAPs (Caixas de Aposentadorias e Pensões)", "cat": "B", "dica": "1923, Lei Eloy Chaves.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Lei Eloy Chaves", "cat": "B", "dica": "1923, governo Artur Bernardes, antes de Vargas. Foi o erro da questão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Ministério da Educação e Saúde Pública", "cat": "C", "dica": "O marco de 1930, com Vargas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "IAPs (Institutos de Aposentadorias e Pensões)", "cat": "D", "dica": "Vargas, de 1933 em diante.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Ministério da Saúde, separado da educação", "cat": "E", "dica": "1953.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual marco é da Era Vargas?", "opcoes": ["Lei Eloy Chaves", "Criação do INAMPS", "Criação do INPS", "Criação dos IAPs"], "correta": 3, "explicacao": "Vargas: Ministério da Educação e Saúde Pública (1930) + IAPs. Eloy Chaves é de 1923.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "A Lei Eloy Chaves é de que ano e governo?", "opcoes": ["1930, Vargas", "1953, Vargas", "1923, Artur Bernardes", "1966, regime militar"], "correta": 2, "explicacao": "Eloy Chaves = 1923 = ferroviários = CAPs por empresa. Antes de Vargas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Quando o Ministério da Saúde foi criado como ministério próprio?", "opcoes": ["1930", "1953", "1988", "1923"], "correta": 1, "explicacao": "Em 1930 foi criado o Ministério da Educação e Saúde Pública; a separação veio em 1953.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "forca": [
+        {"palavra": "Eloy Chaves", "dica": "Lei de 1923 que criou as caixas por empresa", "explicacao": "Antes de Vargas, governo Artur Bernardes.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Carlos Chagas", "dica": "Reforma que criou o DNSP em 1920", "explicacao": "Primeiro marco da linha do tempo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Ferroviários", "dica": "Categoria da primeira caixa de aposentadorias", "explicacao": "A primeira CAP foi a deles.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ]
+    },
+    {
+      "titulo": "Q93 · Políticas de saúde: de 1966 a 1990",
+      "categorias": {"A": "1966", "B": "1977", "C": "1986", "D": "1988", "E": "1990"},
+      "itens": [
+        {"texto": "INPS", "cat": "A", "dica": "Unifica os IAPs, no regime militar: 1966.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Unificação dos IAPs", "cat": "A", "dica": "Criação do INPS, 1966.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "INAMPS (assistência médica previdenciária)", "cat": "B", "dica": "1977.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "8ª Conferência Nacional de Saúde", "cat": "C", "dica": "1986, base do SUS.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Constituição: saúde como direito de todos e dever do Estado", "cat": "D", "dica": "1988.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Leis 8.080 e 8.142", "cat": "E", "dica": "1990: criam e regulamentam o SUS.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "quiz": [
+        {"pergunta": "Em que ano foi criado o SUDS?", "opcoes": ["1987", "1986", "1988", "1990"], "correta": 0, "explicacao": "1986 8ª CNS; 1987 SUDS; 1988 Constituição; 1990 Leis 8.080 e 8.142.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Qual marco é considerado a base do SUS?", "opcoes": ["Lei Eloy Chaves", "Criação do INAMPS", "Criação do INPS", "8ª Conferência Nacional de Saúde"], "correta": 3, "explicacao": "8ª CNS, 1986.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Qual a sequência correta?", "opcoes": ["INAMPS, INPS, IAPs, CAPs", "IAPs, CAPs, INAMPS, INPS", "CAPs, IAPs, INPS, INAMPS", "CAPs, INPS, IAPs, INAMPS"], "correta": 2, "explicacao": "\"20, 23, 30, 53, 66, 77, 86, 88, 90\": CAPs 1923, IAPs 1933 em diante, INPS 1966, INAMPS 1977.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "forca": [
+        {"palavra": "INAMPS", "dica": "Instituto de assistência médica previdenciária de 1977", "explicacao": "Assistência só para quem contribuía.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "SUDS", "dica": "Sistema de 1987, entre a 8ª CNS e a Constituição", "explicacao": "Linha do tempo: 86, 87, 88, 90.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Constituição", "dica": "Em 1988, definiu saúde como direito de todos e dever do Estado", "explicacao": "Base legal do SUS.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ]
+    },
+    {
+      "titulo": "Q93 · CAPs x IAPs",
+      "categorias": {"C": "CAPs", "I": "IAPs"},
+      "itens": [
+        {"texto": "Organizadas por empresa", "cat": "C", "dica": "CAPs por empresa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "A primeira foi a dos ferroviários", "cat": "C", "dica": "Eloy Chaves = ferroviários.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Geridas por empregados e empregadores", "cat": "C", "dica": "Gestão das CAPs.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Criadas pela Lei Eloy Chaves, em 1923", "cat": "C", "dica": "Antes de Vargas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Organizados por categoria profissional", "cat": "I", "dica": "IAPs por categoria.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Marítimos, comerciários e bancários", "cat": "I", "dica": "Exemplos de categorias dos IAPs.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Controle do Estado", "cat": "I", "dica": "Os IAPs tinham controle estatal.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Contribuição de Vargas na previdência", "cat": "I", "dica": "Os IAPs substituíram as CAPs.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Unificados no INPS em 1966", "cat": "I", "dica": "O INPS unifica os IAPs.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "quiz": [
+        {"pergunta": "Sobre os IAPs, é correto:", "opcoes": ["Eram organizados por empresa", "Eram organizados por categoria profissional, com controle do Estado", "Foram criados pela Lei Eloy Chaves", "Eram geridos só pelos empregados"], "correta": 1, "explicacao": "CAPs por empresa (1923); IAPs por categoria (Vargas).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Como era o modelo de saúde até o SUS?", "opcoes": ["Dividido: saúde pública de um lado e assistência médica só para quem tinha carteira assinada do outro", "Universal desde 1930", "Totalmente privado", "Municipalizado"], "correta": 0, "explicacao": "A assistência médica era previdenciária.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Qual categoria teve a primeira CAP?", "opcoes": ["Bancários", "Marítimos", "Comerciários", "Ferroviários"], "correta": 3, "explicacao": "Marítimos, comerciários e bancários são exemplos de IAPs.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "forca": [
+        {"palavra": "Por empresa", "dica": "Como eram organizadas as caixas de 1923", "explicacao": "CAPs por empresa; IAPs por categoria.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Categoria profissional", "dica": "Como eram organizados os institutos de Vargas", "explicacao": "Marítimos, comerciários, bancários.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Carteira assinada", "dica": "Quem tinha isso tinha assistência médica antes do SUS", "explicacao": "Modelo dividido até o SUS.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ]
+    },
+    {
+      "titulo": "Q95 · Atributos da APS (Starfield): essenciais x derivados",
+      "categorias": {"E": "Atributo essencial", "D": "Atributo derivado"},
+      "itens": [
+        {"texto": "Acesso de primeiro contato", "cat": "E", "dica": "Essenciais = PLIC.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Longitudinalidade", "cat": "E", "dica": "Essencial.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Integralidade", "cat": "E", "dica": "Essencial.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Coordenação do cuidado", "cat": "E", "dica": "Essencial.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Orientação familiar", "cat": "D", "dica": "Derivados: família, comunidade, cultura.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Orientação comunitária", "cat": "D", "dica": "Derivado.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Competência cultural", "cat": "D", "dica": "Derivado. Achar que era essencial foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "APS como porta de entrada preferencial a cada novo problema", "cat": "E", "dica": "Acesso de primeiro contato.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Vínculo duradouro com a mesma equipe, com ou sem doença", "cat": "E", "dica": "Longitudinalidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Considerar a família no cuidado", "cat": "D", "dica": "Orientação familiar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Conhecer e agir sobre as necessidades da comunidade", "cat": "D", "dica": "Orientação comunitária.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Respeitar as características culturais da população", "cat": "D", "dica": "Competência cultural.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual é um atributo derivado da APS?", "opcoes": ["Longitudinalidade", "Coordenação do cuidado", "Competência cultural", "Acesso de primeiro contato"], "correta": 2, "explicacao": "Derivados: orientação familiar, orientação comunitária e competência cultural.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Quantos são os atributos da APS segundo Starfield?", "opcoes": ["3 essenciais + 4 derivados", "4 essenciais + 3 derivados", "5 essenciais + 2 derivados", "7 essenciais"], "correta": 1, "explicacao": "4 + 3 = 7 atributos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Qual a diferença entre longitudinalidade e continuidade?", "opcoes": ["Longitudinalidade é a relação pessoa-equipe ao longo do tempo; continuidade é só a sequência de atendimentos", "São sinônimos", "Continuidade é atributo essencial e longitudinalidade é derivado", "Longitudinalidade só existe quando há doença"], "correta": 0, "explicacao": "Pegadinha comum.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "forca": [
+        {"palavra": "Longitudinalidade", "dica": "Vínculo duradouro com a mesma equipe, com ou sem doença", "explicacao": "Não é o mesmo que continuidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Competência cultural", "dica": "Atributo derivado que a questão tentou passar por essencial", "explicacao": "Derivados: família, comunidade, cultura.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Starfield", "dica": "Autora dos atributos da atenção primária", "explicacao": "Barbara Starfield: 4 essenciais e 3 derivados.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ]
+    },
+    {
+      "titulo": "Q95 · Os quatro atributos essenciais",
+      "categorias": {"P": "Acesso de primeiro contato", "L": "Longitudinalidade", "I": "Integralidade", "C": "Coordenação do cuidado"},
+      "itens": [
+        {"texto": "A APS é a porta de entrada preferencial a cada novo problema", "cat": "P", "dica": "Primeiro contato.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Vínculo duradouro com a mesma equipe ao longo do tempo", "cat": "L", "dica": "Longitudinalidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Acompanhamento pela equipe com ou sem doença", "cat": "L", "dica": "Longitudinalidade: a relação existe mesmo sem doença.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Reconhecer todas as necessidades da pessoa: prevenção, cura e reabilitação", "cat": "I", "dica": "Integralidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Garantir o que a APS não resolve, encaminhando", "cat": "I", "dica": "Integralidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Integrar o que a pessoa recebe em vários serviços", "cat": "C", "dica": "Coordenação do cuidado.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Referência e contrarreferência, prontuário", "cat": "C", "dica": "Coordenação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"texto": "Evitar a fragmentação do cuidado", "cat": "C", "dica": "Coordenação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "quiz": [
+        {"pergunta": "Paciente atendido no ambulatório de cardiologia volta à UBS, e a equipe integra a contrarreferência ao prontuário. Qual atributo?", "opcoes": ["Longitudinalidade", "Integralidade", "Acesso de primeiro contato", "Coordenação do cuidado"], "correta": 3, "explicacao": "Integrar o que a pessoa recebe em vários serviços, evitando fragmentação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "A equipe reconhece necessidades de prevenção, cura e reabilitação e encaminha o que não resolve. Qual atributo?", "opcoes": ["Orientação comunitária", "Coordenação do cuidado", "Integralidade", "Primeiro contato"], "correta": 2, "explicacao": "Integralidade.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"pergunta": "Qual o mnemônico dos atributos essenciais?", "opcoes": ["FCC: Família, Comunidade, Cultura", "PLIC: Primeiro contato, Longitudinalidade, Integralidade, Coordenação", "HPDP", "TCAM"], "correta": 1, "explicacao": "Derivados = Família, Comunidade, Cultura.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ],
+      "forca": [
+        {"palavra": "Integralidade", "dica": "Reconhecer todas as necessidades e garantir o que a APS não resolve", "explicacao": "Atributo essencial.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Coordenação", "dica": "Atributo que integra referência, contrarreferência e prontuário", "explicacao": "Evita a fragmentação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"},
+        {"palavra": "Porta de entrada", "dica": "O que a APS é a cada novo problema", "explicacao": "Acesso de primeiro contato.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 9"}
+      ]
+    }
+  ]
+}

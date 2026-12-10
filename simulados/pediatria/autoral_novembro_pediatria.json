@@ -1,0 +1,140 @@
+{
+  "titulo": "Simulado Autoral SES-PE Novembro - Pediatria (correção)",
+  "modos": ["resumo", "classificar", "sobrevivencia", "forca"],
+  "blocos": [
+    {
+      "titulo": "Q63 · Bradicardia com pulso no lactente (PALS): passo a passo",
+      "categorias": {"A": "Via aérea, oxigênio e ventilação com bolsa-válvula-máscara", "B": "Compressões torácicas (RCP)", "C": "Adrenalina 0,01 mg/kg EV/IO", "D": "Atropina", "E": "Marca-passo"},
+      "itens": [
+        {"texto": "Primeira medida no lactente com bradicardia e pulso", "cat": "A", "dica": "Na criança, a parada quase sempre é respiratória: começa por via aérea e ventilação.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "FC abaixo de 60 bpm com má perfusão apesar de boa ventilação", "cat": "B", "dica": "\"Ventilou bem e continua < 60 com má perfusão? Comprime.\" Intubar nesse momento foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Bradicardia que persiste depois das compressões", "cat": "C", "dica": "Adrenalina a cada 3 a 5 minutos.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Bradicardia desencadeada por laringoscopia", "cat": "D", "dica": "Causa vagal: atropina.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Bradicardia durante aspiração de vias aéreas", "cat": "D", "dica": "Causa vagal: atropina.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Bloqueio AV primário", "cat": "D", "dica": "Atropina é exceção: vagal ou bloqueio AV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Bloqueio AV total refratário", "cat": "E", "dica": "Marca-passo no bloqueio total refratário.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Lactente em hipóxia, ainda com pulso, antes de qualquer droga", "cat": "A", "dica": "Oxigênio e ventilação vêm antes de tudo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ],
+      "quiz": [
+        {"pergunta": "Lactente bem ventilado com bolsa-válvula-máscara mantém FC de 50 bpm, pulsos fracos e enchimento capilar lento. Qual a conduta?", "opcoes": ["Iniciar compressões torácicas", "Atropina", "Intubação orotraqueal imediata", "Amiodarona"], "correta": 0, "explicacao": "FC < 60 com má perfusão apesar de boa ventilação: tratar como parada. Intubar não pode atrasar as compressões.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Qual a dose da adrenalina na bradicardia pediátrica?", "opcoes": ["0,1 mg/kg a cada 10 minutos", "0,02 mg/kg dose única", "1 mg dose fixa", "0,01 mg/kg EV/IO a cada 3 a 5 minutos"], "correta": 3, "explicacao": "Adrenalina 0,01 mg/kg EV/IO a cada 3 a 5 min.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Quando a atropina é indicada na bradicardia da criança?", "opcoes": ["Sempre antes da adrenalina", "Nunca", "Causa vagal ou bloqueio AV primário", "Quando a FC está acima de 60"], "correta": 2, "explicacao": "Bradicardia da criança se trata com oxigênio, compressão e adrenalina. Atropina é exceção.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Qual NÃO é sinal de má perfusão?", "opcoes": ["Pulso fraco", "Enchimento capilar de 1 segundo", "Alteração de consciência", "Oximetria sem leitura"], "correta": 1, "explicacao": "Má perfusão: pulso fraco, cianose, oximetria sem leitura, enchimento capilar lento, alteração de consciência, hipotensão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ],
+      "forca": [
+        {"palavra": "Adrenalina", "dica": "Droga da bradicardia pediátrica que persiste após as compressões", "explicacao": "0,01 mg/kg EV/IO a cada 3 a 5 min.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"palavra": "Atropina", "dica": "Droga reservada para causa vagal ou bloqueio AV", "explicacao": "Exceção na bradicardia da criança.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"palavra": "Bradicardia", "dica": "Na criança, é o último aviso antes da parada", "explicacao": "Hipóxia → bradicardia → assistolia ou AESP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ]
+    },
+    {
+      "titulo": "Q63 · Lactente (PALS) x sala de parto (neonatal)",
+      "categorias": {"P": "PALS (lactente)", "N": "Reanimação neonatal (sala de parto)"},
+      "itens": [
+        {"texto": "Relação compressão-ventilação de 15:2 com dois socorristas", "cat": "P", "dica": "Lactente: 15:2 com dois socorristas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Relação compressão-ventilação de 30:2 com um socorrista", "cat": "P", "dica": "Lactente: 30:2 com um socorrista.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Relação compressão-ventilação de 3:1", "cat": "N", "dica": "Na sala de parto a relação é 3:1.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Compressões se FC abaixo de 60 após 30 segundos de ventilação efetiva", "cat": "N", "dica": "Gatilho da sala de parto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Compressões se FC abaixo de 60 com má perfusão apesar de boa ventilação", "cat": "P", "dica": "Gatilho do PALS.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Técnica dos dois polegares", "cat": "P", "dica": "No lactente, com dois socorristas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Intubação sem atrasar nem interromper as compressões", "cat": "P", "dica": "Intubar é necessário depois, mas não pode atrasar a RCP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ],
+      "quiz": [
+        {"pergunta": "Qual a relação compressão-ventilação no lactente com dois socorristas (PALS)?", "opcoes": ["15:2", "3:1", "30:2", "5:1"], "correta": 0, "explicacao": "15:2 com dois socorristas; 30:2 com um. 3:1 é da sala de parto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Na sala de parto, qual o gatilho para iniciar compressões?", "opcoes": ["FC abaixo de 100 após 30 segundos de ventilação", "FC abaixo de 60 ao nascer, antes de ventilar", "Qualquer cianose", "FC abaixo de 60 após 30 segundos de ventilação efetiva"], "correta": 3, "explicacao": "Não confundir: sala de parto, 3:1 e FC < 60 após 30 s de ventilação efetiva.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Qual droga NÃO tem papel na bradicardia pediátrica?", "opcoes": ["Adrenalina", "Atropina", "Amiodarona", "Oxigênio"], "correta": 2, "explicacao": "Amiodarona não tem nada a ver com bradicardia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ],
+      "forca": [
+        {"palavra": "Dois polegares", "dica": "Técnica de compressão no lactente quando há uma dupla de socorristas", "explicacao": "Relação 15:2.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"palavra": "Respiratória", "dica": "Causa quase sempre presente na parada da criança", "explicacao": "Hipóxia leva à bradicardia e à parada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"palavra": "Má perfusão", "dica": "Junto com FC abaixo de 60, indica compressões no lactente bem ventilado", "explicacao": "Pulso fraco, cianose, enchimento lento, hipotensão.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ]
+    },
+    {
+      "titulo": "Q67 · Teste do coraçãozinho: interpretação (SBP 2022)",
+      "categorias": {"N": "Negativo: alta e puericultura", "D": "Duvidoso: repetir em 1 hora", "P": "Positivo: ecocardiograma antes da alta"},
+      "itens": [
+        {"texto": "SpO2 de 98% na mão direita e 97% no pé", "cat": "N", "dica": "≥ 95% nas duas e diferença ≤ 3%.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "SpO2 de 95% na mão direita e 95% no pé", "cat": "N", "dica": "95 passa, com diferença zero.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "SpO2 de 99% na mão direita e 95% no pé", "cat": "D", "dica": "As duas ≥ 95%, mas a diferença de 4% já é alterada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "SpO2 de 97% na mão direita e 94% no pé", "cat": "D", "dica": "94% fica na faixa de 90 a 94%, mesmo com diferença de 3%.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "SpO2 de 93% na mão direita e 93% no pé", "cat": "D", "dica": "90 a 94%: repetir em 1 hora.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "SpO2 de 96% na mão direita e 92% no pé", "cat": "D", "dica": "92% está entre 90 e 94% (e a diferença é 4%).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "SpO2 de 88% no pé", "cat": "P", "dica": "Abaixo de 90% em qualquer medida = positivo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "SpO2 de 85% na mão direita", "cat": "P", "dica": "Abaixo de 90% = positivo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"texto": "Resultado duvidoso que persiste na terceira aferição", "cat": "P", "dica": "Até 3 aferições; se persistir, é positivo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"}
+      ],
+      "quiz": [
+        {"pergunta": "Teste do coraçãozinho com resultado duvidoso. Quando repetir?", "opcoes": ["Em 4 horas", "Em 1 hora", "Em 24 horas", "Na consulta de puericultura"], "correta": 1, "explicacao": "Repetir em 1 hora, até 3 aferições. A alternativa com 4h era a errada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"pergunta": "Teste positivo: qual a conduta?", "opcoes": ["Avaliação cardiológica com ecocardiograma antes da alta", "Ecocardiograma em até 24 horas, mesmo após a alta", "Repetir o teste em 1 semana", "Alta com retorno ao cardiologista"], "correta": 0, "explicacao": "Não dar alta até o esclarecimento diagnóstico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"pergunta": "Quando e onde se faz o teste do coraçãozinho?", "opcoes": ["Nas primeiras 6 horas, nos dois pés", "Com 7 dias, na mão direita", "Na alta, na mão esquerda e em um pé", "Entre 24 e 48 horas, na mão direita e em um membro inferior"], "correta": 3, "explicacao": "\"24–48h, mão direita e um pé\". Antes de 24h, a transição circulatória gera falso-positivo.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"pergunta": "Qual o objetivo do teste do coraçãozinho?", "opcoes": ["Diagnosticar comunicação interventricular", "Avaliar sopro inocente", "Pegar cardiopatias críticas dependentes do canal arterial antes de o canal fechar", "Substituir o ecocardiograma fetal"], "correta": 2, "explicacao": "Transposição das grandes artérias, coarctação grave, hipoplasia do coração esquerdo, atresia pulmonar.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"pergunta": "Qual a limitação do teste do coraçãozinho?", "opcoes": ["Não detecta transposição das grandes artérias", "Pode falhar na coarctação, que nem sempre baixa a saturação", "Só funciona em prematuros", "Exige gasometria"], "correta": 1, "explicacao": "Não substitui o exame físico (pulsos femorais, sopro, perfusão) nem o ecocardiograma fetal.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ],
+      "forca": [
+        {"palavra": "Mão direita", "dica": "Local da medida pré-ductal", "explicacao": "Mão direita (pré-ductal) + um membro inferior (pós-ductal).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7 | Fluxograma 'Teste do coraçãozinho' (SBP 2022) · pág. 1"},
+        {"palavra": "Canal arterial", "dica": "Estrutura de que dependem as cardiopatias críticas que o teste quer pegar", "explicacao": "Pegar antes de ele fechar em casa.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"palavra": "Coarctação", "dica": "Cardiopatia em que o teste pode falhar, porque nem sempre baixa a saturação", "explicacao": "Por isso o exame físico (pulsos femorais) continua necessário.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"}
+      ]
+    },
+    {
+      "titulo": "Q71 · Crupe x epiglotite x traqueíte bacteriana",
+      "categorias": {"C": "Crupe (laringotraqueíte viral)", "E": "Epiglotite", "T": "Traqueíte bacteriana"},
+      "itens": [
+        {"texto": "Criança de 6 meses a 3 anos", "cat": "C", "dica": "Idade típica do crupe.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Início abrupto, em horas", "cat": "E", "dica": "Epiglotite evolui em horas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Pródromo gripal seguido de piora súbita", "cat": "T", "dica": "Traqueíte bacteriana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Criança não toxemiada", "cat": "C", "dica": "Crupe não toxemia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Tosse ladrante", "cat": "C", "dica": "\"Tosse de cachorro = crupe\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Sem tosse, babando", "cat": "E", "dica": "\"Sem tosse e babando = epiglotite\".", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Sialorreia, posição em tripé e voz \"em batata quente\"", "cat": "E", "dica": "Quadro da questão: era epiglotite, não crupe.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Secreção purulenta na traqueia", "cat": "T", "dica": "Pista da traqueíte bacteriana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Parainfluenza", "cat": "C", "dica": "Agente do crupe.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Hib em criança não vacinada", "cat": "E", "dica": "Pensar em epiglotite na criança sem vacina contra Hib.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "S. aureus como agente principal", "cat": "T", "dica": "Traqueíte bacteriana.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Corticoide com ou sem adrenalina inalatória", "cat": "C", "dica": "Tratamento do crupe.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"texto": "Raio X lateral com sinal do polegar", "cat": "E", "dica": "Epiglote espessada.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Raio X com sinal da torre (campanário)", "cat": "C", "dica": "Polegar = epiglotite; torre/campanário = crupe.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "quiz": [
+        {"pergunta": "Criança de 4 anos, sem vacinas, com febre alta há poucas horas, toxemiada, babando, sentada em tripé e com voz abafada. Qual a prioridade?", "opcoes": ["Garantir via aérea definitiva em ambiente controlado", "Raio X cervical lateral", "Adrenalina inalatória e dexametasona", "Examinar a orofaringe com abaixador"], "correta": 0, "explicacao": "Epiglotite: a prioridade é a via aérea. Tratar como crupe foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Na suspeita de epiglotite, o que NÃO fazer?", "opcoes": ["Manter a criança no colo dos pais", "Oferecer oxigênio sem forçar a máscara", "Chamar o profissional mais experiente para intubar", "Puncionar veia e levar ao raio X"], "correta": 3, "explicacao": "Não agitar: não examinar a orofaringe com abaixador, não puncionar veia, não levar ao raio X.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Como deve ser a intubação na epiglotite?", "opcoes": ["Na sala de emergência, pelo residente, com tubo habitual", "Só se a saturação cair abaixo de 80%", "Pelo mais experiente, no centro cirúrgico, com tubo menor que o habitual e material para via aérea cirúrgica", "Por via nasal às cegas"], "correta": 2, "explicacao": "Material para cricotireoidostomia/traqueostomia deve estar pronto.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Depois de garantir a via aérea na epiglotite, qual o antibiótico?", "opcoes": ["Amoxicilina oral", "Ceftriaxona EV, após hemoculturas", "Azitromicina", "Não precisa de antibiótico"], "correta": 1, "explicacao": "Hemoculturas + ceftriaxona EV.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"pergunta": "Quando fazer profilaxia com rifampicina nos contactantes de epiglotite por Hib?", "opcoes": ["Se houver em casa criança menor de 4 anos com vacinação incompleta ou imunodeprimido", "Sempre, para todos os contactantes", "Nunca", "Só para os pais"], "correta": 0, "explicacao": "Contactantes domiciliares nessas condições.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "forca": [
+        {"palavra": "Batata quente", "dica": "Como é descrita a voz abafada da epiglotite", "explicacao": "Junto com baba, tripé e toxemia.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"palavra": "Sinal do polegar", "dica": "Imagem da epiglote espessada no raio X lateral", "explicacao": "Não é necessário para o diagnóstico.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Ceftriaxona", "dica": "Antibiótico EV depois de garantir a via aérea na epiglotite", "explicacao": "Após hemoculturas.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 7"},
+        {"palavra": "Rifampicina", "dica": "Profilaxia dos contactantes quando há criança menor de 4 anos mal vacinada em casa", "explicacao": "Prevenção da doença por Hib.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ]
+    },
+    {
+      "titulo": "Q73 · Calendário vacinal: proteção contra meningite",
+      "categorias": {"A": "Pneumocócica 20-valente (VPC20)", "B": "Pneumocócica 10-valente (VPC10)", "C": "Meningocócica C", "D": "Meningocócica ACWY", "E": "Pentavalente (com Hib)"},
+      "itens": [
+        {"texto": "Pneumocócica aos 2 meses", "cat": "A", "dica": "VPC20 aos 2 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Pneumocócica aos 4 meses, enquanto houver estoque", "cat": "B", "dica": "VPC10 aos 4 meses, enquanto houver estoque.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Reforço pneumocócico aos 12 meses", "cat": "A", "dica": "Reforço com VPC20 aos 12 meses (entrou no PNI em junho de 2026).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Meningocócica aos 3 meses", "cat": "C", "dica": "MenC nas doses de bebê.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Meningocócica aos 5 meses", "cat": "C", "dica": "MenC aos 3 e 5 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Reforço meningocócico aos 12 meses", "cat": "D", "dica": "No calendário atual, o reforço é com a ACWY. Usar o calendário antigo (MenC) foi o erro.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Meningocócica entre 11 e 14 anos", "cat": "D", "dica": "ACWY no adolescente.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Proteção contra Hib aos 2, 4 e 6 meses", "cat": "E", "dica": "Pentavalente: o esquema de Hib termina aos 6 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"texto": "Última dose com Hib do calendário, aos 6 meses", "cat": "E", "dica": "Os reforços de 15 meses e 4 anos são com DTP, que não tem Hib.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "quiz": [
+        {"pergunta": "Pelo calendário de 2026, quais vacinas a criança recebe aos 12 meses?", "opcoes": ["Meningocócica C, VPC10 e tríplice viral", "Meningocócica B, VPC20 e varicela", "Pentavalente, VPC20 e febre amarela", "VPC20, meningocócica ACWY e tríplice viral"], "correta": 3, "explicacao": "\"Um ano: Pneumo, Meningo e Tríplice\" (PMT): VPC20 (reforço), ACWY e tríplice viral (1ª dose).", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Quando termina a proteção contra Hib no calendário?", "opcoes": ["Aos 4 anos", "Aos 15 meses", "Aos 6 meses, com a última pentavalente", "Aos 12 meses"], "correta": 2, "explicacao": "Os reforços aos 15 meses e 4 anos são com DTP, que não tem Hib.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "A meningocócica B está no calendário do SUS?", "opcoes": ["Sim, aos 3 e 5 meses", "Não, só na rede privada", "Sim, aos 12 meses", "Sim, no adolescente"], "correta": 1, "explicacao": "MenB não é do SUS.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"pergunta": "Com qual vacina são feitos os reforços dos 15 meses e dos 4 anos?", "opcoes": ["DTP, que não tem Hib", "Pentavalente", "Meningocócica ACWY", "VPC20"], "correta": 0, "explicacao": "\"DTP não tem Hib\": a proteção contra Hib fecha aos 6 meses.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ],
+      "forca": [
+        {"palavra": "ACWY", "dica": "Meningocócica do reforço de 12 meses e do adolescente", "explicacao": "As doses de bebê são com a MenC.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Pentavalente", "dica": "Vacina dos 2, 4 e 6 meses que fecha a proteção contra Hib", "explicacao": "Depois disso, os reforços são com DTP.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"},
+        {"palavra": "Tríplice viral", "dica": "Primeira dose aos 12 meses, junto com pneumo e meningo", "explicacao": "PMT: Pneumo, Meningo e Tríplice.", "fonte": "Correção do simulado Autoral SES-PE Novembro · pág. 8"}
+      ]
+    }
+  ]
+}
