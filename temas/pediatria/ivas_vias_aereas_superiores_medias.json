@@ -1,0 +1,2170 @@
+{
+  "titulo": "Infecções das Vias Aéreas Superiores e Médias - Pediatria (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz"
+  ],
+  "blocos": [
+    {
+      "titulo": "Divisão anatômica e correlação clínica",
+      "categorias": {
+        "A": "Via aérea superior (IVAS)",
+        "B": "Via aérea média (síndrome do crupe)",
+        "C": "Via aérea inferior (IVAI)"
+      },
+      "itens": [
+        {
+          "texto": "Localização acima da epiglote",
+          "cat": "A",
+          "dica": "A epiglote é o referencial: acima dela fica a via aérea superior.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Localização abaixo da epiglote",
+          "cat": "C",
+          "dica": "Abaixo da epiglote fica a via aérea inferior.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Região entre a área periglótica e a traqueia",
+          "cat": "B",
+          "dica": "A via aérea média é a divisão extra 'para a prova', entre a superior e a inferior.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Resfriado comum e gripe",
+          "cat": "A",
+          "dica": "Resfriado, gripe, sinusite, faringite e otite são IVAS, as infecções mais comuns na pediatria.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Sinusite, faringite e otite",
+          "cat": "A",
+          "dica": "Doenças acima da epiglote: IVAS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Laringite viral",
+          "cat": "B",
+          "dica": "Síndrome do crupe: laringite viral, traqueíte bacteriana e supraglotite.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Traqueíte bacteriana",
+          "cat": "B",
+          "dica": "Faz parte da síndrome do crupe (doenças periglóticas).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Supraglotite (epiglotite)",
+          "cat": "B",
+          "dica": "Faz parte da síndrome do crupe (doenças periglóticas).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Bronquiolite",
+          "cat": "C",
+          "dica": "Abaixo da epiglote: bronquiolite e pneumonias são IVAI.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Pneumonia típica e atípica",
+          "cat": "C",
+          "dica": "Pneumonias ficam na via aérea inferior.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Febre e tosse, sem taquipneia e sem estridor",
+          "cat": "A",
+          "dica": "Sem taquipneia e sem estridor = IVAS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Febre e tosse com estridor, tosse metálica e rouquidão (FR variável)",
+          "cat": "B",
+          "dica": "Estridor, tosse metálica e rouquidão = pensar em síndrome do crupe.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Febre e tosse com taquipneia sem estridor e ausculta alterada",
+          "cat": "C",
+          "dica": "Taquipneia sem estridor, com alteração da ausculta = IVAI.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual estrutura é o referencial para dividir as vias aéreas em superior e inferior?",
+          "opcoes": [
+            "Laringe",
+            "Epiglote",
+            "Carina",
+            "Cordas vocais"
+          ],
+          "correta": 1,
+          "explicacao": "O referencial é a epiglote: acima dela, via aérea superior; abaixo, inferior. Para a prova, acrescenta-se a via aérea média (síndrome do crupe).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "pergunta": "Criança com febre e tosse, taquipneia sem estridor e ausculta alterada. Em pneumonia bacteriana, como costuma ser o achado da ausculta?",
+          "opcoes": [
+            "Difuso e bilateral",
+            "Ausente, só com taquipneia",
+            "Localizado",
+            "Restrito ao estridor inspiratório"
+          ],
+          "correta": 2,
+          "explicacao": "Na IVAI, pneumonia bacteriana dá achado localizado; pneumonia viral e bronquite viral aguda dão achados difusos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "pergunta": "Febre e tosse com estridor, tosse metálica e rouquidão levam a pensar em quais doenças?",
+          "opcoes": [
+            "Laringite viral, traqueíte bacteriana e epiglotite",
+            "Resfriado, gripe e sinusite",
+            "Bronquiolite e pneumonia atípica",
+            "Otite média e faringite estreptocócica"
+          ],
+          "correta": 0,
+          "explicacao": "Esse quadro é a síndrome do crupe (doenças periglóticas): laringite viral, traqueíte bacteriana e epiglotite.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "pergunta": "Qual grupo reúne as infecções respiratórias mais comuns na pediatria?",
+          "opcoes": [
+            "Vias aéreas inferiores",
+            "Vias aéreas médias",
+            "Pneumonias atípicas",
+            "Vias aéreas superiores"
+          ],
+          "correta": 3,
+          "explicacao": "As IVAS (resfriado, gripe, sinusite, faringite, otite) são as mais comuns na pediatria.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Resfriado comum x gripe (influenza)",
+      "categorias": {
+        "A": "Gripe (influenza)",
+        "B": "Resfriado comum (rinofaringite)",
+        "C": "Os dois"
+      },
+      "itens": [
+        {
+          "texto": "Rinovírus como principal agente",
+          "cat": "B",
+          "dica": "Resfriado: rinovírus (principal), parainfluenza, metapneumovírus, coronavírus, enterovírus e adenovírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Hemaglutinina e neuraminidase que se modificam, com potencial epidêmico",
+          "cat": "A",
+          "dica": "As proteínas do vírus influenza mudam e aumentam o potencial de disseminação (epidemias).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Febre alta, prostração intensa e mialgia",
+          "cat": "A",
+          "dica": "Manifestações diferenciadoras da gripe.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Febre e sintomas sistêmicos menores, com mais obstrução nasal e rinorreia",
+          "cat": "B",
+          "dica": "É assim que o resfriado difere da gripe.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Infecção mais comum da via aérea superior",
+          "cat": "B",
+          "dica": "O resfriado comum é a infecção mais comum de VAS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Tratamento específico com inibidor da neuraminidase",
+          "cat": "A",
+          "dica": "Oseltamivir, até 48 h do início dos sintomas, por 5 dias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "AAS contraindicado pelo risco de síndrome de Reye",
+          "cat": "A",
+          "dica": "Não usar AAS na influenza (e na varicela-zóster) pelo risco de Reye.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Diagnóstico essencialmente clínico",
+          "cat": "C",
+          "dica": "Resfriado e gripe: etiologia viral, evolução benigna, diagnóstico clínico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Suporte com analgésico, antitérmico e lavagem nasal",
+          "cat": "C",
+          "dica": "Tratamento de suporte e sintomáticos nos dois.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "texto": "Aumenta o risco de OMA e rinossinusite bacteriana",
+          "cat": "C",
+          "dica": "Gripe e resfriado aumentam o risco de infecção bacteriana secundária: OMA e rinossinusite (mais comuns) e pneumonia (menos comum).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Parainfluenza, metapneumovírus, enterovírus e adenovírus entre os agentes",
+          "cat": "B",
+          "dica": "Outros agentes do resfriado, além do rinovírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Grupo de rotina de 6 meses a 6 anos, em especial abaixo de 2 anos",
+          "cat": "A",
+          "dica": "Grupos de rotina da influenza: 6 meses a 6 anos, > 60 anos e gestantes.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual destes medicamentos PODE ser usado no resfriado comum da criança?",
+          "opcoes": [
+            "Descongestionante nasal",
+            "Lavagem nasal com soro",
+            "Anti-histamínico",
+            "Antitussígeno"
+          ],
+          "correta": 1,
+          "explicacao": "Na pediatria, não usar descongestionantes (risco sobretudo < 6 anos), corticoides, mucolíticos, antitussígenos, vitamina C, anti-histamínicos nem antibióticos. O tratamento é suporte: analgésico, antitérmico e lavagem nasal.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "pergunta": "Por que não se usa AAS na criança com influenza?",
+          "opcoes": [
+            "Risco de síndrome de Reye",
+            "Risco de sangramento digestivo",
+            "Risco de broncoespasmo",
+            "Interação com o oseltamivir"
+          ],
+          "correta": 0,
+          "explicacao": "O AAS na influenza (e na varicela-zóster) traz risco de síndrome de Reye, encefalopatia por degeneração hepática gordurosa.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 1"
+        },
+        {
+          "pergunta": "Qual destes achados faz pensar em complicação bacteriana de um resfriado?",
+          "opcoes": [
+            "Coriza hialina no 2º dia",
+            "Tosse seca no 1º dia",
+            "Febre por mais de 72 horas",
+            "Obstrução nasal leve"
+          ],
+          "correta": 2,
+          "explicacao": "Pensar em complicação bacteriana: febre > 72 h, piora após o 5º dia, recorrência da febre, prostração/toxemia, dispneia e/ou otalgia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Quais são as complicações bacterianas mais comuns da gripe e do resfriado?",
+          "opcoes": [
+            "Pneumonia e empiema",
+            "Mastoidite e meningite",
+            "Epiglotite e traqueíte",
+            "OMA e rinossinusite"
+          ],
+          "correta": 3,
+          "explicacao": "OMA e rinossinusite são as mais comuns; pneumonia é menos comum.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Qual é o principal agente do resfriado comum?",
+          "opcoes": [
+            "Rinovírus",
+            "Influenza",
+            "Vírus sincicial respiratório",
+            "Adenovírus"
+          ],
+          "correta": 0,
+          "explicacao": "Rinovírus é o principal; outros: parainfluenza, metapneumovírus, coronavírus, enterovírus e adenovírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Influenza: oseltamivir no tratamento x na quimioprofilaxia",
+      "categorias": {
+        "A": "Tratamento",
+        "B": "Quimioprofilaxia"
+      },
+      "itens": [
+        {
+          "texto": "Iniciar até 48 horas do início dos sintomas",
+          "cat": "A",
+          "dica": "Tratamento: uso precoce, até 48 h do início dos sintomas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Iniciar até 48 horas do contato",
+          "cat": "B",
+          "dica": "Quimioprofilaxia: até 48 h do contato.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Esquema de 5 dias",
+          "cat": "A",
+          "dica": "Tratamento: oseltamivir por 5 dias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Esquema de 10 dias",
+          "cat": "B",
+          "dica": "Quimioprofilaxia: oseltamivir por 10 dias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Indicação independente da situação vacinal",
+          "cat": "A",
+          "dica": "Grupos de risco e SRAG recebem tratamento vacinados ou não.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Indicação que depende da situação vacinal",
+          "cat": "B",
+          "dica": "Na profilaxia, a situação vacinal pesa (o ideal é a dose há mais de 2 semanas do contato).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Criança com síndrome respiratória aguda grave (SRAG)",
+          "cat": "A",
+          "dica": "SRAG é indicação de tratamento, independente da vacina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Criança de grupo de risco com gripe",
+          "cat": "A",
+          "dica": "Grupo de risco: tratar, independente da vacina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Criança com grave deficiência imunológica, mesmo vacinada no último ano, após contato",
+          "cat": "B",
+          "dica": "Imunodeficiência atrapalha a resposta vacinal: profilaxia mesmo se vacinada.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Residente de alto risco em instituição de longa permanência em surto, vacinado no último ano",
+          "cat": "B",
+          "dica": "Em surto na ILP, residente de alto risco faz profilaxia mesmo vacinado.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Reduz duração dos sintomas, complicações, hospitalizações e mortalidade",
+          "cat": "A",
+          "dica": "Benefícios do tratamento precoce nos grupos de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual é o mecanismo do oseltamivir?",
+          "opcoes": [
+            "Inibidor da hemaglutinina",
+            "Inibidor da RNA polimerase",
+            "Inibidor da neuraminidase",
+            "Inibidor da protease viral"
+          ],
+          "correta": 2,
+          "explicacao": "O oseltamivir inibe a neuraminidase, uma das duas proteínas principais do vírus influenza.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Até quando o oseltamivir deve ser iniciado no tratamento?",
+          "opcoes": [
+            "Até 24 horas do início dos sintomas",
+            "Até 48 horas do início dos sintomas",
+            "Até 72 horas do início dos sintomas",
+            "Até 5 dias do início dos sintomas"
+          ],
+          "correta": 1,
+          "explicacao": "Uso precoce: até 48 h do início dos sintomas, por 5 dias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Na quimioprofilaxia, qual a duração do oseltamivir?",
+          "opcoes": [
+            "10 dias",
+            "5 dias",
+            "7 dias",
+            "14 dias"
+          ],
+          "correta": 0,
+          "explicacao": "Profilaxia: até 48 h do contato, por 10 dias. O tratamento é que dura 5 dias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Para a vacina proteger o contato e dispensar a profilaxia, há quanto tempo ela deveria ter sido feita, idealmente?",
+          "opcoes": [
+            "Há mais de 2 dias",
+            "Há mais de 1 semana",
+            "Há mais de 1 mês",
+            "Há mais de 2 semanas"
+          ],
+          "correta": 3,
+          "explicacao": "O ideal é que a dose tenha sido feita há mais de 2 semanas do contato.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Quem recebe quimioprofilaxia mesmo tendo sido vacinado no último ano?",
+          "opcoes": [
+            "Criança saudável de 3 anos contato domiciliar",
+            "Residente de alto risco de instituição de longa permanência em surto",
+            "Adolescente saudável vacinado há 1 mês",
+            "Todo contato escolar"
+          ],
+          "correta": 1,
+          "explicacao": "Imunodeficientes/imunossuprimidos e residentes de alto risco de ILP em surto fazem profilaxia mesmo se vacinados.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Influenza: grupos de rotina x prioritários e de risco",
+      "categorias": {
+        "A": "Grupo de rotina",
+        "B": "Grupo prioritário e de risco"
+      },
+      "itens": [
+        {
+          "texto": "Criança de 6 meses a 6 anos",
+          "cat": "A",
+          "dica": "Rotina: 6 meses a 6 anos (em especial < 2 anos).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Idoso com mais de 60 anos",
+          "cat": "A",
+          "dica": "Rotina: > 60 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Gestante",
+          "cat": "A",
+          "dica": "Gestantes estão nos grupos de rotina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Puérpera até 45 dias do parto",
+          "cat": "B",
+          "dica": "O puerpério (até 45 dias) está entre os prioritários e de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Povos indígenas e quilombolas",
+          "cat": "B",
+          "dica": "Prioritários e de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Pessoas em situação de rua",
+          "cat": "B",
+          "dica": "Prioritários e de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Professor do ensino básico",
+          "cat": "B",
+          "dica": "Trabalhadores de saúde, professores, forças de segurança e armadas são prioritários.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Caminhoneiro e trabalhador portuário",
+          "cat": "B",
+          "dica": "Trabalhadores do transporte, portuários e dos correios são prioritários.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Criança com asma",
+          "cat": "B",
+          "dica": "Doença respiratória crônica (inclui asma e tuberculose) é condição de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Criança com anemia falciforme",
+          "cat": "B",
+          "dica": "Doenças hematológicas (inclui anemia falciforme) são condição de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Obesidade grave (IMC > 40)",
+          "cat": "B",
+          "dica": "DM, obesidade grave, imunossupressão, transplante e trissomias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Criança com trissomia",
+          "cat": "B",
+          "dica": "Trissomias estão entre as condições de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "texto": "Adolescente de 12 a 21 anos em medida socioeducativa",
+          "cat": "B",
+          "dica": "População privada de liberdade e jovens sob medidas socioeducativas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual destas pessoas está nos grupos de ROTINA para influenza?",
+          "opcoes": [
+            "Puérpera de 30 dias",
+            "Criança de 4 anos saudável",
+            "Professor de 40 anos",
+            "Caminhoneiro de 50 anos"
+          ],
+          "correta": 1,
+          "explicacao": "Rotina: 6 meses a 6 anos, > 60 anos e gestantes. Puérperas, professores e caminhoneiros são prioritários.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Até quantos dias após o parto a puérpera entra nos grupos prioritários?",
+          "opcoes": [
+            "45 dias",
+            "30 dias",
+            "60 dias",
+            "90 dias"
+          ],
+          "correta": 0,
+          "explicacao": "Puerpério: até 45 dias do parto.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Qual IMC caracteriza a obesidade grave nos grupos de risco da influenza?",
+          "opcoes": [
+            "IMC > 30",
+            "IMC > 35",
+            "IMC > 45",
+            "IMC > 40"
+          ],
+          "correta": 3,
+          "explicacao": "Obesidade grave: IMC > 40.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        },
+        {
+          "pergunta": "Na faixa de rotina de 6 meses a 6 anos, qual subgrupo merece atenção especial?",
+          "opcoes": [
+            "Menores de 2 anos",
+            "Maiores de 5 anos",
+            "Entre 3 e 4 anos",
+            "Apenas meninos"
+          ],
+          "correta": 0,
+          "explicacao": "Grupos de rotina: 6 meses a 6 anos, em especial < 2 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Rinossinusite bacteriana aguda: diagnóstico clínico",
+      "categorias": {
+        "A": "Sinal que soma no diagnóstico (3 ou mais)",
+        "B": "Sintomas persistentes",
+        "C": "Doença bifásica (dupla piora)",
+        "D": "Sintomas graves"
+      },
+      "itens": [
+        {
+          "texto": "Secreção nasal espessa ou purulenta",
+          "cat": "A",
+          "dica": "Um dos sinais: o diagnóstico é clínico com 3 ou mais.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Dor local intensa, sobretudo na criança maior",
+          "cat": "A",
+          "dica": "Um dos sinais do diagnóstico clínico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Febre acima de 38 °C",
+          "cat": "A",
+          "dica": "Um dos sinais do diagnóstico clínico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Aumento de PCR e VHS",
+          "cat": "A",
+          "dica": "Um dos sinais do diagnóstico clínico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Mais de 10 dias de sintomas, sem melhora",
+          "cat": "B",
+          "dica": "Sintomas persistentes: > 10 dias sem melhora.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Resfriado que melhora e volta a piorar por volta do 5º dia",
+          "cat": "C",
+          "dica": "Dupla piora: piora ou retorno após melhora inicial.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Piora geralmente no 6º ou 7º dia de doença",
+          "cat": "C",
+          "dica": "Doença bifásica, em geral no 6º ou 7º dia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Pelo menos 3 dias seguidos de temperatura axilar > 39 °C com secreção purulenta",
+          "cat": "D",
+          "dica": "Sintomas graves.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quantos sinais/sintomas são necessários para o diagnóstico clínico de rinossinusite bacteriana aguda?",
+          "opcoes": [
+            "1 ou mais",
+            "2 ou mais",
+            "3 ou mais",
+            "4 ou mais"
+          ],
+          "correta": 2,
+          "explicacao": "O diagnóstico é clínico, com 3 ou mais: secreção purulenta, dor local intensa, febre > 38 °C, PCR/VHS altos, dupla piora.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Qual exame está proscrito na rinossinusite?",
+          "opcoes": [
+            "Radiografia de seios da face",
+            "Endoscopia nasal",
+            "Tomografia computadorizada",
+            "Hemograma"
+          ],
+          "correta": 0,
+          "explicacao": "A radiografia de seios da face está proscrita. Endoscopia nasal ou TC ficam para recorrência ou complicação (SBP: não obrigatórios, mas aconselháveis).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Qual é o principal agente da rinossinusite bacteriana aguda?",
+          "opcoes": [
+            "Moraxella catarrhalis",
+            "Staphylococcus aureus",
+            "Haemophilus influenzae",
+            "Pneumococo"
+          ],
+          "correta": 3,
+          "explicacao": "Pneumococo (principal), H. influenzae e Moraxella catarrhalis.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Qual é o antibiótico de primeira escolha na rinossinusite moderada a grave?",
+          "opcoes": [
+            "Azitromicina",
+            "Amoxicilina",
+            "Ceftriaxona",
+            "Clindamicina"
+          ],
+          "correta": 1,
+          "explicacao": "Amoxicilina é a primeira escolha; nos quadros leves pode-se observar sem antibiótico. Também entram lavagem nasal e corticoide tópico nasal.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Qual seio paranasal é pneumatizado por volta dos 7 a 8 anos?",
+          "opcoes": [
+            "Etmoidal",
+            "Maxilar",
+            "Frontal",
+            "Esfenoidal"
+          ],
+          "correta": 2,
+          "explicacao": "Etmoidais: pneumatizados aos 2 anos (terminam ~4 anos). Esfenoidal: aos 5 anos. Frontais: aos 7-8 anos. Maxilares: crescimento mais importante a partir dos 8 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 2 e 3"
+        },
+        {
+          "pergunta": "Qual seio paranasal é pneumatizado aos 5 anos e termina na adolescência?",
+          "opcoes": [
+            "Esfenoidal",
+            "Frontal",
+            "Etmoidal",
+            "Maxilar"
+          ],
+          "correta": 0,
+          "explicacao": "Esfenoidal: pneumatizado aos 5 anos; termina na adolescência.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Rinossinusite: complicações orbitárias e intracranianas",
+      "categorias": {
+        "A": "Celulite pré-septal (periorbitária)",
+        "B": "Celulite pós-septal (orbitária)",
+        "C": "Complicação intracraniana ou óssea"
+      },
+      "itens": [
+        {
+          "texto": "Proptose e oftalmoplegia",
+          "cat": "B",
+          "dica": "Achados da celulite orbitária (pós-septal).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Diplopia, visão turva e queda da acuidade visual",
+          "cat": "B",
+          "dica": "Alteração visual aponta para celulite pós-septal.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Reações pupilares anormais",
+          "cat": "B",
+          "dica": "Achado da celulite pós-septal.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Em geral é complicação da sinusite bacteriana aguda",
+          "cat": "B",
+          "dica": "A celulite orbitária costuma vir da sinusite.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Geralmente associada a infecção de pele e partes moles da pálpebra",
+          "cat": "A",
+          "dica": "A pré-septal costuma vir de infecção de pele/partes moles palpebrais.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Antibiótico com cobertura para Gram-positivo",
+          "cat": "A",
+          "dica": "Pré-septal: iniciar antibiótico cobrindo Gram-positivo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Internar e pedir TC de órbita",
+          "cat": "B",
+          "dica": "Achados de celulite orbitária: internar e solicitar TC de órbita.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Antibiótico de largo espectro, com possibilidade de cirurgia",
+          "cat": "B",
+          "dica": "Pós-septal: ATB de largo espectro; pode precisar de cirurgia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Abscesso periosteal",
+          "cat": "C",
+          "dica": "Listado entre os processos intracranianos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Trombose de seio cavernoso",
+          "cat": "C",
+          "dica": "Complicação intracraniana.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Osteomielite",
+          "cat": "C",
+          "dica": "Complicação óssea da rinossinusite.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Criança com sinusite evolui com proptose, diplopia e oftalmoplegia. Qual a conduta?",
+          "opcoes": [
+            "Amoxicilina oral e retorno em 48 h",
+            "Internar, TC de órbita e antibiótico de largo espectro",
+            "Compressa morna e corticoide tópico",
+            "Radiografia de seios da face"
+          ],
+          "correta": 1,
+          "explicacao": "São achados de celulite orbitária (pós-septal): internar, TC de órbita (mostra edema e proptose), ATB de largo espectro, com possibilidade de cirurgia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Na celulite pré-septal, qual cobertura o antibiótico deve ter?",
+          "opcoes": [
+            "Anaeróbios",
+            "Gram-negativos",
+            "Gram-positivos",
+            "Pseudomonas"
+          ],
+          "correta": 2,
+          "explicacao": "Pré-septal: iniciar antibiótico cobrindo Gram-positivo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Qual achado afasta a celulite pré-septal e indica a pós-septal?",
+          "opcoes": [
+            "Reação pupilar anormal",
+            "Edema palpebral",
+            "Lesão de pele na pálpebra",
+            "Febre"
+          ],
+          "correta": 0,
+          "explicacao": "Reações pupilares anormais, alteração visual, proptose e oftalmoplegia indicam celulite orbitária (pós-septal).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Qual destas é complicação intracraniana da rinossinusite citada no material?",
+          "opcoes": [
+            "Mastoidite",
+            "Abscesso peritonsilar",
+            "Celulite pré-septal",
+            "Trombose de seio cavernoso"
+          ],
+          "correta": 3,
+          "explicacao": "Processos intracranianos: abscesso periosteal e trombose de seio cavernoso. Também há osteomielite.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Rinite alérgica: classificação",
+      "categorias": {
+        "A": "Intermitente",
+        "B": "Persistente",
+        "C": "Leve",
+        "D": "Moderada/grave"
+      },
+      "itens": [
+        {
+          "texto": "Sintomas em menos de 4 dias por semana",
+          "cat": "A",
+          "dica": "Intermitente: < 4 dias/semana ou até 4 semanas/ano.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Sintomas até 4 semanas por ano",
+          "cat": "A",
+          "dica": "Intermitente.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Sintomas em 4 ou mais dias por semana",
+          "cat": "B",
+          "dica": "Persistente: ≥ 4 dias/semana ou mais de 4 semanas/ano.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Sintomas por mais de 4 semanas por ano",
+          "cat": "B",
+          "dica": "Persistente.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Sono normal, atividades normais e sintomas que não incomodam",
+          "cat": "C",
+          "dica": "Leve: nada comprometido.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Sono comprometido",
+          "cat": "D",
+          "dica": "Basta um item comprometido para ser moderada/grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Atividades comprometidas",
+          "cat": "D",
+          "dica": "Moderada/grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Sintomas que incomodam",
+          "cat": "D",
+          "dica": "Moderada/grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Criança com rinite 5 dias por semana, sono normal e sem prejuízo das atividades. Classificação?",
+          "opcoes": [
+            "Intermitente leve",
+            "Intermitente moderada/grave",
+            "Persistente leve",
+            "Persistente moderada/grave"
+          ],
+          "correta": 2,
+          "explicacao": "≥ 4 dias/semana = persistente; sono e atividades normais, sintomas sem incômodo = leve.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3 e 4"
+        },
+        {
+          "pergunta": "Criança com rinite 2 dias por semana que acorda à noite por obstrução nasal. Classificação?",
+          "opcoes": [
+            "Intermitente moderada/grave",
+            "Intermitente leve",
+            "Persistente leve",
+            "Persistente moderada/grave"
+          ],
+          "correta": 0,
+          "explicacao": "< 4 dias/semana = intermitente; sono comprometido = moderada/grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3 e 4"
+        },
+        {
+          "pergunta": "Para ser moderada/grave, o que é preciso?",
+          "opcoes": [
+            "Os três: sono, atividades e incômodo",
+            "Sintomas todos os dias",
+            "Pelo menos um: sono, atividades ou incômodo",
+            "Uso de corticoide tópico"
+          ],
+          "correta": 2,
+          "explicacao": "Moderada/grave: sono comprometido OU atividades comprometidas OU sintomas que incomodam.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o corte de dias por semana que separa a intermitente da persistente?",
+          "opcoes": [
+            "2 dias",
+            "4 dias",
+            "3 dias",
+            "5 dias"
+          ],
+          "correta": 1,
+          "explicacao": "Intermitente: < 4 dias/semana (ou até 4 semanas/ano). Persistente: ≥ 4 dias/semana (ou mais de 4 semanas/ano).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Rinite alérgica: quadro, testes e tratamento",
+      "categorias": {
+        "A": "Quadro clínico",
+        "B": "Teste diagnóstico",
+        "C": "Tratamento"
+      },
+      "itens": [
+        {
+          "texto": "Espirros em salva",
+          "cat": "A",
+          "dica": "Quadro típico: espirros em salva, rinorreia hialina, obstrução e prurido.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Rinorreia hialina",
+          "cat": "A",
+          "dica": "Quadro clínico da rinite alérgica.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Prurido nasal e ocular",
+          "cat": "A",
+          "dica": "Quadro clínico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Saudação alérgica e prega nasal transversal",
+          "cat": "A",
+          "dica": "Maneirismos faciais.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Dupla prega de Dennie-Morgan e olheiras",
+          "cat": "A",
+          "dica": "Maneirismos faciais.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Prick test",
+          "cat": "B",
+          "dica": "Confirma sensibilização, não a alergia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Dosagem de IgE específica para aeroalérgenos",
+          "cat": "B",
+          "dica": "Confirma sensibilização; ajuda no controle ambiental.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "texto": "Higiene ambiental",
+          "cat": "C",
+          "dica": "Indicada em todos os casos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Lavagem nasal com soro fisiológico",
+          "cat": "C",
+          "dica": "Principalmente para conforto.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Anti-histamínico oral ou tópico",
+          "cat": "C",
+          "dica": "Medicação de resgate, nas crises.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Corticoide tópico nasal",
+          "cat": "C",
+          "dica": "Pode ser usado como manutenção.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Imunoterapia",
+          "cat": "C",
+          "dica": "Reservada aos casos refratários.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que o prick test positivo confirma?",
+          "opcoes": [
+            "A alergia",
+            "A sensibilização",
+            "A gravidade da rinite",
+            "A indicação de imunoterapia"
+          ],
+          "correta": 1,
+          "explicacao": "Prick test e IgE específica confirmam sensibilização, não alergia. Alergia = exposição + sintomas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        },
+        {
+          "pergunta": "Na rinite alérgica, qual medicação é usada como resgate nas crises?",
+          "opcoes": [
+            "Corticoide tópico nasal",
+            "Imunoterapia",
+            "Anti-histamínico",
+            "Descongestionante oral"
+          ],
+          "correta": 2,
+          "explicacao": "Anti-histamínicos orais ou tópicos: resgate. Corticoide tópico: manutenção. Imunoterapia: refratários.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "Qual medida de tratamento está indicada em todos os casos de rinite alérgica?",
+          "opcoes": [
+            "Higiene ambiental",
+            "Corticoide tópico",
+            "Anti-histamínico contínuo",
+            "Imunoterapia"
+          ],
+          "correta": 0,
+          "explicacao": "Higiene ambiental vale para todos os casos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "Quando se indica imunoterapia na rinite alérgica?",
+          "opcoes": [
+            "Em toda rinite persistente",
+            "Na primeira crise",
+            "Antes do corticoide tópico",
+            "Nos casos refratários"
+          ],
+          "correta": 3,
+          "explicacao": "Imunoterapia: casos refratários.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "A rinite alérgica é inflamação mediada por qual imunoglobulina?",
+          "opcoes": [
+            "IgA",
+            "IgG",
+            "IgE",
+            "IgM"
+          ],
+          "correta": 2,
+          "explicacao": "Inflamação crônica da mucosa nasal e dos seios paranasais por mediadores mediados por IgE; diferencial importante das IVAS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Otite média aguda: antibiótico ou conduta expectante",
+      "categorias": {
+        "A": "Antibiótico",
+        "B": "Antibiótico ou conduta expectante"
+      },
+      "itens": [
+        {
+          "texto": "Lactente de 4 meses com OMA unilateral sem otorreia",
+          "cat": "A",
+          "dica": "< 6 meses: antibiótico em qualquer apresentação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Lactente de 5 meses com OMA bilateral sem otorreia",
+          "cat": "A",
+          "dica": "< 6 meses: sempre antibiótico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 3 anos com OMA e otorreia",
+          "cat": "A",
+          "dica": "Otorreia: antibiótico em qualquer idade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 4 anos com OMA unilateral e febre ≥ 39 °C",
+          "cat": "A",
+          "dica": "Febre ≥ 39 °C é sintoma grave: antibiótico em qualquer idade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 5 anos com OMA unilateral e otalgia moderada a grave",
+          "cat": "A",
+          "dica": "Otalgia moderada/grave é sintoma grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 3 anos com OMA unilateral e sintomas há 48 horas ou mais",
+          "cat": "A",
+          "dica": "Sintomas ≥ 48 h entram como sintoma grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 1 ano com OMA bilateral sem otorreia",
+          "cat": "A",
+          "dica": "Bilateral sem otorreia: antibiótico de 6 meses a 2 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 3 anos com OMA bilateral sem otorreia, sem sinais de gravidade",
+          "cat": "B",
+          "dica": "Bilateral acima de 2 anos: pode observar (analgesia e reavaliar em 48 h).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Lactente de 10 meses com OMA unilateral sem otorreia, sem sinais de gravidade",
+          "cat": "B",
+          "dica": "Unilateral sem otorreia acima de 6 meses: pode ser expectante.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 4 anos com OMA unilateral sem otorreia, sem sinais de gravidade",
+          "cat": "B",
+          "dica": "Unilateral acima de 6 meses: ATB ou expectante.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "texto": "Criança de 2 anos e meio com OMA unilateral sem otorreia e toxemia",
+          "cat": "A",
+          "dica": "Toxemia é sintoma grave: antibiótico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na conduta expectante da OMA, o que se faz?",
+          "opcoes": [
+            "Nada até o retorno em 7 dias",
+            "Analgesia e reavaliar em 48 horas para decidir o antibiótico",
+            "Antibiótico tópico",
+            "Corticoide oral por 5 dias"
+          ],
+          "correta": 1,
+          "explicacao": "Expectante: analgesia + reavaliar após 48 h para definir início de ATB.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "Qual é o antibiótico de primeira escolha na OMA?",
+          "opcoes": [
+            "Amoxicilina",
+            "Amoxicilina-clavulanato",
+            "Azitromicina",
+            "Cefalexina"
+          ],
+          "correta": 0,
+          "explicacao": "Amoxicilina, porque o agente mais comum é o pneumococo. Com conjuntivite: amoxicilina-clavulanato. Alergia a betalactâmico: macrolídeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Criança com OMA e conjuntivite purulenta. Qual antibiótico?",
+          "opcoes": [
+            "Amoxicilina",
+            "Azitromicina",
+            "Ceftriaxona",
+            "Amoxicilina-clavulanato"
+          ],
+          "correta": 3,
+          "explicacao": "OMA + conjuntivite purulenta = pensar em Haemophilus: amoxicilina-clavulanato.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "pergunta": "Qual destes NÃO é critério de sintoma grave na OMA?",
+          "opcoes": [
+            "Toxemia",
+            "Febre ≥ 39 °C",
+            "OMA bilateral",
+            "Sintomas há 48 h ou mais"
+          ],
+          "correta": 2,
+          "explicacao": "Sintomas graves: toxemia, otalgia moderada/grave, febre ≥ 39 °C e sintomas ≥ 48 h. A bilateralidade muda a conduta só pela idade (6 meses a 2 anos).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "Até qual idade a OMA bilateral sem otorreia recebe antibiótico obrigatoriamente?",
+          "opcoes": [
+            "Até 6 meses",
+            "Até 1 ano",
+            "Até 2 anos",
+            "Até 5 anos"
+          ],
+          "correta": 2,
+          "explicacao": "Bilateral sem otorreia: ATB até 2 anos; acima de 2 anos, ATB ou expectante.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Otite média aguda: otoscopia, agentes e complicações",
+      "categorias": {
+        "A": "Achado otoscópico de OMA",
+        "B": "Achado inespecífico",
+        "C": "Complicação da OMA"
+      },
+      "itens": [
+        {
+          "texto": "Abaulamento da membrana timpânica",
+          "cat": "A",
+          "dica": "O achado mais específico (E: 97%).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Opacidade da membrana timpânica",
+          "cat": "A",
+          "dica": "Achado de OMA na otoscopia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Imobilidade da membrana timpânica",
+          "cat": "A",
+          "dica": "Achado de OMA na otoscopia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Otorreia por perfuração da membrana",
+          "cat": "A",
+          "dica": "Achado de OMA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Hiperemia da membrana em criança chorando",
+          "cat": "B",
+          "dica": "Hiperemia é inespecífica: aparece no choro, na febre etc.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Hiperemia da membrana em criança febril",
+          "cat": "B",
+          "dica": "Inespecífico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "texto": "Mastoidite",
+          "cat": "C",
+          "dica": "Aumento retroauricular com desvio anterior do pavilhão.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Trombose de seio venoso",
+          "cat": "C",
+          "dica": "Complicação da OMA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Abscesso intracraniano e meningite",
+          "cat": "C",
+          "dica": "Complicações intracranianas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Paralisia do nervo facial",
+          "cat": "C",
+          "dica": "Complicação da OMA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o achado de maior especificidade na otoscopia da OMA?",
+          "opcoes": [
+            "Hiperemia",
+            "Abaulamento",
+            "Opacidade",
+            "Otalgia"
+          ],
+          "correta": 1,
+          "explicacao": "Abaulamento (E: 97%). Hiperemia é inespecífica.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "Por que o lactente tem mais OMA?",
+          "opcoes": [
+            "Tuba auditiva mais longa e vertical",
+            "Membrana timpânica mais espessa",
+            "Tuba auditiva mais curta, larga e horizontalizada",
+            "Ausência de adenoide"
+          ],
+          "correta": 2,
+          "explicacao": "Tuba mais curta, mais larga e horizontalizada, além de mais IVAS nessa idade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        },
+        {
+          "pergunta": "Criança com OMA e aumento retroauricular com desvio anterior do pavilhão. Conduta?",
+          "opcoes": [
+            "Internar, TC e antibiótico parenteral, avaliando cirurgia com otorrino",
+            "Amoxicilina oral em dose dobrada",
+            "Analgesia e reavaliar em 48 h",
+            "Antibiótico tópico"
+          ],
+          "correta": 0,
+          "explicacao": "Mastoidite: internamento, TC para extensão, ATB parenteral e avaliar cirurgia junto com a otorrino.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Qual o principal agente bacteriano da OMA?",
+          "opcoes": [
+            "Moraxella catarrhalis",
+            "Staphylococcus aureus",
+            "Haemophilus influenzae",
+            "Pneumococo"
+          ],
+          "correta": 3,
+          "explicacao": "Bacterianos: pneumococo (mais comum), H. influenzae e Moraxella. Vírus: VSR, coronavírus, adenovírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4 e 5"
+        },
+        {
+          "pergunta": "Como se faz o diagnóstico da OMA?",
+          "opcoes": [
+            "Clínico, com otoscopia obrigatória",
+            "Timpanometria obrigatória",
+            "Cultura da secreção",
+            "Tomografia de mastoide"
+          ],
+          "correta": 0,
+          "explicacao": "Diagnóstico clínico com otoscopia obrigatória: efusão na orelha média com início abrupto de sinais inflamatórios.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Faringoamigdalite: estreptocócica x viral",
+      "categorias": {
+        "A": "Sugere etiologia estreptocócica",
+        "B": "Sugere etiologia viral"
+      },
+      "itens": [
+        {
+          "texto": "Início súbito com febre ≥ 38 °C",
+          "cat": "A",
+          "dica": "Etiologia bacteriana: início súbito, febre e dor de garganta.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Ausência de sintomas respiratórios",
+          "cat": "A",
+          "dica": "Sem coriza e sem tosse fala a favor do estreptococo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Adenomegalia cervical anterior dolorosa",
+          "cat": "A",
+          "dica": "Bacteriana. A generalizada fala a favor de vírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Rash escarlatiniforme",
+          "cat": "A",
+          "dica": "Bacteriana.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Petéquias no palato (sinal de Forchheimer)",
+          "cat": "A",
+          "dica": "Oroscopia bacteriana: hiperemia, exsudato e petéquias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Coriza, obstrução nasal e espirros",
+          "cat": "B",
+          "dica": "Sintomas respiratórios apontam para vírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Conjuntivite",
+          "cat": "B",
+          "dica": "Viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Rouquidão",
+          "cat": "B",
+          "dica": "Viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Esplenomegalia",
+          "cat": "B",
+          "dica": "Viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Sintomas gastrintestinais",
+          "cat": "B",
+          "dica": "Viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Adenomegalias generalizadas",
+          "cat": "B",
+          "dica": "Viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "texto": "Aftas e úlceras na oroscopia",
+          "cat": "B",
+          "dica": "Direcionam totalmente para etiologia viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o agente da faringoamigdalite estreptocócica?",
+          "opcoes": [
+            "Streptococcus pneumoniae",
+            "Streptococcus pyogenes (EBHGA)",
+            "Streptococcus agalactiae",
+            "Enterococcus faecalis"
+          ],
+          "correta": 1,
+          "explicacao": "Estreptococo beta-hemolítico do grupo A, o Streptococcus pyogenes.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Qual faixa etária tem maior incidência de faringoamigdalite estreptocócica?",
+          "opcoes": [
+            "Menores de 2 anos",
+            "2 a 4 anos",
+            "5 a 15 anos",
+            "Acima de 20 anos"
+          ],
+          "correta": 2,
+          "explicacao": "Maior incidência de 5 a 15 anos. A maioria das faringoamigdalites é viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Qual achado de oroscopia direciona totalmente para etiologia viral?",
+          "opcoes": [
+            "Exsudato purulento",
+            "Petéquias em palato",
+            "Hiperemia",
+            "Aftas e úlceras"
+          ],
+          "correta": 3,
+          "explicacao": "Aftas e úlceras direcionam totalmente para vírus. Exsudato e hiperemia aparecem nos dois.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Sobre os sinais clínicos da faringoamigdalite estreptocócica, é correto:",
+          "opcoes": [
+            "Nenhum sinal ou sintoma é patognomônico",
+            "O exsudato purulento confirma o estreptococo",
+            "Febre alta é patognomônica",
+            "Petéquias em palato dispensam exame"
+          ],
+          "correta": 0,
+          "explicacao": "Nenhum sinal é patognomônico; os critérios clínicos são inespecíficos para definir a etiologia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Faringoamigdalite: escore de Centor, exames e tratamento",
+      "categorias": {
+        "A": "+1 ponto",
+        "B": "0 ponto",
+        "C": "−1 ponto"
+      },
+      "itens": [
+        {
+          "texto": "Idade de 3 a 14 anos",
+          "cat": "A",
+          "dica": "Faixa de maior risco: +1.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Criança de 8 anos",
+          "cat": "A",
+          "dica": "3 a 14 anos: +1.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Idade de 15 a 44 anos",
+          "cat": "B",
+          "dica": "Zero ponto pela idade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Adolescente de 16 anos",
+          "cat": "B",
+          "dica": "15 a 44 anos: 0.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Idade de 45 anos ou mais",
+          "cat": "C",
+          "dica": "Pela idade, −1.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Exsudato ou edema tonsilar",
+          "cat": "A",
+          "dica": "+1.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Linfadenomegalia",
+          "cat": "A",
+          "dica": "+1.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Ausência de tosse",
+          "cat": "A",
+          "dica": "+1: tosse fala a favor de vírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A partir de qual pontuação de Centor se considera teste rápido e cultura?",
+          "opcoes": [
+            "≥ 1",
+            "≥ 2",
+            "≥ 3",
+            "≥ 4"
+          ],
+          "correta": 1,
+          "explicacao": "Pontuação ≥ 2: considerar teste rápido e cultura.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "pergunta": "O teste rápido para S. pyogenes veio negativo. Conduta?",
+          "opcoes": [
+            "Descartar estreptococo e dar alta sem seguimento",
+            "Iniciar penicilina benzatina",
+            "Suporte e confirmar com a cultura",
+            "Repetir o teste rápido em 24 h"
+          ],
+          "correta": 2,
+          "explicacao": "Teste rápido negativo não exclui (sensibilidade 80-90%, especificidade 95%): suporte/expectante e confirmar com a cultura de orofaringe, o padrão-ouro.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Qual é o padrão-ouro para o diagnóstico de faringoamigdalite estreptocócica?",
+          "opcoes": [
+            "Teste rápido",
+            "ASLO",
+            "Hemograma",
+            "Cultura de orofaringe"
+          ],
+          "correta": 3,
+          "explicacao": "Cultura de orofaringe: positiva, tratar; negativa, não tratar (viral).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Qual é a primeira escolha no tratamento da faringoamigdalite estreptocócica?",
+          "opcoes": [
+            "Penicilina benzatina em dose única",
+            "Azitromicina por 5 dias",
+            "Amoxicilina-clavulanato por 7 dias",
+            "Cefalexina por 10 dias"
+          ],
+          "correta": 0,
+          "explicacao": "1ª escolha: penicilina benzatina dose única. Via oral: penicilina V ou amoxicilina por 10 dias. Alergia: macrolídeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Até que dia do quadro o tratamento ainda previne a febre reumática?",
+          "opcoes": [
+            "3º dia",
+            "5º dia",
+            "9º dia",
+            "14º dia"
+          ],
+          "correta": 2,
+          "explicacao": "O tratamento deve começar até o 9º dia para prevenir febre reumática.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 5"
+        },
+        {
+          "pergunta": "Qual complicação NÃO é prevenível pelo tratamento antibiótico?",
+          "opcoes": [
+            "Febre reumática",
+            "GNPE",
+            "Abscesso peritonsilar",
+            "Abscesso retrofaríngeo"
+          ],
+          "correta": 1,
+          "explicacao": "Não supurativas: febre reumática (tardia e prevenível) e GNPE (não prevenível).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Abscesso peritonsilar x retrofaríngeo",
+      "categorias": {
+        "A": "Abscesso peritonsilar",
+        "B": "Abscesso retrofaríngeo"
+      },
+      "itens": [
+        {
+          "texto": "Adolescentes e adultos jovens",
+          "cat": "A",
+          "dica": "Peritonsilar: adolescente e adulto jovem.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Pré-escolares",
+          "cat": "B",
+          "dica": "Retrofaríngeo: pré-escolar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Dor de garganta unilateral",
+          "cat": "A",
+          "dica": "Peritonsilar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Trismo",
+          "cat": "A",
+          "dica": "Peritonsilar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Abaulamento da tonsila com desvio contralateral da úvula",
+          "cat": "A",
+          "dica": "Achado típico do peritonsilar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Toxemia com disfagia e sialorreia, em adolescente",
+          "cat": "A",
+          "dica": "Peritonsilar também cursa com toxemia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Torcicolo",
+          "cat": "B",
+          "dica": "Retrofaríngeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Estridor e disfonia",
+          "cat": "B",
+          "dica": "Retrofaríngeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Radiografia cervical lateral e TC para avaliar a extensão",
+          "cat": "B",
+          "dica": "Exames do retrofaríngeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Staphylococcus aureus e anaeróbios",
+          "cat": "A",
+          "dica": "Etiologia do peritonsilar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Gram-positivos, Gram-negativos e anaeróbios",
+          "cat": "B",
+          "dica": "Etiologia do retrofaríngeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Internamento, antibiótico e drenagem",
+          "cat": "A",
+          "dica": "Peritonsilar: drenagem faz parte da conduta.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Internamento, antibiótico de largo espectro e drenagem se necessário",
+          "cat": "B",
+          "dica": "Retrofaríngeo: drenagem só se necessário.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Adolescente com dor de garganta unilateral, trismo, toxemia e desvio contralateral da úvula. Diagnóstico?",
+          "opcoes": [
+            "Abscesso retrofaríngeo",
+            "Epiglotite",
+            "Abscesso peritonsilar",
+            "Mononucleose"
+          ],
+          "correta": 2,
+          "explicacao": "Quadro clássico do abscesso peritonsilar, típico de adolescentes e adultos jovens.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "pergunta": "Pré-escolar com disfagia, sialorreia, torcicolo e estridor. Quais exames?",
+          "opcoes": [
+            "Radiografia cervical lateral e TC",
+            "Laringoscopia direta imediata",
+            "Teste rápido para estreptococo",
+            "Radiografia de seios da face"
+          ],
+          "correta": 0,
+          "explicacao": "Abscesso retrofaríngeo: RX cervical lateral e TC (avalia a extensão).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "pergunta": "Quais complicações da faringoamigdalite estreptocócica são supurativas?",
+          "opcoes": [
+            "Febre reumática e GNPE",
+            "Mastoidite e meningite",
+            "Celulite orbitária e osteomielite",
+            "Abscesso peritonsilar e retrofaríngeo"
+          ],
+          "correta": 3,
+          "explicacao": "Supurativas: abscesso peritonsilar e retrofaríngeo. Não supurativas: febre reumática e GNPE.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "pergunta": "Qual a etiologia do abscesso peritonsilar segundo o material?",
+          "opcoes": [
+            "S. aureus e anaeróbios",
+            "Apenas S. pyogenes",
+            "Gram-negativos entéricos",
+            "Haemophilus influenzae tipo b"
+          ],
+          "correta": 0,
+          "explicacao": "Peritonsilar: S. aureus e anaeróbios. Retrofaríngeo: Gram-positivos e negativos e anaeróbios.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Faringites específicas",
+      "categorias": {
+        "A": "Febre faringoconjuntival",
+        "B": "Herpangina",
+        "C": "PFAPA",
+        "D": "Mononucleose infecciosa"
+      },
+      "itens": [
+        {
+          "texto": "Faringite, conjuntivite e febre alta",
+          "cat": "A",
+          "dica": "Febre faringoconjuntival, pelo adenovírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Mais comum em lactentes menores de 2 anos",
+          "cat": "A",
+          "dica": "Febre faringoconjuntival.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Vesículas e úlceras dolorosas na oroscopia",
+          "cat": "B",
+          "dica": "Herpangina, pelo Coxsackie.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Dor que prejudica a ingestão de líquidos e sólidos, em lactente ou pré-escolar",
+          "cat": "B",
+          "dica": "Herpangina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Episódios a cada 4 a 8 semanas",
+          "cat": "C",
+          "dica": "PFAPA: quadros periódicos de repetição.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Febre periódica, estomatite aftosa, faringite e adenite",
+          "cat": "C",
+          "dica": "É o que a sigla PFAPA descreve.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Resposta rápida (24-48 h) ao corticoide como teste terapêutico",
+          "cat": "C",
+          "dica": "PFAPA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Odinofagia intensa, aumento das tonsilas e esplenomegalia",
+          "cat": "D",
+          "dica": "Mononucleose, pelo EBV.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Linfadenopatia generalizada com atipia linfocitária",
+          "cat": "D",
+          "dica": "Mononucleose.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Rash após amoxicilina",
+          "cat": "D",
+          "dica": "Efeito adverso típico na mononucleose.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "texto": "Sorologia anti-VCA",
+          "cat": "D",
+          "dica": "Melhor exame sorológico na mononucleose.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o agente da herpangina?",
+          "opcoes": [
+            "Adenovírus",
+            "Coxsackie",
+            "Epstein-Barr",
+            "Herpes simples"
+          ],
+          "correta": 1,
+          "explicacao": "Herpangina: Coxsackie. Febre faringoconjuntival: adenovírus. Mononucleose: EBV.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o agente da febre faringoconjuntival?",
+          "opcoes": [
+            "Coxsackie",
+            "Rinovírus",
+            "Influenza",
+            "Adenovírus"
+          ],
+          "correta": 3,
+          "explicacao": "Adenovírus: faringite + conjuntivite + febre alta, mais em < 2 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o melhor exame sorológico na mononucleose infecciosa?",
+          "opcoes": [
+            "Anti-VCA",
+            "Monoteste",
+            "ASLO",
+            "IgM anti-HBc"
+          ],
+          "correta": 0,
+          "explicacao": "Anti-VCA é o melhor exame sorológico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        },
+        {
+          "pergunta": "Criança com febre, aftas, faringite e adenite que se repetem a cada 4 a 8 semanas. O que confirma a suspeita?",
+          "opcoes": [
+            "Teste rápido para estreptococo",
+            "Resposta rápida ao corticoide",
+            "Sorologia anti-VCA",
+            "Cultura de orofaringe"
+          ],
+          "correta": 1,
+          "explicacao": "PFAPA: resposta rápida (24-48 h) ao corticoide, usada como teste terapêutico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Síndrome do crupe: viral x traqueíte x epiglotite (caiu na SES-PE 2024 Q69)",
+      "categorias": {
+        "A": "Crupe viral (laringite)",
+        "B": "Traqueíte bacteriana",
+        "C": "Epiglotite aguda (supraglotite)"
+      },
+      "itens": [
+        {
+          "texto": "Parainfluenza como principal agente",
+          "cat": "A",
+          "dica": "Crupe viral: parainfluenza (principal), influenza e VSR.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Staphylococcus aureus",
+          "cat": "B",
+          "dica": "Traqueíte bacteriana (crupe pseudomembranoso).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Haemophilus influenzae tipo b",
+          "cat": "C",
+          "dica": "Epiglotite, hoje rara pela vacina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Rouquidão e tosse metálica em criança em bom estado",
+          "cat": "A",
+          "dica": "Na SES-PE 2024 Q69, este era o crupe viral.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Crupe que piora com febre alta e secreção purulenta",
+          "cat": "B",
+          "dica": "Na SES-PE 2024 Q69, este era a traqueíte bacteriana.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Criança tóxica que baba, sem tosse ladrante",
+          "cat": "C",
+          "dica": "Na SES-PE 2024 Q69, esta era a epiglotite.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Quadro agudo, sem pródromos, com febre alta e toxemia",
+          "cat": "C",
+          "dica": "Epiglotite: início súbito, sem pródromos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Pródromos gripais que evoluem com toxemia",
+          "cat": "B",
+          "dica": "Traqueíte: começa como crupe viral e evolui com toxemia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Sem resposta à adrenalina",
+          "cat": "B",
+          "dica": "\"Lembrem do MIX\": laringite viral + epiglotite, sem resposta à adrenalina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Posição de tripé, sialorreia e odinofagia",
+          "cat": "C",
+          "dica": "Epiglotite.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Sinal do polegar na radiografia",
+          "cat": "C",
+          "dica": "Epiglotite.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Sinal da torre da igreja (do lápis) na radiografia",
+          "cat": "A",
+          "dica": "Afilamento da coluna de ar na traqueia: crupe viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Atraso vacinal",
+          "cat": "C",
+          "dica": "Característica peculiar da epiglotite (Hib).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Pico de 1 a 6 anos; causa mais comum de obstrução de VAS",
+          "cat": "A",
+          "dica": "Crupe viral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na traqueíte bacteriana, o que a diferencia do crupe viral?",
+          "opcoes": [
+            "Tosse ladrante",
+            "Estridor",
+            "Febre alta com toxemia",
+            "Pródromos virais"
+          ],
+          "correta": 2,
+          "explicacao": "Tosse ladrante, estridor e pródromos aparecem nos dois; febre alta + toxemia é o que diferencia a traqueíte.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a conduta na epiglotite aguda?",
+          "opcoes": [
+            "Manipulação mínima, intubação precoce e ATB parenteral",
+            "Examinar a orofaringe com abaixador de língua",
+            "Nebulização com adrenalina e alta",
+            "Dexametasona oral e observação"
+          ],
+          "correta": 0,
+          "explicacao": "Manipulação mínima, intubação precoce (se não conseguir, cricotireoidostomia) e ATB parenteral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a conduta na traqueíte bacteriana?",
+          "opcoes": [
+            "Dexametasona oral e alta",
+            "Nebulização com adrenalina repetida",
+            "Antibiótico oral ambulatorial",
+            "IOT e antibiótico parenteral"
+          ],
+          "correta": 3,
+          "explicacao": "Traqueíte: IOT (evitar insuficiência respiratória) + ATB parenteral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "pergunta": "Na SES-PE 2024 Q69, como se diferenciava a epiglotite do crupe viral?",
+          "opcoes": [
+            "Pela presença de tosse ladrante",
+            "Criança tóxica que baba, sem tosse ladrante",
+            "Pela rouquidão",
+            "Pelo sinal da torre da igreja"
+          ],
+          "correta": 1,
+          "explicacao": "Criança tóxica que baba, sem tosse ladrante = epiglotite (Hib). Rouquidão e tosse metálica em criança bem = crupe viral.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "Qual o agente da traqueíte bacteriana (crupe pseudomembranoso)?",
+          "opcoes": [
+            "Haemophilus influenzae tipo b",
+            "Parainfluenza",
+            "Streptococcus pyogenes",
+            "Staphylococcus aureus"
+          ],
+          "correta": 3,
+          "explicacao": "S. aureus. A epiglotite é pelo Hib e o crupe viral pelo parainfluenza.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "Qual sinal radiológico é típico da epiglotite?",
+          "opcoes": [
+            "Sinal do polegar",
+            "Sinal da torre da igreja",
+            "Sinal da vela",
+            "Sinal do lápis"
+          ],
+          "correta": 0,
+          "explicacao": "Epiglotite: sinal do polegar. Crupe viral: torre da igreja ou lápis.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Crupe viral: avaliação da gravidade e tratamento",
+      "categorias": {
+        "A": "Leve",
+        "B": "Moderado",
+        "C": "Grave",
+        "D": "Item avaliado na gravidade (CRECE)"
+      },
+      "itens": [
+        {
+          "texto": "Dexametasona oral e alta",
+          "cat": "A",
+          "dica": "Leve: dexametasona oral + alta.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Nebulização com adrenalina + dexametasona ou budesonida",
+          "cat": "B",
+          "dica": "Moderado: NBZ com adrenalina + dexametasona ou budesonida + observação 3-4 h.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Observação de 3 a 4 horas após a nebulização",
+          "cat": "B",
+          "dica": "Moderado: observar 3-4 h.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Nebulização com adrenalina + dexametasona e UTI",
+          "cat": "C",
+          "dica": "Grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Cor",
+          "cat": "D",
+          "dica": "CRECE: Cor, Retração, Estridor, Consciência, Entrada de ar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Retração",
+          "cat": "D",
+          "dica": "CRECE.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Estridor, mais grave se em repouso",
+          "cat": "D",
+          "dica": "Estridor em repouso denota maior gravidade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Consciência",
+          "cat": "D",
+          "dica": "CRECE.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "texto": "Entrada de ar",
+          "cat": "D",
+          "dica": "CRECE.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "No crupe viral, que característica do estridor indica maior gravidade?",
+          "opcoes": [
+            "Estridor só ao chorar",
+            "Estridor expiratório",
+            "Estridor em repouso",
+            "Estridor noturno"
+          ],
+          "correta": 2,
+          "explicacao": "Estridor em repouso denota maior gravidade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "pergunta": "Qual o tratamento do crupe viral leve?",
+          "opcoes": [
+            "Dexametasona oral e alta",
+            "Nebulização com adrenalina e alta imediata",
+            "Antibiótico oral",
+            "Observação sem medicação"
+          ],
+          "correta": 0,
+          "explicacao": "Leve: dexametasona oral + alta.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "pergunta": "Qual o tratamento do crupe viral moderado?",
+          "opcoes": [
+            "Dexametasona oral e alta",
+            "IOT e antibiótico",
+            "Adrenalina IM",
+            "Nebulização com adrenalina + dexametasona ou budesonida e observação 3-4 h"
+          ],
+          "correta": 3,
+          "explicacao": "Moderado: NBZ com adrenalina + dexametasona ou budesonida + observação 3-4 h.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "pergunta": "Como se faz o diagnóstico do crupe viral?",
+          "opcoes": [
+            "Radiografia cervical obrigatória",
+            "Clínico",
+            "Laringoscopia",
+            "Painel viral"
+          ],
+          "correta": 1,
+          "explicacao": "O diagnóstico é clínico; a radiografia pode mostrar a torre da igreja.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 7"
+        },
+        {
+          "pergunta": "Qual é o quadro clínico do crupe viral?",
+          "opcoes": [
+            "Início súbito com sialorreia e posição de tripé",
+            "Febre alta e toxemia desde o início",
+            "Pródromos gripais, tosse ladrante, rouquidão e estridor",
+            "Dor de garganta unilateral e trismo"
+          ],
+          "correta": 2,
+          "explicacao": "Pródromos gripais (coriza, congestão, tosse), tosse ladrante, rouquidão/afonia e estridor.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Superiores e Médias' · pág. 6 e 7"
+        }
+      ]
+    }
+  ]
+}

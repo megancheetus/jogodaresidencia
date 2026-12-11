@@ -1,0 +1,2366 @@
+{
+  "titulo": "Infecções das Vias Aéreas Inferiores e COVID - Pediatria (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Bronquiolite: o que fazer e o que não fazer (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "Não fazer",
+        "B": "Pode ser feito",
+        "C": "Deve ser feito"
+      },
+      "itens": [
+        {
+          "texto": "Beta-2 agonista",
+          "cat": "A",
+          "dica": "Não há broncoconstrição: a obstrução é por edema e plug de muco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 e 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Nebulização com adrenalina",
+          "cat": "A",
+          "dica": "Não fazer na BVA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Corticoide",
+          "cat": "A",
+          "dica": "Não há evidência de que melhore.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Antibiótico ou antiviral",
+          "cat": "A",
+          "dica": "A causa é viral; antimicrobiano só com infecção bacteriana associada.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Antitussígenos e expectorantes",
+          "cat": "A",
+          "dica": "Não fazer.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Fisioterapia respiratória",
+          "cat": "A",
+          "dica": "Sem benefício.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Oxigênio para manter SatO2 > 90%",
+          "cat": "B",
+          "dica": "Oxigênio só com hipoxemia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Lavagem ou aspiração nasal quando há obstrução nasal",
+          "cat": "B",
+          "dica": "O lactente respira pelo nariz: a desobstrução alivia o esforço.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Salina hipertônica nebulizada",
+          "cat": "B",
+          "dica": "O resumo põe em 'pode ser feito' (redução discreta do tempo de internamento), com a ressalva: o Guia de Manejo da BVA do MS de 2026 não recomenda de rotina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Suporte ventilatório, invasivo ou não, se desconforto importante",
+          "cat": "B",
+          "dica": "Pode ser feito conforme a gravidade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Manutenção da hidratação pela via mais adequada",
+          "cat": "C",
+          "dica": "Deve ser feito: a recusa alimentar desidrata.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Mínimo manuseio",
+          "cat": "C",
+          "dica": "Deve ser feito.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Identificação precoce das complicações",
+          "cat": "C",
+          "dica": "Deve ser feito.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Lactente de 2 meses com bronquiolite, SatO2 de 93%, coriza e obstrução nasal (SES-PE 2022 Q68). Qual a conduta?",
+          "opcoes": [
+            "Cateter nasal de oxigênio",
+            "Nebulização com beta-2",
+            "Lavagem nasal, observação e reavaliação",
+            "Corticoide oral"
+          ],
+          "correta": 2,
+          "explicacao": "93% está acima do limiar de hipoxemia (90 a 92%): sem hipoxemia, oxigênio não é indicado. A conduta era a lavagem nasal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58) e 3"
+        },
+        {
+          "pergunta": "Por que o broncodilatador não funciona na bronquiolite como na asma?",
+          "opcoes": [
+            "A obstrução é por edema e muco, sem broncoespasmo",
+            "O vírus inativa o receptor beta-2",
+            "Lactentes não têm receptor beta-2",
+            "Porque o quadro é sempre leve"
+          ],
+          "correta": 0,
+          "explicacao": "O vírus causa edema, descamação e plug de muco nos bronquíolos: obstrução mecânica, sem broncoconstrição.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Até qual saturação o oxigênio é mantido na bronquiolite, segundo o resumo?",
+          "opcoes": [
+            "SatO2 > 85%",
+            "SatO2 > 90%",
+            "SatO2 > 95%",
+            "SatO2 > 98%"
+          ],
+          "correta": 1,
+          "explicacao": "Oxigenioterapia: manter SatO2 > 90%.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "pergunta": "Segundo a atualização da SBP, o que deixou de ser recomendado na bronquiolite?",
+          "opcoes": [
+            "Lavagem nasal",
+            "Hidratação",
+            "Mínimo manuseio",
+            "Testes terapêuticos com drogas inalatórias"
+          ],
+          "correta": 3,
+          "explicacao": "\"Terapêuticas controversas deixaram de ser utilizadas universalmente e até mesmo a indicação de testes terapêuticos com drogas inalatórias deixou de ser recomendada.\" Menos é mais.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "pergunta": "Sobre a salina hipertônica nebulizada na bronquiolite, é correto:",
+          "opcoes": [
+            "É proibida em qualquer caso",
+            "Pode ser feita, mas o guia do MS de 2026 não a recomenda de rotina",
+            "É a primeira medida em todo lactente",
+            "Substitui a lavagem nasal"
+          ],
+          "correta": 1,
+          "explicacao": "O resumo a coloca entre o que pode ser feito (reduz discretamente o internamento); o Guia de Manejo da BVA do MS (2026) lista a salina hipertônica nebulizada como não recomendada de rotina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Na SES-PE, nas quatro questões de bronquiolite, o que muda com a gravidade?",
+          "opcoes": [
+            "O remédio: entra corticoide",
+            "O antibiótico",
+            "O local de tratamento, não o remédio",
+            "A dose do broncodilatador"
+          ],
+          "correta": 2,
+          "explicacao": "O tratamento é sempre de suporte; com a gravidade muda o local (casa, enfermaria, UTI).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Bronquiolite: fator de risco x critério de internação (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "Fator de risco para forma grave",
+        "B": "Critério de internação"
+      },
+      "itens": [
+        {
+          "texto": "Prematuridade",
+          "cat": "A",
+          "dica": "Prematuros têm mais risco de forma grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58) e 3"
+        },
+        {
+          "texto": "Cardiopatia congênita",
+          "cat": "A",
+          "dica": "Comorbidade de risco (com repercussão hemodinâmica, no guia de 2026).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Pneumopatia crônica, como a displasia broncopulmonar",
+          "cat": "A",
+          "dica": "Comorbidade de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Imunodeficiência",
+          "cat": "A",
+          "dica": "Comorbidade de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Sexo masculino",
+          "cat": "A",
+          "dica": "Quando a literatura cita o sexo, o risco é do masculino.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Ausência de aleitamento materno",
+          "cat": "A",
+          "dica": "Fator de risco (desmame precoce no guia).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Morar em aglomeração",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Trissomia do 21 e doença neuromuscular",
+          "cat": "A",
+          "dica": "Fatores de risco do guia de 2026.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Tabagismo passivo",
+          "cat": "A",
+          "dica": "Fator ambiental de risco.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Apneia ou pausas respiratórias",
+          "cat": "B",
+          "dica": "Indica falência iminente: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Hipoxemia",
+          "cat": "B",
+          "dica": "Critério de internação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Batimento de asa de nariz, tiragem importante e gemência",
+          "cat": "B",
+          "dica": "Desconforto moderado/grave: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Incapacidade familiar",
+          "cat": "B",
+          "dica": "O \"I\" do INT.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Não come e não bebe",
+          "cat": "B",
+          "dica": "O \"N\" do INT.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Toxemia",
+          "cat": "B",
+          "dica": "O \"T\" do INT.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Lactente de 7 semanas com bronquiolite melhora a saturação após aspiração, mas mantém pausas respiratórias, recusa alimentar, FR 68 e tiragem (SES-PE 2026.2 Q64). Conduta?",
+          "opcoes": [
+            "Alta com lavagem nasal",
+            "Alta, pois a saturação melhorou",
+            "Nebulização com adrenalina e alta",
+            "Internar"
+          ],
+          "correta": 3,
+          "explicacao": "Cada um desses sinais, sozinho, impede a alta. A saturação que melhora não libera o lactente com apneia e recusa alimentar.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58) e 3"
+        },
+        {
+          "pergunta": "Na SES-PE 2023 Q75, qual item da lista NÃO era fator de risco para bronquiolite grave?",
+          "opcoes": [
+            "Sexo feminino",
+            "Prematuridade",
+            "Cardiopatia congênita",
+            "Tabagismo passivo"
+          ],
+          "correta": 0,
+          "explicacao": "O sexo feminino era o item sem mecanismo; quando a literatura cita o sexo, o risco é do masculino.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "O que significa o mnemônico INT?",
+          "opcoes": [
+            "Infecção, Neutropenia, Taquipneia",
+            "Incapacidade familiar, Não come e não bebe, Toxemia",
+            "Internação, Nebulização, Tratamento",
+            "Insuficiência, Náusea, Tosse"
+          ],
+          "correta": 1,
+          "explicacao": "INT é indicação de internamento em qualquer patologia pediátrica.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "pergunta": "Por que o lactente jovem tem mais risco de gravidade nas IVAI?",
+          "opcoes": [
+            "Via aérea pequena e musculatura respiratória pouco desenvolvida",
+            "Maior expressão de receptores virais",
+            "Ausência de anticorpos maternos sempre",
+            "Maior frequência de broncoespasmo"
+          ],
+          "correta": 0,
+          "explicacao": "VA pequena facilita a obstrução, e a musculatura respiratória ainda não está bem desenvolvida.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "pergunta": "Lactente de 5 meses com bronquiolite, SatO2 91%, tiragem e taquipneia (SES-PE 2024.2 Q65). Tratamento?",
+          "opcoes": [
+            "Internar e iniciar corticoide",
+            "Internar com oxigênio, hidratação, aspiração e monitorização",
+            "Antibiótico pela crepitação difusa",
+            "Alta com salbutamol"
+          ],
+          "correta": 1,
+          "explicacao": "Foi internado e o tratamento seguiu sendo suporte. As crepitações difusas fazem parte do quadro.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        }
+      ]
+    },
+    {
+      "titulo": "Bronquiolite: diagnóstico, quadro e exames",
+      "categorias": {
+        "A": "Achado esperado na BVA",
+        "B": "Exame sem indicação de rotina",
+        "C": "Exame com indicação específica"
+      },
+      "itens": [
+        {
+          "texto": "Hiperinsuflação com retificação dos arcos costais",
+          "cat": "A",
+          "dica": "O achado radiológico mais típico da BVA (ar aprisionado).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Atelectasia na radiografia",
+          "cat": "A",
+          "dica": "Achado possível da BVA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Infiltrado peribrônquico ou peri-hilar",
+          "cat": "A",
+          "dica": "Achado radiológico da BVA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Sibilância, expiração prolongada e estertores difusos",
+          "cat": "A",
+          "dica": "Plug no bronquíolo dificulta a expiração.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Piora do desconforto com pico entre o 3º e o 5º dia",
+          "cat": "A",
+          "dica": "Pródromos gripais e depois piora, com pico no 3º-5º dia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Quadro que muda em questão de minutos",
+          "cat": "A",
+          "dica": "A criança tosse e desloca o plug: quadro dinâmico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Radiografia de tórax de rotina",
+          "cat": "B",
+          "dica": "Não é obrigatória para definir conduta nem dar diagnóstico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Hemograma",
+          "cat": "B",
+          "dica": "Não diferencia a BVA de outros quadros infecciosos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Radiografia na dúvida diagnóstica ou no paciente grave",
+          "cat": "C",
+          "dica": "Indicação da radiografia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Identificação viral para enfermaria de coorte",
+          "cat": "C",
+          "dica": "Junta pacientes com o mesmo vírus e evita transmissão hospitalar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        },
+        {
+          "texto": "Identificação viral para estudo epidemiológico",
+          "cat": "C",
+          "dica": "Também confirma o agente.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais são as duas máximas da bronquiolite?",
+          "opcoes": [
+            "\"Resfriado que desce\" e 1º episódio de sibilância em < 2 anos",
+            "Febre alta e estridor",
+            "Sibilância recorrente e atopia",
+            "Tosse paroxística e guincho"
+          ],
+          "correta": 0,
+          "explicacao": "Pródromos gripais seguidos de aumento da FR e/ou desconforto, no 1º episódio de sibilância em menores de 2 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Qual o agente mais frequente da bronquiolite?",
+          "opcoes": [
+            "Rinovírus",
+            "Adenovírus",
+            "Vírus sincicial respiratório",
+            "Influenza"
+          ],
+          "correta": 2,
+          "explicacao": "VSR. Outros: rinovírus, parainfluenza, metapneumovírus, adenovírus, influenza, coronavírus e enterovírus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Criança com o terceiro episódio de sibilância, atopia e história familiar. Em que pensar?",
+          "opcoes": [
+            "Bronquiolite de repetição",
+            "Asma",
+            "Pneumonia afebril",
+            "Coqueluche"
+          ],
+          "correta": 1,
+          "explicacao": "Se não é o primeiro episódio, pense em asma, sobretudo na criança maior com atopia e história familiar.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58) e 3"
+        },
+        {
+          "pergunta": "Em país tropical, quando a bronquiolite é mais comum?",
+          "opcoes": [
+            "No verão seco",
+            "Sem sazonalidade",
+            "Nas férias escolares",
+            "Nos períodos chuvosos"
+          ],
+          "correta": 3,
+          "explicacao": "Doença sazonal: períodos de maior frio; em países tropicais, períodos chuvosos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Prevenção do VSR: vacina na gestante x palivizumabe x nirsevimabe",
+      "categorias": {
+        "A": "Vacina para VSR na gestante (Abrysvo)",
+        "B": "Palivizumabe",
+        "C": "Nirsevimabe"
+      },
+      "itens": [
+        {
+          "texto": "Proteção pela passagem de anticorpo pela placenta",
+          "cat": "A",
+          "dica": "Vacina aplicada na gestante para proteger o bebê < 6 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Pelo MS, aplicação a partir de 28 semanas, em cada gestação",
+          "cat": "A",
+          "dica": "Sem restrição de idade materna.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Pela bula, de 24 a 36 semanas",
+          "cat": "A",
+          "dica": "Faixa de bula da vacina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Pode ser feita junto com dTpa, influenza e COVID-19",
+          "cat": "A",
+          "dica": "Pode ser associada às outras vacinas da gestação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Prematuro com IG < 29 semanas, até 1 ano",
+          "cat": "B",
+          "dica": "Indicação do MS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Doença pulmonar crônica ou cardiopatia com repercussão, até 2 anos",
+          "cat": "B",
+          "dica": "Indicação do MS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Pela SBP, IG < 32 semanas até completar 6 meses",
+          "cat": "B",
+          "dica": "Indicação adicional da SBP.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Dose única de 50 mg (< 5 kg) ou 100 mg (> 5 kg)",
+          "cat": "C",
+          "dica": "Dose do nirsevimabe.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Todos os RN e lactentes < 1 ano na primeira temporada do VSR",
+          "cat": "C",
+          "dica": "Indicação de bula.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Criança até 24 meses ainda vulnerável na segunda temporada",
+          "cat": "C",
+          "dica": "Pode ser feito também na 2ª temporada.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Pelo MS, prematuros até 36 semanas e 6 dias, durante todo o ano",
+          "cat": "C",
+          "dica": "Indicação do MS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "texto": "Pelo MS, comorbidades em menores de 24 meses no período sazonal (fevereiro a agosto)",
+          "cat": "C",
+          "dica": "Cardiopatia, broncodisplasia, Down, fibrose cística, neuromuscular etc.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que é o palivizumabe?",
+          "opcoes": [
+            "Vacina de vírus atenuado",
+            "Antiviral oral",
+            "Anticorpo monoclonal para profilaxia contra o VSR",
+            "Imunoglobulina humana inespecífica"
+          ],
+          "correta": 2,
+          "explicacao": "Anticorpo monoclonal para profilaxia contra o VSR, liberado pelo MS para quem tem potencial de doença muito mais grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o objetivo da vacina para VSR aplicada na gestante?",
+          "opcoes": [
+            "Prevenir formas graves em crianças menores de 6 meses",
+            "Proteger só a gestante",
+            "Prevenir coqueluche no RN",
+            "Substituir o palivizumabe em prematuros de 26 semanas"
+          ],
+          "correta": 0,
+          "explicacao": "Passagem de anticorpo pela placenta para prevenir formas graves em < 6 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "pergunta": "Pelo MS, em que período sazonal o nirsevimabe é feito nas crianças com comorbidade?",
+          "opcoes": [
+            "Março a setembro",
+            "Fevereiro a agosto",
+            "Todo o ano",
+            "Junho a dezembro"
+          ],
+          "correta": 1,
+          "explicacao": "Comorbidades: durante o período sazonal, fevereiro a agosto, com idade < 24 meses. Prematuros até 36s6d: todo o ano.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        },
+        {
+          "pergunta": "Qual a via e o esquema do nirsevimabe?",
+          "opcoes": [
+            "IM, dose única",
+            "IM, 5 doses mensais",
+            "IV, dose única",
+            "Oral, 5 dias"
+          ],
+          "correta": 0,
+          "explicacao": "Anticorpo monoclonal neutralizante, aplicado por via IM, em dose única.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "COVID-19: síndrome gripal x SRAG x grupo de risco",
+      "categorias": {
+        "A": "Síndrome gripal",
+        "B": "SRAG",
+        "C": "Grupo de risco para forma grave"
+      },
+      "itens": [
+        {
+          "texto": "Comprometimento das VAS com um sinal sistêmico, como febre ou mialgia",
+          "cat": "A",
+          "dica": "Síndrome gripal.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Síndrome gripal com dispneia ou aumento da FR",
+          "cat": "B",
+          "dica": "SRAG.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Síndrome gripal com SatO2 < 95% em ar ambiente",
+          "cat": "B",
+          "dica": "SRAG.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Síndrome gripal com piora de comorbidade ou hipotensão",
+          "cat": "B",
+          "dica": "SRAG.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Na criança, desidratação e inapetência com síndrome gripal",
+          "cat": "B",
+          "dica": "Na criança, também entram no diagnóstico de SRAG.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Menor de 1 ano",
+          "cat": "C",
+          "dica": "VA de raio menor e musculatura respiratória pouco desenvolvida.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Meninos",
+          "cat": "C",
+          "dica": "Grupo de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Pneumopatas e cardiopatas",
+          "cat": "C",
+          "dica": "Comorbidades de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Diabetes e doença renal crônica",
+          "cat": "C",
+          "dica": "Comorbidades de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Imunossuprimidos",
+          "cat": "C",
+          "dica": "Comorbidade de risco.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual destas NÃO é uma das 3 hipóteses para a COVID-19 ser mais leve nas crianças?",
+          "opcoes": [
+            "Menor expressão dos receptores virais",
+            "Exposição a outros coronavírus (proteção cruzada)",
+            "Imunidade inata mais desenvolvida",
+            "Maior produção de anticorpos neutralizantes por vacinação materna"
+          ],
+          "correta": 3,
+          "explicacao": "As 3 hipóteses: menos receptores virais, proteção cruzada por outros coronavírus e imunidade inata mais desenvolvida.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 2 e 3"
+        },
+        {
+          "pergunta": "Quais manifestações são mais comuns na COVID-19 em crianças do que em adultos?",
+          "opcoes": [
+            "Neurológicas",
+            "Gastrintestinais",
+            "Cutâneas",
+            "Oculares"
+          ],
+          "correta": 1,
+          "explicacao": "Manifestações gastrintestinais são mais comuns nas crianças.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "pergunta": "Qual corte de saturação em ar ambiente define SRAG?",
+          "opcoes": [
+            "SatO2 < 95%",
+            "SatO2 < 90%",
+            "SatO2 < 92%",
+            "SatO2 < 88%"
+          ],
+          "correta": 0,
+          "explicacao": "SRAG: síndrome gripal com dispneia, ↑FR, SatO2 < 95%, piora de comorbidade, hipotensão ou IRpA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "pergunta": "Qual paciente com COVID-19 merece encaminhamento à rede especializada?",
+          "opcoes": [
+            "Criança com coriza e febre baixa",
+            "Criança só com diarreia leve",
+            "Criança com SatO2 de 93%",
+            "Criança assintomática contactante"
+          ],
+          "correta": 2,
+          "explicacao": "Encaminhar: SatO2 < 95%, desconforto/↑FR, piora de comorbidades, hipotensão, desidratação/inapetência.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "COVID-19: classificação dos casos e manejo",
+      "categorias": {
+        "A": "Leve ou assintomático (domicílio)",
+        "B": "Moderado (enfermaria)",
+        "C": "Grave (UTI)"
+      },
+      "itens": [
+        {
+          "texto": "IVAS ou pneumonia sem sinais de gravidade",
+          "cat": "A",
+          "dica": "Caso leve: domicílio.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Apenas sintomas digestivos",
+          "cat": "A",
+          "dica": "Caso leve.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Acompanhamento na unidade básica ou por consulta virtual",
+          "cat": "A",
+          "dica": "Orientação do caso leve.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Fecha critérios para pneumonia",
+          "cat": "B",
+          "dica": "Caso moderado: enfermaria.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Antibiótico até afastar infecção bacteriana secundária",
+          "cat": "B",
+          "dica": "No moderado, ATB até afastar infecção bacteriana.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "RX de tórax obrigatório (TC de baixa dose se dúvida ou acometimento difuso)",
+          "cat": "B",
+          "dica": "Exame obrigatório no caso moderado.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "SRAG, sepse e choque séptico",
+          "cat": "C",
+          "dica": "Caso grave: UTI.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Antibioticoterapia e anticoagulantes",
+          "cat": "C",
+          "dica": "Manejo do caso grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Avaliar corticoide",
+          "cat": "C",
+          "dica": "Manejo do caso grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "texto": "Suporte ventilatório, invasivo ou não",
+          "cat": "C",
+          "dica": "Manejo do caso grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a ordem do suporte ventilatório na COVID-19?",
+          "opcoes": [
+            "VNI → CNAF → O2 baixo fluxo → IOT",
+            "O2 de baixo fluxo → CNAF → VNI → IOT",
+            "IOT precoce em todos",
+            "CNAF → O2 de baixo fluxo → IOT → VNI"
+          ],
+          "correta": 1,
+          "explicacao": "Oxigenioterapia de baixo fluxo → cateter nasal de alto fluxo → VNI → IOT, conforme a resposta.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "pergunta": "Na COVID-19, o que fazer em vez de nebulizar?",
+          "opcoes": [
+            "Preferir spray ou inalador dosimetrado",
+            "Nebulizar com filtro de papel",
+            "Nebulizar só no quarto",
+            "Suspender toda broncodilatação"
+          ],
+          "correta": 0,
+          "explicacao": "Evitar nebulização (aerossol) e preferir spray ou inaladores dosimetrados.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "pergunta": "Quando o oseltamivir deve ser suspenso na criança com suspeita de COVID-19?",
+          "opcoes": [
+            "Após 24 horas",
+            "Só ao fim dos 5 dias",
+            "Quando afastada a influenza",
+            "Quando sair o RX"
+          ],
+          "correta": 2,
+          "explicacao": "Indicado em quadro grave (SRAG) ou grupo de risco até definir o diagnóstico; afastada a influenza, suspender.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Pela ANVISA (nov/2022), qual paciente pediátrico tem aprovação para remdesivir?",
+          "opcoes": [
+            "Qualquer criança com síndrome gripal",
+            "Menor de 28 dias com SRAG",
+            "Criança de 20 kg assintomática",
+            "> 28 dias ou > 3 kg com pneumonia que precisa de oxigênio"
+          ],
+          "correta": 3,
+          "explicacao": "Aprovações: > 28 dias ou > 3 kg com PNM que necessita de O2; e crianças ≥ 40 kg com fatores de risco para COVID-19 grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "pergunta": "Que exame é obrigatório em todo caso moderado e grave de COVID-19?",
+          "opcoes": [
+            "Tomografia de tórax",
+            "Coleta de swab",
+            "Ecocardiograma",
+            "Gasometria arterial seriada"
+          ],
+          "correta": 1,
+          "explicacao": "Obrigatório: coletar swab. RX também é obrigatório no moderado.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "COVID-19: sequência rápida de intubação (6 P's)",
+      "categorias": {
+        "A": "Preparação",
+        "B": "Pré-oxigenação",
+        "C": "Pré-medicação/sedação",
+        "D": "Paralisia",
+        "E": "Pós-intubação"
+      },
+      "itens": [
+        {
+          "texto": "Deixar equipe, material e medicações prontos",
+          "cat": "A",
+          "dica": "1º P: preparação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Máscara não reinalante a 100% de FiO2 se há drive ventilatório",
+          "cat": "B",
+          "dica": "Pré-oxigenação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Bolsa-valva-máscara com filtro HEPA se não há drive",
+          "cat": "B",
+          "dica": "Pré-oxigenação sem drive: BVM, com filtro HEPA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Midazolam, defendido pela SBP",
+          "cat": "C",
+          "dica": "Pré-medicação/sedação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Rocurônio",
+          "cat": "D",
+          "dica": "Paralisia, em geral com rocurônio.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Checar se o tubo está bem posicionado",
+          "cat": "E",
+          "dica": "Pós-intubação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual P vem entre a paralisia e a pós-intubação?",
+          "opcoes": [
+            "Pré-medicação",
+            "Passar o TOT",
+            "Preparação",
+            "Pré-oxigenação"
+          ],
+          "correta": 1,
+          "explicacao": "Preparação, pré-oxigenação, pré-medicação/sedação, paralisia, passar o TOT e pós-intubação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Ao usar bolsa-valva-máscara ou aspiração na COVID-19, o que reduz a aerossolização?",
+          "opcoes": [
+            "Filtro HEPA",
+            "Máscara cirúrgica no paciente",
+            "Aumentar o fluxo de O2",
+            "Ventilar mais rápido"
+          ],
+          "correta": 0,
+          "explicacao": "Evitar dispositivos que geram aerossol; se usados, filtro HEPA para reduzir a transmissão intra-hospitalar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 3"
+        },
+        {
+          "pergunta": "Qual sedativo a SBP defende na sequência rápida?",
+          "opcoes": [
+            "Propofol",
+            "Cetamina",
+            "Etomidato",
+            "Midazolam"
+          ],
+          "correta": 3,
+          "explicacao": "Pré-medicação/sedação: a SBP defende o midazolam.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Qual bloqueador neuromuscular é o mais usado na paralisia?",
+          "opcoes": [
+            "Succinilcolina",
+            "Atracúrio",
+            "Rocurônio",
+            "Pancurônio"
+          ],
+          "correta": 2,
+          "explicacao": "Paralisia: em geral, rocurônio.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "SIM-P: critérios diagnósticos",
+      "categorias": {
+        "A": "Critério obrigatório",
+        "B": "Sinal que soma (2 ou mais)",
+        "C": "Diagnóstico que precisa ser afastado"
+      },
+      "itens": [
+        {
+          "texto": "Febre > 38 °C por 3 dias ou mais",
+          "cat": "A",
+          "dica": "Febre ≥ 3 dias + ≥ 2 sinais + marcadores inflamatórios altos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Marcadores inflamatórios elevados",
+          "cat": "A",
+          "dica": "Obrigatório.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Evidência ou contato confirmado com COVID-19",
+          "cat": "A",
+          "dica": "Obrigatório.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Conjuntivite, lesão cutânea ou inflamação mucocutânea",
+          "cat": "B",
+          "dica": "Um dos sinais/sintomas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Hipotensão ou choque",
+          "cat": "B",
+          "dica": "Um dos sinais/sintomas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Elevação de pró-BNP ou troponina",
+          "cat": "B",
+          "dica": "Alteração cardíaca clínica ou laboratorial.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Coagulopatia",
+          "cat": "B",
+          "dica": "Um dos sinais/sintomas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Vômitos e dor abdominal",
+          "cat": "B",
+          "dica": "Alterações gastrintestinais.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Sepse bacteriana",
+          "cat": "C",
+          "dica": "Deve ser afastada.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Síndrome de ativação macrofágica",
+          "cat": "C",
+          "dica": "Deve ser afastada.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Síndrome do choque tóxico",
+          "cat": "C",
+          "dica": "Deve ser afastada.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a principal diferença de idade entre a SIM-P e a doença de Kawasaki?",
+          "opcoes": [
+            "SIM-P em lactentes; Kawasaki em adolescentes",
+            "As duas em lactentes",
+            "SIM-P em escolares e adolescentes; Kawasaki em lactentes e pré-escolares",
+            "Não há diferença de idade"
+          ],
+          "correta": 2,
+          "explicacao": "SIM-P é Kawasaki-like em pacientes mais velhos; Kawasaki acomete mais lactentes e pré-escolares.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Quanto tempo após a infecção aguda pelo SARS-CoV-2 a SIM-P costuma surgir?",
+          "opcoes": [
+            "2 a 4 semanas",
+            "1 a 3 dias",
+            "6 meses",
+            "Durante a fase aguda"
+          ],
+          "correta": 0,
+          "explicacao": "Consequência tardia, 2 a 4 semanas após a infecção (condição imunomediada, tempestade de citocinas).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Quantos dias de febre são exigidos para SIM-P?",
+          "opcoes": [
+            "1 dia",
+            "5 dias",
+            "7 dias",
+            "3 dias ou mais"
+          ],
+          "correta": 3,
+          "explicacao": "Febre > 38 °C por ≥ 3 dias + ≥ 2 sinais/sintomas + marcadores inflamatórios altos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Por que a mortalidade da SIM-P parece maior no Brasil?",
+          "opcoes": [
+            "Mais casos graves por genética",
+            "Suspeita de subnotificação dos casos leves",
+            "Falta de imunoglobulina",
+            "Variante diferente"
+          ],
+          "correta": 1,
+          "explicacao": "Suspeita-se que ocorra pela subnotificação de casos leves.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "SIM-P: manejo",
+      "categorias": {
+        "A": "Imunoglobulina 2 g/kg",
+        "B": "Corticoide",
+        "C": "Tocilizumabe ou anakinra",
+        "D": "AAS",
+        "E": "Enoxaparina"
+      },
+      "itens": [
+        {
+          "texto": "Todo paciente internado com SIM-P",
+          "cat": "A",
+          "dica": "A imunoglobulina sempre deve ser aplicada.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Piora mesmo após a primeira dose (pode repetir 1 vez)",
+          "cat": "A",
+          "dica": "Repetir a dose 1x se ficar mais grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Casos moderados ou graves",
+          "cat": "B",
+          "dica": "Corticoide.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Pulsoterapia em caso grave",
+          "cat": "B",
+          "dica": "Em casos graves, pode-se fazer pulsoterapia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Casos refratários",
+          "cat": "C",
+          "dica": "Imunobiológicos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Mais usados em protocolos de pesquisa",
+          "cat": "C",
+          "dica": "Imunobiológicos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Paciente que fecha critérios para doença de Kawasaki",
+          "cat": "D",
+          "dica": "AAS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Plaquetose",
+          "cat": "D",
+          "dica": "AAS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Trombose prévia",
+          "cat": "E",
+          "dica": "Heparina de baixo peso molecular.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Aneurisma de coronária gigante (junto com o AAS)",
+          "cat": "E",
+          "dica": "Associar enoxaparina ao AAS.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "texto": "Fração de ejeção < 35%",
+          "cat": "E",
+          "dica": "Enoxaparina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na SIM-P, quando o antibiótico deve ser suspenso?",
+          "opcoes": [
+            "Após 10 dias",
+            "Após afastar infecção bacteriana",
+            "Nunca deve ser iniciado",
+            "Após a imunoglobulina"
+          ],
+          "correta": 1,
+          "explicacao": "Antibiótico com sinais de sepse/choque; suspender após afastar infecção bacteriana.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a dose de imunoglobulina na SIM-P?",
+          "opcoes": [
+            "1 g/kg",
+            "400 mg/kg",
+            "2 g/kg",
+            "5 g/kg"
+          ],
+          "correta": 2,
+          "explicacao": "Imunoglobulina 2 g/kg, sempre.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Quais suportes devem ser mantidos na SIM-P?",
+          "opcoes": [
+            "Nutricional, hemodinâmico e respiratório",
+            "Só hemodinâmico",
+            "Só respiratório",
+            "Diálise em todos"
+          ],
+          "correta": 0,
+          "explicacao": "Nutricional, hemodinâmico (expansões, às vezes drogas vasoativas) e respiratório (O2 não invasivo ou IOT).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        },
+        {
+          "pergunta": "Quais imunobiológicos são citados para a SIM-P refratária?",
+          "opcoes": [
+            "Rituximabe e infliximabe",
+            "Adalimumabe e etanercepte",
+            "Omalizumabe e mepolizumabe",
+            "Tocilizumabe e anakinra"
+          ],
+          "correta": 3,
+          "explicacao": "Tocilizumabe e anakinra: refratários, mais usados em protocolos de pesquisa.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "PAC: taquipneia pela OMS e sinais de gravidade",
+      "categorias": {
+        "A": "Taquipneia se FR ≥ 60 irpm",
+        "B": "Taquipneia se FR ≥ 50 irpm",
+        "C": "Taquipneia se FR ≥ 40 irpm",
+        "D": "Sinal de pneumonia grave"
+      },
+      "itens": [
+        {
+          "texto": "Recém-nascido de 20 dias",
+          "cat": "A",
+          "dica": "< 2 meses: FR ≥ 60.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Lactente de 6 semanas",
+          "cat": "A",
+          "dica": "< 2 meses: FR ≥ 60.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Lactente de 3 meses",
+          "cat": "B",
+          "dica": "2 a 11 meses: FR ≥ 50.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Lactente de 10 meses",
+          "cat": "B",
+          "dica": "2 a 11 meses: FR ≥ 50.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Criança de 18 meses",
+          "cat": "C",
+          "dica": "1 a 4 anos: FR ≥ 40. Se a FR passar de 50 irpm (> 12 meses), já é critério de internação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 e 7"
+        },
+        {
+          "texto": "Criança de 3 anos",
+          "cat": "C",
+          "dica": "1 a 4 anos: FR ≥ 40. Acima de 50 irpm (> 12 meses), critério de internação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 e 7"
+        },
+        {
+          "texto": "SatO2 < 90% ou cianose central",
+          "cat": "D",
+          "dica": "Pneumonia grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Convulsões",
+          "cat": "D",
+          "dica": "Pneumonia grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Sonolência excessiva ou letargia",
+          "cat": "D",
+          "dica": "Pneumonia grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Desconforto respiratório grave ou gemência",
+          "cat": "D",
+          "dica": "Pneumonia grave.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Pela OMS, como se define pneumonia?",
+          "opcoes": [
+            "Febre e tosse por mais de 3 dias",
+            "Aumento da FR na ausência de sibilância, ou tiragem",
+            "Crepitação na ausculta",
+            "Consolidação na radiografia"
+          ],
+          "correta": 1,
+          "explicacao": "Aumento da FR sem sibilância, ou tiragem. Com sibilância, a chance de vírus aumenta: tratar a sibilância e reavaliar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "pergunta": "Como se faz o diagnóstico de pneumonia?",
+          "opcoes": [
+            "Clínico",
+            "Radiológico obrigatório",
+            "Por hemocultura",
+            "Por PCR elevada"
+          ],
+          "correta": 0,
+          "explicacao": "O diagnóstico de pneumonia é clínico.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "pergunta": "Qual é a \"doença dos 3 Ts\"?",
+          "opcoes": [
+            "Tosse, taquicardia e tiragem",
+            "Toxemia, tiragem e taquipneia",
+            "Tosse, taquipneia e temperatura alta",
+            "Tremor, tosse e tontura"
+          ],
+          "correta": 2,
+          "explicacao": "Pneumonia: tosse, taquipneia e temperatura alta.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "pergunta": "Por que a pneumonia pode causar dor abdominal?",
+          "opcoes": [
+            "Por adenite mesentérica sempre",
+            "Por íleo paralítico",
+            "Por hepatomegalia",
+            "Quando acomete as bases, irrita o diafragma"
+          ],
+          "correta": 3,
+          "explicacao": "Pneumonia de base irrita o diafragma e causa dor abdominal não cirúrgica (também pode ser derrame de pleura basal, SES-PE 2026 Q77).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Criança de 2 anos com pneumonia e FR de 56 irpm. O que esse valor indica?",
+          "opcoes": [
+            "Só taquipneia, tratar no ambulatório",
+            "FR normal para a idade",
+            "Taquipneia e critério de internação",
+            "Pneumonia atípica"
+          ],
+          "correta": 2,
+          "explicacao": "De 1 a 4 anos, taquipneia é FR ≥ 40. Acima de 50 irpm nos > 12 meses (acima de 70 nos < 12 meses), a FR muito elevada é critério de internação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 e 7"
+        },
+        {
+          "pergunta": "Que proporção das mortes em menores de 5 anos corresponde à pneumonia?",
+          "opcoes": [
+            "5%",
+            "15%",
+            "30%",
+            "50%"
+          ],
+          "correta": 1,
+          "explicacao": "15% das mortes em < 5 anos; principal causa de morte evitável na infância.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "PAC: internar ou tratar no ambulatório",
+      "categorias": {
+        "A": "Internar",
+        "B": "Tratar no ambulatório"
+      },
+      "itens": [
+        {
+          "texto": "Lactente de 6 semanas com pneumonia",
+          "cat": "A",
+          "dica": "< 2 meses: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "SatO2 de 90% em ar ambiente",
+          "cat": "A",
+          "dica": "SatO2 < 92%: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Gemência, batimento de asa de nariz, retrações ou apneia",
+          "cat": "A",
+          "dica": "Desconforto respiratório: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Lactente de 8 meses com FR de 74 irpm",
+          "cat": "A",
+          "dica": "FR > 70 nos < 12 meses: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Criança de 3 anos com FR de 56 irpm",
+          "cat": "A",
+          "dica": "FR > 50 nos > 12 meses: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Rebaixamento do nível de consciência",
+          "cat": "A",
+          "dica": "Internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Desnutrição grave",
+          "cat": "A",
+          "dica": "Internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Derrame pleural ou pneumatocele",
+          "cat": "A",
+          "dica": "Complicação: internar.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Criança que falhou no ambulatório e surgiu tiragem subcostal nova",
+          "cat": "A",
+          "dica": "SES-PE 2023 Q76: esforço novo e falha decidiam a internação.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Criança de 3 anos com taquipneia leve, sem sinais de gravidade, aceitando a dieta",
+          "cat": "B",
+          "dica": "A maioria dos casos é tratada no ambulatório.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Adolescente com pneumonia atípica e bom estado geral",
+          "cat": "B",
+          "dica": "Micoplasma: macrolídeo no ambulatório (SES-PE 2022 Q78).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Após iniciar amoxicilina no ambulatório, quando reavaliar?",
+          "opcoes": [
+            "Em 24 h",
+            "Em 48 a 72 h",
+            "Em 7 dias",
+            "Só ao fim do tratamento"
+          ],
+          "correta": 1,
+          "explicacao": "Reavaliação após 48-72 h; se falhou, radiografia de tórax.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Na SES-PE 2023 Q76, a criança falhou ao antibiótico com tiragem nova. Qual era a alternativa errada clássica?",
+          "opcoes": [
+            "Internar",
+            "Investigar derrame",
+            "Trocar o antibiótico e mandar para casa",
+            "Fazer radiografia"
+          ],
+          "correta": 2,
+          "explicacao": "Trocar a droga sem procurar derrame era o erro: falha com antibiótico adequado é pneumonia complicada até prova em contrário.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Pelos documentos da SBP, o antibiótico oral pode ser usado no paciente internado?",
+          "opcoes": [
+            "Sim, se clinicamente estável",
+            "Nunca",
+            "Só acima de 12 anos",
+            "Só com hemocultura negativa"
+          ],
+          "correta": 0,
+          "explicacao": "ATB orais também são seguros para internados clinicamente estáveis, com destaque para a amoxicilina-clavulanato.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Qual corte de FR indica internação no lactente < 12 meses?",
+          "opcoes": [
+            "> 50 irpm",
+            "> 60 irpm",
+            "> 40 irpm",
+            "> 70 irpm"
+          ],
+          "correta": 3,
+          "explicacao": "FR muito elevada: > 70 irpm nos < 12 meses e > 50 irpm nos > 12 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "PAC: agentes e as pistas de cada um",
+      "categorias": {
+        "A": "Staphylococcus aureus",
+        "B": "Vírus (VSR)",
+        "C": "Pneumococo",
+        "D": "Agente do recém-nascido até 2 meses"
+      },
+      "itens": [
+        {
+          "texto": "Pneumatocele",
+          "cat": "A",
+          "dica": "A cavidade de paredes finas marca o S. aureus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Criança queimada que evolui com pneumonia",
+          "cat": "A",
+          "dica": "Chance elevada de S. aureus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Infecção cutânea prévia ou concomitante",
+          "cat": "A",
+          "dica": "Pista de S. aureus.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Piora rápida e maior risco de PAC complicada",
+          "cat": "A",
+          "dica": "S. aureus: identificar cedo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Principal agente em menores de 5 anos",
+          "cat": "B",
+          "dica": "Vírus são os principais agentes em < 5 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Também é o principal agente da bronquiolite",
+          "cat": "B",
+          "dica": "O VSR é o principal vírus da PAC e da BVA.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Principal causa de derrame pleural",
+          "cat": "C",
+          "dica": "Pneumococo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Diplococos Gram-positivos no líquido pleural",
+          "cat": "C",
+          "dica": "SES-PE 2024 Q80: empiema pneumocócico.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Resistência à penicilina por alteração das proteínas ligadoras, sem betalactamase",
+          "cat": "C",
+          "dica": "O pneumococo não produz betalactamase.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Streptococcus agalactiae",
+          "cat": "D",
+          "dica": "Até 2 meses, a microbiota materna influencia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 e 6"
+        },
+        {
+          "texto": "Listeria monocytogenes",
+          "cat": "D",
+          "dica": "Até 2 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 e 6"
+        },
+        {
+          "texto": "Enterobactérias, especialmente E. coli",
+          "cat": "D",
+          "dica": "Até 2 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 e 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual agente aparece só na faixa de 7 meses a 5 anos na lista do resumo?",
+          "opcoes": [
+            "Mycoplasma pneumoniae",
+            "Haemophilus influenzae",
+            "Chlamydophila pneumoniae",
+            "Listeria monocytogenes"
+          ],
+          "correta": 1,
+          "explicacao": "7 meses a 5 anos: vírus, S. pneumoniae, H. influenzae, S. aureus, M. pneumoniae, M. tuberculosis.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "pergunta": "Acima de 5 anos, quais agentes atípicos predominam?",
+          "opcoes": [
+            "Mycoplasma pneumoniae e Chlamydophila pneumoniae",
+            "Ureaplasma e Bordetella",
+            "Listeria e E. coli",
+            "S. agalactiae e Chlamydia trachomatis"
+          ],
+          "correta": 0,
+          "explicacao": "> 5 anos: M. pneumoniae, Chlamydophila pneumoniae, S. pneumoniae e M. tuberculosis.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "pergunta": "De 2 a 6 meses, qual agente causa a pneumonia afebril do lactente?",
+          "opcoes": [
+            "Mycoplasma pneumoniae",
+            "Listeria monocytogenes",
+            "Chlamydia trachomatis",
+            "Haemophilus influenzae"
+          ],
+          "correta": 2,
+          "explicacao": "2 a 6 meses: Chlamydia trachomatis (pneumonia afebril), vírus, Ureaplasma, S. pneumoniae, S. aureus e Bordetella.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "pergunta": "Quem é responsável pela maior gravidade e mortalidade na PAC?",
+          "opcoes": [
+            "Os vírus",
+            "Os fungos",
+            "O micoplasma",
+            "As bactérias"
+          ],
+          "correta": 3,
+          "explicacao": "Vírus são os principais agentes em < 5 anos; bactérias respondem pela maior gravidade e mortalidade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Pneumonia atípica x pneumonia afebril do lactente x coqueluche (atípica caiu na SES-PE 2022 Q78)",
+      "categorias": {
+        "A": "Pneumonia atípica (Mycoplasma)",
+        "B": "Pneumonia afebril do lactente (C. trachomatis)",
+        "C": "Coqueluche"
+      },
+      "itens": [
+        {
+          "texto": "Faixa etária acima de 5 anos",
+          "cat": "A",
+          "dica": "Pneumonia atípica: > 5 anos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Quadro arrastado com rash cutâneo e artralgia",
+          "cat": "A",
+          "dica": "Particularidades da atípica.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Adolescente com febre baixa, bom estado geral, cefaleia e mialgia",
+          "cat": "A",
+          "dica": "SES-PE 2022 Q78: micoplasma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Sem resposta aos antibióticos \"típicos\"",
+          "cat": "A",
+          "dica": "Micoplasma não tem parede celular e escapa dos betalactâmicos.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Sibilância, sem necessariamente achados localizados",
+          "cat": "A",
+          "dica": "Particularidade da atípica.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5"
+        },
+        {
+          "texto": "Lactente de 4 a 12 semanas",
+          "cat": "B",
+          "dica": "Faixa da pneumonia afebril.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "texto": "Taquipneia sem febre e eosinofilia",
+          "cat": "B",
+          "dica": "Pneumonia afebril do lactente.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "texto": "Parto vaginal e conjuntivite neonatal não tratada adequadamente",
+          "cat": "B",
+          "dica": "Antecedentes de C. trachomatis.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "texto": "Fases catarral, paroxística e de convalescença",
+          "cat": "C",
+          "dica": "Coqueluche.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Hiperleucocitose > 50.000 com linfocitose absoluta",
+          "cat": "C",
+          "dica": "Hemograma da coqueluche.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "\"Coração felpudo\" ainda mais característico",
+          "cat": "C",
+          "dica": "Mais característico da coqueluche do que da pneumonia afebril.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Notificação compulsória",
+          "cat": "C",
+          "dica": "Coqueluche.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o tratamento da pneumonia atípica e da pneumonia afebril do lactente?",
+          "opcoes": [
+            "Amoxicilina",
+            "Ceftriaxona",
+            "Macrolídeo",
+            "Oxacilina"
+          ],
+          "correta": 2,
+          "explicacao": "As duas são tratadas com macrolídeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 e 6"
+        },
+        {
+          "pergunta": "Por que a conjuntivite neonatal que sugere C. trachomatis deve ter tratamento sistêmico?",
+          "opcoes": [
+            "O antibiótico tópico não erradica o germe",
+            "Para prevenir coqueluche",
+            "Porque é sempre bilateral",
+            "Porque o colírio é contraindicado no RN"
+          ],
+          "correta": 0,
+          "explicacao": "A relação é com o uso de antibiótico tópico que não erradica o germe (conjuntivite em 50%).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o achado radiológico da pneumonia atípica?",
+          "opcoes": [
+            "Consolidação lobar",
+            "Pneumatocele",
+            "Derrame pleural",
+            "Infiltrado intersticial"
+          ],
+          "correta": 3,
+          "explicacao": "Infiltrado intersticial. A radiografia é variável e não patognomônica; o micoplasma não cresce em hemocultura.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "Como é a tosse típica da pneumonia afebril do lactente?",
+          "opcoes": [
+            "Espástica, com paroxismos, podendo ser coqueluchoide",
+            "Ladrante",
+            "Produtiva com hemoptise",
+            "Ausente"
+          ],
+          "correta": 0,
+          "explicacao": "Tosse espástica com paroxismos, podendo ser coqueluchoide; taquipneia sem febre (ou subfebril).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "PAC: escolha do antibiótico",
+      "categorias": {
+        "A": "Amoxicilina 50 mg/kg/dia por 7 dias",
+        "B": "Macrolídeo",
+        "C": "Ampicilina/penicilina + aminoglicosídeo ou cefotaxima",
+        "D": "Ampicilina ou penicilina cristalina",
+        "E": "Associar oxacilina"
+      },
+      "itens": [
+        {
+          "texto": "PAC típica tratada no ambulatório",
+          "cat": "A",
+          "dica": "Tratamento de escolha; para a prova, 7 dias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Pré-escolar com pneumonia, sem sinais de gravidade",
+          "cat": "A",
+          "dica": "A maioria dos casos é ambulatorial com amoxicilina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Suspeita de pneumonia atípica",
+          "cat": "B",
+          "dica": "Macrolídeo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Adolescente com micoplasma",
+          "cat": "B",
+          "dica": "Macrolídeo, no ambulatório.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Lactente de 1 mês internado com pneumonia",
+          "cat": "C",
+          "dica": "< 2 meses: ampicilina/penicilina + aminoglicosídeo ou + cefalosporina de 3ª (cefotaxima).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Recém-nascido de 20 dias internado com pneumonia",
+          "cat": "C",
+          "dica": "< 2 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Criança de 3 anos internada com pneumonia",
+          "cat": "D",
+          "dica": "≥ 2 meses: ampicilina ou penicilina cristalina, para cobrir pneumococo.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Lactente de 6 meses internado com pneumonia",
+          "cat": "D",
+          "dica": "≥ 2 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "PAC complicada estável",
+          "cat": "D",
+          "dica": "Ampicilina ou penicilina cristalina: sucesso na maioria.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Internado com suspeita de S. aureus",
+          "cat": "E",
+          "dica": "Associar oxacilina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Criança com PAC falhou à amoxicilina 50 mg/kg/dia e não tem derrame. O que fazer?",
+          "opcoes": [
+            "Trocar por ceftriaxona IM",
+            "Aumentar a dose para 90 mg/kg/dia",
+            "Suspender o antibiótico",
+            "Associar azitromicina"
+          ],
+          "correta": 1,
+          "explicacao": "Sem derrame: aumentar a dose (ex.: 90 mg/kg/dia). Se a dose já foi aumentada, associar inibidor de betalactamase (amoxicilina-clavulanato).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Na PAC complicada muito grave (choque, ventilação mecânica ou UTI), qual o esquema?",
+          "opcoes": [
+            "Ampicilina",
+            "Ceftriaxona isolada",
+            "Oxacilina + amicacina",
+            "Vancomicina + cefalosporina de 3ª + azitromicina"
+          ],
+          "correta": 3,
+          "explicacao": "PACC muito grave: vancomicina + cefalosporina de 3ª geração + azitromicina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Na PAC complicada grave (sem choque), qual o antibiótico?",
+          "opcoes": [
+            "Cefalosporina de 3ª geração",
+            "Ampicilina",
+            "Amoxicilina oral",
+            "Azitromicina"
+          ],
+          "correta": 0,
+          "explicacao": "PACC grave: cefalosporina de 3ª; suspeita de CA-MRSA: + vancomicina; duração de pelo menos 2 a 3 semanas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a duração da PAC complicada?",
+          "opcoes": [
+            "7 dias",
+            "5 dias",
+            "Pelo menos 2 a 3 semanas",
+            "10 dias"
+          ],
+          "correta": 2,
+          "explicacao": "Duração mais prolongada: pelo menos 2 a 3 semanas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Por que a amoxicilina-clavulanato ganhou importância nos documentos da SBP?",
+          "opcoes": [
+            "Cobre pneumococo, Haemophilus e S. aureus",
+            "Cobre Pseudomonas",
+            "Cobre micoplasma",
+            "Tem dose única diária"
+          ],
+          "correta": 0,
+          "explicacao": "Cobre os principais agentes bacterianos (pneumococo, Haemophilus e S. aureus), inclusive em internados com complicação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Pneumonia que não melhora: o próximo passo (caiu 6x SES-PE)",
+      "categorias": {
+        "A": "Radiografia de tórax",
+        "B": "Ultrassonografia de tórax",
+        "C": "Somar vancomicina",
+        "D": "Tomografia de tórax",
+        "E": "Aumentar a dose ou associar inibidor de betalactamase"
+      },
+      "itens": [
+        {
+          "texto": "Falha em 48 a 72 h ou piora progressiva, ainda sem imagem",
+          "cat": "A",
+          "dica": "Falhou? Radiografia de tórax, para pesquisar complicações.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6 e 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Hipoxemia ou desconforto respiratório na avaliação inicial",
+          "cat": "A",
+          "dica": "Sinais de gravidade pedem radiografia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "texto": "Derrame visto só na radiografia",
+          "cat": "B",
+          "dica": "A radiografia não diz volume nem loculação (SES-PE 2026 Q77).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Saber o volume do derrame e se há septação",
+          "cat": "B",
+          "dica": "Septação indica derrame complicado ou empiema.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Guiar a punção à beira do leito, sem radiação",
+          "cat": "B",
+          "dica": "Ultrassom.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Pneumatocele em criança grave há dias em ceftriaxona, com febre persistente",
+          "cat": "C",
+          "dica": "SES-PE 2024.2 Q63: cobrir MRSA mantendo a ceftriaxona.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Suspeita de CA-MRSA na PAC complicada grave",
+          "cat": "C",
+          "dica": "+ Vancomicina.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Febre que não cede após a drenagem, com necessidade de oxigênio",
+          "cat": "D",
+          "dica": "SES-PE 2025 Q61: TC mostra cavitações (pneumonia necrosante).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Suspeita de necrose ou dúvida diagnóstica",
+          "cat": "D",
+          "dica": "A tomografia fica para dúvida, necrose e evolução ruim.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Falha no ambulatório sem derrame",
+          "cat": "E",
+          "dica": "Avaliar ATB: aumentar a dose (90 mg/kg/dia).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Falha sem derrame com dose de amoxicilina já aumentada",
+          "cat": "E",
+          "dica": "Associar inibidor de betalactamase (amoxicilina-clavulanato).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Criança com boa evolução clínica de pneumonia. Repetir a radiografia?",
+          "opcoes": [
+            "Sim, ao fim do antibiótico",
+            "Sim, em 48 h",
+            "Não: a resolução radiológica demora mais que a clínica",
+            "Só se for < 2 anos"
+          ],
+          "correta": 2,
+          "explicacao": "Não repetir radiografia se boa evolução: a resolução radiológica leva mais tempo que a clínica.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        },
+        {
+          "pergunta": "Na pneumonia necrosante (SES-PE 2025 Q61), quais as iscas entre as alternativas?",
+          "opcoes": [
+            "Ceftazidima e micoplasma",
+            "Vancomicina e S. aureus",
+            "Pneumococo e cefalosporina",
+            "Drenagem e tomografia"
+          ],
+          "correta": 0,
+          "explicacao": "A droga anti-Pseudomonas e o agente atípico eram iscas; os agentes são pneumococo e estafilococo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Qual a ordem que resolve as seis questões de pneumonia complicada da SES-PE?",
+          "opcoes": [
+            "TC → RX → drenagem",
+            "Trocar ATB → RX → TC",
+            "Suspeitar → RX → USG → toracocentese → drenagem se complicado",
+            "USG → decorticação → RX"
+          ],
+          "correta": 2,
+          "explicacao": "Suspeitar da complicação, radiografia, ultrassonografia, toracocentese se puncionável e drenagem se complicado ou volumoso.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Na pneumatocele (SES-PE 2024.2 Q63), o que fazer com a ceftriaxona ao somar vancomicina?",
+          "opcoes": [
+            "Suspender",
+            "Trocar por ampicilina",
+            "Trocar por meropenem",
+            "Manter, pois segue tratando o pneumococo"
+          ],
+          "correta": 3,
+          "explicacao": "Somar vancomicina mantendo a ceftriaxona e avaliar drenagem com o cirurgião pediátrico.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "No paciente hospitalizado com PAC, qual exame é obrigatório apesar da baixa sensibilidade?",
+          "opcoes": [
+            "Hemocultura",
+            "Procalcitonina",
+            "TC de tórax",
+            "Pesquisa viral"
+          ],
+          "correta": 0,
+          "explicacao": "Hemocultura é obrigatória; o paciente mais grave tem mais bacteremia, e a sensibilidade aumenta.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Derrame pleural parapneumônico: conduta (caiu 6x SES-PE)",
+      "categorias": {
+        "A": "Drenagem",
+        "B": "Nova toracocentese",
+        "C": "Observar 24-48 h e reavaliar",
+        "D": "Decorticação"
+      },
+      "itens": [
+        {
+          "texto": "Líquido purulento na toracocentese",
+          "cat": "A",
+          "dica": "Purulento: drenagem.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Fase fibrinopurulenta, com grumos e septos de fibrina",
+          "cat": "A",
+          "dica": "Antibiótico e drenagem.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Líquido citrino com diplococos Gram-positivos no Gram",
+          "cat": "A",
+          "dica": "SES-PE 2024 Q80: bactéria no Gram define empiema, mesmo com aspecto citrino. A banca considerou correto drenar (drenagem fechada em selo d'água) e manter o antibiótico.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Líquido não purulento com pH < 7,2",
+          "cat": "B",
+          "dica": "pH < 7,2 ou glicose < 40: nova toracocentese, pelo fluxograma.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Líquido não purulento com glicose < 40",
+          "cat": "B",
+          "dica": "Nova toracocentese, pelo fluxograma.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Líquido não purulento com pH ≥ 7,2 e glicose > 40",
+          "cat": "C",
+          "dica": "Observação por 24-48 h e reavaliação.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "texto": "Fase organizada, com casca que aprisiona o pulmão",
+          "cat": "D",
+          "dica": "Decorticação.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "texto": "Falha da drenagem",
+          "cat": "D",
+          "dica": "A decorticação fica para a fase organizada ou a falha da drenagem.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a lâmina mínima de derrame para fazer a toracocentese?",
+          "opcoes": [
+            "≥ 0,5 cm",
+            "≥ 1 cm",
+            "≥ 2 cm",
+            "≥ 5 cm"
+          ],
+          "correta": 1,
+          "explicacao": "Para toracocentese, lâmina ≥ 1 cm.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Quais achados de exame físico sugerem derrame pleural?",
+          "opcoes": [
+            "MV abolido e macicez à percussão",
+            "Sibilos difusos",
+            "Timpanismo e frêmito aumentado",
+            "Estridor"
+          ],
+          "correta": 0,
+          "explicacao": "Clínica: MV abolido, macicez à percussão (murmúrio diminuído na base, SES-PE 2023 Q76).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Quais achados radiológicos o resumo descreve no derrame pleural?",
+          "opcoes": [
+            "Pneumatocele e nível hidroaéreo",
+            "Hiperinsuflação e retificação de arcos",
+            "Seio costofrênico ocupado, sinal da parábola e desvio contralateral do mediastino se volumoso",
+            "Coração felpudo"
+          ],
+          "correta": 2,
+          "explicacao": "Seio costofrênico ocupado + sinal da parábola + desvio do mediastino para o lado contralateral se muito volumoso.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Em 2024 Q80 da SES-PE, qual foi a armadilha sobre a decorticação?",
+          "opcoes": [
+            "Ela aparecia na fase fibrinopurulenta, que se resolve com drenagem",
+            "Ela era indicada no exsudato livre",
+            "Ela substituía o antibiótico",
+            "Ela era feita antes da toracocentese"
+          ],
+          "correta": 0,
+          "explicacao": "A decorticação fica para a fase organizada ou a falha da drenagem.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Criança em ampicilina com derrame de aspecto citrino e diplococos Gram-positivos no Gram (SES-PE 2024 Q80). Conduta?",
+          "opcoes": [
+            "Trocar a ampicilina por vancomicina",
+            "Decorticação",
+            "Repetir a toracocentese e observar",
+            "Drenagem fechada em selo d'água, mantendo o antibiótico"
+          ],
+          "correta": 3,
+          "explicacao": "Bactéria no Gram define empiema. O pneumococo seguia sensível à ampicilina e a falha vinha da coleção: drenar e manter o antibiótico. Antibiótico não esteriliza coleção de pus.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 58)"
+        },
+        {
+          "pergunta": "Quando pensar em derrame pleural na criança com pneumonia?",
+          "opcoes": [
+            "Febre no 1º dia",
+            "Tosse produtiva",
+            "Taquipneia isolada",
+            "Persistência da febre ou piora clínica após 48-72 h de tratamento"
+          ],
+          "correta": 3,
+          "explicacao": "Persistência da febre ou piora clínica após 48-72 h: se complicou, pensou em derrame.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Coqueluche: fases clínicas",
+      "categorias": {
+        "A": "Fase catarral",
+        "B": "Fase paroxística",
+        "C": "Fase de convalescença"
+      },
+      "itens": [
+        {
+          "texto": "Duração de 1 a 2 semanas",
+          "cat": "A",
+          "dica": "Catarral: 1-2 semanas.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Sintomas respiratórios de IVAS",
+          "cat": "A",
+          "dica": "Catarral.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Duração de 2 a 8 semanas",
+          "cat": "B",
+          "dica": "Paroxística.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Acessos de tosse seguidos de guinchos",
+          "cat": "B",
+          "dica": "Paroxística.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Vômitos pós-tosse",
+          "cat": "B",
+          "dica": "Paroxística.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Congestão facial e cianose",
+          "cat": "B",
+          "dica": "Paroxística.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Apneia",
+          "cat": "B",
+          "dica": "Paroxística.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Mais de 8 semanas",
+          "cat": "C",
+          "dica": "Convalescença.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Discreta melhora, com tosse que ainda perdura",
+          "cat": "C",
+          "dica": "Convalescença.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o agente da coqueluche?",
+          "opcoes": [
+            "Bordetella pertussis",
+            "Chlamydia trachomatis",
+            "Mycoplasma pneumoniae",
+            "Haemophilus influenzae"
+          ],
+          "correta": 0,
+          "explicacao": "Bordetella pertussis; maior prevalência e gravidade em < 12 meses.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7"
+        },
+        {
+          "pergunta": "Qual o tratamento da coqueluche?",
+          "opcoes": [
+            "Amoxicilina por 7 dias",
+            "Azitromicina por 5 dias",
+            "Penicilina benzatina",
+            "Sintomáticos apenas"
+          ],
+          "correta": 1,
+          "explicacao": "Azitromicina por 5 dias, o mais precoce possível: reduz transmissão, duração e gravidade.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "pergunta": "Qual o hemograma típico da coqueluche?",
+          "opcoes": [
+            "Neutrofilia com desvio",
+            "Eosinofilia",
+            "Leucopenia",
+            "Linfocitose absoluta e hiperleucocitose > 50.000"
+          ],
+          "correta": 3,
+          "explicacao": "Linfocitose absoluta e hiperleucocitose (> 50.000).",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "pergunta": "Por que adolescentes e adultos jovens importam na coqueluche?",
+          "opcoes": [
+            "Têm imunidade permanente",
+            "Fazem formas graves",
+            "Quadro oligo ou assintomático, disseminam para crianças sem proteção",
+            "Não transmitem"
+          ],
+          "correta": 2,
+          "explicacao": "A imunidade não é permanente; adolescentes e adultos têm quadro leve e disseminam para crianças sem proteção prévia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 7 e 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Coqueluche: quimioprofilaxia e vacinação",
+      "categorias": {
+        "A": "Quimioprofilaxia (azitromicina 5 dias)",
+        "B": "Vacinação indicada",
+        "C": "Não introduzido no Brasil"
+      },
+      "itens": [
+        {
+          "texto": "Contato menor de 1 ano, qualquer que seja a situação vacinal",
+          "cat": "A",
+          "dica": "Pessoa vulnerável.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Contato com imunossupressão ou asma moderada a grave",
+          "cat": "A",
+          "dica": "Condição exacerbada pela coqueluche.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Contatos domiciliares e quem convive no mesmo ambiente",
+          "cat": "A",
+          "dica": "Quimioprofilaxia.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Gestante no último trimestre não vacinada na gestação atual",
+          "cat": "A",
+          "dica": "Alto potencial de transmissão para vulneráveis.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Profissional de saúde que atende vulneráveis, mesmo vacinado",
+          "cat": "A",
+          "dica": "Alto potencial de transmissão.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Trabalhador de creche com bebês menores de 1 ano",
+          "cat": "A",
+          "dica": "Alto potencial de transmissão.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Gestante a partir da 20ª semana, em todas as gestações",
+          "cat": "B",
+          "dica": "Independe do passado vacinal.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Criança de 2 meses a 7 anos com esquema incompleto",
+          "cat": "B",
+          "dica": "Iniciar ou completar o esquema.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "texto": "Dose de reforço em adolescentes",
+          "cat": "C",
+          "dica": "A CTAI decidiu não introduzir neste momento.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que as vacinas acelulares (como a dTpa) NÃO fazem?",
+          "opcoes": [
+            "Proteger contra formas graves",
+            "Impedir a colonização da orofaringe pela Bordetella",
+            "Ser aplicadas na gestante",
+            "Fazer parte do calendário"
+          ],
+          "correta": 1,
+          "explicacao": "Não impedem a colonização da orofaringe e não modificam a dinâmica populacional da doença, como fazem as de células inteiras.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "pergunta": "Por que o reforço em adolescentes não foi introduzido no Brasil?",
+          "opcoes": [
+            "Não impacta diretamente casos, hospitalizações e óbitos em < 1 ano",
+            "Por falta de vacina",
+            "Por eventos adversos graves",
+            "Porque adolescentes não transmitem"
+          ],
+          "correta": 0,
+          "explicacao": "As evidências mostram que o reforço em adolescentes não impacta diretamente a incidência, hospitalização e óbitos em < 1 ano.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "pergunta": "A partir de qual semana a gestante recebe a vacina contra coqueluche?",
+          "opcoes": [
+            "12ª",
+            "16ª",
+            "28ª",
+            "20ª"
+          ],
+          "correta": 3,
+          "explicacao": "Gestantes a partir da 20ª semana, em todas as gestações.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        },
+        {
+          "pergunta": "Qual a quimioprofilaxia pós-exposição da coqueluche?",
+          "opcoes": [
+            "Amoxicilina por 10 dias",
+            "Penicilina benzatina",
+            "Azitromicina por 5 dias",
+            "Sulfametoxazol-trimetoprima por 3 dias"
+          ],
+          "correta": 2,
+          "explicacao": "Quimioprofilaxia pós-exposição = azitromicina por 5 dias.",
+          "fonte": "PDF 1 'Infecções das Vias Aéreas Inferiores e COVID' · pág. 8"
+        }
+      ]
+    }
+  ]
+}

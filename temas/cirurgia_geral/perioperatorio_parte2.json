@@ -1,0 +1,1725 @@
+{
+  "titulo": "Perioperatório e REMIT (Parte 2) - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Classificação ASA: qual a classe?",
+      "categorias": {
+        "A": "ASA I",
+        "B": "ASA II",
+        "C": "ASA III",
+        "D": "ASA IV",
+        "E": "ASA V"
+      },
+      "itens": [
+        {
+          "texto": "Saudável, não fuma e uso mínimo de álcool",
+          "cat": "A",
+          "dica": "ASA I.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Tabagista",
+          "cat": "B",
+          "dica": "Doença sistêmica leve.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Etilista social",
+          "cat": "B",
+          "dica": "O etilismo social também conta.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Gestante",
+          "cat": "B",
+          "dica": "ASA II.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Obeso com IMC < 40",
+          "cat": "B",
+          "dica": "ASA II.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Hipertensão ou diabetes controlados",
+          "cat": "B",
+          "dica": "ASA II.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Diabetes ou hipertensão descompensados",
+          "cat": "C",
+          "dica": "Doença sistêmica grave com limitação funcional.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Obeso mórbido",
+          "cat": "C",
+          "dica": "ASA III.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Paciente já internado em terapia intensiva",
+          "cat": "D",
+          "dica": "Doença incapacitante, com risco de vida.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Não se espera que sobreviva 24 horas",
+          "cat": "E",
+          "dica": "Moribundo.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Cirurgia de aneurisma de aorta roto",
+          "cat": "E",
+          "dica": "Exemplo de ASA V.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente obeso com IMC de 43, sem outras doenças. Qual a ASA?",
+          "opcoes": [
+            "ASA I",
+            "ASA II",
+            "ASA III",
+            "ASA IV"
+          ],
+          "correta": 2,
+          "explicacao": "Obeso mórbido é ASA III; IMC < 40 é ASA II.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a classe do paciente em morte encefálica para doação de órgãos?",
+          "opcoes": [
+            "ASA IV",
+            "ASA V",
+            "ASA VI",
+            "ASA V E"
+          ],
+          "correta": 2,
+          "explicacao": "ASA VI.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Gestante saudável será operada. Qual a ASA?",
+          "opcoes": [
+            "ASA II",
+            "ASA I",
+            "ASA III",
+            "Não se classifica"
+          ],
+          "correta": 0,
+          "explicacao": "A gestação entra como ASA II neste resumo.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Quais os três eixos do risco cirúrgico-anestésico no pré-operatório?",
+          "opcoes": [
+            "ASA, Glasgow e Apgar",
+            "ASA, risco cardiovascular e risco nutricional",
+            "Lee, Caprini e Ranson",
+            "Idade, sexo e peso"
+          ],
+          "correta": 1,
+          "explicacao": "Junto com exames complementares e medicamentos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Risco cardiovascular: Índice de Lee e capacidade funcional",
+      "categorias": {
+        "A": "Critério do Índice de Lee",
+        "B": "Não faz parte do Lee",
+        "C": "< 4 METs",
+        "D": "4 a 10 METs",
+        "E": "> 10 METs"
+      },
+      "itens": [
+        {
+          "texto": "Passado de doença cardíaca isquêmica",
+          "cat": "A",
+          "dica": "Lee: os 6 critérios têm o mesmo peso.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Insuficiência cardíaca",
+          "cat": "A",
+          "dica": "Lee.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Doença cerebrovascular",
+          "cat": "A",
+          "dica": "Lee.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Diabetes insulinodependente",
+          "cat": "A",
+          "dica": "Lee.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Creatinina > 2",
+          "cat": "A",
+          "dica": "Disfunção renal.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Cirurgia de alto risco",
+          "cat": "A",
+          "dica": "Lee.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Idade",
+          "cat": "B",
+          "dica": "Atenção: idade não faz parte do Índice de Lee.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Consegue só comer e se vestir",
+          "cat": "C",
+          "dica": "Capacidade funcional baixa: alto risco.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Anda apenas pela casa",
+          "cat": "C",
+          "dica": "< 4 METs.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Sobe um lance de escada",
+          "cat": "D",
+          "dica": "4 a 10 METs.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Atividade sexual ou caminhada rápida",
+          "cat": "D",
+          "dica": "4 a 10 METs.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Pratica esportes",
+          "cat": "E",
+          "dica": "> 10 METs.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A partir de quantos preditores de Lee o paciente é de alto risco?",
+          "opcoes": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correta": 1,
+          "explicacao": "2 ou mais preditores.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Paciente com ≥ 2 preditores de Lee e capacidade funcional < 4 METs. Próximo passo?",
+          "opcoes": [
+            "Cirurgia liberada",
+            "Cancelar a cirurgia",
+            "Teste de estresse farmacológico ou cintilografia",
+            "Cateterismo direto"
+          ],
+          "correta": 2,
+          "explicacao": "Se o teste for normal, cirurgia liberada.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Paciente com ≥ 2 preditores de Lee, mas ≥ 4 METs. Conduta?",
+          "opcoes": [
+            "Cintilografia",
+            "Adiar 6 meses",
+            "Ecocardiograma de estresse obrigatório",
+            "Cirurgia liberada"
+          ],
+          "correta": 3,
+          "explicacao": "Pelo fluxograma, capacidade funcional ≥ 4 METs libera.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Quantos critérios tem o Índice de Lee?",
+          "opcoes": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "correta": 2,
+          "explicacao": "Todos com o mesmo peso.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Triagem nutricional: proteínas séricas e meia-vida",
+      "categorias": {
+        "A": "Proteína ligada ao retinol",
+        "B": "Pré-albumina",
+        "C": "Transferrina",
+        "D": "Albumina"
+      },
+      "itens": [
+        {
+          "texto": "Meia-vida de 10 horas",
+          "cat": "A",
+          "dica": "A menor meia-vida.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Menor meia-vida e a mais precisa",
+          "cat": "A",
+          "dica": "Proteína ligada ao retinol.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Meia-vida de 24 a 48 horas",
+          "cat": "B",
+          "dica": "Pré-albumina.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Meia-vida de 8 dias",
+          "cat": "C",
+          "dica": "Transferrina.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Valor < 200 mg% indica desnutrição",
+          "cat": "C",
+          "dica": "Transferrina.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Meia-vida de 20 dias",
+          "cat": "D",
+          "dica": "Albumina.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Valor < 3,0 indica desnutrição",
+          "cat": "D",
+          "dica": "Albumina.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Nem sempre reflete a situação atual do paciente",
+          "cat": "D",
+          "dica": "Por causa da meia-vida longa.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual valor do NRS 2002 indica risco nutricional?",
+          "opcoes": [
+            "≥ 1",
+            "≥ 3",
+            "≥ 5",
+            "≥ 7"
+          ],
+          "correta": 1,
+          "explicacao": "NRS ≥ 3.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Quais as categorias da Avaliação Subjetiva Global?",
+          "opcoes": [
+            "A bem nutrido; B desnutrido moderado; C desnutrido grave",
+            "A obeso; B eutrófico; C desnutrido",
+            "I a IV",
+            "Leve, moderada, grave e caquexia"
+          ],
+          "correta": 0,
+          "explicacao": "Usa medidas antropométricas e preensão palmar.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Qual perda de peso não intencional é significativa?",
+          "opcoes": [
+            "≥ 2% em 1 mês",
+            "≥ 5% em 1 mês, ≥ 7,5% em 3 meses ou ≥ 10% em 6 meses",
+            "≥ 10% em 1 ano",
+            "≥ 20% em 6 meses"
+          ],
+          "correta": 1,
+          "explicacao": "Também linfócitos < 1500-2000 indicam deficiência nutricional.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Paciente obeso pode estar desnutrido?",
+          "opcoes": [
+            "Não",
+            "Sim",
+            "Só se IMC < 30",
+            "Só idoso"
+          ],
+          "correta": 1,
+          "explicacao": "Atenção: obesos também podem estar desnutridos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Anticoagulantes e antiagregantes: quando suspender?",
+      "categorias": {
+        "A": "6 horas antes",
+        "B": "12 horas antes",
+        "C": "24 a 48 horas (conforme o ClCr)",
+        "D": "5 dias antes",
+        "E": "7 a 10 dias antes"
+      },
+      "itens": [
+        {
+          "texto": "Heparina não fracionada",
+          "cat": "A",
+          "dica": "HNF.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Heparina de baixo peso molecular",
+          "cat": "B",
+          "dica": "HBPM.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Heparina da terapia ponte",
+          "cat": "B",
+          "dica": "Reintroduzir 24 a 48 h após a cirurgia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Rivaroxabana",
+          "cat": "C",
+          "dica": "NOAC: depende do clearance de creatinina.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Dabigatrana",
+          "cat": "C",
+          "dica": "NOAC.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Varfarina",
+          "cat": "D",
+          "dica": "Avaliar ponte.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "AAS, quando se decide suspender",
+          "cat": "E",
+          "dica": "Não se suspende de rotina no alto risco cardiovascular.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2 e 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente em uso de NOAC com clearance de creatinina baixo. Como fica a suspensão?",
+          "opcoes": [
+            "Mais perto da cirurgia",
+            "Não suspende",
+            "Mais cedo, porque a metabolização é mais lenta",
+            "Igual"
+          ],
+          "correta": 2,
+          "explicacao": "Se o ClCr for mais baixo, suspender antes.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "O AAS deve ser suspenso de rotina antes da cirurgia?",
+          "opcoes": [
+            "Sim, sempre 10 dias antes",
+            "Só em cirurgia limpa",
+            "Sim, 24 h antes",
+            "Não, principalmente no alto risco cardiovascular; avaliar risco-benefício"
+          ],
+          "correta": 3,
+          "explicacao": "Pesar cirurgias com alto risco de sangramento.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Quanto tempo antes suspender o clopidogrel?",
+          "opcoes": [
+            "24 horas",
+            "5 a 7 dias",
+            "4 semanas",
+            "Não suspende"
+          ],
+          "correta": 1,
+          "explicacao": "AAS 7 a 10 dias; clopidogrel 5 a 7.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Quanto tempo antes suspender os AINEs?",
+          "opcoes": [
+            "1 a 3 dias",
+            "7 a 10 dias",
+            "No dia",
+            "4 semanas"
+          ],
+          "correta": 0,
+          "explicacao": "Para não interferir na coagulação e na cicatrização.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Medicações no pré-operatório: suspender quando ou manter?",
+      "categorias": {
+        "A": "Na noite anterior",
+        "B": "No dia ou na manhã da cirurgia",
+        "C": "Dias a semanas antes",
+        "D": "Manter"
+      },
+      "itens": [
+        {
+          "texto": "Antidiabéticos orais, de forma geral",
+          "cat": "A",
+          "dica": "Controlar com insulina regular se preciso.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Clorpropamida",
+          "cat": "C",
+          "dica": "48 h antes: meia-vida maior.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "IMAO",
+          "cat": "C",
+          "dica": "10 a 14 dias antes: sinergismo anestésico, hipertensão ou crise adrenérgica.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Anticoncepcional oral (estrogênios)",
+          "cat": "C",
+          "dica": "4 a 6 semanas antes.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Tabagismo",
+          "cat": "C",
+          "dica": "Cessar no mínimo 2 meses antes.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Diuréticos",
+          "cat": "B",
+          "dica": "No dia da cirurgia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Colchicina",
+          "cat": "B",
+          "dica": "Na manhã da cirurgia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Betabloqueadores",
+          "cat": "D",
+          "dica": "Manter.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Estatinas",
+          "cat": "D",
+          "dica": "Manter.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Broncodilatadores",
+          "cat": "D",
+          "dica": "Manter.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Antiarrítmicos e anti-hipertensivos",
+          "cat": "D",
+          "dica": "Manter.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a dica para lembrar o que suspender?",
+          "opcoes": [
+            "Os 5 \"A\", estrogênios e diuréticos",
+            "Tudo que é oral",
+            "Os 3 \"B\"",
+            "Só anticoagulantes"
+          ],
+          "correta": 0,
+          "explicacao": "Antidiabéticos, AINEs, antiagregantes, anticoagulantes e antidepressivos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Paciente em uso de NPH. O que fazer na noite anterior?",
+          "opcoes": [
+            "Manter a dose",
+            "Reduzir, geralmente para 1/3 da dose habitual",
+            "Dobrar a dose",
+            "Suspender por 48 h"
+          ],
+          "correta": 1,
+          "explicacao": "Para evitar hipoglicemia no intraoperatório.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Quanto tempo antes suspender o IMAO?",
+          "opcoes": [
+            "24 horas",
+            "10 a 14 dias",
+            "4 a 6 semanas",
+            "Não suspende"
+          ],
+          "correta": 1,
+          "explicacao": "Risco de hipertensão ou crise adrenérgica por sinergismo anestésico.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o risco perioperatório dos tricíclicos (amitriptilina)?",
+          "opcoes": [
+            "Sangramento",
+            "Hipoglicemia",
+            "Arritmias ou hipotensão",
+            "Crise addisoniana"
+          ],
+          "correta": 2,
+          "explicacao": "ISRS (fluoxetina) aumentam o risco de sangramento.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Por que suspender o ginkgo-biloba?",
+          "opcoes": [
+            "Causa hipoglicemia",
+            "Interage com o propofol",
+            "Causa arritmia",
+            "Interfere na coagulação e predispõe a sangramento"
+          ],
+          "correta": 3,
+          "explicacao": "Resumo, medicações.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Usuário de corticoide: qual a conduta?",
+      "categorias": {
+        "A": "Não suplementar",
+        "B": "Hidrocortisona 50 mg em bolus + 75 mg/dia",
+        "C": "Hidrocortisona 100 mg em bolus + 150 mg/dia",
+        "D": "Hidrocortisona 100 mg de 8/8 h até sair da crise"
+      },
+      "itens": [
+        {
+          "texto": "Usuário crônico de corticoide em cirurgia de pequeno porte",
+          "cat": "A",
+          "dica": "Pequeno porte: não realizar.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Usuário crônico de corticoide em cirurgia de médio porte",
+          "cat": "B",
+          "dica": "Médio porte.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Usuário crônico de corticoide em cirurgia de grande porte",
+          "cat": "C",
+          "dica": "Grande porte.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Crise addisoniana instalada",
+          "cat": "D",
+          "dica": "Tratamento da crise.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Usuário de corticoide com letargia, náuseas, hipotensão e hipoglicemia no perioperatório",
+          "cat": "D",
+          "dica": "Quadro de crise addisoniana.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o quadro da crise addisoniana?",
+          "opcoes": [
+            "Letargia, mal-estar, náuseas, vômitos, hipotensão, hipoglicemia e coma",
+            "Hipertensão e hiperglicemia",
+            "Febre e rigidez",
+            "Bradicardia isolada"
+          ],
+          "correta": 0,
+          "explicacao": "Hipoadrenalismo.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Como prevenir a crise addisoniana no usuário de corticoide?",
+          "opcoes": [
+            "Suspender o corticoide 7 dias antes",
+            "Aumentar a dose VO dias antes e fazer dose EV no pré-operatório",
+            "Só observar",
+            "Dar fludrocortisona"
+          ],
+          "correta": 1,
+          "explicacao": "Resumo, corticoides.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Que cuidado o resumo destaca com os IECA na indução?",
+          "opcoes": [
+            "Causam hipertensão",
+            "Devem ser dobrados",
+            "Podem levar à instabilidade hemodinâmica, sobretudo em idosos; algumas fontes recomendam suspender",
+            "Causam hipoglicemia"
+          ],
+          "correta": 2,
+          "explicacao": "Atenção do resumo.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Antibioticoprofilaxia: classificação da cirurgia",
+      "categorias": {
+        "A": "Limpa",
+        "B": "Potencialmente contaminada",
+        "C": "Contaminada",
+        "D": "Infectada"
+      },
+      "itens": [
+        {
+          "texto": "Não penetra nenhum trato corporal (TGI/TGU)",
+          "cat": "A",
+          "dica": "Em regra, sem profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Cirurgia plástica",
+          "cat": "A",
+          "dica": "Sem profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Prótese de quadril",
+          "cat": "A",
+          "dica": "Exceção: corpo estranho, faz profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Neurocirurgia",
+          "cat": "A",
+          "dica": "Exceção: infecção seria catastrófica, faz profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Hernioplastia com tela",
+          "cat": "A",
+          "dica": "Corpo estranho; algumas fontes só fazem profilaxia se ASA 3 ou 4.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Penetra um trato corporal de forma controlada",
+          "cat": "B",
+          "dica": "Faz profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Sleeve gástrico com grampeador, sem vazamento de secreção",
+          "cat": "B",
+          "dica": "Faz profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Colecistectomia videolaparoscópica eletiva",
+          "cat": "B",
+          "dica": "Alguns autores não indicam profilaxia (exceto ASA III, DM, idoso).",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Penetra um trato com inflamação ou extravasamento de conteúdo",
+          "cat": "C",
+          "dica": "Faz profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Gastrectomia com extravasamento de secreção gástrica para o peritônio",
+          "cat": "C",
+          "dica": "Faz profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Pus, fezes, peritonite franca ou tecido desvitalizado",
+          "cat": "D",
+          "dica": "Antibioticoterapia, não profilaxia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Apendicite necrosada e perfurada com abscesso pélvico",
+          "cat": "D",
+          "dica": "Antibioticoterapia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o principal agente da infecção de sítio cirúrgico?",
+          "opcoes": [
+            "E. coli",
+            "S. aureus",
+            "Pseudomonas",
+            "Bacteroides"
+          ],
+          "correta": 1,
+          "explicacao": "Gram-positivo que coloniza a pele.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Qual o antibiótico de escolha na profilaxia?",
+          "opcoes": [
+            "Ceftriaxona",
+            "Cefazolina",
+            "Vancomicina",
+            "Ciprofloxacino"
+          ],
+          "correta": 1,
+          "explicacao": "Cefalosporina de 1ª geração.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Quando fazer a antibioticoprofilaxia?",
+          "opcoes": [
+            "24 h antes",
+            "No pós-operatório",
+            "Ao fechar a pele",
+            "Na indução anestésica"
+          ],
+          "correta": 3,
+          "explicacao": "O resumo diz: na indução, cerca de 60-120 min antes da incisão. Dura enquanto durar a cirurgia; casos específicos até 24 h.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Cirurgia em abdome com peritonite fecal. O que se faz?",
+          "opcoes": [
+            "Antibioticoterapia",
+            "Profilaxia com cefazolina",
+            "Nada",
+            "Profilaxia por 24 h"
+          ],
+          "correta": 0,
+          "explicacao": "Cirurgia infectada: antibioticoterapia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Exames pré-operatórios: o que pedir?",
+      "categorias": {
+        "A": "Nenhum exame",
+        "B": "Só teste de gravidez",
+        "C": "Teste de gravidez e Hb/Ht",
+        "D": "ECG",
+        "E": "Hb/Ht, Ur/Cr, glicemia e RX de tórax"
+      },
+      "itens": [
+        {
+          "texto": "Homem de 30 anos, saudável",
+          "cat": "A",
+          "dica": "< 40 anos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Mulher de 35 anos, saudável",
+          "cat": "B",
+          "dica": "< 40 anos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Mulher de 45 anos, saudável",
+          "cat": "C",
+          "dica": "40 a 49 anos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Homem de 45 anos, saudável",
+          "cat": "D",
+          "dica": "40 a 49 anos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Homem de 58 anos, saudável",
+          "cat": "D",
+          "dica": "50 a 64 anos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Mulher de 70 anos",
+          "cat": "E",
+          "dica": "> 65 anos, homens e mulheres.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Homem de 72 anos",
+          "cat": "E",
+          "dica": "> 65 anos.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Mulher de 55 anos, saudável. Quais exames?",
+          "opcoes": [
+            "Nenhum",
+            "ECG e Hb/Ht",
+            "Só teste de gravidez",
+            "RX de tórax"
+          ],
+          "correta": 1,
+          "explicacao": "50 a 64 anos: mulher ECG e Hb/Ht; homem ECG.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Devem ser pedidos exames pré-operatórios de rotina?",
+          "opcoes": [
+            "Sim, para todos",
+            "Só hemograma",
+            "Não: dependem da cirurgia e das comorbidades",
+            "Só acima de 30 anos"
+          ],
+          "correta": 2,
+          "explicacao": "Individualizar em procedimentos maiores.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3 e 4"
+        },
+        {
+          "pergunta": "Em que situação o RX de tórax pode ser pedido abaixo de 65 anos?",
+          "opcoes": [
+            "Cirurgia de mão",
+            "Nunca",
+            "Catarata",
+            "Procedimento em abdome superior, como colecistectomia videolaparoscópica"
+          ],
+          "correta": 3,
+          "explicacao": "Resumo, exames complementares.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Pelo escore de Caprini, quando fazer profilaxia mecânica + medicamentosa do TEV?",
+          "opcoes": [
+            "Caprini > 3",
+            "Caprini > 10",
+            "Sempre",
+            "Nunca"
+          ],
+          "correta": 0,
+          "explicacao": "Agentes: HBPM, HNF ou fondaparinux.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Protocolo de cirurgia segura: em qual momento?",
+      "categorias": {
+        "A": "Entrada (sign in)",
+        "B": "Pausa (time out)",
+        "C": "Saída (sign out)"
+      },
+      "itens": [
+        {
+          "texto": "Checar identidade do paciente e termo de consentimento",
+          "cat": "A",
+          "dica": "Antes da indução anestésica.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Marcar a lateralidade",
+          "cat": "A",
+          "dica": "Entrada.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Checar o aparelho de anestesia e o oxímetro de pulso",
+          "cat": "A",
+          "dica": "Entrada.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Perguntar sobre alergias",
+          "cat": "A",
+          "dica": "Entrada.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Avaliar via aérea e deixar material de via aérea difícil",
+          "cat": "A",
+          "dica": "Entrada.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Estimar perda sanguínea e reservar sangue",
+          "cat": "A",
+          "dica": "Entrada.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Confirmar que toda a equipe está presente",
+          "cat": "B",
+          "dica": "Antes da incisão.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Prever os momentos críticos da cirurgia",
+          "cat": "B",
+          "dica": "Pausa.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Checar se a antibioticoprofilaxia foi feita",
+          "cat": "B",
+          "dica": "Pausa.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Checar o procedimento realizado",
+          "cat": "C",
+          "dica": "Antes de o paciente sair da sala.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Contar compressas",
+          "cat": "C",
+          "dica": "Saída.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Checar os instrumentais usados",
+          "cat": "C",
+          "dica": "Saída.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quando acontece a pausa (time out)?",
+          "opcoes": [
+            "Antes da incisão",
+            "Antes da indução",
+            "Antes de sair da sala",
+            "Na recuperação"
+          ],
+          "correta": 0,
+          "explicacao": "Entrada: antes da indução; saída: antes de sair da sala.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Quantos momentos tem a lista de verificação de cirurgia segura?",
+          "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correta": 1,
+          "explicacao": "Entrada, pausa e saída.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "A confirmação do procedimento e da lateralidade acontece:",
+          "opcoes": [
+            "Só na entrada",
+            "Na entrada e de novo na pausa",
+            "Só na saída",
+            "Só na pausa"
+          ],
+          "correta": 1,
+          "explicacao": "A pausa confirma novamente procedimento e lateralidade.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Projeto ACERTO: faz parte?",
+      "categorias": {
+        "A": "Componente do ACERTO",
+        "B": "Contraria o ACERTO"
+      },
+      "itens": [
+        {
+          "texto": "Reabilitação pré-operatória",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Informação pré-operatória",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Abreviação do jejum pré-operatório",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Terapia nutricional com imunonutrientes",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Retorno precoce da dieta no pós-operatório",
+          "cat": "A",
+          "dica": "Atenua a REMIT e antecipa a alta.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Deambulação precoce",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Videolaparoscopia",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Profilaxia de náuseas, vômitos e antitrombótica",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Hidratação venosa alvo controlada",
+          "cat": "A",
+          "dica": "ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Preparo mecânico do cólon",
+          "cat": "B",
+          "dica": "O ACERTO prevê o não uso.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "SNG e drenos de rotina",
+          "cat": "B",
+          "dica": "Restringir e retirar o mais cedo possível.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Jejum pós-operatório prolongado",
+          "cat": "B",
+          "dica": "Abreviar atenua a REMIT.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que significa ACERTO?",
+          "opcoes": [
+            "Avaliação Cirúrgica de Risco Total",
+            "Anestesia e Cirurgia Eficientes",
+            "Aceleração da Recuperação Total",
+            "Acompanhamento Total"
+          ],
+          "correta": 2,
+          "explicacao": "Protocolo brasileiro de 2005.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Por que abreviar o jejum pós-operatório?",
+          "opcoes": [
+            "Reduz o custo apenas",
+            "Evita fístula",
+            "Previne hipertermia",
+            "Atenua a REMIT e antecipa a alta"
+          ],
+          "correta": 3,
+          "explicacao": "Resumo, ACERTO.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Qual destas medidas NÃO faz parte do ACERTO?",
+          "opcoes": [
+            "Preparo mecânico do cólon",
+            "Videolaparoscopia",
+            "Deambulação precoce",
+            "Analgesia moderna"
+          ],
+          "correta": 0,
+          "explicacao": "O componente 13 é o não uso do preparo mecânico.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Jejum pré-operatório mínimo",
+      "categorias": {
+        "A": "2 horas",
+        "B": "4 horas",
+        "C": "6 horas",
+        "D": "6 horas (algumas fontes 8 horas)"
+      },
+      "itens": [
+        {
+          "texto": "Líquidos claros",
+          "cat": "A",
+          "dica": "2 h.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Leite materno",
+          "cat": "B",
+          "dica": "4 h.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Fórmula infantil",
+          "cat": "C",
+          "dica": "6 h.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Leite não humano",
+          "cat": "D",
+          "dica": "6 h (algumas fontes 8 h).",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Alimentos sólidos",
+          "cat": "D",
+          "dica": "6 h (algumas fontes 8 h).",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Lactente em aleitamento materno exclusivo. Jejum mínimo antes da anestesia?",
+          "opcoes": [
+            "2 horas",
+            "4 horas",
+            "6 horas",
+            "8 horas"
+          ],
+          "correta": 1,
+          "explicacao": "Fórmula infantil: 6 h.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Qual o objetivo do jejum pré-operatório?",
+          "opcoes": [
+            "Reduzir a REMIT",
+            "Reduzir o risco de broncoaspiração",
+            "Evitar hipoglicemia",
+            "Melhorar a cicatrização"
+          ],
+          "correta": 1,
+          "explicacao": "Tabela do resumo.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Febre pós-operatória: imediata, precoce ou tardia?",
+      "categorias": {
+        "A": "Imediata (< 24 h)",
+        "B": "Precoce (1 a 5 dias)",
+        "C": "Tardia (5 a 30 dias)"
+      },
+      "itens": [
+        {
+          "texto": "Infecção pré-existente à cirurgia",
+          "cat": "A",
+          "dica": "Imediata.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Reação adversa a medicamento",
+          "cat": "A",
+          "dica": "Imediata.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Resposta metabólica ao trauma",
+          "cat": "A",
+          "dica": "Imediata.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Hipertermia maligna",
+          "cat": "A",
+          "dica": "Imediata.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Atelectasia",
+          "cat": "B",
+          "dica": "Causa precoce mais comum e benigna.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Flebite",
+          "cat": "B",
+          "dica": "Precoce.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "IAM ou pericardite",
+          "cat": "B",
+          "dica": "Precoce.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Infecção urinária ou pneumonia",
+          "cat": "B",
+          "dica": "Precoce.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Infecção de sítio cirúrgico fulminante",
+          "cat": "B",
+          "dica": "Precoce.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Infecção de sítio cirúrgico (a mais comum nesta fase)",
+          "cat": "C",
+          "dica": "Tardia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Abscesso intracavitário",
+          "cat": "C",
+          "dica": "Tardia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Fístula ou deiscência",
+          "cat": "C",
+          "dica": "Tardia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como o resumo define febre?",
+          "opcoes": [
+            "Temperatura axilar ≥ 37,3 °C",
+            "Temperatura oral ≥ 38,5 °C",
+            "Temperatura axilar ≥ 37,8 °C",
+            "Temperatura axilar ≥ 39 °C"
+          ],
+          "correta": 2,
+          "explicacao": "Na REMIT, citocinas e prostaglandinas agem no hipotálamo.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Qual a herança da hipertermia maligna?",
+          "opcoes": [
+            "Autossômica recessiva",
+            "Mitocondrial",
+            "Ligada ao X",
+            "Autossômica dominante"
+          ],
+          "correta": 3,
+          "explicacao": "Síndrome farmacogenética; gatilhos: halogenados e succinilcolina.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Qual a única medicação capaz de reverter a hipertermia maligna?",
+          "opcoes": [
+            "Paracetamol",
+            "Dantrolene",
+            "Succinilcolina",
+            "Hidrocortisona"
+          ],
+          "correta": 1,
+          "explicacao": "Contração muscular incessante libera cálcio e potássio.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Qual a gasometria típica da atelectasia?",
+          "opcoes": [
+            "Hipoxemia, alcalose respiratória e PaCO2 normal ou baixa",
+            "Hipercapnia e acidose",
+            "Normal",
+            "Acidose metabólica"
+          ],
+          "correta": 0,
+          "explicacao": "Ocorre em geral < 72 h; fatores de risco DPOC, asma e idade.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o manejo da atelectasia?",
+          "opcoes": [
+            "Antibiótico",
+            "Deambulação precoce, espirometria, fisioterapia respiratória e CPAP",
+            "Broncoscopia de rotina",
+            "Corticoide"
+          ],
+          "correta": 1,
+          "explicacao": "Em geral autorresolutiva; prevenir.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Infecção de sítio cirúrgico: qual a conduta?",
+      "categorias": {
+        "A": "Abrir a ferida e lavar, sem antibiótico",
+        "B": "Drenagem + antibiótico + retirar prótese, se houver",
+        "C": "Confirmar com imagem ou drenar a coleção"
+      },
+      "itens": [
+        {
+          "texto": "Pele e subcutâneo com sinais flogísticos e secreção purulenta",
+          "cat": "A",
+          "dica": "Superficial: a princípio sem antibiótico.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Infecção superficial sem sinais sistêmicos",
+          "cat": "A",
+          "dica": "Superficial.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Fáscia e músculo acometidos, com febre alta e dor intensa",
+          "cat": "B",
+          "dica": "Profunda.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Infecção profunda em paciente com tela ou prótese",
+          "cat": "B",
+          "dica": "Profunda.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Infecção de órgão ou cavidade, com sinais sistêmicos",
+          "cat": "C",
+          "dica": "Intracavitária.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Suspeita de abscesso intracavitário com febre alta",
+          "cat": "C",
+          "dica": "Intracavitária.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Até quando uma infecção conta como ISC?",
+          "opcoes": [
+            "7 dias",
+            "90 dias sempre",
+            "30 dias, ou 1 ano se houver material sintético",
+            "6 meses"
+          ],
+          "correta": 2,
+          "explicacao": "A ANVISA considera 90 dias para material sintético.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Qual destes é fator de risco para ISC?",
+          "opcoes": [
+            "Hemostasia adequada",
+            "Antibioticoprofilaxia",
+            "Controle glicêmico",
+            "Diabetes"
+          ],
+          "correta": 3,
+          "explicacao": "Também colonização prévia, desnutrição, idade, imunossupressão, tabagismo, corpo estranho e técnica incorreta.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Quanto tempo antes cessar o tabagismo para prevenir ISC, segundo a seção de ISC?",
+          "opcoes": [
+            "Pelo menos 4 a 6 semanas",
+            "24 horas",
+            "1 ano",
+            "Não importa"
+          ],
+          "correta": 0,
+          "explicacao": "Na seção de medicações, o mesmo resumo fala em no mínimo 2 meses.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Por que usar o eletrocautério com critério?",
+          "opcoes": [
+            "Causa queimadura",
+            "Para não aumentar a produção de seroma",
+            "Atrasa a cirurgia",
+            "Causa arritmia"
+          ],
+          "correta": 1,
+          "explicacao": "Prevenção de ISC.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Deiscência de ferida operatória: qual o tipo?",
+      "categorias": {
+        "A": "Deiscência parcial",
+        "B": "Evisceração",
+        "C": "Eventração"
+      },
+      "itens": [
+        {
+          "texto": "Afastamento só de pele e subcutâneo",
+          "cat": "A",
+          "dica": "Fechamento por 2ª intenção ou 3ª intenção depois.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Aponeurose íntegra, ferida superficial aberta",
+          "cat": "A",
+          "dica": "Parcial.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Paciente exterioriza conteúdo abdominal",
+          "cat": "B",
+          "dica": "Deiscência total: reabordagem cirúrgica.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Alças fora da cavidade, através da ferida",
+          "cat": "B",
+          "dica": "Evisceração.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Aponeurose aberta, alças contidas pela pele",
+          "cat": "C",
+          "dica": "Também exige cirurgia.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Sem cirurgia, pode virar hérnia incisional",
+          "cat": "C",
+          "dica": "Eventração.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a principal causa de deiscência de ferida operatória?",
+          "opcoes": [
+            "Radioterapia",
+            "Infecção",
+            "Obesidade",
+            "Tabagismo"
+          ],
+          "correta": 1,
+          "explicacao": "Também técnica inadequada, imunossupressão, radioterapia, tabagismo, obesidade e desnutrição.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Quando costuma ocorrer a deiscência?",
+          "opcoes": [
+            "Nas primeiras 24 h",
+            "Após 30 dias",
+            "Entre o 4º e o 14º dia",
+            "Após 6 meses"
+          ],
+          "correta": 2,
+          "explicacao": "Período variável na literatura.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Qual a conduta na deiscência total (evisceração ou eventração)?",
+          "opcoes": [
+            "Curativo",
+            "Antibiótico",
+            "2ª intenção",
+            "Reabordagem cirúrgica"
+          ],
+          "correta": 3,
+          "explicacao": "Parcial: 2ª intenção ou 3ª intenção.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/perioperatorio_parte2/fig01.jpg",
+          "pergunta": "Ferida operatória no pós-operatório. Qual a complicação?",
+          "opcoes": [
+            "Deiscência de ferida operatória",
+            "Fístula enterocutânea",
+            "Hérnia incisional",
+            "Seroma"
+          ],
+          "correta": 0,
+          "explicacao": "Afastamento das bordas da ferida operatória. Principal causa: infecção.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 6",
+          "legenda": "Deiscência de ferida operatória"
+        }
+      ]
+    },
+    {
+      "titulo": "Fístulas gastrintestinais: favorável ou desfavorável ao fechamento?",
+      "categorias": {
+        "A": "Favorável ao fechamento",
+        "B": "Desfavorável ao fechamento"
+      },
+      "itens": [
+        {
+          "texto": "Fístula terminal",
+          "cat": "A",
+          "dica": "Favorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Fístula lateral",
+          "cat": "B",
+          "dica": "Desfavorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Sem abscesso",
+          "cat": "A",
+          "dica": "Favorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Abscesso associado",
+          "cat": "B",
+          "dica": "Desfavorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Trajeto não epitelizado",
+          "cat": "A",
+          "dica": "Favorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Obstrução distal",
+          "cat": "B",
+          "dica": "Desfavorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Trajeto > 2 cm",
+          "cat": "A",
+          "dica": "Favorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Trajeto < 2 cm",
+          "cat": "B",
+          "dica": "Desfavorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Defeito < 1 cm",
+          "cat": "A",
+          "dica": "Favorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Defeito > 1 cm",
+          "cat": "B",
+          "dica": "Desfavorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Boa nutrição",
+          "cat": "A",
+          "dica": "Favorável.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Fístula com débito de 700 mL/24 h. Como se classifica?",
+          "opcoes": [
+            "Alto débito",
+            "Moderado débito",
+            "Baixo débito",
+            "Não se classifica"
+          ],
+          "correta": 0,
+          "explicacao": "Alto > 500; moderado 200-500; baixo < 200 mL/24 h.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Fístula com débito de 350 mL/24 h. Como se classifica?",
+          "opcoes": [
+            "Baixo débito",
+            "Moderado débito",
+            "Alto débito",
+            "Fístula seca"
+          ],
+          "correta": 1,
+          "explicacao": "Moderado: 200 a 500 mL/24 h.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a principal causa das fístulas gastrintestinais?",
+          "opcoes": [
+            "Doença de Crohn",
+            "Radioterapia",
+            "Pós-operatória (90%)",
+            "Neoplasia"
+          ],
+          "correta": 2,
+          "explicacao": "Espontâneas: irradiação, doença inflamatória, diverticulite, apendicite, neoplasias.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Que fração das fístulas fecha espontaneamente?",
+          "opcoes": [
+            "< 10%",
+            "40 a 80%",
+            "100%",
+            "20%"
+          ],
+          "correta": 1,
+          "explicacao": "Resumo, fístulas.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "A síndrome de Mirizzi tipo V corresponde a qual fístula?",
+          "opcoes": [
+            "Colecistocolônica",
+            "Gastrocólica",
+            "Enterocutânea",
+            "Colecistoduodenal"
+          ],
+          "correta": 3,
+          "explicacao": "Citada como fístula interna.",
+          "fonte": "PDF 'Resumo Unificado - Perioperatório e REMIT Parte 2' · pág. 7"
+        }
+      ]
+    }
+  ]
+}

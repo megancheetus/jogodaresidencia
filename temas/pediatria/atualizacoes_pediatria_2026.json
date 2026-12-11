@@ -1,0 +1,1707 @@
+{
+  "titulo": "Atualizações em Pediatria 2026 - Pediatria (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Calendário PNI 2026: meningocócicas, pneumocócicas e VIP (calendário caiu 4x SES-PE)",
+      "categorias": {
+        "A": "2 meses",
+        "B": "3 meses",
+        "C": "4 meses",
+        "D": "5 meses",
+        "E": "12 meses"
+      },
+      "itens": [
+        {
+          "texto": "Pneumocócica 20-valente, 1ª dose",
+          "cat": "A",
+          "dica": "2026: PNM-20v aos 2 meses; PNM-10v aos 4 meses; PNM-20v aos 12 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 5"
+        },
+        {
+          "texto": "Pneumocócica 10-valente",
+          "cat": "C",
+          "dica": "Na atualização de 2026, a 10-valente ficou só aos 4 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 5"
+        },
+        {
+          "texto": "Pneumocócica 20-valente, reforço",
+          "cat": "E",
+          "dica": "PNM-20v aos 12 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 5"
+        },
+        {
+          "texto": "Meningocócica C, 1ª dose",
+          "cat": "B",
+          "dica": "Meningo C: 3 e 5 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 3"
+        },
+        {
+          "texto": "Meningocócica C, 2ª dose",
+          "cat": "D",
+          "dica": "Meningo C: 3 e 5 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 3"
+        },
+        {
+          "texto": "Meningocócica ACWY, 1º reforço",
+          "cat": "E",
+          "dica": "MenACWY aos 12 meses; mais uma dose dos 11 aos 14 anos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 3"
+        },
+        {
+          "texto": "Tríplice viral, 1ª dose",
+          "cat": "E",
+          "dica": "Sarampo: 1ª dose aos 12 meses (tríplice viral); 2ª aos 15 meses (tetraviral).",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "VIP, 1ª dose",
+          "cat": "A",
+          "dica": "VIP aos 2, 4 e 6 meses + reforços aos 15 meses e 4 anos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "VIP, 2ª dose",
+          "cat": "C",
+          "dica": "VIP aos 2, 4 e 6 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o principal ganho da pneumocócica 20-valente no calendário de 2026?",
+          "opcoes": [
+            "Dose única aos 12 meses",
+            "Cobertura de mais sorotipos, em especial 3, 6A e 19A",
+            "Substituir a meningocócica",
+            "Proteção contra o sorogrupo B"
+          ],
+          "correta": 1,
+          "explicacao": "Cobertura de mais sorotipos, em especial 3, 6A e 19A (os mais frequentes na tabela do SIREVA 2025).",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 5"
+        },
+        {
+          "pergunta": "Qual o esquema da pneumocócica no PNI a partir de 2026?",
+          "opcoes": [
+            "10v aos 2, 4 e 12 meses",
+            "20v aos 2, 4 e 6 meses",
+            "20v aos 2 meses, 10v aos 4 meses e 20v aos 12 meses",
+            "13v aos 2, 4, 6 e 15 meses"
+          ],
+          "correta": 2,
+          "explicacao": "PNM-20v aos 2 meses; PNM-10v aos 4 meses; PNM-20v aos 12 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 5"
+        },
+        {
+          "pergunta": "Além do reforço aos 12 meses, quando o PNI aplica mais uma dose da MenACWY?",
+          "opcoes": [
+            "Dos 11 aos 14 anos",
+            "Aos 4 anos",
+            "Aos 15 meses",
+            "Aos 9 anos"
+          ],
+          "correta": 0,
+          "explicacao": "MenACWY: 1º reforço aos 12 meses e mais uma dose dos 11 aos 14 anos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 3"
+        },
+        {
+          "pergunta": "Pela tabela do SIREVA 2025, qual sorogrupo de meningococo predomina nos menores de 5 anos?",
+          "opcoes": [
+            "C",
+            "W",
+            "Y",
+            "B"
+          ],
+          "correta": 3,
+          "explicacao": "O sorogrupo B responde por 71,9% (< 12 meses), 86,7% (12-23 meses) e 82% (24-59 meses) dos casos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Poliomielite: VIP x VOP (pólio caiu 2x SES-PE)",
+      "categorias": {
+        "A": "VIP",
+        "B": "VOP"
+      },
+      "itens": [
+        {
+          "texto": "Injetável",
+          "cat": "A",
+          "dica": "VIP: injetável, trivalente, inativada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Trivalente",
+          "cat": "A",
+          "dica": "VIP.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Vírus inativado",
+          "cat": "A",
+          "dica": "VIP.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Oral",
+          "cat": "B",
+          "dica": "VOP: oral, bivalente, atenuada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Bivalente",
+          "cat": "B",
+          "dica": "VOP.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Vírus atenuado",
+          "cat": "B",
+          "dica": "VOP.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Risco de doença pelo vírus vacinal",
+          "cat": "B",
+          "dica": "Por ser atenuada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Usada no esquema básico e nos reforços",
+          "cat": "A",
+          "dica": "Hoje a VIP faz o esquema todo.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Saída completa do calendário de rotina",
+          "cat": "B",
+          "dica": "A VOP saiu da rotina.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "texto": "Reforço aos 4 anos a partir de agosto/2026",
+          "cat": "A",
+          "dica": "Agosto/2026: VIP aos 4 anos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o calendário de pólio no PNI a partir de agosto/2026?",
+          "opcoes": [
+            "VIP aos 2, 4 e 6 meses + reforços aos 15 meses e 4 anos",
+            "VIP aos 2, 4 e 6 meses + VOP aos 15 meses e 4 anos",
+            "VOP aos 2, 4 e 6 meses",
+            "VIP aos 2 e 4 meses + VOP aos 6 meses"
+          ],
+          "correta": 0,
+          "explicacao": "VIP no esquema básico e nos reforços; a VOP saiu do calendário de rotina.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "pergunta": "Por que a VOP carrega risco de doença pelo vírus vacinal?",
+          "opcoes": [
+            "Por ser trivalente",
+            "Por ser injetável",
+            "Por ser de vírus atenuado",
+            "Por ser inativada"
+          ],
+          "correta": 2,
+          "explicacao": "A VOP é oral, bivalente e atenuada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "pergunta": "Qual reforço da pólio passou a ser com VIP em agosto/2026?",
+          "opcoes": [
+            "15 meses",
+            "6 meses",
+            "9 anos",
+            "4 anos"
+          ],
+          "correta": 3,
+          "explicacao": "Agosto/2026: VIP aos 4 anos, completando a saída da VOP.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "pergunta": "Quantos sorotipos tem a VIP?",
+          "opcoes": [
+            "Três (trivalente)",
+            "Dois (bivalente)",
+            "Um (monovalente)",
+            "Quatro (tetravalente)"
+          ],
+          "correta": 0,
+          "explicacao": "VIP trivalente; VOP bivalente.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Sarampo 2026: caso suspeito e dose zero",
+      "categorias": {
+        "A": "Faz parte do caso suspeito",
+        "B": "Dose zero",
+        "C": "Calendário de rotina"
+      },
+      "itens": [
+        {
+          "texto": "Febre",
+          "cat": "A",
+          "dica": "Caso suspeito: febre + exantema + ≥ 1 sinal.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Exantema maculopapular morbiliforme de direção cefalocaudal",
+          "cat": "A",
+          "dica": "Caso suspeito.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Tosse, coriza ou conjuntivite (pelo menos um)",
+          "cat": "A",
+          "dica": "Caso suspeito: ≥ 1 desses sinais.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Vale para qualquer idade e situação vacinal",
+          "cat": "A",
+          "dica": "A suspeita independe da idade e da vacina.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Não conta para o calendário de rotina",
+          "cat": "B",
+          "dica": "Dose zero.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Recomendada em São Paulo, Guarulhos e São Bernardo do Campo",
+          "cat": "B",
+          "dica": "Municípios da dose zero.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Resposta aos 27 casos de 2026 (24 de uma cadeia em SP)",
+          "cat": "B",
+          "dica": "Dose zero.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Tríplice viral aos 12 meses",
+          "cat": "C",
+          "dica": "1ª dose de rotina.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "texto": "Tetraviral aos 15 meses",
+          "cat": "C",
+          "dica": "2ª dose de rotina.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Em quanto tempo deve ser notificado o caso suspeito de sarampo?",
+          "opcoes": [
+            "Até 7 dias",
+            "Até 24 horas",
+            "Até 72 horas",
+            "Só após confirmação laboratorial"
+          ],
+          "correta": 1,
+          "explicacao": "Notificação em até 24 h, já na suspeita clínica, diante da ameaça de reintrodução da doença.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "pergunta": "Criança vacinada com 2 doses tem febre, exantema morbiliforme cefalocaudal e conjuntivite. É caso suspeito?",
+          "opcoes": [
+            "Não, pois está vacinada",
+            "Só se tiver menos de 5 anos",
+            "Sim: o caso suspeito independe da idade e da situação vacinal",
+            "Só se tiver tosse também"
+          ],
+          "correta": 2,
+          "explicacao": "Febre + exantema maculopapular morbiliforme cefalocaudal + ≥ 1 sinal (tosse, coriza ou conjuntivite), independente da idade e da vacina.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "pergunta": "A dose zero de tríplice viral conta no calendário de rotina?",
+          "opcoes": [
+            "Sim, substitui a dose dos 12 meses",
+            "Sim, substitui a tetraviral",
+            "Só se aplicada após 9 meses",
+            "Não: a criança segue com as doses de 12 e 15 meses"
+          ],
+          "correta": 3,
+          "explicacao": "Dose zero não conta para o calendário de rotina.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        },
+        {
+          "pergunta": "Até 28/08/2026, quantos casos confirmados de sarampo havia no Brasil?",
+          "opcoes": [
+            "27",
+            "3",
+            "270",
+            "Nenhum"
+          ],
+          "correta": 0,
+          "explicacao": "27 casos confirmados (24 de uma cadeia de transmissão em SP): ameaça iminente de reintrodução.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Vacinas da dengue: Butantan-DV x Qdenga",
+      "categorias": {
+        "A": "Butantan-DV",
+        "B": "Qdenga",
+        "C": "As duas"
+      },
+      "itens": [
+        {
+          "texto": "Dose única",
+          "cat": "A",
+          "dica": "Primeira vacina do mundo em dose única contra a dengue.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Cooperação NIH-Butantan",
+          "cat": "A",
+          "dica": "Butantan-DV.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "ANVISA: 12 a 59 anos",
+          "cat": "A",
+          "dica": "Butantan-DV.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Suspensa desde junho/26 para investigar eventos adversos graves",
+          "cat": "A",
+          "dica": "Butantan-DV.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Eficácia global de 74,7% e > 90% contra casos graves",
+          "cat": "A",
+          "dica": "Butantan-DV.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Em testes para liberação a partir dos 2 anos",
+          "cat": "A",
+          "dica": "Butantan-DV.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Bula: 4 a 60 anos",
+          "cat": "B",
+          "dica": "Qdenga.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Duas doses com intervalo de 3 meses",
+          "cat": "B",
+          "dica": "Qdenga.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "MS: 10 a 14 anos, 11 meses e 29 dias, em todo o Brasil",
+          "cat": "B",
+          "dica": "Recomendação do MS para a Qdenga.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Após dengue, aguardar 6 meses para vacinar",
+          "cat": "B",
+          "dica": "Qdenga.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Tetravalente, de vírus vivo atenuado",
+          "cat": "C",
+          "dica": "As duas são tetravalentes atenuadas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "texto": "Não precisa comprovar infecção prévia",
+          "cat": "C",
+          "dica": "Vale para as duas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a faixa etária da Qdenga recomendada pelo MS?",
+          "opcoes": [
+            "4 a 60 anos",
+            "12 a 59 anos",
+            "10 a 14 anos, 11 meses e 29 dias",
+            "9 a 45 anos"
+          ],
+          "correta": 2,
+          "explicacao": "MS: 10 a 14 anos, 11 meses e 29 dias, em todo o Brasil; 2 doses com intervalo de 3 meses. A bula vai de 4 a 60 anos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a situação da Butantan-DV desde junho/2026?",
+          "opcoes": [
+            "Suspensa para investigação de eventos adversos graves",
+            "Incorporada ao PNI",
+            "Liberada a partir dos 2 anos",
+            "Substituiu a Qdenga"
+          ],
+          "correta": 0,
+          "explicacao": "Suspensa desde junho/26 para investigação de eventos adversos graves.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "pergunta": "Criança teve dengue há 2 meses. Quando iniciar a Qdenga?",
+          "opcoes": [
+            "Imediatamente",
+            "Após 1 mês",
+            "Nunca mais",
+            "Aguardar 6 meses da infecção"
+          ],
+          "correta": 3,
+          "explicacao": "Se houver infecção pelo vírus da dengue, aguardar 6 meses para iniciar a vacinação.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o intervalo entre as doses da Qdenga?",
+          "opcoes": [
+            "1 mês",
+            "3 meses",
+            "6 meses",
+            "12 meses"
+          ],
+          "correta": 1,
+          "explicacao": "Esquema de 2 doses com intervalo de 3 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Prevenção do VSR: Abrysvo x nirsevimabe x clesrovimab (nirsevimabe caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Abrysvo (vacina na gestante)",
+        "B": "Nirsevimabe",
+        "C": "Clesrovimab"
+      },
+      "itens": [
+        {
+          "texto": "Passagem de anticorpo pela placenta",
+          "cat": "A",
+          "dica": "Vacina aplicada na gestante para proteger o bebê < 6 meses.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "MS: a partir de 28 semanas, em cada gestação",
+          "cat": "A",
+          "dica": "Sem restrição de idade materna; bula: 24 a 36 semanas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Pode ser feita junto com dTpa, influenza e COVID-19",
+          "cat": "A",
+          "dica": "Abrysvo.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Anticorpo monoclonal em dose única IM, para todos os RN e lactentes < 1 ano na 1ª sazonalidade",
+          "cat": "B",
+          "dica": "Indicação de bula do nirsevimabe.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "MS: prematuros até 36 semanas e 6 dias, durante todo o ano",
+          "cat": "B",
+          "dica": "Nirsevimabe.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "MS: comorbidades em < 24 meses no período sazonal (fevereiro a agosto)",
+          "cat": "B",
+          "dica": "Cardiopatia, broncodisplasia, imunocomprometimento, Down, fibrose cística, neuromuscular, anomalias de via aérea.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Pode ser feito na 2ª temporada, conforme a vulnerabilidade",
+          "cat": "B",
+          "dica": "Nirsevimabe.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Anticorpo monoclonal de longa duração com ação na proteína de fusão pré e pós-fusão",
+          "cat": "C",
+          "dica": "A novidade chegando.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Aprovado pela ANVISA em março/26",
+          "cat": "C",
+          "dica": "Clesrovimab.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que a prevenção é tão importante no VSR?",
+          "opcoes": [
+            "Porque a vacina é dose única",
+            "Porque o tratamento é com corticoide",
+            "Porque não há antiviral específico: o tratamento é de suporte",
+            "Porque só atinge prematuros"
+          ],
+          "correta": 2,
+          "explicacao": "Não há tratamento antiviral específico para o VSR; o tratamento é de suporte, o que reforça a prevenção.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 6"
+        },
+        {
+          "pergunta": "Qual anticorpo monoclonal contra o VSR foi aprovado pela ANVISA em março/26?",
+          "opcoes": [
+            "Clesrovimab",
+            "Palivizumabe",
+            "Nirsevimabe",
+            "Omalizumabe"
+          ],
+          "correta": 0,
+          "explicacao": "Clesrovimab: longa duração, age na proteína de fusão (pré e pós-fusão).",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "pergunta": "Pelo MS, até que idade gestacional o prematuro recebe nirsevimabe durante todo o ano?",
+          "opcoes": [
+            "Até 28 semanas",
+            "Até 32 semanas",
+            "Até 34 semanas",
+            "Até 36 semanas e 6 dias"
+          ],
+          "correta": 3,
+          "explicacao": "Prematuros até 36 semanas e 6 dias, durante todo o ano; comorbidades em < 24 meses no período sazonal.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "pergunta": "A partir de quantas semanas o MS aplica a vacina para VSR na gestante?",
+          "opcoes": [
+            "20 semanas",
+            "28 semanas",
+            "32 semanas",
+            "36 semanas"
+          ],
+          "correta": 1,
+          "explicacao": "MS: a partir de 28 semanas, em cada gestação. Bula: 24 a 36 semanas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Asma GINA 2026: diagnóstico e técnica inalatória",
+      "categorias": {
+        "A": "Critério diagnóstico clássico",
+        "B": "Maior confiança no diagnóstico",
+        "C": "Associado a subdiagnóstico",
+        "D": "Técnica inalatória"
+      },
+      "itens": [
+        {
+          "texto": "Aumento de 12% e 200 mL na CVF ou VEF1 após broncodilatador",
+          "cat": "A",
+          "dica": "O GINA 2026 reforça o critério clássico para adultos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Ganho ≥ 15% e 400 mL após broncodilatador",
+          "cat": "B",
+          "dica": "Maior confiança no diagnóstico.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Critério de > 10% do predito, proposto em 2022",
+          "cat": "C",
+          "dica": "Associação com subdiagnóstico.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Inalação profunda e única",
+          "cat": "D",
+          "dica": "Orientação de técnica inalatória.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Uso do espaçador",
+          "cat": "D",
+          "dica": "Melhora a distribuição da medicação.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Balançar o dispositivo pressurizado antes de cada uso",
+          "cat": "D",
+          "dica": "Técnica inalatória.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "texto": "Agitar o dispositivo a cada jato na crise",
+          "cat": "D",
+          "dica": "Reforço do aviso no manejo da crise.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o critério clássico de resposta ao broncodilatador reforçado pelo GINA 2026?",
+          "opcoes": [
+            "Aumento de 12% e 200 mL na CVF ou VEF1",
+            "Aumento de 10% do predito",
+            "Aumento de 20% do PFE",
+            "Aumento de 5% e 100 mL"
+          ],
+          "correta": 0,
+          "explicacao": "12% e 200 mL. Com ≥ 15% e 400 mL, maior confiança. O critério de > 10% do predito (2022) se associou a subdiagnóstico.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "pergunta": "Qual o benefício do espaçador?",
+          "opcoes": [
+            "Dispensa agitar o dispositivo",
+            "Melhora a distribuição da medicação",
+            "Permite várias inalações rápidas",
+            "Substitui o corticoide"
+          ],
+          "correta": 1,
+          "explicacao": "O espaçador melhora a distribuição da medicação.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        },
+        {
+          "pergunta": "Qual ferramenta nova aparece para avaliar o controle da asma?",
+          "opcoes": [
+            "PRAM",
+            "ACT pediátrico",
+            "AIRQ (Asthma Impairment and Risk Questionnaire)",
+            "Escore de Wood-Downes"
+          ],
+          "correta": 2,
+          "explicacao": "AIRQ: Asthma Impairment and Risk Questionnaire.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Por que o critério de > 10% do predito (2022) foi deixado de lado?",
+          "opcoes": [
+            "Era caro demais",
+            "Exigia espirometria em crianças pequenas",
+            "Gerava sobrediagnóstico",
+            "Associou-se a subdiagnóstico"
+          ],
+          "correta": 3,
+          "explicacao": "O uso do critério de > 10% do predito se associou a subdiagnóstico.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Asma: manutenção abaixo de 6 anos (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Step 1",
+        "B": "Step 2",
+        "C": "Step 3",
+        "D": "Step 4"
+      },
+      "itens": [
+        {
+          "texto": "SABA conforme necessidade, considerando CI intermitente nas viroses",
+          "cat": "A",
+          "dica": "Step 1 abaixo de 6 anos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "CI em dose baixa, diário",
+          "cat": "B",
+          "dica": "Step 2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "CI em dose baixa dobrada",
+          "cat": "C",
+          "dica": "Step 3.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Encaminhar ao especialista",
+          "cat": "D",
+          "dica": "Step 4.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Sibilância que se repete e leva à emergência, sem manutenção (SES-PE 2024.2 Q73)",
+          "cat": "B",
+          "dica": "Pede manutenção: CI diário em dose baixa, com beta-2 nas crises; funciona como prova terapêutica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Sem controle após 2 a 3 meses de CI em dose baixa, com técnica e adesão conferidas (SES-PE 2026.2 Q76)",
+          "cat": "C",
+          "dica": "O passo é dobrar a dose baixa.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "texto": "Sem controle mesmo com CI em dose baixa dobrada",
+          "cat": "D",
+          "dica": "Encaminhar ao especialista.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Associar antileucotrieno ao CI em dose baixa",
+          "cat": "C",
+          "dica": "Alternativa do step 3 no Sprint, menos eficaz que dobrar a dose.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na criança de 5 anos ou menos, LABA e LAMA fazem parte da escada de rotina?",
+          "opcoes": [
+            "Sim, no step 3",
+            "Sim, no step 2",
+            "Não: o step 3 é dobrar a dose baixa",
+            "Só LAMA"
+          ],
+          "correta": 2,
+          "explicacao": "LABA e LAMA não fazem parte da rotina dessa faixa (SES-PE 2026.2 Q76).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "Pelo GINA 2025, a asma pode ser diagnosticada antes dos 5 anos?",
+          "opcoes": [
+            "Sim: sibilância recorrente, ausência de outra causa e resposta ao tratamento",
+            "Não, só após espirometria",
+            "Só após os 3 anos",
+            "Só com IgE elevada"
+          ],
+          "correta": 0,
+          "explicacao": "Sibilância recorrente, ausência de outra causa e resposta ao tratamento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "Na exacerbação grave da criança, qual a via do sulfato de magnésio aceita pelo GINA 2025?",
+          "opcoes": [
+            "Nebulizada",
+            "Oral",
+            "Intramuscular",
+            "Intravenosa"
+          ],
+          "correta": 3,
+          "explicacao": "O GINA 2025 deixou de recomendar o magnésio nebulizado e manteve o intravenoso em casos pediátricos selecionados.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "Qual é o step 1 da asma abaixo de 6 anos?",
+          "opcoes": [
+            "SABA, considerando CI intermitente em doenças virais",
+            "CI em dose baixa diário",
+            "Budesonida-formoterol conforme necessidade",
+            "Montelucaste diário"
+          ],
+          "correta": 0,
+          "explicacao": "Step 1: SABA*, considerar CI intermitente em doenças virais.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Asma: manutenção de 6 a 11 anos",
+      "categorias": {
+        "A": "Step 1",
+        "B": "Step 2",
+        "C": "Step 3",
+        "D": "Step 4",
+        "E": "Step 5"
+      },
+      "itens": [
+        {
+          "texto": "Só CI baixa + formoterol ou CI baixa + SABA, conforme necessidade, sem CI diário",
+          "cat": "A",
+          "dica": "Step 1 (6-11 anos).",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "texto": "CI em dose baixa, diário",
+          "cat": "B",
+          "dica": "Step 2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "texto": "CI em dose média isolado",
+          "cat": "C",
+          "dica": "Step 3: CI dose média, ou CI dose baixa + FORM/LABA.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "texto": "CI em dose baixa + formoterol/LABA de manutenção",
+          "cat": "C",
+          "dica": "Step 3.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "texto": "CI em dose média + formoterol/LABA",
+          "cat": "D",
+          "dica": "Step 4.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "texto": "CI em dose média/alta + LABA + outra droga",
+          "cat": "E",
+          "dica": "Step 5.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que é a estratégia MART?",
+          "opcoes": [
+            "Maintenance and Reliever Therapy: o mesmo CI + formoterol para manutenção e alívio",
+            "Uso de SABA isolado",
+            "Montelucaste antes do exercício",
+            "Corticoide oral de manutenção"
+          ],
+          "correta": 0,
+          "explicacao": "Maintenance and Reliever Therapy, com CI + formoterol.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "pergunta": "Em adolescentes e adultos, qual é o step 1?",
+          "opcoes": [
+            "SABA isolado",
+            "CI em dose baixa + formoterol, conforme necessidade",
+            "CI em dose média",
+            "Antileucotrieno"
+          ],
+          "correta": 1,
+          "explicacao": "Step 1: CI dose baixa + FORM* (o \"Batman-Robin da asma\").",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "pergunta": "Em adolescentes e adultos, qual é o step 4?",
+          "opcoes": [
+            "CI dose baixa + FORM",
+            "CI dose média/alta + LABA + outra droga",
+            "CI dose baixa",
+            "CI dose média + FORM/LABA"
+          ],
+          "correta": 3,
+          "explicacao": "Step 3: CI baixa + FORM/LABA; step 4: CI média + FORM/LABA; step 5: CI média/alta + LABA + outra droga.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        },
+        {
+          "pergunta": "De 6 a 11 anos, qual opção existe no step 3 e não existe no de adolescentes?",
+          "opcoes": [
+            "CI em dose média isolado",
+            "CI baixa + FORM/LABA",
+            "Encaminhar ao especialista",
+            "SABA isolado"
+          ],
+          "correta": 0,
+          "explicacao": "De 6 a 11 anos o step 3 aceita CI dose média isolado, ou CI dose baixa + FORM/LABA.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Asma: classificação do controle",
+      "categorias": {
+        "A": "Asma controlada",
+        "B": "Parcialmente controlada",
+        "C": "Não controlada"
+      },
+      "itens": [
+        {
+          "texto": "Sintomas diurnos 1x/semana, resgate 1x/semana, sem despertar nem limitação",
+          "cat": "A",
+          "dica": "Todos os itens adequados.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Sintomas diurnos e resgate 2x/semana, sem despertar nem limitação",
+          "cat": "A",
+          "dica": "≤ 2x/semana ainda é adequado.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Sintomas diurnos 3x/semana, os demais itens adequados",
+          "cat": "B",
+          "dica": "1 item inadequado: até 2 inadequados.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Despertar noturno, os demais itens adequados",
+          "cat": "B",
+          "dica": "1 item inadequado.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Limitação de atividades e resgate 4x/semana, sem despertar, sintomas diurnos 1x/semana",
+          "cat": "B",
+          "dica": "2 itens inadequados.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Despertar noturno, resgate 3x/semana e sintomas diurnos 4x/semana, sem limitação",
+          "cat": "C",
+          "dica": "3 inadequados: > 2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Os quatro itens inadequados",
+          "cat": "C",
+          "dica": "> 2 inadequados.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Limitação de atividades, despertar noturno e sintomas diurnos diários, resgate 1x/semana",
+          "cat": "C",
+          "dica": "3 inadequados.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais são os 4 itens avaliados no controle da asma?",
+          "opcoes": [
+            "Limitação de atividades, resgate, despertar noturno e sintomas diurnos",
+            "PFE, SatO2, FR e sibilos",
+            "Idas à emergência, IgE, eosinófilos e PFE",
+            "Tosse, febre, sibilos e dispneia"
+          ],
+          "correta": 0,
+          "explicacao": "Limitação de atividades, medicação de resgate, despertar noturno e sintomas diurnos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Qual frequência de sintomas diurnos ainda é adequada?",
+          "opcoes": [
+            "Nenhuma",
+            "≤ 2x/semana",
+            "≤ 4x/semana",
+            "Diária, se leve"
+          ],
+          "correta": 1,
+          "explicacao": "Sintomas diurnos e resgate: adequado ≤ 2x/semana; inadequado > 2x/semana.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Quantos itens inadequados definem asma não controlada?",
+          "opcoes": [
+            "1",
+            "2",
+            "Mais de 2",
+            "Só os 4"
+          ],
+          "correta": 2,
+          "explicacao": "Controlada: todos adequados; parcialmente: até 2 inadequados; não controlada: > 2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Criança com 2 itens inadequados. Classificação?",
+          "opcoes": [
+            "Controlada",
+            "Não controlada",
+            "Crise grave",
+            "Parcialmente controlada"
+          ],
+          "correta": 3,
+          "explicacao": "Até 2 itens inadequados = parcialmente controlada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Crise de asma ≥ 6 anos: classificação da gravidade",
+      "categorias": {
+        "A": "Leve",
+        "B": "Moderada",
+        "C": "Severa",
+        "D": "Ameaçadora à vida"
+      },
+      "itens": [
+        {
+          "texto": "SatO2 ≥ 94%",
+          "cat": "A",
+          "dica": "Leve: SatO2 ≥ 94%, PFE/VEF1 > 70%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "PFE ou VEF1 > 70%",
+          "cat": "A",
+          "dica": "Leve.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Desconforto leve ou ausente, entrada de ar normal ou pouco diminuída",
+          "cat": "A",
+          "dica": "Leve.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Fala frases, prefere sentar, sem agitação",
+          "cat": "B",
+          "dica": "Moderada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "PFE ou VEF1 de 50 a 70%",
+          "cat": "B",
+          "dica": "Moderada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Sibilos expiratórios com entrada de ar diminuída",
+          "cat": "B",
+          "dica": "Moderada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "PRAM de 1 a 3",
+          "cat": "A",
+          "dica": "Leve.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "PRAM de 4 a 7",
+          "cat": "B",
+          "dica": "Moderada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "PRAM de 8 a 10",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "PRAM de 11 a 12",
+          "cat": "D",
+          "dica": "Ameaçadora à vida.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Incapaz de falar, beber ou deitar",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "FR > 30 irpm",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Tórax silencioso",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "SatO2 < 92%",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "PFE ou VEF1 < 50%",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "texto": "Confusão mental, sonolência ou cianose",
+          "cat": "D",
+          "dica": "Ameaçadora à vida.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o limite de SatO2 da crise moderada?",
+          "opcoes": [
+            "≥ 94%",
+            "≥ 92%",
+            "< 92%",
+            "≥ 96%"
+          ],
+          "correta": 1,
+          "explicacao": "Leve: ≥ 94%; moderada: ≥ 92%; severa: < 92%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Criança com crise de asma, sonolenta e cianótica. Classificação?",
+          "opcoes": [
+            "Moderada",
+            "Severa",
+            "Ameaçadora à vida",
+            "Leve"
+          ],
+          "correta": 2,
+          "explicacao": "Confusão mental, sonolência e cianose: ameaçadora à vida.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Qual achado de ausculta indica crise severa?",
+          "opcoes": [
+            "Tórax silencioso",
+            "Sibilos expiratórios",
+            "Entrada de ar normal",
+            "Estertores finos"
+          ],
+          "correta": 0,
+          "explicacao": "Tórax silencioso está na crise severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Qual FR caracteriza a crise severa?",
+          "opcoes": [
+            "> 20 irpm",
+            "> 25 irpm",
+            "FR normal",
+            "> 30 irpm"
+          ],
+          "correta": 3,
+          "explicacao": "Severa: FR > 30 irpm, uso de musculatura acessória, tórax silencioso.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Escore PRAM: quantos pontos vale cada achado",
+      "categorias": {
+        "A": "0 ponto",
+        "B": "1 ponto",
+        "C": "2 pontos",
+        "D": "3 pontos"
+      },
+      "itens": [
+        {
+          "texto": "SatO2 ≥ 95%",
+          "cat": "A",
+          "dica": "SatO2: ≥ 95% = 0; 92-94% = 1; < 92% = 2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "SatO2 de 92 a 94%",
+          "cat": "B",
+          "dica": "SatO2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "SatO2 < 92%",
+          "cat": "C",
+          "dica": "SatO2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Retração supraesternal presente",
+          "cat": "C",
+          "dica": "Ausente 0; presente 2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Uso de musculatura acessória (escalenos)",
+          "cat": "C",
+          "dica": "Ausente 0; presente 2.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Entrada de ar diminuída nas bases",
+          "cat": "B",
+          "dica": "Entrada de ar: normal 0; ↓ bases 1; ↓ ápices e bases 2; mínima/ausente 3.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Entrada de ar diminuída nos ápices e nas bases",
+          "cat": "C",
+          "dica": "Entrada de ar.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Entrada de ar mínima ou ausente",
+          "cat": "D",
+          "dica": "Entrada de ar.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Sibilos ausentes",
+          "cat": "A",
+          "dica": "Sibilos: ausentes 0; expiratórios 1; inspiratórios 2; audíveis sem estetoscópio ou tórax silencioso 3.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Sibilos apenas expiratórios",
+          "cat": "B",
+          "dica": "Sibilos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Sibilos inspiratórios (± expiratórios)",
+          "cat": "C",
+          "dica": "Sibilos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "texto": "Sibilos audíveis sem estetoscópio ou tórax silencioso",
+          "cat": "D",
+          "dica": "Sibilos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a pontuação máxima do PRAM?",
+          "opcoes": [
+            "10",
+            "15",
+            "8",
+            "12"
+          ],
+          "correta": 3,
+          "explicacao": "PRAM: máximo de 12 pontos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "pergunta": "Qual faixa do PRAM indica crise ameaçadora à vida?",
+          "opcoes": [
+            "8-10",
+            "4-7",
+            "1-3",
+            "11-12"
+          ],
+          "correta": 3,
+          "explicacao": "Leve 1-3; moderada 4-7; severa 8-10; ameaçadora à vida 11-12.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 9"
+        },
+        {
+          "pergunta": "Quais itens compõem o PRAM?",
+          "opcoes": [
+            "SatO2, retração supraesternal, musculatura acessória, entrada de ar e sibilos",
+            "FR, FC, SatO2 e PFE",
+            "Fala, consciência, cianose e FR",
+            "Sibilos, tosse, febre e SatO2"
+          ],
+          "correta": 0,
+          "explicacao": "SatO2, retração supraesternal, escalenos, entrada de ar e sibilos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        },
+        {
+          "pergunta": "Criança com SatO2 93%, sem retrações, sem escalenos, entrada de ar ↓ nas bases e sibilos só expiratórios. Quantos pontos?",
+          "opcoes": [
+            "2",
+            "4",
+            "3",
+            "5"
+          ],
+          "correta": 2,
+          "explicacao": "SatO2 92-94% = 1; entrada de ar ↓ bases = 1; sibilos expiratórios = 1. Total 3: leve (1-3).",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 10"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Crise de asma: manejo na 1ª hora e alta (caiu na SES-PE 2023 Q77 e 2026.2 Q76)",
+      "categorias": {
+        "A": "Crise leve",
+        "B": "Crise moderada",
+        "C": "Crise severa",
+        "D": "Critério ou conduta de alta"
+      },
+      "itens": [
+        {
+          "texto": "SABA 4 jatos ou budesonida + formoterol 2 jatos",
+          "cat": "A",
+          "dica": "Leve; se necessário, repetir a cada 30-60 min.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "Repetir, se necessário, a cada 30 a 60 minutos",
+          "cat": "A",
+          "dica": "Leve.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "SABA 4 a 6 jatos + ipratrópio 4 jatos + corticoide sistêmico",
+          "cat": "B",
+          "dica": "Moderada; repetir até 3x a cada 20-30 min.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "SABA 6 a 10 jatos + ipratrópio 4 jatos + corticoide sistêmico",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "Considerar sulfato de magnésio já na 1ª hora",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "Sem melhora: repetir SABA + ipratrópio e fazer sulfato de magnésio",
+          "cat": "C",
+          "dica": "Severa.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "Sinais de crise leve por 1 a 2 h após a última dose de salbutamol",
+          "cat": "D",
+          "dica": "Critério de alta.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "PFE ou VEF1 > 70% e SatO2 > 92%",
+          "cat": "D",
+          "dica": "Critério de alta.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "Prednisolona por 3 a 5 dias, 1-2 mg/kg/dia (máx. 40 mg)",
+          "cat": "D",
+          "dica": "Na alta, na criança; adultos: 5 a 7 dias, 40-50 mg/dia.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "texto": "SABA de alívio e consulta de seguimento precoce",
+          "cat": "D",
+          "dica": "Na alta, também avaliar terapia de manutenção.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o alvo de oxigênio na crise de asma em crianças menores de 6 anos?",
+          "opcoes": [
+            "92-95%",
+            "≥ 90%",
+            "≥ 92%",
+            "≥ 96%"
+          ],
+          "correta": 2,
+          "explicacao": "Oxigênio (alvo): adultos 92-95%; crianças < 6 anos ≥ 92%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "pergunta": "Criança já recebeu corticoide sistêmico e na 1ª hora não piorou, mas também não melhorou (SES-PE 2023 Q77). Conduta?",
+          "opcoes": [
+            "Repetir o beta-2, associando ipratrópio",
+            "Sulfato de magnésio imediato",
+            "Intubação",
+            "Alta"
+          ],
+          "correta": 0,
+          "explicacao": "\"Sem melhora\" não é \"piora\"; o corticoide demora 4 a 6 h. Repetir o beta-2 e associar ipratrópio.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59)"
+        },
+        {
+          "pergunta": "Na crise moderada, quantas vezes se pode repetir o esquema na 1ª hora?",
+          "opcoes": [
+            "1 vez",
+            "Até 5 vezes",
+            "Não se repete",
+            "Até 3 vezes, a cada 20-30 min"
+          ],
+          "correta": 3,
+          "explicacao": "Moderada e severa: se necessário, repetir até 3x a cada 20-30 min.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        },
+        {
+          "pergunta": "Na crise severa sem resposta, qual a próxima medida (SES-PE 2026.2 Q76)?",
+          "opcoes": [
+            "Montelucaste oral",
+            "Sulfato de magnésio intravenoso",
+            "Sulfato de magnésio nebulizado",
+            "Antibiótico"
+          ],
+          "correta": 1,
+          "explicacao": "Sem resposta a O2, beta-2, ipratrópio e corticoide, o magnésio IV é o resgate; o GINA 2025 tirou o nebulizado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 59) | PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 11"
+        }
+      ]
+    },
+    {
+      "titulo": "Reanimação neonatal 2026: clampeamento e destino do RN",
+      "categorias": {
+        "A": "Clampeamento ≥ 60 s + contato pele a pele",
+        "B": "Clampeamento ≥ 60 s + mesa de reanimação",
+        "C": "Clampeamento imediato + mesa",
+        "D": "Ordenha do cordão (até 3x) + clampeamento + mesa"
+      },
+      "itens": [
+        {
+          "texto": "RN ≥ 34 semanas com boa vitalidade",
+          "cat": "A",
+          "dica": "≥ 34 e 32-34 semanas com boa vitalidade: clampeamento ≥ 60 s e pele a pele.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 13 e 14"
+        },
+        {
+          "texto": "RN de 32 a 34 semanas com boa vitalidade",
+          "cat": "A",
+          "dica": "Não é obrigatória a mesa de reanimação entre 32 e 34 semanas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 12 a 14"
+        },
+        {
+          "texto": "RN < 32 semanas com boa vitalidade",
+          "cat": "B",
+          "dica": "< 32 semanas: clampeamento ≥ 60 s + mesa de reanimação.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 14"
+        },
+        {
+          "texto": "RN de 33 semanas sem boa vitalidade que respira e fica em flexão após estímulo tátil",
+          "cat": "A",
+          "dica": "Respirou + tônus em flexão = clampeamento ≥ 60 s; 32-34 semanas: pele a pele.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 14"
+        },
+        {
+          "texto": "RN de 38 semanas sem boa vitalidade que respira e fica em flexão após estímulo tátil",
+          "cat": "A",
+          "dica": "≥ 34 semanas: pele a pele.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 14"
+        },
+        {
+          "texto": "RN de 30 semanas sem boa vitalidade que respira e fica em flexão após estímulo tátil",
+          "cat": "B",
+          "dica": "< 32 semanas: mesa de reanimação.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 14"
+        },
+        {
+          "texto": "RN de 26 semanas que não respira ou fica hipotônico após estímulo tátil",
+          "cat": "C",
+          "dica": "< 28 semanas: clampeamento imediato.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 14"
+        },
+        {
+          "texto": "RN de 30 semanas que não respira ou fica hipotônico após estímulo tátil",
+          "cat": "D",
+          "dica": "≥ 28 semanas: ordenha do cordão (até 3x) + clampeamento.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 12 e 14"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais são as 3 perguntas ao nascimento?",
+          "opcoes": [
+            "≥ 34 semanas? Tônus em flexão? Respirando ou chorando?",
+            "FC > 100? Cor rosada? Chorando?",
+            "Líquido claro? A termo? Chorando?",
+            "Apgar ≥ 7? Peso > 2500 g? Respirando?"
+          ],
+          "correta": 0,
+          "explicacao": "≥ 34 semanas? Tônus muscular em flexão? Respirando ou chorando?",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 12"
+        },
+        {
+          "pergunta": "O que fazer primeiro no RN que nasceu SEM boa vitalidade?",
+          "opcoes": [
+            "Clampeamento imediato e mesa",
+            "Estímulo tátil no dorso (15 s) e reavaliar",
+            "VPP imediata",
+            "Aspirar boca e narinas"
+          ],
+          "correta": 1,
+          "explicacao": "Estímulo tátil e depois reavaliar para definir a conduta.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 12 e 14"
+        },
+        {
+          "pergunta": "Pela atualização, o clampeamento ≥ 60 s vale também em prematuros < 34 semanas?",
+          "opcoes": [
+            "Não, só a termo",
+            "Só acima de 32 semanas",
+            "Sim, mesmo em prematuros < 34 semanas",
+            "Só com ordenha"
+          ],
+          "correta": 2,
+          "explicacao": "Clampeamento ≥ 60 s mesmo em prematuros < 34 semanas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 12"
+        },
+        {
+          "pergunta": "A partir de qual idade gestacional a ordenha do cordão é possível?",
+          "opcoes": [
+            "≥ 34 semanas",
+            "≥ 32 semanas",
+            "≥ 24 semanas",
+            "≥ 28 semanas"
+          ],
+          "correta": 3,
+          "explicacao": "Possibilidade de ordenha do cordão em ≥ 28 semanas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 12"
+        }
+      ]
+    },
+    {
+      "titulo": "Reanimação neonatal 2026: passos, VPP, massagem e drogas",
+      "categorias": {
+        "A": "Passos iniciais",
+        "B": "VPP",
+        "C": "IOT e massagem",
+        "D": "Drogas e acessos"
+      },
+      "itens": [
+        {
+          "texto": "Prover calor",
+          "cat": "A",
+          "dica": "Passos iniciais em 30 s: calor, secar, posicionar, aspirar se necessário.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "Secar",
+          "cat": "A",
+          "dica": "Passo inicial.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "Posicionar",
+          "cat": "A",
+          "dica": "Passo inicial.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "Aspirar APENAS se necessário",
+          "cat": "A",
+          "dica": "Passo inicial.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "≥ 34 semanas com ar ambiente",
+          "cat": "B",
+          "dica": "VPP por 30 s: ≥ 34 s em ar ambiente; < 34 s com FiO2 60%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "< 34 semanas com FiO2 de 60%",
+          "cat": "B",
+          "dica": "FiO2 inicial de 60% na VPP em < 34 semanas.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 12 e 15"
+        },
+        {
+          "texto": "Máscara laríngea no lugar do TOT em ≥ 34 semanas",
+          "cat": "C",
+          "dica": "Considerar.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "FC < 60 bpm após IOT com VPP por 30 s",
+          "cat": "C",
+          "dica": "FC < 60 é o parâmetro definidor da massagem (por 60 s).",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "Adrenalina",
+          "cat": "D",
+          "dica": "Drogas: adrenalina e soro fisiológico.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "Soro fisiológico",
+          "cat": "D",
+          "dica": "Droga usada.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "texto": "Cateterismo umbilical venoso ou intraóssea",
+          "cat": "D",
+          "dica": "Acessos para as drogas (obs.: via traqueal).",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais são os objetivos após os passos iniciais?",
+          "opcoes": [
+            "FC ≥ 100 bpm e respiração regular",
+            "FC ≥ 60 bpm",
+            "SatO2 de 95% no 1º minuto",
+            "Choro forte"
+          ],
+          "correta": 0,
+          "explicacao": "Objetivos: FC ≥ 100 bpm e respiração regular.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "pergunta": "Qual a SatO2 pré-ductal alvo aos 2 minutos de vida?",
+          "opcoes": [
+            "70-75%",
+            "65-70%",
+            "75-80%",
+            "85-95%"
+          ],
+          "correta": 1,
+          "explicacao": "2 min: 65-70%; 3 min: 70-75%; 4 min: 75-80%; 5 min: 81-85%; 10 min: 85-95%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "pergunta": "Qual a SatO2 pré-ductal alvo aos 10 minutos de vida?",
+          "opcoes": [
+            "65-70%",
+            "75-80%",
+            "> 95%",
+            "85-95%"
+          ],
+          "correta": 3,
+          "explicacao": "10 min: 85-95%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "pergunta": "Qual a SatO2 pré-ductal alvo aos 5 minutos de vida?",
+          "opcoes": [
+            "75-80%",
+            "85-95%",
+            "81-85%",
+            "70-75%"
+          ],
+          "correta": 2,
+          "explicacao": "5 min: 81-85%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "pergunta": "Qual a SatO2 pré-ductal alvo aos 4 minutos de vida?",
+          "opcoes": [
+            "75-80%",
+            "65-70%",
+            "85-95%",
+            "70-75%"
+          ],
+          "correta": 0,
+          "explicacao": "4 min: 75-80%.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "pergunta": "Qual o parâmetro que define a indicação de massagem cardíaca?",
+          "opcoes": [
+            "SatO2 < 70%",
+            "Apneia",
+            "FC < 60 bpm",
+            "FC < 100 bpm"
+          ],
+          "correta": 2,
+          "explicacao": "Parâmetro definidor: FC < 60 bpm, depois de IOT com VPP por 30 s; massagem por 60 s.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        },
+        {
+          "pergunta": "Em quanto tempo devem ser feitos os passos iniciais?",
+          "opcoes": [
+            "60 segundos",
+            "30 segundos",
+            "2 minutos",
+            "10 segundos"
+          ],
+          "correta": 1,
+          "explicacao": "Passos iniciais em 30 segundos.",
+          "fonte": "PDF 1 'Atualizações em Pediatria 2026 (slides)' · pág. 15"
+        }
+      ]
+    }
+  ]
+}

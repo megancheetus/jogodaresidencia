@@ -1,0 +1,1472 @@
+{
+  "titulo": "Princípios da Anestesia - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Via aérea: Mallampati, LEMON ou Cormack-Lehane?",
+      "categorias": {
+        "A": "Mallampati",
+        "B": "LEMON",
+        "C": "Cormack-Lehane"
+      },
+      "itens": [
+        {
+          "texto": "Classifica a visualização da orofaringe",
+          "cat": "A",
+          "dica": "Mallampati.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Avaliação pré-operatória com abertura oral máxima",
+          "cat": "A",
+          "dica": "Mallampati é pré-operatório.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Organiza a inspeção global dos preditores de via aérea difícil",
+          "cat": "B",
+          "dica": "LEMON.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Regra 3-3-2",
+          "cat": "B",
+          "dica": "E de Evaluate.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Procurar trauma facial, próteses, dentes quebrados e deformidades",
+          "cat": "B",
+          "dica": "L de Look.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Obstrução ou obesidade",
+          "cat": "B",
+          "dica": "O do LEMON.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Mobilidade cervical e circunferência do pescoço",
+          "cat": "B",
+          "dica": "N de Neck mobility.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Visualização da glote durante a laringoscopia",
+          "cat": "C",
+          "dica": "Cormack-Lehane.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Graus IIa e IIb",
+          "cat": "C",
+          "dica": "Cormack-Lehane divide o grau II.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o princípio fundamental do manejo da via aérea difícil?",
+          "opcoes": [
+            "Deve ser antecipada, não descoberta durante a laringoscopia",
+            "Ela é descoberta na laringoscopia",
+            "Só importa no obeso",
+            "Resolve-se sempre com máscara laríngea"
+          ],
+          "correta": 0,
+          "explicacao": "Grande parte dos erros vem de não reconhecer a dificuldade antes da primeira tentativa.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "pergunta": "O que significa o M do LEMON?",
+          "opcoes": [
+            "Mobilidade",
+            "Mallampati",
+            "Máscara",
+            "Mandíbula"
+          ],
+          "correta": 1,
+          "explicacao": "Integra a inspeção orofaríngea.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "pergunta": "Quando se avalia o Cormack-Lehane?",
+          "opcoes": [
+            "Na consulta pré-anestésica",
+            "Durante a laringoscopia",
+            "Após a extubação",
+            "Na sala de recuperação"
+          ],
+          "correta": 1,
+          "explicacao": "Mallampati é pré-operatório; Cormack-Lehane é a visão glótica na laringoscopia.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "pergunta": "Quais os três pilares clássicos da avaliação da via aérea?",
+          "opcoes": [
+            "ASA, Mallampati e Glasgow",
+            "LEMON, NEXUS e ATLS",
+            "Mallampati, LEMON e Cormack-Lehane",
+            "Apgar, ASA e Cormack"
+          ],
+          "correta": 2,
+          "explicacao": "Eles se complementam.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Classificação de Mallampati: qual a classe?",
+      "categorias": {
+        "A": "Classe I",
+        "B": "Classe II",
+        "C": "Classe III",
+        "D": "Classe IV"
+      },
+      "itens": [
+        {
+          "texto": "Palato mole, pilares, úvula e tonsilas visíveis",
+          "cat": "A",
+          "dica": "Classe I.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Pilares anterior e posterior inteiros à vista",
+          "cat": "A",
+          "dica": "Classe I.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Palato mole, pilares e úvula visíveis, sem as tonsilas",
+          "cat": "B",
+          "dica": "Classe II.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Úvula inteira vista, sem enxergar as tonsilas",
+          "cat": "B",
+          "dica": "Classe II.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Palato mole e base da úvula visíveis",
+          "cat": "C",
+          "dica": "Classe III.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Só a base da úvula aparece",
+          "cat": "C",
+          "dica": "Classe III.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Palato mole parcialmente visível",
+          "cat": "D",
+          "dica": "Classe IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Nem a úvula aparece",
+          "cat": "D",
+          "dica": "Classe IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quanto maior a classe de Mallampati:",
+          "opcoes": [
+            "Mais fácil a intubação",
+            "Menor o risco",
+            "Maior a abertura da boca",
+            "Menos estruturas da orofaringe são vistas"
+          ],
+          "correta": 3,
+          "explicacao": "Da classe I (tudo visível) à IV (palato mole parcialmente visível).",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "pergunta": "O Mallampati avalia:",
+          "opcoes": [
+            "A visualização orofaríngea",
+            "A glote",
+            "A mobilidade cervical",
+            "O estado físico"
+          ],
+          "correta": 0,
+          "explicacao": "Avaliação pré-operatória.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig03.jpg",
+          "pergunta": "Avaliação pré-anestésica com abertura oral máxima. Qual a classe de Mallampati?",
+          "opcoes": [
+            "Classe I",
+            "Classe II",
+            "Classe III",
+            "Classe IV"
+          ],
+          "correta": 0,
+          "explicacao": "Palato mole, pilares, úvula e tonsilas visíveis.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Mallampati classe I",
+          "manter_ordem": true
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig07.jpg",
+          "pergunta": "Avaliação pré-anestésica com abertura oral máxima. Qual a classe de Mallampati?",
+          "opcoes": [
+            "Classe I",
+            "Classe II",
+            "Classe III",
+            "Classe IV"
+          ],
+          "correta": 1,
+          "explicacao": "Palato mole, pilares e úvula visíveis.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Mallampati classe II",
+          "manter_ordem": true
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig01.jpg",
+          "pergunta": "Avaliação pré-anestésica com abertura oral máxima. Qual a classe de Mallampati?",
+          "opcoes": [
+            "Classe I",
+            "Classe II",
+            "Classe III",
+            "Classe IV"
+          ],
+          "correta": 2,
+          "explicacao": "Palato mole e base da úvula visíveis.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Mallampati classe III",
+          "manter_ordem": true
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig05.jpg",
+          "pergunta": "Avaliação pré-anestésica com abertura oral máxima. Qual a classe de Mallampati?",
+          "opcoes": [
+            "Classe I",
+            "Classe II",
+            "Classe III",
+            "Classe IV"
+          ],
+          "correta": 3,
+          "explicacao": "Palato mole parcialmente visível.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Mallampati classe IV",
+          "manter_ordem": true
+        }
+      ]
+    },
+    {
+      "titulo": "Classificação de Cormack-Lehane: qual o grau?",
+      "categorias": {
+        "A": "Grau I",
+        "B": "Grau IIa",
+        "C": "Grau IIb",
+        "D": "Grau III",
+        "E": "Grau IV"
+      },
+      "itens": [
+        {
+          "texto": "Visualização completa da glote e das cordas vocais",
+          "cat": "A",
+          "dica": "Grau I.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Cordas vocais inteiras à vista",
+          "cat": "A",
+          "dica": "Grau I.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Visualização parcial da glote, com a porção posterior das cordas",
+          "cat": "B",
+          "dica": "Grau IIa.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Só as aritenoides ou a porção muito posterior da glote",
+          "cat": "C",
+          "dica": "Grau IIb.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Aritenoides vistas, cordas vocais não",
+          "cat": "C",
+          "dica": "Grau IIb.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Só a epiglote, sem ver a glote",
+          "cat": "D",
+          "dica": "Grau III.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Epiglote à vista, glote não",
+          "cat": "D",
+          "dica": "Grau III.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Não se vê nem a glote nem a epiglote",
+          "cat": "E",
+          "dica": "Grau IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que separa o grau IIa do IIb?",
+          "opcoes": [
+            "IIa vê a epiglote; IIb não",
+            "IIa vê parte das cordas; IIb só aritenoides ou glote muito posterior",
+            "IIa é pré-operatório",
+            "Não há diferença"
+          ],
+          "correta": 1,
+          "explicacao": "IIa: glote parcial com a porção posterior das cordas.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "pergunta": "No grau III, o que se vê?",
+          "opcoes": [
+            "A glote inteira",
+            "Nada",
+            "Só a epiglote",
+            "As aritenoides"
+          ],
+          "correta": 2,
+          "explicacao": "Grau IV: nem glote nem epiglote.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig08.jpg",
+          "pergunta": "Esquema da visão na laringoscopia direta. Qual o grau de Cormack-Lehane?",
+          "opcoes": [
+            "Grau I",
+            "Grau IIa",
+            "Grau III",
+            "Grau IV"
+          ],
+          "correta": 0,
+          "explicacao": "Glote e cordas vocais inteiras.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Cormack-Lehane grau I",
+          "manter_ordem": true
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig02.jpg",
+          "pergunta": "Esquema da visão na laringoscopia direta. Qual o grau de Cormack-Lehane?",
+          "opcoes": [
+            "Grau I",
+            "Grau IIa",
+            "Grau IIb",
+            "Grau III"
+          ],
+          "correta": 1,
+          "explicacao": "Glote parcial, com a porção posterior das cordas.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Cormack-Lehane grau IIa",
+          "manter_ordem": true
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig09.jpg",
+          "pergunta": "Esquema da visão na laringoscopia direta. Qual o grau de Cormack-Lehane?",
+          "opcoes": [
+            "Grau IIa",
+            "Grau IIb",
+            "Grau III",
+            "Grau IV"
+          ],
+          "correta": 1,
+          "explicacao": "Só aritenoides ou porção muito posterior da glote.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Cormack-Lehane grau IIb",
+          "manter_ordem": true
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig04.jpg",
+          "pergunta": "Esquema da visão na laringoscopia direta. Qual o grau de Cormack-Lehane?",
+          "opcoes": [
+            "Grau IIa",
+            "Grau IIb",
+            "Grau III",
+            "Grau IV"
+          ],
+          "correta": 2,
+          "explicacao": "Só a epiglote, sem glote.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Cormack-Lehane grau III",
+          "manter_ordem": true
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/principios_anestesia/fig06.jpg",
+          "pergunta": "Esquema da visão na laringoscopia direta. Qual o grau de Cormack-Lehane?",
+          "opcoes": [
+            "Grau I",
+            "Grau IIb",
+            "Grau III",
+            "Grau IV"
+          ],
+          "correta": 3,
+          "explicacao": "Nem glote nem epiglote.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1",
+          "legenda": "Cormack-Lehane grau IV",
+          "manter_ordem": true
+        }
+      ]
+    },
+    {
+      "titulo": "Classificação ASA: qual a classe?",
+      "categorias": {
+        "A": "ASA I",
+        "B": "ASA II",
+        "C": "ASA III",
+        "D": "ASA IV",
+        "E": "ASA V"
+      },
+      "itens": [
+        {
+          "texto": "Paciente hígido, sem doença sistêmica",
+          "cat": "A",
+          "dica": "\"Paciente normal\".",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Hipertensão controlada",
+          "cat": "B",
+          "dica": "Doença sistêmica leve, sem limitação funcional importante.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Diabetes controlado",
+          "cat": "B",
+          "dica": "ASA II.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Tabagismo",
+          "cat": "B",
+          "dica": "ASA II.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Obesidade leve",
+          "cat": "B",
+          "dica": "ASA II.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Doença sistêmica moderada a grave, já com limitação funcional",
+          "cat": "C",
+          "dica": "O divisor II x III é a repercussão funcional.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1 e 2"
+        },
+        {
+          "texto": "IAM recente",
+          "cat": "D",
+          "dica": "Doença grave com ameaça constante à vida.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Edema agudo de pulmão",
+          "cat": "D",
+          "dica": "ASA IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "AVC agudo",
+          "cat": "D",
+          "dica": "ASA IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Insuficiência orgânica grave",
+          "cat": "D",
+          "dica": "ASA IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "texto": "Moribundo, em que a cirurgia é tentativa heroica",
+          "cat": "E",
+          "dica": "ASA V.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que a classificação ASA estratifica?",
+          "opcoes": [
+            "O risco técnico da cirurgia",
+            "A via aérea",
+            "O porte da cirurgia",
+            "O estado físico pré-operatório do paciente"
+          ],
+          "correta": 3,
+          "explicacao": "ASA classifica o paciente, não a cirurgia.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1 e 2"
+        },
+        {
+          "pergunta": "Paciente ASA II operado de urgência. Como se registra?",
+          "opcoes": [
+            "ASA III",
+            "ASA II E",
+            "ASA IIU",
+            "ASA VI"
+          ],
+          "correta": 1,
+          "explicacao": "Emergência: acrescentar a letra E.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1 e 2"
+        },
+        {
+          "pergunta": "Qual a classe do paciente em morte encefálica para doação de órgãos?",
+          "opcoes": [
+            "ASA VI",
+            "ASA V",
+            "ASA IV",
+            "Não se classifica"
+          ],
+          "correta": 0,
+          "explicacao": "ASA VI: doador de órgãos.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 1"
+        },
+        {
+          "pergunta": "O que separa o ASA II do ASA III?",
+          "opcoes": [
+            "O nome da comorbidade",
+            "O grau de repercussão sistêmica e funcional",
+            "A idade",
+            "O tipo de cirurgia"
+          ],
+          "correta": 1,
+          "explicacao": "A pegadinha clássica: não é o nome da doença, é a repercussão.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Dispositivos de via aérea e posição de sniffing",
+      "categorias": {
+        "A": "Sem intubação traqueal",
+        "B": "Intubação não cirúrgica",
+        "C": "Via aérea cirúrgica"
+      },
+      "itens": [
+        {
+          "texto": "Cateter nasal de oxigênio",
+          "cat": "A",
+          "dica": "Oferta de oxigênio.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Cânula orofaríngea",
+          "cat": "A",
+          "dica": "Permeabilidade inicial.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Cânula nasofaríngea",
+          "cat": "A",
+          "dica": "Permeabilidade inicial.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Máscara facial",
+          "cat": "A",
+          "dica": "Ventilação.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Máscara laríngea",
+          "cat": "A",
+          "dica": "Útil no resgate e na dificuldade de intubação.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Combitube",
+          "cat": "A",
+          "dica": "Dispositivo supraglótico.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Intubação orotraqueal",
+          "cat": "B",
+          "dica": "Método-padrão de proteção definitiva.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Cricotireoidostomia",
+          "cat": "C",
+          "dica": "Via cirúrgica de escolha no \"não intubo, não oxigeno\".",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Traqueostomia",
+          "cat": "C",
+          "dica": "Via cirúrgica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "texto": "Intubação retrógrada",
+          "cat": "C",
+          "dica": "Técnica cirúrgica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "No cenário \"não intubo, não oxigeno\", qual a via cirúrgica de escolha?",
+          "opcoes": [
+            "Traqueostomia",
+            "Intubação retrógrada",
+            "Cricotireoidostomia",
+            "Máscara laríngea"
+          ],
+          "correta": 2,
+          "explicacao": "Pela maior rapidez de execução.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "pergunta": "Como se obtém a posição de sniffing?",
+          "opcoes": [
+            "Extensão máxima do pescoço sem coxim",
+            "Trendelenburg",
+            "Decúbito lateral",
+            "Flexão do pescoço (~35°), coxim occipital (~10 cm) e extensão da cabeça"
+          ],
+          "correta": 3,
+          "explicacao": "Posição olfativa.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o objetivo central da posição de sniffing?",
+          "opcoes": [
+            "Alinhar os eixos oral, faríngeo e laríngeo",
+            "Reduzir a PA",
+            "Evitar aspiração",
+            "Facilitar a raqui"
+          ],
+          "correta": 0,
+          "explicacao": "Também abre melhor a boca, expõe a glote e tira a epiglote da linha de visão.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o método-padrão de proteção definitiva da via aérea?",
+          "opcoes": [
+            "Máscara laríngea",
+            "Intubação orotraqueal",
+            "Cânula orofaríngea",
+            "Combitube"
+          ],
+          "correta": 1,
+          "explicacao": "IOT, na maioria dos cenários perioperatórios, de emergência e UTI.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Hipnóticos: qual a droga?",
+      "categorias": {
+        "A": "Benzodiazepínico",
+        "B": "Etomidato",
+        "C": "Propofol",
+        "D": "Cetamina"
+      },
+      "itens": [
+        {
+          "texto": "Ansiolítico, anticonvulsivante e amnéstico",
+          "cat": "A",
+          "dica": "Midazolam, diazepam.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Seda bem, mas reduz a PA no hipovolêmico; não é ideal isolado no crítico",
+          "cat": "A",
+          "dica": "Benzodiazepínico.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Boa estabilidade cardiovascular, ação de 8 a 10 minutos",
+          "cat": "B",
+          "dica": "Etomidato.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Paciente grave, hipotenso ou em choque",
+          "cat": "B",
+          "dica": "Costuma ser a melhor resposta.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Supressão adrenal",
+          "cat": "B",
+          "dica": "Efeito adverso do etomidato.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Náuseas e vômitos como efeito adverso",
+          "cat": "B",
+          "dica": "Etomidato.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Ruim para infusão contínua; serve para indução",
+          "cat": "B",
+          "dica": "Etomidato.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Vasodilatação intensa com hipotensão",
+          "cat": "C",
+          "dica": "Cautela no hipovolêmico e no séptico.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Excelente para sedação contínua em bomba, com despertar claro",
+          "cat": "C",
+          "dica": "Propofol.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Antagonista do receptor NMDA",
+          "cat": "D",
+          "dica": "Anestesia dissociativa.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "texto": "Único anestésico venoso clássico simpaticomimético",
+          "cat": "D",
+          "dica": "Eleva PA e FC.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Broncodilatação",
+          "cat": "D",
+          "dica": "Cetamina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o receptor modulado pela maioria dos hipnóticos?",
+          "opcoes": [
+            "NMDA",
+            "GABA-A",
+            "Nicotínico",
+            "Opioide mu"
+          ],
+          "correta": 1,
+          "explicacao": "Entrada de cloro e hiperpolarização; a cetamina foge da regra (NMDA).",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "pergunta": "Quais os três efeitos combinados na indução?",
+          "opcoes": [
+            "Amnésia, broncodilatação e analgesia",
+            "Sedação, antiemese e analgesia",
+            "Hipnose, analgesia e bloqueio neuromuscular",
+            "Hipnose, vasopressão e analgesia"
+          ],
+          "correta": 2,
+          "explicacao": "A escolha depende da hemodinâmica, do risco de aspiração e das contraindicações.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 2"
+        },
+        {
+          "pergunta": "Paciente séptico e hipotenso precisa ser intubado. Qual hipnótico exige mais cautela?",
+          "opcoes": [
+            "Etomidato",
+            "Cetamina",
+            "Propofol",
+            "Nenhum"
+          ],
+          "correta": 2,
+          "explicacao": "Propofol cobra o preço em hipotensão.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "pergunta": "Qual o principal efeito adverso do etomidato?",
+          "opcoes": [
+            "Hipotensão grave",
+            "Hipertermia",
+            "Broncoespasmo",
+            "Supressão adrenal"
+          ],
+          "correta": 3,
+          "explicacao": "Também náuseas e vômitos.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Cetamina: vantagem, contraindicação ou efeito adverso?",
+      "categorias": {
+        "A": "Vantagem / uso",
+        "B": "Contraindicação clássica",
+        "C": "Efeito adverso ou limitação"
+      },
+      "itens": [
+        {
+          "texto": "Potencial analgésico importante",
+          "cat": "A",
+          "dica": "Cetamina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Mínima depressão ventilatória em doses usuais",
+          "cat": "A",
+          "dica": "Cetamina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Paciente com instabilidade hemodinâmica",
+          "cat": "A",
+          "dica": "Libera catecolaminas.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Potencializa a analgesia opioide e previne hiperalgesia",
+          "cat": "A",
+          "dica": "Cetamina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Hipertensão intracraniana",
+          "cat": "B",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "AVC hemorrágico",
+          "cat": "B",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Aneurisma cerebral",
+          "cat": "B",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Coronariopatia importante",
+          "cat": "B",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Doença psiquiátrica com risco de piora",
+          "cat": "B",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Alucinações e medo no despertar",
+          "cat": "C",
+          "dica": "Reações psicológicas.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Fenômenos dissociativos desagradáveis",
+          "cat": "C",
+          "dica": "Efeito adverso.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Não garante proteção da via aérea contra aspiração",
+          "cat": "C",
+          "dica": "Regurgitação ainda pode broncoaspirar.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que a cetamina é contraindicada na coronariopatia importante?",
+          "opcoes": [
+            "Eleva PA e FC por liberação de catecolaminas",
+            "Causa bradicardia",
+            "Causa vasodilatação",
+            "Deprime o miocárdio diretamente"
+          ],
+          "correta": 0,
+          "explicacao": "Perfil simpaticomimético.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o tipo de anestesia produzido pela cetamina?",
+          "opcoes": [
+            "Balanceada",
+            "Dissociativa",
+            "Regional",
+            "Inalatória"
+          ],
+          "correta": 1,
+          "explicacao": "Dissocia circuitos corticais e talâmicos.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 3"
+        },
+        {
+          "pergunta": "Asmático em crise precisa de intubação. Qual hipnótico tem efeito broncodilatador?",
+          "opcoes": [
+            "Propofol",
+            "Etomidato",
+            "Cetamina",
+            "Midazolam"
+          ],
+          "correta": 2,
+          "explicacao": "Broncodilatação é característica da cetamina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Opioides na indução: qual a droga?",
+      "categorias": {
+        "A": "Morfina",
+        "B": "Fentanil",
+        "C": "Alfentanil",
+        "D": "Remifentanil"
+      },
+      "itens": [
+        {
+          "texto": "Libera histamina",
+          "cat": "A",
+          "dica": "Vasodilatação e queda da PA.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Menos interessante para intubação em sequência rápida",
+          "cat": "A",
+          "dica": "Morfina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Opioide mais clássico da indução",
+          "cat": "B",
+          "dica": "Fentanil.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Início de ação em torno de 5 minutos, com boa estabilidade cardiovascular",
+          "cat": "B",
+          "dica": "Fentanil.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Alta potência analgésica, o mais usado na IOT",
+          "cat": "B",
+          "dica": "Fentanil.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Início de ação em torno de 90 segundos",
+          "cat": "C",
+          "dica": "Alfentanil.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Opioide de início mais rápido",
+          "cat": "C",
+          "dica": "Alfentanil.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Ação ultracurta em bomba de infusão no centro cirúrgico",
+          "cat": "D",
+          "dica": "Remifentanil.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Controle fino do plano analgésico",
+          "cat": "D",
+          "dica": "Remifentanil.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o papel do opioide na intubação?",
+          "opcoes": [
+            "Relaxar a musculatura",
+            "Reduzir a dor e atenuar a resposta simpática à laringoscopia",
+            "Induzir hipnose isolada",
+            "Prevenir aspiração"
+          ],
+          "correta": 1,
+          "explicacao": "Analgesia da indução.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "pergunta": "Por que a morfina não é a favorita na sequência rápida?",
+          "opcoes": [
+            "Início ultrarrápido",
+            "Causa hipertensão",
+            "Libera histamina, com vasodilatação e hipotensão",
+            "É cara"
+          ],
+          "correta": 2,
+          "explicacao": "Fentanil = clássico; alfentanil = mais rápido.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual opioide tem o início mais rápido?",
+          "opcoes": [
+            "Morfina",
+            "Fentanil",
+            "Alfentanil",
+            "Remifentanil"
+          ],
+          "correta": 2,
+          "explicacao": "Cerca de 90 segundos.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Bloqueadores neuromusculares: qual a droga?",
+      "categorias": {
+        "A": "Succinilcolina",
+        "B": "Rocurônio",
+        "C": "Pancurônio",
+        "D": "Atracúrio"
+      },
+      "itens": [
+        {
+          "texto": "Bloqueador despolarizante",
+          "cat": "A",
+          "dica": "Succinilcolina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Causa fasciculações",
+          "cat": "A",
+          "dica": "Succinilcolina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Eleva o potássio em cerca de 0,5 mEq/L",
+          "cat": "A",
+          "dica": "Evitar no risco de hiperpotassemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Início muito rápido e ação de cerca de 5 minutos",
+          "cat": "A",
+          "dica": "Succinilcolina.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "texto": "Pode desencadear hipertermia maligna",
+          "cat": "A",
+          "dica": "Junto com os inalatórios.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Adespolarizante sem fasciculação, ação de cerca de 20 minutos",
+          "cat": "B",
+          "dica": "Rocurônio.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Alternativa no paciente com risco de hipercalemia",
+          "cat": "B",
+          "dica": "Rocurônio.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Adespolarizante de duração maior, ligado ao bloqueio prolongado na UTI",
+          "cat": "C",
+          "dica": "Pancurônio.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Adespolarizante com maior tendência a queda da PA",
+          "cat": "D",
+          "dica": "Atracúrio.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente com hipercalemia precisa de intubação. Qual bloqueador evitar?",
+          "opcoes": [
+            "Rocurônio",
+            "Succinilcolina",
+            "Pancurônio",
+            "Atracúrio"
+          ],
+          "correta": 1,
+          "explicacao": "Succinilcolina aumenta o potássio.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4 e 5"
+        },
+        {
+          "pergunta": "O que diferencia a succinilcolina dos demais bloqueadores?",
+          "opcoes": [
+            "É adespolarizante",
+            "Dura horas",
+            "Não tem efeito no potássio",
+            "É despolarizante"
+          ],
+          "correta": 3,
+          "explicacao": "Único despolarizante clássico de relevância.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual bloqueador não causa fasciculações e substitui a succinilcolina?",
+          "opcoes": [
+            "Rocurônio",
+            "Pancurônio",
+            "Atracúrio",
+            "Nenhum"
+          ],
+          "correta": 0,
+          "explicacao": "Rocurônio: adespolarizante, ~20 min.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Complicações anestésicas que mais caem",
+      "categorias": {
+        "A": "Cefaleia pós-raqui",
+        "B": "Hipertermia maligna"
+      },
+      "itens": [
+        {
+          "texto": "Fuga de líquor pelo orifício dural, com hipotensão liquórica",
+          "cat": "A",
+          "dica": "Cefaleia pós-raqui.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Cefaleia que piora em pé e melhora ao deitar",
+          "cat": "A",
+          "dica": "Postural.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5 e 6"
+        },
+        {
+          "texto": "Hidratação, analgesia, cafeína e antieméticos",
+          "cat": "A",
+          "dica": "Tratamento inicial.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Blood patch",
+          "cat": "A",
+          "dica": "Se refratária.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Indivíduo suscetível exposto a anestésico inalatório",
+          "cat": "B",
+          "dica": "Hipertermia maligna.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Disparada pela succinilcolina",
+          "cat": "B",
+          "dica": "Hipertermia maligna.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Hipertermia súbita com rigidez muscular",
+          "cat": "B",
+          "dica": "Quadro clássico.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Rabdomiólise e hipercalemia",
+          "cat": "B",
+          "dica": "Hipertermia maligna.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Dantrolene",
+          "cat": "B",
+          "dica": "Com suspensão dos desencadeantes.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Succinilcolina + inalatório, seguidos de rigidez e febre alta. Qual o tratamento?",
+          "opcoes": [
+            "Suspender os desencadeantes e dantrolene",
+            "Antitérmico",
+            "Mais succinilcolina",
+            "Cafeína"
+          ],
+          "correta": 0,
+          "explicacao": "Hipertermia maligna.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "pergunta": "Qual o tratamento da cefaleia pós-raqui refratária?",
+          "opcoes": [
+            "Dantrolene",
+            "Blood patch",
+            "Corticoide",
+            "Punção lombar de alívio"
+          ],
+          "correta": 1,
+          "explicacao": "Antes: hidratação, analgesia, cafeína e antieméticos.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "pergunta": "Como é a cefaleia pós-raqui?",
+          "opcoes": [
+            "Piora deitado",
+            "Contínua e matinal",
+            "Piora em pé e melhora em decúbito",
+            "Com febre"
+          ],
+          "correta": 2,
+          "explicacao": "Postural, por hipotensão liquórica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5 e 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Baricidade na raquianestesia e anestésicos locais",
+      "categorias": {
+        "A": "Solução hiperbárica",
+        "B": "Solução hipobárica",
+        "C": "Solução isobárica"
+      },
+      "itens": [
+        {
+          "texto": "Mais densa que o líquor",
+          "cat": "A",
+          "dica": "\"Mais pesada\".",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "No paciente sentado, desce pela gravidade",
+          "cat": "A",
+          "dica": "Hiperbárica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Bloqueia regiões mais baixas do corpo",
+          "cat": "A",
+          "dica": "Hiperbárica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Menos densa que o líquor",
+          "cat": "B",
+          "dica": "Hipobárica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "No paciente sentado, sobe em relação ao líquor",
+          "cat": "B",
+          "dica": "Hipobárica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Bloqueia territórios mais superiores",
+          "cat": "B",
+          "dica": "Hipobárica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Densidade semelhante à do líquor",
+          "cat": "C",
+          "dica": "Isobárica.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        },
+        {
+          "texto": "Fica perto do ponto de injeção",
+          "cat": "C",
+          "dica": "Menor influência da gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o mecanismo dos anestésicos locais?",
+          "opcoes": [
+            "Bloqueio do canal de cálcio",
+            "Antagonismo NMDA",
+            "Agonismo GABA",
+            "Bloqueio do canal de sódio"
+          ],
+          "correta": 3,
+          "explicacao": "Anestésicos locais bloqueiam o canal de sódio.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 6"
+        },
+        {
+          "pergunta": "Qual anestésico local é o mais cardiotóxico?",
+          "opcoes": [
+            "Lidocaína",
+            "Bupivacaína",
+            "Ropivacaína",
+            "Prilocaína"
+          ],
+          "correta": 1,
+          "explicacao": "Lidocaína tem perfil mais seguro.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 6"
+        },
+        {
+          "pergunta": "Por que o anestésico local funciona mal em tecido infectado?",
+          "opcoes": [
+            "O meio ácido reduz a eficácia",
+            "Há mais sódio",
+            "Há vasoconstrição",
+            "Não funciona mal"
+          ],
+          "correta": 0,
+          "explicacao": "Meio ácido reduz a eficácia do anestésico local.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 6"
+        },
+        {
+          "pergunta": "O que a adrenalina faz quando associada ao anestésico local?",
+          "opcoes": [
+            "Encurta a ação",
+            "Prolonga a ação e reduz a absorção sistêmica",
+            "Aumenta a toxicidade",
+            "Bloqueia o canal de sódio"
+          ],
+          "correta": 1,
+          "explicacao": "Adrenalina prolonga ação e reduz absorção.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 6"
+        },
+        {
+          "pergunta": "Onde fica o anestésico na raqui e na peridural?",
+          "opcoes": [
+            "Os dois no líquor",
+            "Raqui no espaço peridural; peridural no líquor",
+            "Raqui no líquor; peridural no espaço peridural",
+            "Os dois no espaço peridural"
+          ],
+          "correta": 2,
+          "explicacao": "A posição do paciente após a raqui muda a dispersão das soluções hiper e hipobáricas.",
+          "fonte": "PDF 1 'Resumo Unificado - Princípios da Anestesia' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "★ GLP-1, história da anestesia e checklist de cirurgia segura (caíram na SES-PE 2024 Q28, Q29 e 2025 Q22)",
+      "categorias": {
+        "A": "Agonista de GLP-1 no perioperatório",
+        "B": "História da anestesia geral",
+        "C": "Checklist de cirurgia segura"
+      },
+      "itens": [
+        {
+          "texto": "Retarda o esvaziamento gástrico e deixa resíduo mesmo após jejum adequado",
+          "cat": "A",
+          "dica": "Semaglutida.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Na urgência, tratar como estômago cheio, com indução em sequência rápida",
+          "cat": "A",
+          "dica": "Não se adia a cirurgia (2025 Q22).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Ultrassom gástrico ajuda, se disponível",
+          "cat": "A",
+          "dica": "GLP-1.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Na cirurgia eletiva, programa-se a suspensão",
+          "cat": "A",
+          "dica": "GLP-1.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Demonstração pública com éter dietílico, por inalação",
+          "cat": "B",
+          "dica": "Morton, no Massachusetts General Hospital (2024 Q28).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Antes dela, o bom cirurgião era o rápido",
+          "cat": "B",
+          "dica": "História da anestesia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Sevoflurano e isoflurano são éteres halogenados",
+          "cat": "B",
+          "dica": "Tiopental e halotano vieram muito depois.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Conduzido por um coordenador que não está operando, em geral a enfermagem circulante",
+          "cat": "C",
+          "dica": "O cirurgião como chefe era a alternativa errada (2024 Q29).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Aplicado antes da indução, antes da incisão e antes de o paciente sair da sala",
+          "cat": "C",
+          "dica": "Três tempos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Qualquer membro da equipe pode parar o processo",
+          "cat": "C",
+          "dica": "Instrumento de equipe.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente em uso de semaglutida com colecistite aguda. Qual a conduta anestésica (SES-PE 2025 Q22)?",
+          "opcoes": [
+            "Adiar a cirurgia por 1 semana",
+            "Só anestesia regional",
+            "Jejum de 24 h",
+            "Operar, tratando como estômago cheio com sequência rápida"
+          ],
+          "correta": 3,
+          "explicacao": "Na urgência não se adia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "pergunta": "Com qual agente foi a primeira demonstração pública da anestesia geral (SES-PE 2024 Q28)?",
+          "opcoes": [
+            "Clorofórmio",
+            "Éter dietílico",
+            "Óxido nitroso",
+            "Halotano"
+          ],
+          "correta": 1,
+          "explicacao": "Morton, Massachusetts General Hospital.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        },
+        {
+          "pergunta": "Quem conduz o checklist de cirurgia segura (SES-PE 2024 Q29)?",
+          "opcoes": [
+            "Um coordenador que não está operando, em geral a enfermagem circulante",
+            "O cirurgião, como chefe",
+            "O anestesista sozinho",
+            "O paciente"
+          ],
+          "correta": 0,
+          "explicacao": "Cada membro responde pela sua parte.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 30)"
+        }
+      ]
+    }
+  ]
+}

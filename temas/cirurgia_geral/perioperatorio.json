@@ -1,0 +1,1204 @@
+{
+  "titulo": "Perioperatório - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Resposta metabólica ao trauma: qual o hormônio? (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Catecolaminas",
+        "B": "Glucagon",
+        "C": "GH",
+        "D": "Cortisol",
+        "E": "Insulina"
+      },
+      "itens": [
+        {
+          "texto": "Lipólise direta, por receptor beta",
+          "cat": "A",
+          "dica": "Catecolaminas.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Glicogenólise com taquicardia",
+          "cat": "A",
+          "dica": "Catecolaminas.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Mobilizam glicogênio e gordura na fase aguda",
+          "cat": "A",
+          "dica": "Catecolaminas (2026 Q25).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Lipólise, glicogenólise e gliconeogênese",
+          "cat": "B",
+          "dica": "Glucagon: sobe no trauma e trabalha contra a insulina.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Lipólise potente, com antagonismo à insulina",
+          "cat": "C",
+          "dica": "GH.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Lipólise permissiva",
+          "cat": "D",
+          "dica": "Cortisol.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Proteólise e gliconeogênese",
+          "cat": "D",
+          "dica": "Cortisol.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Libera aminoácidos do músculo",
+          "cat": "D",
+          "dica": "Cortisol (2026 Q25).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Promove lipogênese e inibe a lipase hormônio-sensível",
+          "cat": "E",
+          "dica": "Insulina: o principal hormônio anabólico.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Secreção relativamente reduzida, com resistência dos tecidos, logo após a agressão",
+          "cat": "E",
+          "dica": "Insulina.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Só volta a predominar na fase de recuperação",
+          "cat": "E",
+          "dica": "Insulina.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Único hormônio fora do bloco catabólico da REMIT",
+          "cat": "E",
+          "dica": "Insulina: era a resposta de 2026 Q25.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na REMIT, qual destes hormônios NÃO faz lipólise (SES-PE 2026 Q25)?",
+          "opcoes": [
+            "Glucagon",
+            "GH",
+            "Insulina",
+            "Catecolaminas"
+          ],
+          "correta": 2,
+          "explicacao": "A insulina promove lipogênese; glucagon e GH sobem no trauma e são catabólicos.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Qual o papel do ADH e da aldosterona na REMIT?",
+          "opcoes": [
+            "Retenção de água e de sódio",
+            "Lipólise central",
+            "Gliconeogênese",
+            "Anabolismo"
+          ],
+          "correta": 0,
+          "explicacao": "Não têm papel lipolítico central.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Por que surge hiperglicemia de estresse mesmo em jejum?",
+          "opcoes": [
+            "Excesso de insulina",
+            "Catecolaminas, cortisol, glucagon e GH sobem; a insulina cai relativamente e há resistência a ela",
+            "Só pela dieta",
+            "Pela queda do cortisol"
+          ],
+          "correta": 1,
+          "explicacao": "Libera substratos para os tecidos que precisam deles.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Qual a frase-resumo da REMIT?",
+          "opcoes": [
+            "Tudo sobe a favor da insulina",
+            "Só o cortisol sobe",
+            "Tudo sobe contra a insulina",
+            "A insulina predomina na fase aguda"
+          ],
+          "correta": 2,
+          "explicacao": "Guardar de cor: na REMIT, tudo sobe contra a insulina.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Substratos: entra na gliconeogênese? (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Entra na gliconeogênese",
+        "B": "Não vira glicose"
+      },
+      "itens": [
+        {
+          "texto": "Glicerol da lipólise do triglicerídeo",
+          "cat": "A",
+          "dica": "Entra como di-hidroxiacetona fosfato. Da gordura, só ele vira glicose.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Lactato da glicólise anaeróbia",
+          "cat": "A",
+          "dica": "Pelo ciclo de Cori.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Alanina do músculo",
+          "cat": "A",
+          "dica": "Ciclo glicose-alanina.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Aminoácido muscular depois de 48 horas de jejum",
+          "cat": "A",
+          "dica": "É o grande substrato da gliconeogênese.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Propionil-CoA dos ácidos graxos de cadeia ímpar",
+          "cat": "A",
+          "dica": "Chega a succinil-CoA, com fração mínima de glicose; a exceção não muda a regra.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Ácidos graxos",
+          "cat": "B",
+          "dica": "Viram acetil-CoA: Krebs ou corpos cetônicos.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Acetil-CoA da betaoxidação",
+          "cat": "B",
+          "dica": "A piruvato desidrogenase é irreversível.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Ácido graxo como substrato de glicose no pós-operatório",
+          "cat": "B",
+          "dica": "Erro clássico de 2022 Q25.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Da gordura, o que pode virar glicose (SES-PE 2022 Q25)?",
+          "opcoes": [
+            "Ácidos graxos",
+            "Glicerol",
+            "Acetil-CoA",
+            "Colesterol"
+          ],
+          "correta": 1,
+          "explicacao": "Só o glicerol.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Por que o acetil-CoA não volta a piruvato?",
+          "opcoes": [
+            "Falta de insulina",
+            "Falta de oxigênio",
+            "Excesso de cortisol",
+            "A piruvato desidrogenase é irreversível"
+          ],
+          "correta": 3,
+          "explicacao": "Por isso o ácido graxo não vira glicose.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Nas primeiras 48 horas após a agressão, qual o combustível?",
+          "opcoes": [
+            "Glicogênio hepático",
+            "Gordura",
+            "Proteína muscular",
+            "Corpos cetônicos"
+          ],
+          "correta": 0,
+          "explicacao": "Esgotado o glicogênio, entra a gliconeogênese a partir do músculo.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Como fica o balanço nitrogenado no jejum pós-operatório?",
+          "opcoes": [
+            "Positivo",
+            "Negativo",
+            "Neutro",
+            "Depende do sexo"
+          ],
+          "correta": 1,
+          "explicacao": "O paciente consome músculo; por isso o suporte nutricional precoce protege.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "No jejum prolongado, o que o acetil-CoA da gordura vira?",
+          "opcoes": [
+            "Glicose",
+            "Lactato",
+            "Corpos cetônicos",
+            "Glicerol"
+          ],
+          "correta": 2,
+          "explicacao": "Alimentam cérebro e músculo.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Face imunológica da REMIT: SIRS, CARS ou REMIT? (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "SIRS",
+        "B": "CARS",
+        "C": "REMIT",
+        "D": "Sepse (definição atual)"
+      },
+      "itens": [
+        {
+          "texto": "Resposta pró-inflamatória sistêmica",
+          "cat": "A",
+          "dica": "SIRS.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Predomínio traz lesão endotelial e disfunção orgânica precoce",
+          "cat": "A",
+          "dica": "SIRS.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Resposta anti-inflamatória e imunossupressora",
+          "cat": "B",
+          "dica": "CARS.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Predomínio traz imunossupressão e infecção secundária",
+          "cat": "B",
+          "dica": "CARS.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Explica por que o grande queimado infecta mais nos dias seguintes",
+          "cat": "B",
+          "dica": "O mesmo insulto que inflama deprime a defesa.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Resposta integrada endócrina, metabólica e imunológica",
+          "cat": "C",
+          "dica": "REMIT.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Hiperglicemia, perda de massa magra e retenção de água e sódio no pós-operatório",
+          "cat": "C",
+          "dica": "Como a REMIT aparece na prática.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Atenuada por controle da dor, reposição volêmica adequada e nutrição precoce",
+          "cat": "C",
+          "dica": "REMIT.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Disfunção orgânica por resposta desregulada à infecção",
+          "cat": "D",
+          "dica": "Sepse hoje.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como SIRS e CARS se relacionam após a agressão (SES-PE 2026.2 Q26)?",
+          "opcoes": [
+            "A CARS só começa quando a SIRS termina",
+            "Sem sobreposição",
+            "Exclusivamente uma de cada vez",
+            "Coexistem desde o início, com intensidades variáveis"
+          ],
+          "correta": 3,
+          "explicacao": "Palavras como exclusivamente, rigidamente ou sem sobreposição descrevem o modelo antigo.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Febre e leucocitose logo após o trauma significam:",
+          "opcoes": [
+            "Não provam infecção",
+            "Infecção certa",
+            "Indicação de antibiótico",
+            "Sepse"
+          ],
+          "correta": 0,
+          "explicacao": "E a melhora clínica não garante que a imunidade voltou.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Por que o politraumatizado infecta mais nos dias seguintes?",
+          "opcoes": [
+            "Pela SIRS isolada",
+            "O mesmo insulto que inflama deprime a defesa (CARS), desde cedo",
+            "Por falta de antibiótico profilático",
+            "Pela hipoglicemia"
+          ],
+          "correta": 1,
+          "explicacao": "Predomínio compensatório traz imunossupressão.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Terapia nutricional perioperatória: qual a via? (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Oral com suplemento",
+        "B": "Sonda nasoenteral",
+        "C": "Jejunostomia",
+        "D": "Parenteral",
+        "E": "Combinada"
+      },
+      "itens": [
+        {
+          "texto": "Paciente deglute e aceita a dieta",
+          "cat": "A",
+          "dica": "Primeira escolha.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Idoso de 78 anos, NRS 6, gastrectomia por câncer, sem obstrução",
+          "cat": "A",
+          "dica": "Suplemento hipercalórico e hiperproteico por 7 a 10 dias antes (2023 Q21).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28) e 2"
+        },
+        {
+          "texto": "Ingestão oral insuficiente",
+          "cat": "B",
+          "dica": "Sonda nasoenteral.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Obstrução alta: entregar a dieta além dela",
+          "cat": "C",
+          "dica": "Jejunostomia.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Via enteral ideal na obstrução pilórica",
+          "cat": "C",
+          "dica": "Jejunostomia.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Intestino não funcionante",
+          "cat": "D",
+          "dica": "Parenteral.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Fístula de alto débito",
+          "cat": "D",
+          "dica": "Parenteral.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28) e 2"
+        },
+        {
+          "texto": "Obstrução pilórica sem jejunostomia entre as opções",
+          "cat": "D",
+          "dica": "Nutrição parenteral total, seguida da cirurgia (2026 Q37).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Enteral sozinha não atinge a meta",
+          "cat": "E",
+          "dica": "Combinação de vias.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28) e 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a ordem de preferência das vias de nutrição?",
+          "opcoes": [
+            "Parenteral, enteral, oral",
+            "Enteral, oral, parenteral",
+            "Oral, enteral e só então parenteral",
+            "Indiferente"
+          ],
+          "correta": 2,
+          "explicacao": "Usar a via mais fisiológica possível.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "Por que a enteral é preferida à parenteral (SES-PE 2026.2 Q39)?",
+          "opcoes": [
+            "É mais barata apenas",
+            "Dispensa sonda",
+            "Tem mais calorias",
+            "Preserva a barreira mucosa e o tecido linfoide, reduz translocação e infecção"
+          ],
+          "correta": 3,
+          "explicacao": "Menos complicações infecciosas.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "pergunta": "O que o NRS 2002 soma?",
+          "opcoes": [
+            "Estado nutricional, gravidade da doença e idade",
+            "Albumina, peso e altura",
+            "IMC, PCR e idade",
+            "Glicemia, peso e ASA"
+          ],
+          "correta": 0,
+          "explicacao": "Em 2023 Q21, somava NRS 6: alto risco.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28) e 2"
+        },
+        {
+          "pergunta": "Pós-operatório com intestino funcionante, albumina baixa e perda de peso (SES-PE 2026.2 Q39). Conduta?",
+          "opcoes": [
+            "Aguardar alguns dias",
+            "Nutrição enteral precoce",
+            "Parenteral exclusiva",
+            "Corrigir a albumina antes"
+          ],
+          "correta": 1,
+          "explicacao": "Albumina baixa e perda ponderal não adiam a nutrição; tornam-na mais urgente.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Quais componentes da imunonutrição?",
+          "opcoes": [
+            "Glutamina, ferro e zinco",
+            "Albumina, vitamina C e cobre",
+            "Arginina, ômega-3 e nucleotídeos",
+            "Ômega-6, leucina e lactose"
+          ],
+          "correta": 2,
+          "explicacao": "Reduz complicações infecciosas e internação em cirurgia digestiva de grande porte, sobretudo no desnutrido.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Obstrução pilórica: a via nutre? (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Nutre: entra além da obstrução",
+        "B": "Não nutre"
+      },
+      "itens": [
+        {
+          "texto": "Dieta oral",
+          "cat": "B",
+          "dica": "O alimento para no estômago.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Sonda nasogástrica",
+          "cat": "B",
+          "dica": "Serve para descomprimir e aliviar os vômitos, não para nutrir.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28) e 2"
+        },
+        {
+          "texto": "Gastrostomia",
+          "cat": "B",
+          "dica": "A dieta entra antes da obstrução.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28)"
+        },
+        {
+          "texto": "Jejunostomia",
+          "cat": "A",
+          "dica": "Entra além da obstrução.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Nutrição parenteral",
+          "cat": "A",
+          "dica": "Independe do trato digestivo.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Sonda nasoenteral que transponha a estenose",
+          "cat": "A",
+          "dica": "Também nutriria, se fosse possível passá-la.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Câncer gástrico com obstrução pilórica, perda de 10 kg em 3 meses e IMC 16. Sem jejunostomia nas opções, qual a conduta (SES-PE 2026 Q37)?",
+          "opcoes": [
+            "Dieta oral hipercalórica",
+            "Gastrostomia",
+            "Operar imediatamente",
+            "Nutrição parenteral total, seguida da cirurgia"
+          ],
+          "correta": 3,
+          "explicacao": "Oral, nasogástrica e gastrostomia colocam o alimento no estômago que não esvazia.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 1 (rodapé 28) e 2"
+        },
+        {
+          "pergunta": "Por que não operar logo o desnutrido grave?",
+          "opcoes": [
+            "Multiplica deiscência de anastomose, infecção e complicações de ferida",
+            "Não há diferença",
+            "Só aumenta o custo",
+            "Pela anestesia"
+          ],
+          "correta": 0,
+          "explicacao": "Perda de 10 kg em 3 meses e IMC 16 = desnutrição grave.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Qual risco próprio da parenteral exige início cauteloso?",
+          "opcoes": [
+            "Translocação bacteriana reduzida",
+            "Síndrome de realimentação",
+            "Diarreia osmótica",
+            "Aspiração"
+          ],
+          "correta": 1,
+          "explicacao": "Também infecção de cateter e distúrbios metabólicos.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Compartimentos de água corporal: qual a fração? (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "0,6 do peso (42 L no homem de 70 kg)",
+        "B": "Dois terços da água (~28 L)",
+        "C": "Um terço da água (~14 L)",
+        "D": "Três quartos do extracelular (~10,5 L)",
+        "E": "Um quarto do extracelular (~3,5 L)"
+      },
+      "itens": [
+        {
+          "texto": "Água corporal total do homem",
+          "cat": "A",
+          "dica": "Na mulher, 0,5 do peso.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Intracelular",
+          "cat": "B",
+          "dica": "Dois terços.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Compartimento que a perda de massa muscular mais reduz",
+          "cat": "B",
+          "dica": "Intracelular: o idoso desidrata com mais facilidade.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Extracelular",
+          "cat": "C",
+          "dica": "Um terço.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Por onde o cristaloide isotônico se distribui",
+          "cat": "C",
+          "dica": "Todo o extracelular.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Intersticial",
+          "cat": "D",
+          "dica": "Três quartos do extracelular.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Onde vai a maior parte do cristaloide isotônico",
+          "cat": "D",
+          "dica": "Interstício: grandes volumes causam edema.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Plasma",
+          "cat": "E",
+          "dica": "Um quarto do extracelular.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Pouco expandido por grandes volumes de cristaloide",
+          "cat": "E",
+          "dica": "Plasma: o paciente pode estar edemaciado e hipovolêmico.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quem tem o maior percentual de água corporal (SES-PE 2023.2 Q35)?",
+          "opcoes": [
+            "Mulher, obesa e idosa",
+            "Homem obeso e idoso",
+            "Homem, magro e jovem",
+            "Mulher magra e idosa"
+          ],
+          "correta": 2,
+          "explicacao": "Músculo guarda água, gordura não.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "E o menor percentual?",
+          "opcoes": [
+            "Homem, magro e jovem",
+            "Criança",
+            "Homem jovem obeso",
+            "Mulher, obesa e idosa"
+          ],
+          "correta": 3,
+          "explicacao": "Some as três desvantagens: a banca pode inverter a pergunta.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Qual o volume intersticial aproximado de uma mulher de 70 kg (base de 2024.2 Q40)?",
+          "opcoes": [
+            "14 L",
+            "8,75 L",
+            "3,5 L",
+            "28 L"
+          ],
+          "correta": 1,
+          "explicacao": "Homem: ~10,5 L. Na prova, a alternativa mais próxima era 9,3 L: os coeficientes são aproximados.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Por que o idoso desidrata com mais facilidade?",
+          "opcoes": [
+            "A sarcopenia reduz sobretudo o compartimento intracelular",
+            "Tem mais água",
+            "Tem mais plasma",
+            "Bebe mais"
+          ],
+          "correta": 0,
+          "explicacao": "Tolera pior a hipovolemia e a sobrecarga.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Protocolo ERAS e projeto ACERTO: faz parte? (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Faz parte do programa",
+        "B": "Fora do programa ou contraria"
+      },
+      "itens": [
+        {
+          "texto": "Jejum abreviado com realimentação oral precoce",
+          "cat": "A",
+          "dica": "ERAS/ACERTO.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Analgesia multimodal poupadora de opioide",
+          "cat": "A",
+          "dica": "Peridural, lidocaína venosa, bloqueios de parede.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Normotermia",
+          "cat": "A",
+          "dica": "Hipotermia aumenta infecção, sangramento e eventos cardíacos.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Reposição de líquidos sem excesso",
+          "cat": "A",
+          "dica": "ERAS.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Uso racional de sondas e drenos, só com indicação",
+          "cat": "A",
+          "dica": "ERAS.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Deambulação precoce com fisioterapia motora e respiratória",
+          "cat": "A",
+          "dica": "Era o pilar em 2024 Q34.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Escolha entre grampeador e sutura manual na anastomose",
+          "cat": "B",
+          "dica": "Fora do programa (2022 Q31).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Jejum longo",
+          "cat": "B",
+          "dica": "Prática herdada que aumenta íleo e perda muscular.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Repouso no leito",
+          "cat": "B",
+          "dica": "Aumenta atelectasia e perda muscular.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Sonda e dreno de rotina",
+          "cat": "B",
+          "dica": "O padrão é tirar.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual item NÃO fazia parte do ERAS (SES-PE 2022 Q31)?",
+          "opcoes": [
+            "Analgesia multimodal",
+            "Técnica de anastomose",
+            "Normotermia",
+            "Jejum abreviado"
+          ],
+          "correta": 1,
+          "explicacao": "Grampeador ou sutura manual não muda a recuperação.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Qual o pilar cobrado em 2024 Q34?",
+          "opcoes": [
+            "Repouso absoluto",
+            "Sonda nasogástrica de rotina",
+            "Deambulação precoce com fisioterapia",
+            "Jejum de 24 h"
+          ],
+          "correta": 2,
+          "explicacao": "Previne atelectasia, pneumonia e trombose e acelera o trânsito.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "A dieta oral precoce aumenta a deiscência?",
+          "opcoes": [
+            "Sim",
+            "Não",
+            "Só no cólon",
+            "Só no idoso"
+          ],
+          "correta": 1,
+          "explicacao": "ERAS.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "O que é o ACERTO?",
+          "opcoes": [
+            "Escala de risco cardíaco",
+            "Checklist anestésico",
+            "Classificação de feridas",
+            "Aceleração da Recuperação Total Pós-operatória, versão brasileira do ERAS"
+          ],
+          "correta": 3,
+          "explicacao": "A lógica é tirar do paciente o que não ajuda.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Fios de sutura: trançado ou monofilamentar? (caiu 1x SES-PE)",
+      "categorias": {
+        "A": "Trançado",
+        "B": "Monofilamentar"
+      },
+      "itens": [
+        {
+          "texto": "Seda",
+          "cat": "A",
+          "dica": "Trançado.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Poliéster",
+          "cat": "A",
+          "dica": "Trançado.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Poliglactina",
+          "cat": "A",
+          "dica": "Trançado.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Ácido poliglicólico",
+          "cat": "A",
+          "dica": "Trançado.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Náilon",
+          "cat": "B",
+          "dica": "Monofilamentar.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Polipropileno",
+          "cat": "B",
+          "dica": "Monofilamentar.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Polidioxanona",
+          "cat": "B",
+          "dica": "Monofilamentar.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Caprolactona",
+          "cat": "B",
+          "dica": "Monofilamentar.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Catgut",
+          "cat": "B",
+          "dica": "Torcido e polido: comporta-se como monofilamentar (2022 Q33).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como se comporta o catgut (SES-PE 2022 Q33)?",
+          "opcoes": [
+            "Como monofilamentar, por ser torcido e polido",
+            "Trançado",
+            "Como fio metálico",
+            "Como grampo"
+          ],
+          "correta": 0,
+          "explicacao": "Não é trançado.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Qual a vantagem e a desvantagem dos fios trançados?",
+          "opcoes": [
+            "Nó frouxo; não abrigam bactérias",
+            "Segurança no nó; abrigam bactérias",
+            "Não absorvem; são caros",
+            "Elásticos; quebram"
+          ],
+          "correta": 1,
+          "explicacao": "Monofilamentares: náilon, polipropileno, polidioxanona e caprolactona.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Cirurgia robótica e minimamente invasiva: vantagem ou desvantagem? (caíram 2022 Q27 e 2024 Q33)",
+      "categorias": {
+        "A": "Vantagem",
+        "B": "Desvantagem ou limitação",
+        "C": "Sem diferença para a aberta"
+      },
+      "itens": [
+        {
+          "texto": "Robótica: ergonomia do cirurgião",
+          "cat": "A",
+          "dica": "Vantagem.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Robótica: visão tridimensional",
+          "cat": "A",
+          "dica": "Vantagem.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Robótica: instrumentos com punho articulado",
+          "cat": "A",
+          "dica": "Vantagem.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Robótica: filtro de tremor e escalonamento do movimento",
+          "cat": "A",
+          "dica": "Vantagem.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Robótica: ausência de feedback háptico",
+          "cat": "B",
+          "dica": "Limitação clássica: compensa pela visão (2022 Q27).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Mínima invasão: menos hérnia incisional",
+          "cat": "A",
+          "dica": "Vem da incisão pequena.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Mínima invasão: menor infecção da ferida e alta precoce",
+          "cat": "A",
+          "dica": "Vantagens (2024 Q33).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Mínima invasão: tempo operatório maior",
+          "cat": "B",
+          "dica": "Desvantagem.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Mínima invasão: custo do material e curva de aprendizado longa",
+          "cat": "B",
+          "dica": "Desvantagens.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Mínima invasão: resultado oncológico",
+          "cat": "C",
+          "dica": "É igual.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a limitação clássica da cirurgia robótica (SES-PE 2022 Q27)?",
+          "opcoes": [
+            "Visão 2D",
+            "Tremor amplificado",
+            "Ausência de feedback háptico",
+            "Pior ergonomia"
+          ],
+          "correta": 2,
+          "explicacao": "O cirurgião não sente o tecido.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Qual destas é vantagem da cirurgia minimamente invasiva (SES-PE 2024 Q33)?",
+          "opcoes": [
+            "Tempo operatório menor",
+            "Melhor resultado oncológico",
+            "Custo menor",
+            "Menos hérnia incisional"
+          ],
+          "correta": 3,
+          "explicacao": "Menos dor, menor infecção de ferida, alta precoce.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "pergunta": "De onde vem sobretudo a infecção de sítio cirúrgico?",
+          "opcoes": [
+            "Da flora da própria pele",
+            "Do ar da sala",
+            "Do instrumental",
+            "Da equipe"
+          ],
+          "correta": 0,
+          "explicacao": "Sprint, 2024 Q33.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Pós-operatório: qual o diagnóstico? (caíram 2022 Q26, 2023 Q29 e 2023.2 Q21)",
+      "categorias": {
+        "A": "Delirium pós-operatório",
+        "B": "Abscesso intra-abdominal",
+        "C": "Hemodiluição",
+        "D": "Acidose metabólica transitória"
+      },
+      "itens": [
+        {
+          "texto": "Idoso operado quieto, sonolento e lentificado",
+          "cat": "A",
+          "dica": "Forma hipoativa: a mais frequente e subdiagnosticada.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Maior risco em quem já tem déficit cognitivo",
+          "cat": "A",
+          "dica": "Delirium.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Obriga a procurar infecção, dor, hipóxia, distúrbio eletrolítico ou fármaco",
+          "cat": "A",
+          "dica": "Delirium (2023.2 Q21).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Febre do fim da primeira semana em diante, após cirurgia em campo contaminado",
+          "cat": "B",
+          "dica": "Investigar com TC com contraste (2022 Q26).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Febre oligossintomática após operação de Hartmann",
+          "cat": "B",
+          "dica": "Não há anastomose: deiscência era distrator.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Hb caindo após gastrectomia, paciente corado, diurese e lactato normais",
+          "cat": "C",
+          "dica": "Pela reposição e retorno do terceiro espaço (2023 Q29).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Acompanhar a curva, sem transfundir por número isolado",
+          "cat": "C",
+          "dica": "Hemodiluição.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Compensada, no pós-operatório imediato, por hipoperfusão transitória",
+          "cat": "D",
+          "dica": "Acidose metabólica.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "texto": "Normaliza com a reanimação, sem bicarbonato",
+          "cat": "D",
+          "dica": "Acidose metabólica transitória.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a forma mais frequente de delirium no idoso operado (SES-PE 2023.2 Q21)?",
+          "opcoes": [
+            "Hiperativa",
+            "Hipoativa",
+            "Mista",
+            "Agitada com alucinação"
+          ],
+          "correta": 1,
+          "explicacao": "Quieta, sonolenta e por isso subdiagnosticada.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "pergunta": "Febre no 8º dia após Hartmann por diverticulite. Principal hipótese (SES-PE 2022 Q26)?",
+          "opcoes": [
+            "Deiscência de anastomose",
+            "Atelectasia",
+            "Abscesso intra-abdominal",
+            "Flebite"
+          ],
+          "correta": 2,
+          "explicacao": "Não há anastomose no Hartmann. Investigar com TC com contraste.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "Após gastrectomia total, Hb caindo com paciente corado, diurese e lactato normais. Conduta (SES-PE 2023 Q29)?",
+          "opcoes": [
+            "Transfundir",
+            "Bicarbonato",
+            "Reoperar",
+            "Acompanhar a curva"
+          ],
+          "correta": 3,
+          "explicacao": "Hemodiluição.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        },
+        {
+          "pergunta": "O que o juramento hipocrático proíbe na passagem sobre cirurgia (SES-PE 2022 Q22)?",
+          "opcoes": [
+            "A talha (retirada de cálculo vesical por incisão perineal)",
+            "A amputação",
+            "A sangria",
+            "A sutura"
+          ],
+          "correta": 0,
+          "explicacao": "Leitura moderna: princípio da competência, não executar o que não se domina.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 2 (rodapé 29)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Anticoagulação em ponte: quando? (caiu 1x SES-PE)",
+      "categorias": {
+        "A": "5 dias antes",
+        "B": "3 dias antes",
+        "C": "12 horas antes",
+        "D": "No pós-operatório"
+      },
+      "itens": [
+        {
+          "texto": "Suspender a varfarina",
+          "cat": "A",
+          "dica": "Ponte (2026 Q30).",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Iniciar a heparina de baixo peso molecular",
+          "cat": "B",
+          "dica": "Ponte.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Suspender a heparina de baixo peso molecular",
+          "cat": "C",
+          "dica": "Ponte.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Retomar a varfarina",
+          "cat": "D",
+          "dica": "Até o INR terapêutico.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "texto": "Retomar a heparina de baixo peso molecular",
+          "cat": "D",
+          "dica": "Junto com a varfarina, até o INR terapêutico.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quando o enunciado fixa a ponte, quantos dias antes se suspende a varfarina (SES-PE 2026 Q30)?",
+          "opcoes": [
+            "1 dia",
+            "3 dias",
+            "5 dias",
+            "10 dias"
+          ],
+          "correta": 2,
+          "explicacao": "HBPM 3 dias antes, suspensa 12 h antes; as duas retomadas no pós.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "pergunta": "Pelo estudo BRIDGE, na FA sem risco tromboembólico muito alto, a ponte:",
+          "opcoes": [
+            "É obrigatória",
+            "Tende a ser dispensada",
+            "Usa heparina não fracionada",
+            "Dura 30 dias"
+          ],
+          "correta": 1,
+          "explicacao": "BRIDGE.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        },
+        {
+          "pergunta": "Paciente em uso de semaglutida com colecistite aguda (SES-PE 2025 Q22). Conduta?",
+          "opcoes": [
+            "Adiar 1 semana",
+            "Jejum de 24 h",
+            "Operar tratando como estômago cheio, em sequência rápida",
+            "Suspender e aguardar"
+          ],
+          "correta": 2,
+          "explicacao": "Na eletiva, programa-se a suspensão. Também está no tema Princípios da Anestesia.",
+          "fonte": "PDF 'Sprint Ultradirecionado SES-PE' (pasta Princípios da Anestesia) · pág. 3 (rodapé 30)"
+        }
+      ]
+    }
+  ]
+}

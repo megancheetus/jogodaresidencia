@@ -1,5 +1,59 @@
 [
   {
+    "data": "2026-12-11",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Perioperatório e REMIT (Parte 2)",
+    "texto": "15 blocos: ASA, índice de Lee e METs, triagem nutricional, medicações no pré-operatório (anticoagulantes, antidiabéticos, corticoide), antibioticoprofilaxia, exames pré-operatórios, cirurgia segura, ACERTO e jejum, febre pós-operatória, infecção de sítio cirúrgico, deiscência e fístulas. 1 questão de imagem."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Perioperatório",
+    "texto": "11 blocos com o que mais cai de perioperatório na SES-PE: resposta metabólica ao trauma (hormônios, substratos, SIRS e CARS), terapia nutricional e obstrução pilórica, compartimentos de água, ERAS e ACERTO, fios de sutura, cirurgia robótica e minimamente invasiva, diagnósticos do pós-operatório e anticoagulação em ponte."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Princípios da Anestesia",
+    "texto": "12 blocos: avaliação da via aérea (Mallampati, LEMON, Cormack-Lehane), ASA, dispositivos e sniffing, hipnóticos, cetamina, opioides, bloqueadores neuromusculares, cefaleia pós-raqui e hipertermia maligna, baricidade e anestésicos locais, GLP-1, história da anestesia e checklist de cirurgia segura. 9 questões de imagem para identificar a classe de Mallampati e o grau de Cormack-Lehane."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Abdome Agudo (Parte 2)",
+    "texto": "17 blocos: doença diverticular e diverticulite (exames, Hinchey original e modificada, tratamento e ostomias), pancreatite aguda (etiologia, Cullen e Grey-Turner, exames, Atlanta, Balthazar, Ranson, step-up e coleções) e pancreatite crônica com as cirurgias (Puestow, Frey, Berger, Whipple, TPIAT). 14 questões de imagem."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Abdome Agudo (Parte 1)",
+    "texto": "21 blocos: tipos de dor e subtipos, causas que imitam abdome agudo (hiperparatireoidismo), laboratório e imagem, sinais radiológicos de pneumoperitônio e obstrução, bridas, Ogilvie, síndrome compartimental, apendicite (sinais, Alvarado x AIR, imagem e conduta pelo Jerusalem 2025), isquemia mesentérica e colite isquêmica. 13 questões de imagem no modo Identifique na imagem."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Neoplasias GI (Parte 2) e modo Identifique na imagem",
+    "texto": "20 blocos: câncer colorretal (rastreio, MSI e Lynch, TNM, colectomias, reto, metástase hepática), canal anal, TNE e síndrome carcinoide, delgado e apêndice, tumores hepáticos benignos e hepatocarcinoma. Estreia o modo Identifique na imagem e a Sessão iconográfica, com 17 questões sobre TCs e esquemas cirúrgicos (clique na figura para ampliar)."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "pediatria",
+    "titulo": "Novo tema: Atualizações em Pediatria 2026",
+    "texto": "14 blocos: calendário PNI 2026 (pneumocócica 20V, meningocócicas, VIP), pólio, sarampo e dose zero, vacinas da dengue, prevenção do VSR (clesrovimab), asma pelo GINA 2026 (diagnóstico, manutenção por idade, controle, gravidade da crise, PRAM e manejo) e reanimação neonatal 2026."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "pediatria",
+    "titulo": "Novo tema: Infecções das Vias Aéreas Inferiores e COVID",
+    "texto": "18 blocos: bronquiolite (tratamento, internação, exames e prevenção do VSR), COVID-19 (SRAG, classificação, intubação), SIM-P, pneumonia (OMS, internação, agentes, antibiótico, pneumonia que não melhora e derrame), pneumonia atípica e afebril e coqueluche. Com quiz em cada bloco."
+  },
+  {
+    "data": "2026-12-11",
+    "area": "pediatria",
+    "titulo": "Novo tema: Infecções das Vias Aéreas Superiores e Médias",
+    "texto": "16 blocos: divisão anatômica, resfriado x gripe, oseltamivir, grupos da influenza, rinossinusite e suas complicações, rinite alérgica, otite média aguda, faringoamigdalite (Centor), abscessos peritonsilar e retrofaríngeo, faringites específicas e síndrome do crupe. Neste tema o quiz de cada bloco voltou."
+  },
+  {
     "data": "2026-12-09",
     "titulo": "Nova página: Correção de simulados",
     "texto": "Card novo na tela inicial (tecla S) com as questões que você errou em cada simulado, separadas por grande área. Primeiro: Simulado Autoral SES-PE Novembro, 28 questões em 41 blocos. Cirurgia: Goldman, dumping, trauma de bexiga, DRGE refratária, hematúria, hemorroida e estenose do sleeve. GO: TPP, ameaça de aborto, rastreio de pré-eclâmpsia, CIUR (ISUOG e Barcelona), Robson, corrimentos, úlceras genitais, infertilidade, adenomiose e endometriose. Pediatria: bradicardia (PALS), teste do coraçãozinho, epiglotite e vacinas aos 12 meses. Saúde Coletiva: odds ratio, morte materna, Era Vargas e atributos da APS."

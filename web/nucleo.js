@@ -141,6 +141,8 @@ export function estrelas(pct, extra = "") {
 
 /** Identificador fixo de um item ou pergunta (igual ao do jogo de terminal). */
 export function idObj(obj) {
+  // questões de imagem repetem o enunciado ("Qual o diagnóstico?"): a imagem entra no id
+  if (obj._tipo === "imagem") return `${obj._bloco}|i|${obj.imagem}|${obj.pergunta}`;
   if ("pergunta" in obj) return `${obj._bloco}|q|${obj.pergunta}`;
   if ("palavra" in obj) return `${obj._bloco}|f|${obj.palavra}`;
   return `${obj._bloco}|c|${obj.texto}`;
@@ -177,7 +179,7 @@ export function avisoLista(status, obj) {
 export function pendentes(blocos) {
   const err = erros();
   return blocos.flatMap((b) =>
-    [...b.itens, ...b.quiz, ...(b.forca || [])].filter((o) => idObj(o) in err).map((obj) => ({ bloco: b, obj })));
+    [...b.itens, ...b.quiz, ...(b.forca || []), ...(b.imagens || [])].filter((o) => idObj(o) in err).map((obj) => ({ bloco: b, obj })));
 }
 
 // ------------------------------------------------------------ peças de jogo
@@ -216,7 +218,7 @@ export async function perguntarItem(main, cats, item) {
  */
 export async function perguntarQuiz(main, q) {
   main.append(h("div", { class: "cartao-item pergunta" }, q.pergunta));
-  if (q.imagem) main.append(h("img", { class: "quiz-imagem", src: `../${q.imagem}`, alt: "Figura da questão" }));
+  if (q.imagem) main.append(figura(q.imagem));
   const ordem = q.opcoes.map((_, i) => i);
   if (!q.manter_ordem) embaralhar(ordem);
   const letras = "ABCDEF";
@@ -227,6 +229,33 @@ export async function perguntarQuiz(main, q) {
   marcar(botoes, ordem, resp, q.correta);
   const pos = ordem.indexOf(q.correta);
   return { ok: resp === q.correta, certa: `${letras[pos]}) ${q.opcoes[q.correta]}` };
+}
+
+/** Imagem de questão: um clique (ou Enter no botão) abre em tela cheia. */
+export function figura(caminho, alt = "Figura da questão") {
+  const img = h("img", { class: "quiz-imagem", src: `../${caminho}`, alt, loading: "lazy" });
+  return h("button", {
+    class: "figura", type: "button", title: "Clique para ampliar",
+    onclick: (e) => { e.preventDefault(); ampliar(caminho, alt); },
+  }, img, h("span", { class: "figura-zoom" }, icone("lupa"), "Ampliar"));
+}
+
+/** Imagem em tela cheia; fecha com clique ou Esc sem sair do jogo. */
+function ampliar(caminho, alt) {
+  const fechar = () => {
+    document.removeEventListener("keydown", tecla, true);
+    caixa.remove();
+  };
+  const tecla = (e) => {
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if (e.key === "Escape" || e.key === "Enter" || e.key === " ") fechar();
+  };
+  const caixa = h("div", { class: "figura-cheia", role: "dialog", "aria-label": "Imagem ampliada", onclick: fechar },
+    h("img", { src: `../${caminho}`, alt }),
+    h("p", {}, "Clique ou aperte Esc para fechar"));
+  document.addEventListener("keydown", tecla, true);
+  document.body.append(caixa);
 }
 
 function marcar(botoes, valores, resp, certa) {

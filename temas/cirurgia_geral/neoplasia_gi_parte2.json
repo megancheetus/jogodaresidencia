@@ -1,0 +1,2604 @@
+{
+  "titulo": "Neoplasias GI (Parte 2) - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Câncer colorretal: fatores de risco x proteção",
+      "categorias": {
+        "A": "Fator de risco",
+        "B": "Fator protetor"
+      },
+      "itens": [
+        {
+          "texto": "Dieta rica em carne vermelha e ultraprocessados",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Obesidade",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Tabagismo e etilismo",
+          "cat": "A",
+          "dica": "Fatores de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Diabetes",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Doença inflamatória intestinal",
+          "cat": "A",
+          "dica": "Fator de risco (não modificável no PCDT 2026).",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Sexo masculino",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "História prévia de pólipos ou de câncer colorretal",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Síndromes genéticas, como a de Lynch",
+          "cat": "A",
+          "dica": "Fator não modificável.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Dieta rica em fibras, frutas e vegetais",
+          "cat": "B",
+          "dica": "Fator protetor.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Atividade física",
+          "cat": "B",
+          "dica": "Fator protetor.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Controle do peso",
+          "cat": "B",
+          "dica": "Fator protetor.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Menor consumo de ultraprocessados",
+          "cat": "B",
+          "dica": "Fator protetor.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o principal subtipo histológico do câncer colorretal?",
+          "opcoes": [
+            "Adenocarcinoma",
+            "Carcinoma espinocelular",
+            "Linfoma",
+            "Tumor neuroendócrino"
+          ],
+          "correta": 0,
+          "explicacao": "O adenocarcinoma é o principal subtipo; a forma esporádica é a mais comum, típica entre 60 e 80 anos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Quais os principais sítios de metástase do câncer colorretal?",
+          "opcoes": [
+            "Osso e cérebro",
+            "Fígado e pulmão",
+            "Adrenal e rim",
+            "Peritônio e ovário"
+          ],
+          "correta": 1,
+          "explicacao": "Os principais sítios metastáticos são fígado e pulmão.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a sequência mais habitual da carcinogênese colorretal?",
+          "opcoes": [
+            "Pólipo hiperplásico → adenocarcinoma",
+            "Hamartoma → carcinoma",
+            "Pólipo adenomatoso → adenocarcinoma, com crescimento lento",
+            "Displasia → linfoma"
+          ],
+          "correta": 2,
+          "explicacao": "Pólipos adenomatosos → adenocarcinoma, com crescimento lento.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Qual pólipo é mais propenso à malignização?",
+          "opcoes": [
+            "Inflamatório",
+            "Tubular pequeno",
+            "Hiperplásico",
+            "Viloso, grande (> 2-2,5 cm) e com displasia de alto grau"
+          ],
+          "correta": 3,
+          "explicacao": "Em ordem decrescente: viloso (o \"vilão\"), grande (> 2-2,5 cm) e displasia de alto grau.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1 e 7"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Rastreio do câncer colorretal (caiu na SES-PE 2025 Q37)",
+      "categorias": {
+        "A": "1 vez por ano",
+        "B": "A cada 5 anos",
+        "C": "A cada 10 anos",
+        "D": "A cada 2 anos (diretriz brasileira 2026)",
+        "E": "Colonoscopia a partir dos 40 anos ou 10 anos antes do familiar"
+      },
+      "itens": [
+        {
+          "texto": "Pesquisa de sangue oculto nas fezes (opções do resumo)",
+          "cat": "A",
+          "dica": "Resumo: sangue oculto 1/1 ano. A diretriz brasileira de 2026 usa o FIT a cada 2 anos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Enema baritado de duplo contraste",
+          "cat": "B",
+          "dica": "5/5 anos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Sigmoidoscopia flexível",
+          "cat": "B",
+          "dica": "5/5 anos; não estuda o cólon direito.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Colonoscopia virtual",
+          "cat": "B",
+          "dica": "5/5 anos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Colonoscopia na população de risco habitual (opções do resumo)",
+          "cat": "C",
+          "dica": "10/10 anos: o padrão-ouro e o mais indicado.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "FIT dos 50 aos 75 anos, pela Portaria Conjunta nº 104/2026",
+          "cat": "D",
+          "dica": "Colonoscopia após FIT positivo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "texto": "Após colonoscopia completa e normal, na diretriz de 2026",
+          "cat": "D",
+          "dica": "Volta ao FIT bienal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "texto": "Parente de primeiro grau com câncer colorretal",
+          "cat": "E",
+          "dica": "Risco aumentado: 40 anos ou 10 anos antes do diagnóstico do familiar, o que vier primeiro.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "texto": "Homem de 40 anos cuja mãe teve câncer colorretal aos 67 (SES-PE 2025 Q37)",
+          "cat": "E",
+          "dica": "Vale os 40: rastreia agora, com colonoscopia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Pelas Diretrizes Brasileiras de Rastreamento de 2026, como se rastreia a população de risco habitual?",
+          "opcoes": [
+            "FIT a cada 2 anos, dos 50 aos 75 anos, com colonoscopia se positivo",
+            "Colonoscopia a cada 10 anos dos 45 aos 75",
+            "Sangue oculto anual a partir dos 40",
+            "Colonoscopia virtual a cada 5 anos"
+          ],
+          "correta": 0,
+          "explicacao": "Portaria Conjunta SAES/SCTIE nº 104/2026: FIT dos 50 aos 75, a cada 2 anos; colonoscopia após FIT positivo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "pergunta": "Qual o padrão-ouro do rastreio do câncer colorretal?",
+          "opcoes": [
+            "Sangue oculto nas fezes",
+            "Colonoscopia",
+            "Enema baritado",
+            "CEA"
+          ],
+          "correta": 1,
+          "explicacao": "Primeiro exame: sangue oculto; padrão-ouro: colonoscopia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Entre os testes fecais, qual é mais específico e sensível?",
+          "opcoes": [
+            "Guáiaco",
+            "Coprocultura",
+            "FIT (teste imunológico fecal)",
+            "Parasitológico"
+          ],
+          "correta": 2,
+          "explicacao": "Guáiaco: mais difundido, com mais limitações. FIT: mais específico e mais sensível.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a limitação da sigmoidoscopia flexível?",
+          "opcoes": [
+            "Exige sedação profunda",
+            "Usa radiação",
+            "Não permite biópsia",
+            "Não estuda o cólon direito"
+          ],
+          "correta": 3,
+          "explicacao": "A sigmoidoscopia não estuda o cólon direito.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "O CEA serve para quê no câncer colorretal?",
+          "opcoes": [
+            "Prognóstico e seguimento",
+            "Diagnóstico inicial",
+            "Rastreio",
+            "Indicar colonoscopia"
+          ],
+          "correta": 0,
+          "explicacao": "CEA não serve para rastreio nem diagnóstico inicial; serve para prognóstico e seguimento.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer colorretal: apresentação por topografia",
+      "categorias": {
+        "A": "Cólon direito",
+        "B": "Cólon esquerdo",
+        "C": "Reto"
+      },
+      "itens": [
+        {
+          "texto": "Sangramento e anemia",
+          "cat": "A",
+          "dica": "Cólon direito: sangramento e anemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Obstrução",
+          "cat": "B",
+          "dica": "Cólon esquerdo: obstrução e diarreia paradoxal.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Diarreia paradoxal",
+          "cat": "B",
+          "dica": "Cólon esquerdo.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Hematoquezia, tenesmo e muco",
+          "cat": "C",
+          "dica": "Reto.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Tumor MSI-H (dMMR), grande e mucinoso",
+          "cat": "A",
+          "dica": "MSI-H predomina no cólon direito.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Câncer da síndrome de Lynch, jovem e com poucos pólipos",
+          "cat": "A",
+          "dica": "Lynch: jovem, direito, poucos pólipos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Radioterapia entra no tratamento neoadjuvante",
+          "cat": "C",
+          "dica": "No reto a lógica muda: radioterapia entra. O sigmoide é móvel e cercado de delgado.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Avaliação do T e do N por USG endorretal ou RNM de pelve",
+          "cat": "C",
+          "dica": "Estadiamento local do reto.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como se faz o diagnóstico do câncer colorretal?",
+          "opcoes": [
+            "CEA elevado",
+            "Colonoscopia completa com biópsia, além de anamnese e toque retal",
+            "TC de abdome",
+            "Sangue oculto positivo"
+          ],
+          "correta": 1,
+          "explicacao": "Anamnese, exame físico com toque retal e colonoscopia completa com biópsia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Por que a colonoscopia deve ser completa no diagnóstico?",
+          "opcoes": [
+            "Para estadiar o N",
+            "Para medir o CEA",
+            "Para afastar lesões sincrônicas (3%)",
+            "Para fazer a tatuagem do tumor apenas"
+          ],
+          "correta": 2,
+          "explicacao": "Colonoscopia obrigatória, para afastar lesões sincrônicas (3%).",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Qual exame faz o estadiamento à distância?",
+          "opcoes": [
+            "PET-CT em todos",
+            "RNM de crânio",
+            "Cintilografia óssea",
+            "TC de abdome e tórax"
+          ],
+          "correta": 3,
+          "explicacao": "Estadiamento: TC de abdome + tórax; no reto, USG endorretal e/ou RNM de pelve (T e N).",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Por que a radioterapia neoadjuvante não se usa no sigmoide (SES-PE 2022 Q32)?",
+          "opcoes": [
+            "O sigmoide é móvel e cercado de delgado, que tolera mal a radiação",
+            "O sigmoide é radiorresistente",
+            "Porque o sigmoide não dá metástase",
+            "Porque é retroperitoneal"
+          ],
+          "correta": 0,
+          "explicacao": "Radioterapia neoadjuvante é do reto, fixo na pelve.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Instabilidade de microssatélites (MSI-H) x instabilidade cromossômica (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "MSI-H (dMMR)",
+        "B": "Instabilidade cromossômica"
+      },
+      "itens": [
+        {
+          "texto": "Minoria dos casos",
+          "cat": "A",
+          "dica": "MSI-H é a minoria.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Maioria dos casos",
+          "cat": "B",
+          "dica": "A via clássica é a da maioria.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Cólon direito",
+          "cat": "A",
+          "dica": "MSI-H.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Cólon esquerdo e reto",
+          "cat": "B",
+          "dica": "Via clássica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Genes MLH1, MSH2, MSH6, PMS2 e BRAF",
+          "cat": "A",
+          "dica": "Genes de reparo de pareamento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Genes APC, KRAS e TP53",
+          "cat": "B",
+          "dica": "Via clássica, sequência adenoma-carcinoma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Tumor grande, mal diferenciado e mucinoso",
+          "cat": "A",
+          "dica": "MSI-H.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Histologia glandular clássica",
+          "cat": "B",
+          "dica": "Via clássica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Infiltrado linfocitário intenso",
+          "cat": "A",
+          "dica": "Muitos neoantígenos atraem linfócitos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30) e 2"
+        },
+        {
+          "texto": "Metastatiza menos",
+          "cat": "A",
+          "dica": "O paradoxo: grande e mal diferenciado, mas o sistema imune contém o tumor.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Alta resposta à imunoterapia",
+          "cat": "A",
+          "dica": "Inibidores de checkpoint.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Associada à polipose adenomatosa familiar",
+          "cat": "B",
+          "dica": "PAF: gene APC.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Resposta ruim à fluoropirimidina isolada",
+          "cat": "A",
+          "dica": "Melhor prognóstico, menor benefício da fluoropirimidina isolada.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que o tumor MSI-H tem tanto infiltrado linfocitário?",
+          "opcoes": [
+            "Por infecção associada",
+            "O acúmulo de mutações gera neoantígenos",
+            "Por necrose tumoral",
+            "Por ser hereditário sempre"
+          ],
+          "correta": 1,
+          "explicacao": "Sem reparo de pareamento, erros se acumulam nos microssatélites, gerando neoantígenos e intensa infiltração linfocitária.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "pergunta": "Qual a perda de proteínas esperada em conjunto no tumor dMMR?",
+          "opcoes": [
+            "MSH2 e TP53",
+            "APC e KRAS",
+            "MLH1 e PMS2",
+            "BRAF e KRAS"
+          ],
+          "correta": 2,
+          "explicacao": "MLH1 e PMS2 funcionam em par.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "pergunta": "No estágio II MSI-H, qual a conduta preferencial após a cirurgia pelo PCDT 2026?",
+          "opcoes": [
+            "5-FU isolado",
+            "Radioterapia",
+            "FOLFIRI",
+            "Observação clínica"
+          ],
+          "correta": 3,
+          "explicacao": "Observação clínica, evitando 5-FU isolado; oxaliplatina pode ser necessária se houver indicação de QT.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "pergunta": "Na SES-PE 2023.2 Q24, qual característica era a exceção do retrato MSI?",
+          "opcoes": [
+            "Associação com tumores biliares",
+            "Infiltrado linfocitário",
+            "Cólon direito",
+            "Alta resposta à imunoterapia"
+          ],
+          "correta": 0,
+          "explicacao": "As vias biliares não fazem parte do núcleo do espectro.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "pergunta": "Todo tumor dMMR exige o quê?",
+          "opcoes": [
+            "Colectomia total",
+            "Investigação de síndrome de Lynch",
+            "Radioterapia",
+            "PET-CT"
+          ],
+          "correta": 1,
+          "explicacao": "Todo tumor dMMR exige investigação de Lynch; a resposta muda o rastreio da família.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Lynch I x Lynch II x polipose adenomatosa familiar (Lynch caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Lynch I",
+        "B": "Lynch II",
+        "C": "Polipose adenomatosa familiar"
+      },
+      "itens": [
+        {
+          "texto": "Câncer colorretal jovem no cólon direito, poucos pólipos, sem tumor extracolônico",
+          "cat": "A",
+          "dica": "Lynch I se limita ao cólon.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Câncer de endométrio na família",
+          "cat": "B",
+          "dica": "O tumor extracolônico de Lynch que mais cai.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Câncer de pelve renal ou ureter na família",
+          "cat": "B",
+          "dica": "Trato urinário alto.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Ovário, estômago e intestino delgado",
+          "cat": "B",
+          "dica": "Lynch II.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Mãe com câncer de endométrio e tia com câncer de pelve renal (SES-PE 2023 Q32)",
+          "cat": "B",
+          "dica": "Amsterdam II aceita tumores extracolônicos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Mais de 100 pólipos",
+          "cat": "C",
+          "dica": "Cólon atapetado de adenomas.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Gene APC",
+          "cat": "C",
+          "dica": "PAF.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        },
+        {
+          "texto": "Risco quase 100% de neoplasia ao longo da vida",
+          "cat": "C",
+          "dica": "PAF.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Pólipos só no cólon: colectomia total",
+          "cat": "C",
+          "dica": "Com cólon e reto: proctocolectomia total.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quantos parentes com neoplasia associada ao HNPCC exigem os critérios de Amsterdam II?",
+          "opcoes": [
+            "Dois ou mais",
+            "Quatro ou mais",
+            "Três ou mais",
+            "Um, se jovem"
+          ],
+          "correta": 2,
+          "explicacao": "Três ou mais parentes, um deles de primeiro grau dos outros dois; duas ou mais gerações; um ou mais com diagnóstico < 50 anos; PAF excluída; tumores confirmados histologicamente.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Na síndrome de Lynch, qual idade de diagnóstico entra nos critérios de Amsterdam II?",
+          "opcoes": [
+            "< 40 anos",
+            "Qualquer idade",
+            "< 60 anos",
+            "< 50 anos"
+          ],
+          "correta": 3,
+          "explicacao": "Pelo menos um indivíduo diagnosticado antes dos 50 anos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Quais genes estão alterados na síndrome de Lynch?",
+          "opcoes": [
+            "MLH1, MSH2, MSH6, PMS2 e EPCAM",
+            "APC e MUTYH",
+            "BRCA1 e BRCA2",
+            "STK11"
+          ],
+          "correta": 0,
+          "explicacao": "Componente genético: MLH1, MSH2, MSH6, PMS2 e EPCAM.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Confirmada a Lynch, quando se discute a histerectomia com salpingo-ooforectomia redutora de risco?",
+          "opcoes": [
+            "Logo no diagnóstico",
+            "Depois da prole constituída",
+            "Só após câncer de endométrio",
+            "Nunca"
+          ],
+          "correta": 1,
+          "explicacao": "Familiares entram em colonoscopia periódica e vigilância ginecológica; a cirurgia redutora é discutida depois da prole constituída.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 2 (rodapé 31)"
+        }
+      ]
+    },
+    {
+      "titulo": "Pólipos e síndromes de polipose hamartomatosa",
+      "categorias": {
+        "A": "Peutz-Jeghers",
+        "B": "Cowden",
+        "C": "Polipose juvenil familiar",
+        "D": "Cronkhite-Canada"
+      },
+      "itens": [
+        {
+          "texto": "Manchas melanocíticas em pele e mucosas",
+          "cat": "A",
+          "dica": "Peutz-Jeghers.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Risco de câncer colorretal e de delgado, além de extraintestinais",
+          "cat": "A",
+          "dica": "Peutz-Jeghers.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Menor chance de malignização",
+          "cat": "B",
+          "dica": "Cowden.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Parece PAF e às vezes evolui com intussuscepção",
+          "cat": "C",
+          "dica": "Polipose juvenil familiar.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Síndrome não hereditária com hamartomas no TGI",
+          "cat": "D",
+          "dica": "Cronkhite-Canada.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Alopecia",
+          "cat": "D",
+          "dica": "Cronkhite-Canada.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Distrofia ungueal",
+          "cat": "D",
+          "dica": "Cronkhite-Canada.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Hiperpigmentação cutânea com pólipos, sem herança",
+          "cat": "D",
+          "dica": "Cronkhite-Canada.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual adenoma tem o pior prognóstico (o \"vilão\")?",
+          "opcoes": [
+            "Tubular",
+            "Tubuloviloso",
+            "Viloso",
+            "Serrilhado"
+          ],
+          "correta": 2,
+          "explicacao": "Adenomas: tubular, viloso (o pior) e tubuloviloso.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Qual destes NÃO é critério de ressecção endoscópica bem-sucedida de pólipo?",
+          "opcoes": [
+            "Margens livres",
+            "Ressecção completa",
+            "Tumor bem diferenciado",
+            "Invasão vascular presente"
+          ],
+          "correta": 3,
+          "explicacao": "Bem-sucedida: margens livres, ressecção completa, tumor bem diferenciado e ausência de invasão vascular.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Como é o pólipo serrilhado?",
+          "opcoes": [
+            "Tecido adenomatoso + hiperplásico",
+            "Hamartoma puro",
+            "Inflamatório",
+            "Lipoma"
+          ],
+          "correta": 0,
+          "explicacao": "Serrilhados: tecido adenomatoso + hiperplásico.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Quais pólipos são não neoplásicos?",
+          "opcoes": [
+            "Tubular e viloso",
+            "Hiperplásicos, inflamatórios e hamartomas",
+            "Serrilhados",
+            "Adenocarcinoma in situ"
+          ],
+          "correta": 1,
+          "explicacao": "Não neoplásicos: hiperplásicos, inflamatórios e hamartomas.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Estadiamento TNM: o T do câncer colorretal",
+      "categorias": {
+        "A": "T1",
+        "B": "T2",
+        "C": "T3",
+        "D": "T4a",
+        "E": "T4b"
+      },
+      "itens": [
+        {
+          "texto": "Tumor limitado à submucosa",
+          "cat": "A",
+          "dica": "T1.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Tumor limitado à muscular própria",
+          "cat": "B",
+          "dica": "T2.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Extensão à subserosa e gordura pericólica",
+          "cat": "C",
+          "dica": "T3.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Extensão à gordura perirretal",
+          "cat": "C",
+          "dica": "T3.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Invasão do peritônio visceral",
+          "cat": "D",
+          "dica": "T4a.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Invasão de outras estruturas ou órgãos adjacentes",
+          "cat": "E",
+          "dica": "T4b.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tumor de cólon que atravessa a serosa e invade a bexiga. Qual o T?",
+          "opcoes": [
+            "T3",
+            "T4a",
+            "T4b",
+            "T2"
+          ],
+          "correta": 2,
+          "explicacao": "T4: além da serosa; T4a peritônio visceral; T4b outras estruturas.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o estágio de um tumor com metástase confinada ao fígado, sem peritônio?",
+          "opcoes": [
+            "M1c, estágio IV",
+            "M1b, estágio III",
+            "M1a, estágio IV",
+            "M0"
+          ],
+          "correta": 2,
+          "explicacao": "M1a: um órgão sem peritônio; M1b: mais de um órgão; M1c: peritônio. Qualquer M1 é estágio IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Metástase em fígado e pulmão, sem peritônio. Qual o M?",
+          "opcoes": [
+            "M1a",
+            "M1b",
+            "M1c",
+            "M0"
+          ],
+          "correta": 1,
+          "explicacao": "M1b: metástases em mais de um órgão.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Implantes peritoneais. Qual o M?",
+          "opcoes": [
+            "M1a",
+            "M1b",
+            "M1c",
+            "N2b"
+          ],
+          "correta": 2,
+          "explicacao": "M1c: metástases para o peritônio, com ou sem órgãos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig07.jpg",
+          "pergunta": "Na figura da parede do cólon, como se classifica o tumor que passa da muscular própria e chega à subserosa e à gordura pericólica?",
+          "opcoes": [
+            "T2",
+            "T3",
+            "T4a",
+            "T1"
+          ],
+          "correta": 1,
+          "explicacao": "Mucosa e submucosa (T1), muscular própria (T2), subserosa/gordura pericólica (T3), além da serosa para órgão adjacente (T4).",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2",
+          "legenda": "Camadas da parede do cólon e o T"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig07.jpg",
+          "pergunta": "Na figura, até qual camada vai o tumor T1?",
+          "opcoes": [
+            "Mucosa apenas",
+            "Serosa",
+            "Muscular própria",
+            "Submucosa"
+          ],
+          "correta": 3,
+          "explicacao": "T1 é limitado à submucosa; Tis fica na mucosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2",
+          "legenda": "Camadas da parede do cólon e o T"
+        }
+      ]
+    },
+    {
+      "titulo": "Estadiamento TNM: o N do câncer colorretal",
+      "categorias": {
+        "A": "N1a",
+        "B": "N1b",
+        "C": "N1c",
+        "D": "N2a",
+        "E": "N2b"
+      },
+      "itens": [
+        {
+          "texto": "1 linfonodo regional acometido",
+          "cat": "A",
+          "dica": "N1a.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "2 linfonodos regionais acometidos",
+          "cat": "B",
+          "dica": "N1b: 2 ou 3.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "3 linfonodos regionais acometidos",
+          "cat": "B",
+          "dica": "N1b.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Depósito tumoral na subserosa ou mesentério, sem linfonodo acometido",
+          "cat": "C",
+          "dica": "N1c.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "4 linfonodos regionais acometidos",
+          "cat": "D",
+          "dica": "N2a: 4-6.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "6 linfonodos regionais acometidos",
+          "cat": "D",
+          "dica": "N2a.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "7 linfonodos regionais acometidos",
+          "cat": "E",
+          "dica": "N2b: 7 ou mais.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "10 linfonodos regionais acometidos",
+          "cat": "E",
+          "dica": "N2b.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o número mínimo de linfonodos na linfadenectomia do câncer de cólon?",
+          "opcoes": [
+            "6",
+            "10",
+            "12",
+            "20"
+          ],
+          "correta": 2,
+          "explicacao": "Linfadenectomia: mínimo 12 linfonodos; margem de 5-7 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Qual a margem recomendada na cirurgia do câncer de cólon?",
+          "opcoes": [
+            "5-7 cm",
+            "1-2 cm",
+            "10-12 cm",
+            "15 cm"
+          ],
+          "correta": 0,
+          "explicacao": "Margem: 5-7 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o estágio de qualquer T com N positivo e M0?",
+          "opcoes": [
+            "I",
+            "II",
+            "III",
+            "IV"
+          ],
+          "correta": 2,
+          "explicacao": "Estágio III: qualquer T, N positivo, M0.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Quem recebe quimioterapia adjuvante no câncer de cólon?",
+          "opcoes": [
+            "Estágio I",
+            "Estágio II (T3/T4) e estágio III",
+            "Só estágio IV",
+            "Todos"
+          ],
+          "correta": 1,
+          "explicacao": "QT adjuvante: estágio II (T3/T4) e estágio III; esquemas FOLFOX e CAPOX.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2 e 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Cirurgia do câncer de cólon e do apêndice: qual colectomia?",
+      "categorias": {
+        "A": "Hemicolectomia direita",
+        "B": "Transversectomia",
+        "C": "Hemicolectomia esquerda",
+        "D": "Sigmoidectomia"
+      },
+      "itens": [
+        {
+          "texto": "Tumor do cólon ascendente",
+          "cat": "A",
+          "dica": "Ascendente: hemicolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Ligadura da cólica direita e da ileocecocólica",
+          "cat": "A",
+          "dica": "Colectomia direita simples.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Tumor próximo ao ângulo hepático, ligando também a cólica média na origem",
+          "cat": "A",
+          "dica": "Colectomia direita ampliada.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Tumor do transverso",
+          "cat": "B",
+          "dica": "Transversectomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Ligadura da cólica média na origem e da parte distal da cólica esquerda",
+          "cat": "B",
+          "dica": "Colectomia de transverso.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Tumor do cólon descendente",
+          "cat": "C",
+          "dica": "Hemicolectomia esquerda.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Tumor próximo ao ângulo esplênico, podendo livrar a mesentérica inferior e ligar a cólica esquerda",
+          "cat": "C",
+          "dica": "Colectomia esquerda ampliada para flexura esplênica.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Tumor do sigmoide",
+          "cat": "D",
+          "dica": "Sigmoidectomia, com ligadura da mesentérica inferior na origem.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2 e 3"
+        },
+        {
+          "texto": "Adenocarcinoma do apêndice",
+          "cat": "A",
+          "dica": "Tratamento padrão: hemicolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "texto": "TNE do apêndice > 2 cm",
+          "cat": "A",
+          "dica": "Hemicolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A radioterapia faz parte do tratamento rotineiro do câncer de cólon?",
+          "opcoes": [
+            "Sim, sempre neoadjuvante",
+            "Sim, sempre adjuvante",
+            "Não",
+            "Só no ceco"
+          ],
+          "correta": 2,
+          "explicacao": "A radioterapia não faz parte do tratamento rotineiro do cólon; no reto, sim.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Quais esquemas de QT são os mais cobrados?",
+          "opcoes": [
+            "Nigro",
+            "ABVD e CHOP",
+            "Cisplatina e etoposídeo",
+            "FOLFOX e CAPOX"
+          ],
+          "correta": 3,
+          "explicacao": "Esquemas mais cobrados: FOLFOX e CAPOX; também FOLFIRI e terapias-alvo.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 e 6"
+        },
+        {
+          "pergunta": "Na colectomia esquerda simples, qual vaso é ligado?",
+          "opcoes": [
+            "Artéria mesentérica inferior",
+            "Artéria mesentérica superior",
+            "Artéria ileocólica",
+            "Artéria cólica média"
+          ],
+          "correta": 0,
+          "explicacao": "Colectomia esquerda: ligadura da a. mesentérica inferior.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig09.jpg",
+          "pergunta": "Observe a localização do tumor e os vasos ligados. Qual cirurgia está representada?",
+          "opcoes": [
+            "Colectomia direita simples",
+            "Colectomia direita ampliada",
+            "Transversectomia",
+            "Colectomia esquerda"
+          ],
+          "correta": 1,
+          "explicacao": "Tumor perto do ângulo hepático: margem maior e ligadura da cólica média na origem, além da cólica direita e ileocólica.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3",
+          "legenda": "Colectomia direita ampliada"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig10.jpg",
+          "pergunta": "Tumor no cólon ascendente. Qual cirurgia está representada?",
+          "opcoes": [
+            "Sigmoidectomia",
+            "Colectomia direita ampliada",
+            "Colectomia direita",
+            "Colectomia esquerda"
+          ],
+          "correta": 2,
+          "explicacao": "Colectomia direita: liga ileocólica, cólica direita e só o ramo direito da cólica média.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3",
+          "legenda": "Colectomia direita"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig11.jpg",
+          "pergunta": "Observe os vasos ligados. Qual cirurgia está representada?",
+          "opcoes": [
+            "Transversectomia",
+            "Retossigmoidectomia baixa",
+            "Colectomia direita",
+            "Colectomia esquerda"
+          ],
+          "correta": 3,
+          "explicacao": "Colectomia esquerda: ligadura da artéria e da veia mesentérica inferior.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3",
+          "legenda": "Colectomia esquerda"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig12.jpg",
+          "pergunta": "Tumor junto ao ângulo esplênico. Qual cirurgia está representada?",
+          "opcoes": [
+            "Colectomia esquerda para lesão na flexura esplênica (ampliada)",
+            "Colectomia direita ampliada",
+            "Transversectomia",
+            "Sigmoidectomia"
+          ],
+          "correta": 0,
+          "explicacao": "Pode livrar a mesentérica inferior e ligar a cólica esquerda e o primeiro ramo sigmoide.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3",
+          "legenda": "Colectomia esquerda ampliada para a flexura esplênica"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig13.jpg",
+          "pergunta": "Tumor no meio do transverso. Quais vasos a figura mostra ligados?",
+          "opcoes": [
+            "Ileocólica e cólica direita",
+            "Cólica média na origem e parte distal da cólica esquerda",
+            "Mesentérica inferior na origem",
+            "Retal superior"
+          ],
+          "correta": 1,
+          "explicacao": "Colectomia de transverso: cólica média na origem e a parte distal da cólica esquerda.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3",
+          "legenda": "Colectomia do transverso"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig08.jpg",
+          "pergunta": "Na colectomia direita, quais artérias do esquema são ligadas?",
+          "opcoes": [
+            "Cólica esquerda e sigmoides",
+            "Retal superior e média",
+            "Cólica direita e ileocólica",
+            "Mesentérica inferior"
+          ],
+          "correta": 2,
+          "explicacao": "Colectomia direita: ligadura da a. cólica direita e da ileocecocólica.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 2",
+          "legenda": "Vascularização do cólon e do reto"
+        }
+      ]
+    },
+    {
+      "titulo": "Reto: em que segmento está o tumor?",
+      "categorias": {
+        "A": "Canal anal (até 4 cm)",
+        "B": "Reto distal (4-8 cm)",
+        "C": "Reto médio (8-12 cm)",
+        "D": "Reto superior (12-15 cm)"
+      },
+      "itens": [
+        {
+          "texto": "Lesão a 3 cm da margem anal",
+          "cat": "A",
+          "dica": "Canal anal: até 4 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão a 2 cm da margem anal",
+          "cat": "A",
+          "dica": "Canal anal.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão a 5 cm da margem anal",
+          "cat": "B",
+          "dica": "Reto distal: 4-8 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão a 7 cm da margem anal",
+          "cat": "B",
+          "dica": "Reto distal.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão a 9 cm da margem anal",
+          "cat": "C",
+          "dica": "Reto médio: 8-12 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão a 11 cm da margem anal",
+          "cat": "C",
+          "dica": "Reto médio.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão a 13 cm da margem anal",
+          "cat": "D",
+          "dica": "Reto superior: 12-15 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão a 14 cm da margem anal",
+          "cat": "D",
+          "dica": "Reto superior.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na cirurgia do reto alto ou médio, quais as margens?",
+          "opcoes": [
+            "1 cm cada",
+            "Proximal 2 cm e distal 5 cm",
+            "10 cm cada",
+            "Proximal 5 cm e distal 2 cm"
+          ],
+          "correta": 3,
+          "explicacao": "Reto alto (12-15) / médio (8-12): margem proximal de 5 cm, distal de 2 cm, ressecção abdominal baixa.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "O que é o mesorreto?",
+          "opcoes": [
+            "Gordura que envolve o reto, com a vascularização e linfonodos",
+            "A serosa do reto",
+            "O músculo esfíncter",
+            "O peritônio pélvico"
+          ],
+          "correta": 0,
+          "explicacao": "Gordura que envolve o reto, com toda a vascularização e alguns linfonodos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "O que é downstaging?",
+          "opcoes": [
+            "Progressão do tumor",
+            "Regressão ou redução do tumor após neoadjuvância",
+            "Recidiva local",
+            "Metástase hepática"
+          ],
+          "correta": 1,
+          "explicacao": "Regressão do tumor, permitindo cirurgia menos agressiva.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Por que se tenta deixar margem distal menor no reto?",
+          "opcoes": [
+            "Para reduzir o tempo cirúrgico",
+            "Para evitar fístula",
+            "Para preservar ao máximo a função do esfíncter anal",
+            "Para não precisar de linfadenectomia"
+          ],
+          "correta": 2,
+          "explicacao": "Margem distal menor preserva ao máximo a função esfincteriana.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Câncer de reto: qual conduta? (amputação caiu na SES-PE 2023.2 Q29)",
+      "categorias": {
+        "A": "Excisão local transanal",
+        "B": "Ressecção abdominal baixa com excisão total do mesorreto",
+        "C": "Amputação abdominoperineal (Miles)",
+        "D": "QT + RT neoadjuvante (TNT)",
+        "E": "Watch and wait"
+      },
+      "itens": [
+        {
+          "texto": "T1 pequeno, bem diferenciado e sem invasão linfovascular",
+          "cat": "A",
+          "dica": "Excisão local transanal.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 e 5"
+        },
+        {
+          "texto": "Lesão polipoide pequena em paciente de baixo risco",
+          "cat": "A",
+          "dica": "Excisão local transanal.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Tumor de reto médio ou alto, preservando o esfíncter",
+          "cat": "B",
+          "dica": "RAB com excisão total do mesorreto.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 e 5 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "texto": "Tumor de reto baixo invadindo o esfíncter",
+          "cat": "C",
+          "dica": "Miles: colostomia definitiva.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "texto": "Função esfincteriana prévia ruim, mesmo com tumor longe do canal (SES-PE 2023.2 Q29)",
+          "cat": "C",
+          "dica": "A anastomose baixa deixaria o paciente incontinente.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "texto": "Tumor T3/T4 ou com linfonodo positivo",
+          "cat": "D",
+          "dica": "Neoadjuvância para reduzir a mutilação.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 e 5"
+        },
+        {
+          "texto": "Invasão do mesorreto",
+          "cat": "D",
+          "dica": "Indica neoadjuvância.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 e 5"
+        },
+        {
+          "texto": "Reto médio ou baixo com T3/T4",
+          "cat": "D",
+          "dica": "Neoadjuvância.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Resposta clínica completa após terapia neoadjuvante total",
+          "cat": "E",
+          "dica": "Casos selecionados.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que é a terapia neoadjuvante total (TNT)?",
+          "opcoes": [
+            "Cirurgia seguida de QT",
+            "Imunoterapia isolada",
+            "Só radioterapia",
+            "Quimio e rádio antes da cirurgia"
+          ],
+          "correta": 3,
+          "explicacao": "A TNT concentra quimio + rádio antes da cirurgia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Quem recebe QT + RT adjuvante no reto?",
+          "opcoes": [
+            "Quem tinha indicação de neoadjuvância e não fez",
+            "Todos",
+            "Só T1",
+            "Só quem fez neoadjuvância"
+          ],
+          "correta": 0,
+          "explicacao": "QT adjuvante: quem já fez QT + RT neoadjuvante. QT + RT: quem tinha indicação de neoadjuvância e não fez.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o padrão cirúrgico mantido pelo PCDT 2026 no reto?",
+          "opcoes": [
+            "Excisão local para todos",
+            "Excisão total do mesorreto",
+            "Colectomia total",
+            "Amputação para todos"
+          ],
+          "correta": 1,
+          "explicacao": "A excisão total do mesorreto continua padrão: RAB com preservação esfincteriana ou amputação quando há invasão do esfíncter.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 4 (rodapé 33)"
+        },
+        {
+          "pergunta": "Qual a consequência da amputação abdominoperineal?",
+          "opcoes": [
+            "Ileostomia temporária",
+            "Nenhum estoma",
+            "Colostomia definitiva",
+            "Anastomose coloanal"
+          ],
+          "correta": 2,
+          "explicacao": "AAP (Miles): colostomia definitiva, por toda a vida.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 3 e 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Câncer colorretal com metástase hepática: conduta (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "Ressecção com intenção curativa",
+        "B": "Quimioterapia sistêmica primeiro",
+        "C": "Abordar o primário primeiro",
+        "D": "Cuidado paliativo",
+        "E": "Não indicado (distrator)"
+      },
+      "itens": [
+        {
+          "texto": "Metástase ressecável no fígado ou pulmão, primário assintomático",
+          "cat": "A",
+          "dica": "Cirurgia do primário e da metástase, com QT perioperatória.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Doença que se tornou ressecável após a quimioterapia",
+          "cat": "A",
+          "dica": "Cirurgia em segundo tempo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Metástase potencialmente ressecável",
+          "cat": "B",
+          "dica": "QT de conversão e reavaliação periódica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Nódulos múltiplos e bilobares, primário assintomático, ECOG 0 (SES-PE 2026 Q33)",
+          "cat": "B",
+          "dica": "QT sistêmica primeiro; se regredir, metastasectomia e colectomia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Metástase não ressecável",
+          "cat": "B",
+          "dica": "QT sistêmica com terapia-alvo, para controle da doença.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Primário obstrutivo, sangrante ou perfurado",
+          "cat": "C",
+          "dica": "Inverte a ordem.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Paciente sem condição clínica",
+          "cat": "D",
+          "dica": "Cuidado paliativo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Biópsia da metástase com adenocarcinoma confirmado e lesão típica (SES-PE 2022 Q32)",
+          "cat": "E",
+          "dica": "Dispensável: arrisca disseminação no trajeto e não muda a conduta.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Radioterapia neoadjuvante no sigmoide",
+          "cat": "E",
+          "dica": "Distrator de 2022 Q32.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Citorredução e HIPEC na doença peritoneal (M1c), no SUS",
+          "cat": "E",
+          "dica": "Não recomendadas no SUS pelo PCDT 2026.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "No câncer colorretal, a metástase hepática ressecável significa:",
+          "opcoes": [
+            "Paliação obrigatória",
+            "Indicação de radioterapia",
+            "Contraindicação à cirurgia",
+            "Possibilidade de cura"
+          ],
+          "correta": 3,
+          "explicacao": "No cólon, metástase hepática ressecável ainda é cura; no estômago, encerra a intenção curativa.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "pergunta": "Na SES-PE 2025 Q35, qual era a resposta sobre a sequência do tratamento?",
+          "opcoes": [
+            "Decisão de equipe multidisciplinar",
+            "Sempre o fígado primeiro",
+            "Sempre o primário primeiro",
+            "Cirurgia combinada sempre"
+          ],
+          "correta": 0,
+          "explicacao": "Alternativas com \"sempre\" ou \"independente\" estavam erradas; não existe sequência única.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "pergunta": "Pelo PCDT 2026, qual o papel do PET-CT na metástase hepática?",
+          "opcoes": [
+            "Rastreio de todos",
+            "Descartar doença extra-hepática na metástase potencialmente ressecável",
+            "Substituir a TC",
+            "Seguimento anual"
+          ],
+          "correta": 1,
+          "explicacao": "O PET-CT fica restrito a descartar doença extra-hepática na metástase potencialmente ressecável.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "pergunta": "Idade de 72 anos, hipertensão e diabetes contraindicam a proposta curativa?",
+          "opcoes": [
+            "Sim, a idade sozinha contraindica",
+            "Sim, o diabetes contraindica",
+            "Não: entram no risco cirúrgico sem excluir a cura",
+            "Só se houver metástase pulmonar"
+          ],
+          "correta": 2,
+          "explicacao": "A idade sozinha não contraindica (2022 Q32 e 2025 Q35).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        }
+      ]
+    },
+    {
+      "titulo": "Metástase hepática: critérios de Fong e estratégias cirúrgicas",
+      "categorias": {
+        "A": "Critério de Fong",
+        "B": "Estratégia clássica",
+        "C": "Estratégia simultânea",
+        "D": "Estratégia reversa",
+        "E": "Recurso para hepatectomia complexa"
+      },
+      "itens": [
+        {
+          "texto": "CEA > 200",
+          "cat": "A",
+          "dica": "Critério de Fong.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Linfonodo positivo no primário",
+          "cat": "A",
+          "dica": "Critério de Fong.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Intervalo livre < 12 meses",
+          "cat": "A",
+          "dica": "Critério de Fong.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Maior metástase > 5 cm",
+          "cat": "A",
+          "dica": "Critério de Fong.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Mais de uma metástase hepática",
+          "cat": "A",
+          "dica": "Critério de Fong.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Cólon primeiro, fígado em segundo tempo",
+          "cat": "B",
+          "dica": "Clássica.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 e 5"
+        },
+        {
+          "texto": "Cólon e fígado no mesmo tempo cirúrgico",
+          "cat": "C",
+          "dica": "Simultânea.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Fígado primeiro, cólon depois",
+          "cat": "D",
+          "dica": "Reversa.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4 e 5"
+        },
+        {
+          "texto": "Embolização portal para o remanescente crescer",
+          "cat": "E",
+          "dica": "O limite é o fígado que sobra.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Hepatectomia em dois tempos",
+          "cat": "E",
+          "dica": "Doença em mais de um lobo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "texto": "Ablação por radiofrequência de lesões pequenas",
+          "cat": "E",
+          "dica": "Recurso na hepatectomia complexa.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na SES-PE 2025 Q25, qual item NÃO entra nos critérios de Fong?",
+          "opcoes": [
+            "CEA elevado",
+            "Número de metástases",
+            "Linfonodo positivo no primário",
+            "Metástase pulmonar"
+          ],
+          "correta": 3,
+          "explicacao": "A metástase pulmonar é mau prognóstico, mas não entra no escore.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "pergunta": "Para que servem os critérios de Fong?",
+          "opcoes": [
+            "Estimar o risco de recorrência após ressecção da metástase hepática",
+            "Contraindicar a cirurgia",
+            "Estadiar o primário",
+            "Indicar transplante"
+          ],
+          "correta": 0,
+          "explicacao": "Quanto maior a pontuação, maior o risco de recorrência; o escore gradua risco, não contraindica.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 1 (rodapé 30)"
+        },
+        {
+          "pergunta": "Quando não indicar ressecção de metástase pulmonar?",
+          "opcoes": [
+            "Boa reserva pulmonar",
+            "Baixa reserva pulmonar ou metástase intra-abdominal",
+            "Primário controlado",
+            "Lesão única"
+          ],
+          "correta": 1,
+          "explicacao": "Não indicar: baixa reserva pulmonar, metástase intra-abdominal; pode ressecar com boa reserva, primário controlado e ressecção completa possível.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5 e 6"
+        },
+        {
+          "pergunta": "Quando a QT é neoadjuvante na metástase hepática?",
+          "opcoes": [
+            "Sempre",
+            "Lesão única de 2 cm",
+            "Alto risco, lesões borderline ou irressecáveis",
+            "Nunca"
+          ],
+          "correta": 2,
+          "explicacao": "QT neoadjuvante: alto risco, borderline ou irressecável, vendo se a regressão permite ressecar.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Segmentos hepáticos e tipos de hepatectomia",
+      "categorias": {
+        "A": "Segmentos II e III",
+        "B": "Segmento IV",
+        "C": "Segmentos V e VIII",
+        "D": "Segmentos VI e VII",
+        "E": "Segmentos V, VI, VII e VIII"
+      },
+      "itens": [
+        {
+          "texto": "Segmentectomia lateral esquerda",
+          "cat": "A",
+          "dica": "II e III.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Segmentectomia medial esquerda",
+          "cat": "B",
+          "dica": "IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Segmentectomia direita anterior",
+          "cat": "C",
+          "dica": "V e VIII.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Segmentectomia direita posterior",
+          "cat": "D",
+          "dica": "VI e VII.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Hepatectomia direita",
+          "cat": "E",
+          "dica": "Direita: V, VI, VII e VIII.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais segmentos formam a hepatectomia esquerda?",
+          "opcoes": [
+            "V a VIII",
+            "II e III",
+            "IV e V",
+            "II, III e IV"
+          ],
+          "correta": 3,
+          "explicacao": "Esquerda: II, III e IV; estendida inclui V e VIII.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Na hepatectomia direita estendida, o que se acrescenta?",
+          "opcoes": [
+            "A parte proximal do lobo esquerdo (IV)",
+            "Segmento I",
+            "Segmentos II e III",
+            "Nada"
+          ],
+          "correta": 0,
+          "explicacao": "Hepatectomia direita + IV estendida.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Quais segmentos se relacionam com as veias hepáticas e a cava (parte superior do fígado)?",
+          "opcoes": [
+            "III, IVb, V e VI",
+            "II, IV, VIII e VII",
+            "I e IX",
+            "V e VI"
+          ],
+          "correta": 1,
+          "explicacao": "Hilo: III, IVb, V e VI. Veias hepáticas e cava: II, IV, VIII e VII.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig06.jpg",
+          "pergunta": "Pela figura, quais segmentos são retirados na segmentectomia lateral esquerda?",
+          "opcoes": [
+            "VI e VII",
+            "IVa e IVb",
+            "II e III",
+            "V e VIII"
+          ],
+          "correta": 2,
+          "explicacao": "Segmentectomia lateral esquerda: II e III, à esquerda do ligamento falciforme.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5",
+          "legenda": "Segmentos hepáticos (Couinaud)"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig06.jpg",
+          "pergunta": "Pela figura, quais segmentos se relacionam com o hilo hepático?",
+          "opcoes": [
+            "VII e VIII",
+            "Só o I",
+            "II e IVa",
+            "III, IVb, V e VI"
+          ],
+          "correta": 3,
+          "explicacao": "Partes relacionadas ao hilo: III, IVb, V e VI (parte inferior do fígado).",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 5",
+          "legenda": "Segmentos hepáticos (Couinaud)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Câncer do canal anal x adenocarcinoma de reto (canal anal caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Carcinoma espinocelular do canal anal",
+        "B": "Adenocarcinoma do reto"
+      },
+      "itens": [
+        {
+          "texto": "Histologia escamosa",
+          "cat": "A",
+          "dica": "CEC do canal anal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32) | PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Histologia glandular",
+          "cat": "B",
+          "dica": "Adenocarcinoma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "HPV (16 e 18) e HIV como fatores de risco",
+          "cat": "A",
+          "dica": "Também exposição sexual anal, tabagismo e câncer de vulva/vagina.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Adenoma e genética como fatores de risco",
+          "cat": "B",
+          "dica": "Reto.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Tratamento base: quimiorradioterapia",
+          "cat": "A",
+          "dica": "Não é tratado primariamente com cirurgia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Tratamento base: cirurgia",
+          "cat": "B",
+          "dica": "Reto.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Esquema de Nigro: 5-FU + mitomicina C + radioterapia",
+          "cat": "A",
+          "dica": "Intenção curativa e preservação esfincteriana.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Linfonodo inguinal acometido entra no campo da radioterapia",
+          "cat": "A",
+          "dica": "Canal anal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Amputação abdominoperineal só como resgate na persistência ou recidiva",
+          "cat": "A",
+          "dica": "SES-PE 2024.2 Q35: a cirurgia era só resgate.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32) e 4"
+        },
+        {
+          "texto": "Tumor acima da linha pectínea",
+          "cat": "B",
+          "dica": "Acima da pectínea: comportamento de reto, geralmente adenocarcinoma.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Sequência HPV → condiloma acuminado → carcinoma",
+          "cat": "A",
+          "dica": "Dica de prova.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o tratamento padrão do câncer do canal anal localizado?",
+          "opcoes": [
+            "Quimiorradioterapia: 5-FU + mitomicina + radioterapia",
+            "Amputação abdominoperineal",
+            "Excisão local ampla",
+            "FOLFOX"
+          ],
+          "correta": 0,
+          "explicacao": "Esquema de Nigro; a SES-PE cobra o canal anal como a exceção da coloproctologia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "pergunta": "O que é a doença de Bowen?",
+          "opcoes": [
+            "Adenocarcinoma do reto",
+            "Carcinoma espinocelular in situ restrito à margem anal",
+            "Melanoma anal",
+            "Condiloma gigante"
+          ],
+          "correta": 1,
+          "explicacao": "CEC in situ da margem anal; prurido ou queimação; relacionada a NIA II e III.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Como deve ser a biópsia do tumor do canal anal?",
+          "opcoes": [
+            "Excisional",
+            "Por agulha fina",
+            "Incisional",
+            "Desnecessária"
+          ],
+          "correta": 2,
+          "explicacao": "Incisional: excisar não trata o tumor e atrapalha o planejamento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "pergunta": "Na doença metastática do canal anal, qual o tratamento?",
+          "opcoes": [
+            "Amputação",
+            "Observação",
+            "Nigro e cirurgia",
+            "Terapia sistêmica, com RT paliativa em casos selecionados"
+          ],
+          "correta": 3,
+          "explicacao": "Na metástase: terapia sistêmica; radioterapia paliativa em casos selecionados.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Por que não operar todos após a quimiorradioterapia (SES-PE 2024.2 Q35)?",
+          "opcoes": [
+            "A resposta é lenta e operar sacrificaria o esfíncter de pacientes já curados",
+            "Porque a cirurgia é proibida",
+            "Porque não há recidiva",
+            "Porque a RT cura 100%"
+          ],
+          "correta": 0,
+          "explicacao": "Reavaliação seriada; resgate cirúrgico só com doença residual comprovada.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Tumor neuroendócrino: graduação e marcadores (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Gradua o tumor (G1-G3)",
+        "B": "Só confirma a linhagem neuroendócrina",
+        "C": "Define o grupo (tumor x carcinoma)"
+      },
+      "itens": [
+        {
+          "texto": "Ki-67",
+          "cat": "A",
+          "dica": "Fração de células em proliferação.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Índice mitótico",
+          "cat": "A",
+          "dica": "Mitoses por campo de grande aumento.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Cromogranina A",
+          "cat": "B",
+          "dica": "Diz o que o tumor é, não o grau (armadilha de 2023.2 Q39 e 2026.2 Q30).",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Sinaptofisina",
+          "cat": "B",
+          "dica": "Confirma a linhagem.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Diferenciação: bem x pouco diferenciado",
+          "cat": "C",
+          "dica": "Bem diferenciado = tumor (G1-G3); pouco diferenciado = carcinoma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Pouco diferenciado, de pequenas ou grandes células",
+          "cat": "C",
+          "dica": "Carcinoma neuroendócrino: entidade à parte, muito agressiva.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Tumor bem diferenciado de íleo terminal com 3 mitoses e Ki-67 de 8% (SES-PE 2026.2 Q30). Qual o grau?",
+          "opcoes": [
+            "G1",
+            "G2",
+            "G3",
+            "Carcinoma neuroendócrino"
+          ],
+          "correta": 1,
+          "explicacao": "Acima da faixa do grau baixo e abaixo do alto: G2.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "pergunta": "Quando o índice mitótico e o Ki-67 discordam, qual grau vale?",
+          "opcoes": [
+            "O mais baixo",
+            "A média",
+            "O mais alto",
+            "O do Ki-67 sempre"
+          ],
+          "correta": 2,
+          "explicacao": "Atribua um grau a cada índice e fique com o maior.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "pergunta": "Quais os principais sítios dos TNEs do intestino delgado?",
+          "opcoes": [
+            "Duodeno e jejuno",
+            "Estômago",
+            "Ceco e reto",
+            "Íleo e apêndice"
+          ],
+          "correta": 3,
+          "explicacao": "Íleo e apêndice; a maioria é bem diferenciada, G1 ou G2.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Quais os três eixos do diagnóstico dos TNEs?",
+          "opcoes": [
+            "5-HIAA urinário de 24 h, octreoscan e imuno-histoquímica",
+            "CEA, CA 19-9 e TC",
+            "Colonoscopia, PET e biópsia",
+            "AFP, US e RNM"
+          ],
+          "correta": 0,
+          "explicacao": "5-HIAA urinário, octreoscan e imuno-histoquímica (cromogranina A, serotonina).",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Síndrome carcinoide: quadro e tratamento (caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Manifestação da síndrome carcinoide",
+        "B": "Tratamento"
+      },
+      "itens": [
+        {
+          "texto": "Flushing",
+          "cat": "A",
+          "dica": "Aminas vasoativas na circulação sistêmica.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Diarreia secretora",
+          "cat": "A",
+          "dica": "Síndrome carcinoide.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Broncoespasmo",
+          "cat": "A",
+          "dica": "Síndrome carcinoide.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Lesão das valvas do coração direito",
+          "cat": "A",
+          "dica": "Cardiopatia carcinoide: complicação tardia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Análogos da somatostatina (octreotida, lanreotida)",
+          "cat": "B",
+          "dica": "Controlam flushing e diarreia; efeito antiproliferativo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Ressecção cirúrgica, inclusive da metástase hepática ressecável",
+          "cat": "B",
+          "dica": "Principal conduta sempre que possível.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Terapias locorregionais hepáticas",
+          "cat": "B",
+          "dica": "Doença hepática progressiva.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Radionuclídeos dirigidos ao receptor de somatostatina",
+          "cat": "B",
+          "dica": "Doença progressiva com receptor.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "texto": "Prevenção da crise carcinoide na anestesia",
+          "cat": "B",
+          "dica": "Análogos da somatostatina.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Que proporção dos TNEs do delgado desenvolve síndrome carcinoide?",
+          "opcoes": [
+            "5%",
+            "25%",
+            "50%",
+            "90%"
+          ],
+          "correta": 0,
+          "explicacao": "Apenas cerca de 5%; 90% dos episódios ocorrem com metástase hepática.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Por que a síndrome carcinoide indica metástase hepática?",
+          "opcoes": [
+            "O fígado produz serotonina",
+            "Enquanto o tumor está no intestino, o fígado inativa as aminas; com metástase, elas caem na circulação sistêmica",
+            "Por obstrução biliar",
+            "Por hipoglicemia"
+          ],
+          "correta": 1,
+          "explicacao": "A síndrome é sinal de que o tumor escapou do fígado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "pergunta": "Qual o tratamento sintomático da síndrome carcinoide (SES-PE 2023.2 Q38)?",
+          "opcoes": [
+            "Corticoide",
+            "Anti-histamínico",
+            "Análogo da somatostatina",
+            "Ondansetrona"
+          ],
+          "correta": 2,
+          "explicacao": "Nome fixo: análogo da somatostatina.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        },
+        {
+          "pergunta": "O que o TNE de íleo terminal costuma causar mesmo quando pequeno?",
+          "opcoes": [
+            "Perfuração",
+            "Icterícia",
+            "Hemorragia maciça",
+            "Metástase linfonodal e fibrose mesentérica intensa"
+          ],
+          "correta": 3,
+          "explicacao": "Mesmo pequeno, dá metástase linfonodal e fibrose mesentérica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE 2' · pág. 3 (rodapé 32)"
+        }
+      ]
+    },
+    {
+      "titulo": "Delgado e apêndice: qual cirurgia?",
+      "categorias": {
+        "A": "Apendicectomia",
+        "B": "Hemicolectomia direita",
+        "C": "Duodenopancreatectomia",
+        "D": "Ressecção segmentar com margem de ~10 cm"
+      },
+      "itens": [
+        {
+          "texto": "TNE pequeno, superficial e bem diferenciado na ponta do apêndice",
+          "cat": "A",
+          "dica": "Apendicectomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Lesão mucinosa confinada ao apêndice, sem ruptura",
+          "cat": "A",
+          "dica": "Apendicectomia pode ser suficiente.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "texto": "TNE do apêndice entre 1 e 2 cm com invasão do mesoapêndice",
+          "cat": "B",
+          "dica": "Hemicolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "texto": "TNE do apêndice de 1-2 cm com margens comprometidas ou duvidosas",
+          "cat": "B",
+          "dica": "Hemicolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "texto": "TNE do apêndice de 1-2 cm com invasão linfovascular ou alta taxa proliferativa",
+          "cat": "B",
+          "dica": "Hemicolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "texto": "TNE do apêndice de 1-2 cm com histologia mista",
+          "cat": "B",
+          "dica": "Hemicolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Adenocarcinoma do duodeno proximal",
+          "cat": "C",
+          "dica": "Duodenopancreatectomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Adenocarcinoma do jejuno",
+          "cat": "D",
+          "dica": "Margem proximal e distal de ~10 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Adenocarcinoma do íleo, fora do íleo terminal",
+          "cat": "D",
+          "dica": "Margem de ~10 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a localização mais comum do adenocarcinoma de delgado?",
+          "opcoes": [
+            "Duodeno",
+            "Jejuno",
+            "Íleo",
+            "Apêndice"
+          ],
+          "correta": 0,
+          "explicacao": "Cerca de 50% dos tumores do delgado; duodeno a localização mais comum; homens idosos.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Qual o tumor mais comum do apêndice?",
+          "opcoes": [
+            "Adenocarcinoma",
+            "Carcinoide / TNE",
+            "Linfoma",
+            "Mucocele"
+          ],
+          "correta": 1,
+          "explicacao": "Carcinoide/TNE é o mais comum; também lesões mucinosas e adenocarcinoma.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Qual exame é o principal para o duodeno?",
+          "opcoes": [
+            "Cápsula endoscópica",
+            "Colonoscopia",
+            "EDA",
+            "Enterotomografia"
+          ],
+          "correta": 2,
+          "explicacao": "EDA principalmente para duodeno; cápsula, enteroscopia, TC e enteróclise para o restante.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "No adenocarcinoma do íleo terminal, qual cirurgia pode ser necessária?",
+          "opcoes": [
+            "Colectomia esquerda",
+            "Gastrectomia",
+            "Apendicectomia",
+            "Ileocolectomia direita"
+          ],
+          "correta": 3,
+          "explicacao": "Em alguns casos do íleo terminal: ileocolectomia direita.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Tumores hepáticos benignos: hemangioma x HNF x adenoma (adenoma caiu 3x SES-PE)",
+      "categorias": {
+        "A": "Hemangioma",
+        "B": "Hiperplasia nodular focal",
+        "C": "Adenoma hepático"
+      },
+      "itens": [
+        {
+          "texto": "Tumor benigno mais comum do fígado",
+          "cat": "A",
+          "dica": "Hemangioma; pode aumentar na gravidez.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Realce arterial periférico, depois enchimento centrípeto",
+          "cat": "A",
+          "dica": "Isodenso ou hipodenso sem contraste.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "texto": "Lesão < 5 cm ou crescimento < 3 mm/ano: nada a fazer",
+          "cat": "A",
+          "dica": "Crescendo > 3 mm/ano: RNM a cada 6-12 meses ou ressecar.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 e 10"
+        },
+        {
+          "texto": "Segundo tumor benigno mais comum do fígado",
+          "cat": "B",
+          "dica": "HNF.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Cicatriz central em torno de artéria aberrante",
+          "cat": "B",
+          "dica": "HNF.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Capta o contraste hepatobiliar na fase tardia",
+          "cat": "B",
+          "dica": "Na RM com contraste hepatobiliar; a maioria dos adenomas não capta.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Mulher jovem em uso de anticoncepcional",
+          "cat": "C",
+          "dica": "Também anabolizantes e DM.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Risco de ruptura e malignização",
+          "cat": "C",
+          "dica": "O único dos três com risco de ruptura e malignização.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Dor súbita e choque em mulher jovem com hematoma subcapsular (SES-PE 2024 Q39)",
+          "cat": "C",
+          "dica": "Adenoma roto.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Homem com anabolizante: ressecção independente do tamanho (SES-PE 2026 Q39)",
+          "cat": "C",
+          "dica": "Maior risco de malignização (beta-catenina).",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "texto": "Sangrando: embolização arterial",
+          "cat": "C",
+          "dica": "Estabilizar, controlar o sangramento, depois suspender estrógeno e planejar ressecção.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual subtipo de adenoma tem maior risco de transformação maligna?",
+          "opcoes": [
+            "Beta-catenina",
+            "Inflamatório",
+            "HNF1-alfa",
+            "Não classificado"
+          ],
+          "correta": 0,
+          "explicacao": "Beta-catenina: maior risco; o inflamatório é o que mais sangra.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "pergunta": "Na mulher com adenoma, a partir de que tamanho há indicação cirúrgica?",
+          "opcoes": [
+            "2 cm",
+            "3 cm",
+            "5 cm",
+            "10 cm"
+          ],
+          "correta": 2,
+          "explicacao": "Lesão > 5 cm ou sintomática: enucleação/embolização; < 5 cm: acompanhamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "pergunta": "Na SES-PE 2024 Q39, por que não era hemangioma?",
+          "opcoes": [
+            "Hemangioma é maligno",
+            "Hemangioma raramente sangra espontaneamente",
+            "Hemangioma não existe em mulher",
+            "Hemangioma tem wash-out"
+          ],
+          "correta": 1,
+          "explicacao": "O que rompe com hormônio é o adenoma.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)"
+        },
+        {
+          "pergunta": "Qual a conduta habitual na HNF?",
+          "opcoes": [
+            "Ressecção sempre",
+            "Transplante",
+            "Conservadora; ressecção/embolização se sintomas",
+            "Quimioembolização"
+          ],
+          "correta": 2,
+          "explicacao": "Normalmente conservadora.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig01.jpg",
+          "pergunta": "Mulher de 40 anos, assintomática, lesão hepática incidental. Observe as três fases da TC. Qual o diagnóstico mais provável?",
+          "opcoes": [
+            "Hepatocarcinoma",
+            "Hiperplasia nodular focal",
+            "Adenoma hepático",
+            "Hemangioma"
+          ],
+          "correta": 3,
+          "explicacao": "Hipodensa sem contraste, realce periférico nodular na fase arterial e preenchimento centrípeto na fase tardia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9 e 10 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)",
+          "legenda": "Hemangioma: TC sem contraste, fase arterial e fase tardia"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig01.jpg",
+          "pergunta": "Nesta TC de hemangioma, o que se vê na fase arterial?",
+          "opcoes": [
+            "Realce periférico, que depois avança para o centro",
+            "Realce homogêneo e intenso de toda a lesão",
+            "Lavagem (wash-out)",
+            "Calcificação central"
+          ],
+          "correta": 0,
+          "explicacao": "Realce arterial periférico; depois invade a lesão centripetamente.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 9",
+          "legenda": "Hemangioma: TC sem contraste, fase arterial e fase tardia"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig02.jpg",
+          "pergunta": "Mulher jovem, assintomática. A lesão impregna rápido na fase arterial, fica isodensa na venosa e resta uma área central. Qual o diagnóstico?",
+          "opcoes": [
+            "Adenoma hepático",
+            "Hiperplasia nodular focal",
+            "Hemangioma",
+            "Metástase"
+          ],
+          "correta": 1,
+          "explicacao": "HNF: impregna rápido na fase arterial, fica isodensa na venosa e, quando o contraste sai, sobra a cicatriz central.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10",
+          "legenda": "Hiperplasia nodular focal: cicatriz central"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig02.jpg",
+          "pergunta": "Na TC desta hiperplasia nodular focal, o que é a área central que não realça no começo?",
+          "opcoes": [
+            "Necrose",
+            "Calcificação",
+            "Cicatriz central",
+            "Hematoma"
+          ],
+          "correta": 2,
+          "explicacao": "Hiperplasia de hepatócitos em torno de artéria aberrante: a cicatriz central.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)",
+          "legenda": "Hiperplasia nodular focal: cicatriz central"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig03.jpg",
+          "pergunta": "Mulher de 30 anos, em uso de anticoncepcional, fígado sem hepatopatia. Observe as quatro fases. Qual o diagnóstico mais provável?",
+          "opcoes": [
+            "Hepatocarcinoma",
+            "Cisto simples",
+            "Hemangioma",
+            "Adenoma hepático"
+          ],
+          "correta": 3,
+          "explicacao": "Captação homogênea e intensa na fase arterial, podendo haver wash-out na tardia. Na dúvida, biópsia para afastar malignidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 20)",
+          "legenda": "Adenoma hepático: TC sem contraste, arterial, portal e tardia"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Hepatocarcinoma: diagnóstico, ressecção ou transplante (caiu 5x SES-PE)",
+      "categorias": {
+        "A": "Diagnóstico pela imagem, sem biópsia",
+        "B": "Biópsia",
+        "C": "Hepatectomia",
+        "D": "Transplante",
+        "E": "Contraindica a ressecção"
+      },
+      "itens": [
+        {
+          "texto": "Cirrótico com nódulo > 1 cm que acende na fase arterial e lava na portal",
+          "cat": "A",
+          "dica": "Em fígado cirrótico, o wash-out fecha o diagnóstico sem biópsia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 18)"
+        },
+        {
+          "texto": "Portador de hepatite B crônica com lesão típica",
+          "cat": "A",
+          "dica": "A hepatite B também libera o diagnóstico pela imagem.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 18) e 2"
+        },
+        {
+          "texto": "Lesão típica em fígado não cirrótico, elastografia normal (SES-PE 2024 Q2 e 2026 Q32)",
+          "cat": "B",
+          "dica": "Fora da população de risco, o padrão perde segurança.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "texto": "Lesão única de 7,5 cm, Child A, sem hipertensão portal (SES-PE 2024.2 Q33)",
+          "cat": "C",
+          "dica": "Quem decide a ressecção é o fígado, não o tumor.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "texto": "Child A",
+          "cat": "C",
+          "dica": "Hepatectomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Child B/C dentro dos critérios de Milão",
+          "cat": "D",
+          "dica": "Transplante.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Lesão única de até 5 cm, sem invasão vascular",
+          "cat": "D",
+          "dica": "Milão.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "texto": "Até 3 lesões, todas < 3 cm",
+          "cat": "D",
+          "dica": "Milão.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "texto": "Ascite",
+          "cat": "E",
+          "dica": "Descompensação.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "texto": "Plaquetopenia e esplenomegalia",
+          "cat": "E",
+          "dica": "Hipertensão portal.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na SES-PE 2024.2 Q34, qual item NÃO faz parte dos critérios de Milão?",
+          "opcoes": [
+            "Alfafetoproteína",
+            "Até 3 lesões < 3 cm",
+            "Lesão única < 5 cm",
+            "Ausência de invasão vascular"
+          ],
+          "correta": 0,
+          "explicacao": "A AFP marca biologia agressiva, mas não é critério de Milão; Child e MELD também não.",
+          "fonte": "PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "pergunta": "A invasão da veia porta exclui o transplante mesmo com tumor pequeno?",
+          "opcoes": [
+            "Não",
+            "Sim: é disseminação vascular, e o risco de recidiva no enxerto é proibitivo",
+            "Só se AFP alta",
+            "Só no Child C"
+          ],
+          "correta": 1,
+          "explicacao": "Trombose neoplásica da porta ou invasão vascular afasta o transplante.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11 | PDF 3 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 19)"
+        },
+        {
+          "pergunta": "Qual a principal causa de hepatocarcinoma no mundo, segundo o Sabiston?",
+          "opcoes": [
+            "Álcool",
+            "Hepatite C",
+            "Hepatite B",
+            "Esteatose"
+          ],
+          "correta": 2,
+          "explicacao": "A hepatite B pode levar ao HCC mesmo sem cirrose.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10 e 11"
+        },
+        {
+          "pergunta": "No LI-RADS, o que significa LR5?",
+          "opcoes": [
+            "Provavelmente benigno",
+            "Risco intermediário",
+            "Provavelmente maligno não HCC",
+            "Definitivamente HCC"
+          ],
+          "correta": 3,
+          "explicacao": "LR1 benigno; LR2 provavelmente benigno; LR3 intermediário; LR4 provavelmente HCC; LR5 definitivamente HCC; LR-M provavelmente maligno.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11"
+        },
+        {
+          "pergunta": "Como é a vigilância do cirrótico para hepatocarcinoma?",
+          "opcoes": [
+            "USG semestral",
+            "TC anual",
+            "AFP isolada anual",
+            "RNM a cada 2 anos"
+          ],
+          "correta": 0,
+          "explicacao": "Vigilância ativa: USG semestral.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 10"
+        },
+        {
+          "pergunta": "Qual destes NÃO é síndrome paraneoplásica do HCC?",
+          "opcoes": [
+            "Hipoglicemia",
+            "Hipocalcemia",
+            "Eritrocitose",
+            "Hipercalcemia"
+          ],
+          "correta": 1,
+          "explicacao": "Hipoglicemia, hipercalcemia, eritrocitose, diarreia e manifestações cutâneas.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig04.jpg",
+          "pergunta": "Adolescente sem doença hepática, alfafetoproteína normal, massa hepática volumosa e heterogênea com área central. Qual o diagnóstico?",
+          "opcoes": [
+            "Hepatocarcinoma clássico",
+            "Hemangioma",
+            "Carcinoma fibrolamelar",
+            "Adenoma"
+          ],
+          "correta": 2,
+          "explicacao": "Fibrolamelar: raro, sem doença hepática, AFP normal, tumor de área errática com necrose no interior. Tratamento: ressecção + linfadenectomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11 e 12",
+          "legenda": "Carcinoma fibrolamelar"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig05.jpg",
+          "pergunta": "Paciente com hepatocarcinoma e dor lombar. O que a seta aponta na TC sagital da coluna?",
+          "opcoes": [
+            "Hérnia de disco",
+            "Espondilodiscite",
+            "Fratura osteoporótica sem tumor",
+            "Lesão óssea lítica no corpo vertebral (disseminação)"
+          ],
+          "correta": 3,
+          "explicacao": "Disseminação do HCC: pulmão, linfonodo, ossos (líticas) e adrenal.",
+          "fonte": "PDF 1 'Resumo Unificado - Neoplasias GI Parte 2' · pág. 11",
+          "legenda": "Hepatocarcinoma: metástase óssea lítica"
+        }
+      ]
+    }
+  ]
+}

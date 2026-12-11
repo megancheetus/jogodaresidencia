@@ -1,0 +1,2150 @@
+{
+  "titulo": "Abdome Agudo (Parte 2) - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Doença diverticular dos cólons: fatores, anatomia e complicações",
+      "categorias": {
+        "A": "Fator de risco",
+        "B": "Característica da doença diverticular",
+        "C": "Sangramento diverticular",
+        "D": "Diverticulite"
+      },
+      "itens": [
+        {
+          "texto": "Idade avançada",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Dieta pobre em fibras, legumes e vegetais",
+          "cat": "A",
+          "dica": "Doença de países ocidentais.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Constipação colônica",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Obesidade e sedentarismo",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Uso de AINE e corticosteroides",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Tabagismo",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Herniação de mucosa e submucosa por falha da camada muscular",
+          "cat": "B",
+          "dica": "Pseudodivertículos: nem todas as camadas herniam.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Ausência de divertículos no reto",
+          "cat": "B",
+          "dica": "Não há divertículos no reto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Incidência menor quanto mais perto da válvula ileocecal",
+          "cat": "B",
+          "dica": "Mais comum no sigmoide.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Principal complicação da doença diverticular",
+          "cat": "C",
+          "dica": "Sangramento, por vasos ulcerados.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Mais comum no cólon direito",
+          "cat": "C",
+          "dica": "Sangramento.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Mais comum no sigmoide, podendo perfurar",
+          "cat": "D",
+          "dica": "Diverticulite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Óstio obstruído por restos alimentares ou fecais",
+          "cat": "D",
+          "dica": "Pode levar à diverticulite aguda.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que é um divertículo verdadeiro?",
+          "opcoes": [
+            "O que acomete todas as camadas da parede",
+            "O que contém só mucosa",
+            "O que fica no reto",
+            "O que sangra"
+          ],
+          "correta": 0,
+          "explicacao": "No cólon, os divertículos são pseudodivertículos: herniam mucosa e submucosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Onde a doença diverticular é mais comum?",
+          "opcoes": [
+            "Ceco",
+            "Sigmoide",
+            "Transverso",
+            "Reto"
+          ],
+          "correta": 1,
+          "explicacao": "Mais comum no sigmoide; não há divertículos no reto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Como a parede do cólon forma os pseudodivertículos (Sprint)?",
+          "opcoes": [
+            "Por defeito congênito",
+            "Por inflamação crônica",
+            "Enfraquece onde os vasos retos a atravessam",
+            "Por tumor"
+          ],
+          "correta": 2,
+          "explicacao": "A diverticulite começa com obstrução do colo do divertículo, inflamação e microperfuração.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "O sangramento diverticular é mais comum em qual lado?",
+          "opcoes": [
+            "Cólon esquerdo",
+            "Igual nos dois",
+            "Reto",
+            "Cólon direito"
+          ],
+          "correta": 3,
+          "explicacao": "Sangramento: principal complicação, mais comum à direita; diverticulite, à esquerda.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig01.jpg",
+          "pergunta": "Colonoscopia eletiva em idoso assintomático. O que se vê?",
+          "opcoes": [
+            "Óstios de pseudodivertículos (doença diverticular)",
+            "Pólipos sésseis",
+            "Úlceras aftoides",
+            "Pseudomembranas"
+          ],
+          "correta": 0,
+          "explicacao": "A colonoscopia permite ver os óstios dos pseudodivertículos.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 1 e 2",
+          "legenda": "Doença diverticular na colonoscopia: óstios dos pseudodivertículos"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig02.jpg",
+          "pergunta": "Enema opaco de idoso com constipação. Qual o diagnóstico?",
+          "opcoes": [
+            "Polipose adenomatosa",
+            "Doença diverticular concentrada no cólon esquerdo",
+            "Megacólon chagásico",
+            "Colite isquêmica"
+          ],
+          "correta": 1,
+          "explicacao": "Pseudodivertículos preenchidos por contraste, concentrados no cólon esquerdo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2",
+          "legenda": "Doença diverticular no enema opaco"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig03.jpg",
+          "pergunta": "Idoso com hematoquezia volumosa. A colonoscopia mostra sangue saindo de um divertículo. Qual afirmação é correta?",
+          "opcoes": [
+            "É a complicação mais rara",
+            "É sempre do sigmoide",
+            "É a principal complicação e é mais comum no cólon direito",
+            "Indica diverticulite"
+          ],
+          "correta": 2,
+          "explicacao": "Vasos dos divertículos podem ulcerar e sangrar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2",
+          "legenda": "Sangramento diverticular na colonoscopia"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig04.jpg",
+          "pergunta": "Colonoscopia mostra óstio diverticular ocupado por material amarelado. O que isso pode causar?",
+          "opcoes": [
+            "Sangramento maciço",
+            "Câncer",
+            "Volvo",
+            "Diverticulite aguda"
+          ],
+          "correta": 3,
+          "explicacao": "Óstio obstruído por restos fecais ou alimentares: pode levar à diverticulite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2",
+          "legenda": "Óstio diverticular obstruído por resto fecal"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Diverticulite: quadro e exames (caiu na SES-PE 2024.2 Q36)",
+      "categorias": {
+        "A": "Indicado na fase aguda",
+        "B": "Contraindicado na fase aguda",
+        "C": "Indicado depois da resolução"
+      },
+      "itens": [
+        {
+          "texto": "Tomografia com contraste",
+          "cat": "A",
+          "dica": "Confirma e estadia; mostra abscesso e o grau.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Exame para ver espessamento do descendente e abscesso pericolônico",
+          "cat": "A",
+          "dica": "TC.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Exame que afasta abscesso de psoas e outros diferenciais",
+          "cat": "A",
+          "dica": "TC.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Colonoscopia",
+          "cat": "B",
+          "dica": "O gás aumenta a pressão no cólon: perfuração e peritonite fecal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2 e 3"
+        },
+        {
+          "texto": "Enema contrastado",
+          "cat": "B",
+          "dica": "O contraste pode perfurar o cólon inflamado.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2 e 3"
+        },
+        {
+          "texto": "Colonoscopia após o quadro inflamatório resolvido",
+          "cat": "C",
+          "dica": "Pode ser feita.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Enema opaco após o quadro inflamatório resolvido",
+          "cat": "C",
+          "dica": "Pode ser feito.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Colonoscopia após drenagem de abscesso > 4 cm",
+          "cat": "C",
+          "dica": "Drenagem, antibiótico, colonoscopia e cirurgia eletiva.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o retrato da diverticulite na prova?",
+          "opcoes": [
+            "Idoso com dor na fossa ilíaca esquerda, febre e leucocitose",
+            "Jovem com dor na FID",
+            "Mulher com dor no HCD",
+            "Criança com vômitos biliosos"
+          ],
+          "correta": 0,
+          "explicacao": "Semelhante à apendicite, só que à esquerda e em paciente mais velho.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Na SES-PE 2024.2 Q36, quando a apendicite seria a resposta no idoso?",
+          "opcoes": [
+            "Nunca",
+            "Só se a dor fosse claramente à direita",
+            "Se houvesse febre",
+            "Se houvesse leucocitose"
+          ],
+          "correta": 1,
+          "explicacao": "No idoso com dor em abdome inferior, a doença diverticular passa à frente.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Por que não fazer colonoscopia na diverticulite aguda?",
+          "opcoes": [
+            "É cara",
+            "Não mostra nada",
+            "Pode causar perfuração e peritonite fecal",
+            "Exige anestesia geral"
+          ],
+          "correta": 2,
+          "explicacao": "Aumento da pressão no cólon pelo gás ou pelo contraste.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Além de febre, leucocitose e dor em QIE, que sintoma pode aparecer?",
+          "opcoes": [
+            "Icterícia",
+            "Disúria obrigatória",
+            "Hematêmese",
+            "Anorexia"
+          ],
+          "correta": 3,
+          "explicacao": "Também pode haver anorexia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Classificação de Hinchey original (I a IV) (diverticulite caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Hinchey I",
+        "B": "Hinchey II",
+        "C": "Hinchey III",
+        "D": "Hinchey IV"
+      },
+      "itens": [
+        {
+          "texto": "Abscesso pericólico",
+          "cat": "A",
+          "dica": "Hinchey I (original).",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Fleimão pericólico",
+          "cat": "A",
+          "dica": "No original, entra no I; na modificada, é o Ia.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "texto": "Abscesso mesentérico pequeno e confinado",
+          "cat": "A",
+          "dica": "Hinchey I, pelo resumo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Abscesso pélvico",
+          "cat": "B",
+          "dica": "Hinchey II.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Abscesso retroperitoneal",
+          "cat": "B",
+          "dica": "Hinchey II.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "texto": "Abscesso à distância",
+          "cat": "B",
+          "dica": "Hinchey II.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Peritonite purulenta generalizada",
+          "cat": "C",
+          "dica": "Hinchey III.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Ruptura de abscesso com peritonite purulenta",
+          "cat": "C",
+          "dica": "Hinchey III.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Peritonite fecal franca",
+          "cat": "D",
+          "dica": "Hinchey IV.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Perfuração livre com fezes na cavidade",
+          "cat": "D",
+          "dica": "Hinchey IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Para que serve a classificação de Hinchey?",
+          "opcoes": [
+            "Classificar a gravidade da diverticulite e nortear o tratamento",
+            "Estadiar câncer",
+            "Graduar sangramento",
+            "Definir colonoscopia"
+          ],
+          "correta": 0,
+          "explicacao": "Baseada na inflamação e na presença de abscesso ou peritonite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3 | Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "pergunta": "Qual a diferença entre Hinchey III e IV?",
+          "opcoes": [
+            "Abscesso x peritonite",
+            "Peritonite purulenta x peritonite fecal",
+            "Pericólico x pélvico",
+            "Leve x moderada"
+          ],
+          "correta": 1,
+          "explicacao": "III: purulenta generalizada; IV: fecal franca.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Abscesso retroperitoneal na diverticulite é Hinchey:",
+          "opcoes": [
+            "I",
+            "II",
+            "III",
+            "IV"
+          ],
+          "correta": 1,
+          "explicacao": "II: pélvico, retroperitoneal ou distante.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "pergunta": "No Hinchey original, onde entra o fleimão pericólico?",
+          "opcoes": [
+            "Hinchey 0",
+            "Hinchey II",
+            "Hinchey I",
+            "Não entra"
+          ],
+          "correta": 2,
+          "explicacao": "Original: I = abscesso pericólico ou fleimão. Na modificada, vira Ia.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Classificação de Hinchey modificada (Wasvary/Kaiser): 0, Ia, Ib e II",
+      "categorias": {
+        "A": "Hinchey 0",
+        "B": "Hinchey Ia",
+        "C": "Hinchey Ib",
+        "D": "Hinchey II"
+      },
+      "itens": [
+        {
+          "texto": "Diverticulite leve, não complicada",
+          "cat": "A",
+          "dica": "Hinchey 0.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Espessamento parietal e gordura inflamada, sem coleção",
+          "cat": "A",
+          "dica": "Hinchey 0.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Fleimão pericólico (inflamação localizada)",
+          "cat": "B",
+          "dica": "Hinchey Ia.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Inflamação pericólica sem abscesso formado",
+          "cat": "B",
+          "dica": "Hinchey Ia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Abscesso pericólico menor que 5 cm",
+          "cat": "C",
+          "dica": "Hinchey Ib.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "texto": "Abscesso pericólico propriamente dito",
+          "cat": "C",
+          "dica": "Hinchey Ib.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3 | Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "texto": "Abscesso pélvico",
+          "cat": "D",
+          "dica": "Hinchey II: abscesso distante.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "texto": "Abscesso retroperitoneal",
+          "cat": "D",
+          "dica": "Hinchey II.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que a classificação modificada acrescenta à original?",
+          "opcoes": [
+            "O estágio V",
+            "Nada",
+            "A divisão do IV",
+            "O Hinchey 0 e a divisão do I em Ia e Ib"
+          ],
+          "correta": 3,
+          "explicacao": "Inclui formas menos graves e detalha melhor os abscessos; III e IV não mudam.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Na modificada, qual o limite de tamanho do abscesso pericólico do Ib?",
+          "opcoes": [
+            "< 5 cm",
+            "< 3 cm",
+            "< 2 cm",
+            "< 10 cm"
+          ],
+          "correta": 0,
+          "explicacao": "Ib: abscesso pericólico < 5 cm.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "pergunta": "Na modificada, como ficam o III e o IV?",
+          "opcoes": [
+            "Somem",
+            "Iguais ao original: peritonite purulenta e peritonite fecal",
+            "Viram IIIa e IIIb",
+            "Viram II"
+          ],
+          "correta": 1,
+          "explicacao": "III: purulenta; IV: fecal.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser)"
+        },
+        {
+          "pergunta": "Hinchey Ia corresponde a:",
+          "opcoes": [
+            "Abscesso pericólico",
+            "Abscesso pélvico",
+            "Fleimão pericólico",
+            "Diverticulite leve"
+          ],
+          "correta": 2,
+          "explicacao": "Ia: fleimão; Ib: abscesso.",
+          "fonte": "Material enviado pelo usuário: Hinchey original e modificada (Wasvary/Kaiser) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Diverticulite: qual o tratamento? (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Tratamento ambulatorial",
+        "B": "Internação e antibiótico venoso",
+        "C": "Internação e drenagem do abscesso",
+        "D": "Ressecção com anastomose primária",
+        "E": "Cirurgia de Hartmann"
+      },
+      "itens": [
+        {
+          "texto": "Hinchey 0, oligossintomático, sem fatores de risco",
+          "cat": "A",
+          "dica": "AINE, dieta líquida e casa; antibiótico pode ser dispensado em selecionados (2026 Q26).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Hinchey I, oligossintomático, sem fatores de risco",
+          "cat": "A",
+          "dica": "Antibiótico, dieta líquida e casa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Hinchey II com abscesso < 2 cm, oligossintomático, sem fatores de risco",
+          "cat": "A",
+          "dica": "Ambulatorial, se não houver fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Lesão do lado oposto à dor, sem febre e sem leucocitose (SES-PE 2026 Q26)",
+          "cat": "A",
+          "dica": "Não muda a doença para complicada.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Oligossintomático com imunossupressão ou diabetes",
+          "cat": "B",
+          "dica": "Fatores de risco: hospitalar, ATB EV, dieta zero.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Quadro florido com febre e leucocitose",
+          "cat": "B",
+          "dica": "Tratamento hospitalar; avaliar cirurgia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Intolerância à via oral ou falha do tratamento ambulatorial",
+          "cat": "B",
+          "dica": "Internação.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Hinchey I com abscesso > 4-5 cm",
+          "cat": "C",
+          "dica": "ATB EV e drenagem percutânea.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Hinchey II com abscesso > 2 cm",
+          "cat": "C",
+          "dica": "Punção/drenagem do abscesso.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Hinchey III em paciente estável",
+          "cat": "D",
+          "dica": "Preferência atual: ressecção do sigmoide com anastomose primária ± ileostomia de proteção.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Hinchey III com instabilidade grave ou alto risco",
+          "cat": "E",
+          "dica": "Hartmann reservado para esses casos.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Hinchey IV",
+          "cat": "E",
+          "dica": "Geralmente Hartmann.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A lavagem laparoscópica ainda é recomendada no Hinchey III?",
+          "opcoes": [
+            "Sim, é a primeira escolha",
+            "Só no Hinchey IV",
+            "Só no idoso",
+            "Não é mais recomendada"
+          ],
+          "correta": 3,
+          "explicacao": "Preferência atual: ressecção com anastomose primária ± ileostomia de proteção.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Na diverticulite não complicada em paciente hígido, o antibiótico é sempre obrigatório (SES-PE 2026 Q26)?",
+          "opcoes": [
+            "Não: em casos selecionados pode ser dispensado",
+            "Sim",
+            "Só por 21 dias",
+            "Só venoso"
+          ],
+          "correta": 0,
+          "explicacao": "Tratamento ambulatorial com dieta líquida e analgesia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "O que é a retossigmoidectomia à Hartmann?",
+          "opcoes": [
+            "Ressecção com anastomose primária",
+            "Retirada do reto e sigmoide com sepultamento do coto retal e colostomia",
+            "Colectomia total com ileostomia",
+            "Drenagem percutânea"
+          ],
+          "correta": 1,
+          "explicacao": "Hartmann: coto retal sepultado + colostomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Após drenar abscesso maior que 4 cm, qual a sequência (Sprint)?",
+          "opcoes": [
+            "Alta sem seguimento",
+            "Hartmann de urgência",
+            "Antibiótico, colonoscopia e cirurgia eletiva",
+            "Lavagem laparoscópica"
+          ],
+          "correta": 2,
+          "explicacao": "A peritonite vai para cirurgia de urgência.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        }
+      ]
+    },
+    {
+      "titulo": "Tipos de cirurgia e ostomias na diverticulite",
+      "categorias": {
+        "A": "Hartmann",
+        "B": "Ileostomia terminal",
+        "C": "Colostomia com fístula mucosa",
+        "D": "Colostomia em alça"
+      },
+      "itens": [
+        {
+          "texto": "Coto retal sepultado na pelve e colostomia terminal",
+          "cat": "A",
+          "dica": "Retossigmoidectomia à Hartmann.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Retirada do reto e do sigmoide sem anastomose",
+          "cat": "A",
+          "dica": "Hartmann.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Colectomia total com estoma de intestino delgado",
+          "cat": "B",
+          "dica": "Ileostomia terminal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesões de pele ao redor do estoma pelo pH da secreção entérica",
+          "cat": "B",
+          "dica": "Ileostomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Coto distal exteriorizado, sem amputação, além da colostomia",
+          "cat": "C",
+          "dica": "Colostomia com fístula mucosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Duas bocas separadas: colostomia terminal e coto distal na pele",
+          "cat": "C",
+          "dica": "Fístula mucosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Cólon puxado para fora com incisão na borda antimesentérica",
+          "cat": "D",
+          "dica": "Colostomia em alça.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Estoma em que o mesmo segmento de cólon sai pela parede sem ser seccionado",
+          "cat": "D",
+          "dica": "Em alça.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a principal vantagem de não amputar o coto retal (fístula mucosa)?",
+          "opcoes": [
+            "Evita a colostomia",
+            "Trata o câncer",
+            "Dispensa anestesia",
+            "O coto é exteriorizado em vez de sepultado na pelve"
+          ],
+          "correta": 3,
+          "explicacao": "Na fístula mucosa, o coto é colocado para fora.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Por que a ileostomia lesa a pele ao redor?",
+          "opcoes": [
+            "Pelo pH da secreção entérica",
+            "Por infecção fúngica sempre",
+            "Pelo uso de bolsa",
+            "Por isquemia"
+          ],
+          "correta": 0,
+          "explicacao": "Lesões cutâneas pelo pH da secreção entérica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Na Hartmann, o que é feito com o coto retal?",
+          "opcoes": [
+            "Exteriorizado",
+            "Sepultado",
+            "Anastomosado ao íleo",
+            "Retirado com o ânus"
+          ],
+          "correta": 1,
+          "explicacao": "Sepultamento do coto retal e colostomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig05.jpg",
+          "pergunta": "Antes e depois de uma cirurgia de urgência por diverticulite perfurada. Qual cirurgia está representada?",
+          "opcoes": [
+            "Colectomia total com ileostomia",
+            "Colostomia em alça",
+            "Retossigmoidectomia à Hartmann",
+            "Anastomose primária"
+          ],
+          "correta": 2,
+          "explicacao": "Ressecção do sigmoide com coto retal sepultado e colostomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 3 e 4",
+          "legenda": "Cirurgia de Hartmann (antes e depois)"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig06.jpg",
+          "pergunta": "Qual o estoma representado?",
+          "opcoes": [
+            "Colostomia em alça",
+            "Colostomia com fístula mucosa",
+            "Cecostomia",
+            "Ileostomia terminal"
+          ],
+          "correta": 3,
+          "explicacao": "Estoma de íleo na fossa ilíaca direita, sem cólon.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4",
+          "legenda": "Ileostomia terminal"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig07.jpg",
+          "pergunta": "Observe as duas bocas na parede abdominal. Qual o procedimento?",
+          "opcoes": [
+            "Colostomia terminal com fístula mucosa",
+            "Colostomia em alça",
+            "Hartmann",
+            "Ileostomia"
+          ],
+          "correta": 0,
+          "explicacao": "O coto distal não é amputado: sai como fístula mucosa, além da colostomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4",
+          "legenda": "Colostomia terminal com fístula mucosa"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig08.jpg",
+          "pergunta": "Qual estoma está representado no desenho?",
+          "opcoes": [
+            "Ileostomia terminal",
+            "Colostomia em alça",
+            "Hartmann",
+            "Gastrostomia"
+          ],
+          "correta": 1,
+          "explicacao": "O cólon é puxado para fora e aberto na borda antimesentérica, com um bastão de apoio.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4",
+          "legenda": "Colostomia em alça"
+        }
+      ]
+    },
+    {
+      "titulo": "Pâncreas: células e hormônios",
+      "categorias": {
+        "A": "Célula beta",
+        "B": "Célula alfa",
+        "C": "Célula delta",
+        "D": "Célula PP"
+      },
+      "itens": [
+        {
+          "texto": "Insulina",
+          "cat": "A",
+          "dica": "Diminui a glicemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Hormônio que reduz a glicemia",
+          "cat": "A",
+          "dica": "Insulina.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Glucagon",
+          "cat": "B",
+          "dica": "Aumenta a glicemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Hormônio que eleva a glicemia",
+          "cat": "B",
+          "dica": "Glucagon.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Somatostatina",
+          "cat": "C",
+          "dica": "Inibe secreções.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Hormônio que inibe secreções",
+          "cat": "C",
+          "dica": "Somatostatina.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Polipeptídeo pancreático",
+          "cat": "D",
+          "dica": "Regulação gastrointestinal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Hormônio de regulação gastrointestinal",
+          "cat": "D",
+          "dica": "Polipeptídeo pancreático.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Onde desemboca o ducto de Wirsung?",
+          "opcoes": [
+            "Papila menor",
+            "Jejuno",
+            "Papila maior",
+            "Colédoco proximal"
+          ],
+          "correta": 2,
+          "explicacao": "Santorini (acessório) pode drenar na papila menor.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a proporção exócrina do pâncreas?",
+          "opcoes": [
+            "15%",
+            "50%",
+            "85%",
+            "99%"
+          ],
+          "correta": 2,
+          "explicacao": "Exócrina 85%: suco rico em enzimas e bicarbonato.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Qual parte do pâncreas fica perto do hilo esplênico?",
+          "opcoes": [
+            "Cabeça",
+            "Processo uncinado",
+            "Colo",
+            "Cauda"
+          ],
+          "correta": 3,
+          "explicacao": "Cabeça encaixada no duodeno; cauda junto ao hilo esplênico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a patogênese da pancreatite aguda?",
+          "opcoes": [
+            "Ativação das enzimas dentro do pâncreas e autodigestão",
+            "Infecção bacteriana",
+            "Isquemia arterial",
+            "Autoimunidade sempre"
+          ],
+          "correta": 0,
+          "explicacao": "Tripsinogênio e quimotripsinogênio ativados dentro do pâncreas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Pancreatite aguda: qual a etiologia?",
+      "categorias": {
+        "A": "Litíase biliar",
+        "B": "Álcool",
+        "C": "Hipertrigliceridemia",
+        "D": "Drogas",
+        "E": "CPRE"
+      },
+      "itens": [
+        {
+          "texto": "Principal etiologia da pancreatite aguda",
+          "cat": "A",
+          "dica": "Litíase biliar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Cálculo que obstrui transitoriamente a junção biliopancreática",
+          "cat": "A",
+          "dica": "Aumento da pressão no Wirsung ativa as enzimas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "USG mostrando cálculos na vesícula",
+          "cat": "A",
+          "dica": "Fortalece o diagnóstico e indica a etiologia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Segunda etiologia mais importante",
+          "cat": "B",
+          "dica": "Álcool.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Triglicerídeos acima de 1.000 mg/dL",
+          "cat": "C",
+          "dica": "Hipertrigliceridemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Ácido valproico",
+          "cat": "D",
+          "dica": "Droga.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Azatioprina",
+          "cat": "D",
+          "dica": "Droga.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Diuréticos de alça e tiazídicos",
+          "cat": "D",
+          "dica": "Drogas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Complicação em 10% dos pacientes que fazem o exame",
+          "cat": "E",
+          "dica": "A pancreatite é a principal complicação da CPRE.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual destas NÃO é causa de pancreatite aguda citada no resumo?",
+          "opcoes": [
+            "Hipercalcemia",
+            "Hipotireoidismo",
+            "Parasitas",
+            "IgG4 (autoimune)"
+          ],
+          "correta": 1,
+          "explicacao": "Também: hipercalcemia, autoimune (IgG4) e parasitas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Pancreatite sem causa biliar nem alcoólica: o que dosar (Sprint)?",
+          "opcoes": [
+            "Ferritina",
+            "TSH",
+            "Triglicerídeos e cálcio",
+            "CA 19-9"
+          ],
+          "correta": 2,
+          "explicacao": "Hipercalcemia leva ao PTH.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "Qual o mecanismo da pancreatite biliar?",
+          "opcoes": [
+            "Infecção ascendente",
+            "Isquemia",
+            "Refluxo duodenal",
+            "Aumento da pressão no Wirsung pela obstrução da junção biliopancreática"
+          ],
+          "correta": 3,
+          "explicacao": "Na maioria a obstrução é transitória: o cálculo segue para o duodeno.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Pancreatite aguda: o que explica o achado? (Cullen e Grey-Turner caíram na SES-PE 2024 Q24)",
+      "categorias": {
+        "A": "Inflamação, não infecção",
+        "B": "Hemorragia retroperitoneal (forma grave)",
+        "C": "Edema ou compressão da cabeça do pâncreas",
+        "D": "Resposta endócrino-metabólica ao trauma",
+        "E": "Saponificação da gordura"
+      },
+      "itens": [
+        {
+          "texto": "Febre no quadro inicial",
+          "cat": "A",
+          "dica": "Denota inflamação, não infecção.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Leucocitose no início do quadro",
+          "cat": "A",
+          "dica": "Processo inflamatório.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Sinal de Cullen: equimose periumbilical",
+          "cat": "B",
+          "dica": "Forma necro-hemorrágica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Sinal de Grey-Turner: equimose nos flancos",
+          "cat": "B",
+          "dica": "Hemorragia retroperitoneal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Sinal de Fox: equimose na base do pênis e região inguinal",
+          "cat": "B",
+          "dica": "Hemorragia retroperitoneal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Icterícia com aumento da bilirrubina direta",
+          "cat": "C",
+          "dica": "Edema (principal) comprime o colédoco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5 e 6"
+        },
+        {
+          "texto": "Hiperglicemia",
+          "cat": "D",
+          "dica": "Hormônios contrainsulínicos sobem e a insulina cai.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Hipocalcemia",
+          "cat": "E",
+          "dica": "Micelas de cálcio; marcador de gravidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como é a dor da pancreatite aguda?",
+          "opcoes": [
+            "Epigástrica ou no HCD, em barra, irradiando para o dorso, com vômitos que não aliviam",
+            "Em cólica na FID",
+            "Retroesternal",
+            "Periumbilical que migra"
+          ],
+          "correta": 0,
+          "explicacao": "Vômitos de repetição que não aliviam a dor.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Em que outras situações aparecem Cullen e Grey-Turner (Sprint)?",
+          "opcoes": [
+            "Apendicite e colecistite",
+            "Trauma, ruptura de aneurisma e gravidez ectópica rota",
+            "Diverticulite",
+            "Úlcera péptica"
+          ],
+          "correta": 1,
+          "explicacao": "Na pancreatite, significam forma necro-hemorrágica de pior prognóstico.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "A hipercalcemia causa pancreatite; e a pancreatite causa o quê no cálcio?",
+          "opcoes": [
+            "Hipercalcemia",
+            "Nada",
+            "Hipocalcemia",
+            "Hipercalciúria"
+          ],
+          "correta": 2,
+          "explicacao": "Saponificação e formação de micelas de cálcio.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Que enzimas hepáticas sobem na pancreatite?",
+          "opcoes": [
+            "Só FA",
+            "Só GGT",
+            "Nenhuma",
+            "TGO e TGP"
+          ],
+          "correta": 3,
+          "explicacao": "Aumento de TGO e TGP; aumento de BD.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig09.jpg",
+          "pergunta": "Paciente com pancreatite aguda grave. O que mostram as equimoses nos flancos (esquerda) e periumbilical (direita)?",
+          "opcoes": [
+            "Sinais de Grey-Turner e Cullen: hemorragia retroperitoneal",
+            "Sinais de Murphy e Blumberg",
+            "Erisipela",
+            "Hematoma por anticoagulante"
+          ],
+          "correta": 0,
+          "explicacao": "Forma necro-hemorrágica, pior prognóstico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)",
+          "legenda": "Sinais de Grey-Turner e de Cullen"
+        }
+      ]
+    },
+    {
+      "titulo": "Pancreatite: o que vale para cada exame?",
+      "categorias": {
+        "A": "Amilase e lipase",
+        "B": "Tomografia com contraste",
+        "C": "Ultrassonografia",
+        "D": "USG endoscópica"
+      },
+      "itens": [
+        {
+          "texto": "Aumento de 3 vezes o limite superior da normalidade",
+          "cat": "A",
+          "dica": "Critério diagnóstico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5 e 6"
+        },
+        {
+          "texto": "Não são fatores prognósticos",
+          "cat": "A",
+          "dica": "Amilase e lipase.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "A lipase tem melhor acurácia",
+          "cat": "A",
+          "dica": "Lipase > amilase.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Frequentemente normais na pancreatite crônica",
+          "cat": "A",
+          "dica": "Amilase e lipase.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Ideal após 48 a 72 horas",
+          "cat": "B",
+          "dica": "Feita cedo, perde sensibilidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Base da classificação de Balthazar",
+          "cat": "B",
+          "dica": "Índice morfológico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Mostra calcificações, atrofia e ducto dilatado na pancreatite crônica",
+          "cat": "B",
+          "dica": "TC.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Ruim para mostrar a pancreatite, mas mostra a litíase biliar",
+          "cat": "C",
+          "dica": "Indica a etiologia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Exame de maior acurácia e diagnóstico precoce na pancreatite crônica",
+          "cat": "D",
+          "dica": "EUS.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como se faz o diagnóstico de pancreatite aguda?",
+          "opcoes": [
+            "TC obrigatória",
+            "2 de 3: clínica, amilase/lipase ≥ 3x LSN, alteração na imagem",
+            "Só lipase",
+            "Só clínica"
+          ],
+          "correta": 1,
+          "explicacao": "Clínica + laboratório + imagem; bastam 2 dos 3.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Por que não fazer TC precoce na pancreatite?",
+          "opcoes": [
+            "É contraindicada",
+            "O contraste causa pancreatite",
+            "As lesões ainda não estão definidas; após 48-72 h a sensibilidade aumenta",
+            "Não mostra o pâncreas"
+          ],
+          "correta": 2,
+          "explicacao": "Idealmente após 48-72 h.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Qual exame dá a melhor avaliação ductal na pancreatite crônica?",
+          "opcoes": [
+            "TC",
+            "Radiografia",
+            "USG",
+            "RM/colangiorressonância"
+          ],
+          "correta": 3,
+          "explicacao": "RM/MRCP: melhor avaliação ductal; EUS: mais acurada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Pancreatite aguda: qual a gravidade?",
+      "categorias": {
+        "A": "Leve",
+        "B": "Moderadamente grave / moderada",
+        "C": "Grave"
+      },
+      "itens": [
+        {
+          "texto": "Sem falência orgânica e sem complicações locais ou sistêmicas",
+          "cat": "A",
+          "dica": "Atlanta revisada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Índice de severidade tomográfica 0-3",
+          "cat": "A",
+          "dica": "CTSI.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Falência orgânica transitória (< 48 h)",
+          "cat": "B",
+          "dica": "Atlanta revisada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Complicações locais sem falência orgânica persistente",
+          "cat": "B",
+          "dica": "Atlanta revisada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Índice de severidade tomográfica 4-6",
+          "cat": "B",
+          "dica": "CTSI: doença moderada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Falência orgânica persistente (> 48 h)",
+          "cat": "C",
+          "dica": "Respiratória, cardiovascular e/ou renal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Ranson ≥ 3",
+          "cat": "C",
+          "dica": "Grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "APACHE ≥ 8",
+          "cat": "C",
+          "dica": "Grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Índice de severidade tomográfica 7-10",
+          "cat": "C",
+          "dica": "CTSI.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Disfunção orgânica com escores baixos",
+          "cat": "C",
+          "dica": "Mesmo com escores baixos, é grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais os tipos morfológicos da pancreatite aguda?",
+          "opcoes": [
+            "Intersticial edematosa e necrosante",
+            "Biliar e alcoólica",
+            "Aguda e crônica",
+            "Leve e grave"
+          ],
+          "correta": 0,
+          "explicacao": "Intersticial edematosa (geralmente autolimitada) e necrosante.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Qual a mortalidade com BISAP ≥ 3?",
+          "opcoes": [
+            "0-0,5%",
+            "2%",
+            "5-20%",
+            "> 50%"
+          ],
+          "correta": 2,
+          "explicacao": "BISAP < 2: 0-0,5%; = 2: 2%; ≥ 3: 5-20%.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Quais os componentes do BISAP?",
+          "opcoes": [
+            "Bilirrubina, insulina, sódio, amilase, PCR",
+            "BUN > 25, alteração mental, SIRS, idade > 60, derrame pleural",
+            "Idade, leucócitos, TGO, glicemia, LDH",
+            "PO2, bases, cálcio, ureia, hematócrito"
+          ],
+          "correta": 1,
+          "explicacao": "B-I-S-A-P.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Na Atlanta revisada, o que separa moderadamente grave de grave?",
+          "opcoes": [
+            "Presença de necrose",
+            "Amilase",
+            "Duração da falência orgânica: < 48 h x > 48 h",
+            "Idade"
+          ],
+          "correta": 2,
+          "explicacao": "Transitória < 48 h; persistente > 48 h.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Classificação de Balthazar: qual o grau?",
+      "categorias": {
+        "A": "Grau A (0 ponto)",
+        "B": "Grau B (1 ponto)",
+        "C": "Grau C (2 pontos)",
+        "D": "Grau D (3 pontos)",
+        "E": "Grau E (4 pontos)"
+      },
+      "itens": [
+        {
+          "texto": "Pâncreas normal",
+          "cat": "A",
+          "dica": "Grau A.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Aumento focal ou difuso do pâncreas (edema)",
+          "cat": "B",
+          "dica": "Grau B.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Alterações pancreáticas com inflamação peripancreática",
+          "cat": "C",
+          "dica": "Grau C.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Coleção líquida em uma única localização",
+          "cat": "D",
+          "dica": "Grau D.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Duas ou mais coleções",
+          "cat": "E",
+          "dica": "Grau E.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Gás dentro ou adjacente ao pâncreas",
+          "cat": "E",
+          "dica": "Gás = infecção.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quanto vale a necrose entre 30% e 50% no índice de severidade tomográfica?",
+          "opcoes": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "correta": 1,
+          "explicacao": "Sem necrose 0; < 30%: 2; 30-50%: 4; > 50%: 6.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Balthazar E com necrose > 50%. Qual o CTSI e a gravidade?",
+          "opcoes": [
+            "6, moderada",
+            "8, grave",
+            "4, moderada",
+            "10, grave"
+          ],
+          "correta": 3,
+          "explicacao": "4 + 6 = 10: doença grave (7-10).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Balthazar C sem necrose. Qual o CTSI?",
+          "opcoes": [
+            "0",
+            "2",
+            "4",
+            "6"
+          ],
+          "correta": 1,
+          "explicacao": "Grau C = 2 pontos + necrose 0 = 2: leve (0-3).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "O que significa gás no pâncreas na TC?",
+          "opcoes": [
+            "Infecção",
+            "Pancreatite edematosa",
+            "Pseudocisto simples",
+            "Fístula biliar"
+          ],
+          "correta": 0,
+          "explicacao": "Gás = infecção; indica antibiótico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6 e 8"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig10.jpg",
+          "pergunta": "TC de paciente com pancreatite grave e piora clínica. O que a seta mostra e o que fazer?",
+          "opcoes": [
+            "Pseudocisto: drenar já",
+            "Gás no pâncreas: necrose infectada, iniciar antibiótico",
+            "Calcificação: pancreatite crônica",
+            "Ar no estômago: normal"
+          ],
+          "correta": 1,
+          "explicacao": "Gás dentro ou adjacente ao pâncreas = infecção (Balthazar E).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6 a 8",
+          "legenda": "Pancreatite com gás no pâncreas (necrose infectada)"
+        }
+      ]
+    },
+    {
+      "titulo": "Critérios de Ranson: na admissão ou em 48 horas?",
+      "categorias": {
+        "A": "Na admissão",
+        "B": "Às 48 horas"
+      },
+      "itens": [
+        {
+          "texto": "Idade",
+          "cat": "A",
+          "dica": "> 55 anos (não biliar); > 70 (biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Leucócitos",
+          "cat": "A",
+          "dica": "> 16.000 (não biliar); > 18.000 (biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "TGO",
+          "cat": "A",
+          "dica": "> 250 U/l.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Glicemia",
+          "cat": "A",
+          "dica": "> 200 (não biliar); > 220 (biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "LDH",
+          "cat": "A",
+          "dica": "> 350 (não biliar); > 400 (biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "PO2",
+          "cat": "B",
+          "dica": "< 60 mmHg (não biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Déficit de bases",
+          "cat": "B",
+          "dica": "> 4 (não biliar); > 5 (biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Sequestro de fluidos",
+          "cat": "B",
+          "dica": "> 6 L (não biliar); > 4 L (biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Queda do hematócrito",
+          "cat": "B",
+          "dica": "> 10%.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Aumento da ureia (BUN)",
+          "cat": "B",
+          "dica": "> 5 (não biliar); > 2 (biliar).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Cálcio",
+          "cat": "B",
+          "dica": "< 8 mg/dl.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "No Ranson da pancreatite não biliar, qual o corte de idade?",
+          "opcoes": [
+            "> 45",
+            "> 55",
+            "> 65",
+            "> 70"
+          ],
+          "correta": 1,
+          "explicacao": "Não biliar > 55; biliar > 70.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Qual o corte de cálcio no Ranson?",
+          "opcoes": [
+            "< 6 mg/dl",
+            "< 7 mg/dl",
+            "< 8 mg/dl",
+            "< 9 mg/dl"
+          ],
+          "correta": 2,
+          "explicacao": "Cálcio < 8 mg/dl nas duas formas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Qual o mnemônico dos critérios de Ranson?",
+          "opcoes": [
+            "MANTRELS",
+            "CURB-65",
+            "BISAP",
+            "Importante Lembrar Totalmente da Grande Lista / Para Evitar Sequestro de Homens na URCA"
+          ],
+          "correta": 3,
+          "explicacao": "Idade, Leucócitos, TGO, Glicemia, LDH / PO2, Excesso de bases, Sequestro, Hematócrito, Ureia, Cálcio.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "A partir de quantos pontos de Ranson a pancreatite é grave?",
+          "opcoes": [
+            "≥ 2",
+            "≥ 3",
+            "≥ 5",
+            "≥ 8"
+          ],
+          "correta": 1,
+          "explicacao": "Ranson ≥ 3; APACHE ≥ 8.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Pancreatite aguda: manejo e step-up",
+      "categorias": {
+        "A": "Indicado",
+        "B": "Só com necrose infectada ou sepse",
+        "C": "Não indicado"
+      },
+      "itens": [
+        {
+          "texto": "Reposição volêmica moderada, guiada por metas, com Ringer lactato",
+          "cat": "A",
+          "dica": "Pancreatite leve.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Analgesia e oxigenação",
+          "cat": "A",
+          "dica": "Pancreatite leve.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Dieta oral nas primeiras 24 horas",
+          "cat": "A",
+          "dica": "Alimentação precoce.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Colecistectomia na mesma internação, na pancreatite biliar leve",
+          "cat": "A",
+          "dica": "Colecistectomia na internação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Nutrição enteral na pancreatite grave",
+          "cat": "A",
+          "dica": "Pancreatite grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Intubação, droga vasoativa e hemodiálise quando necessários",
+          "cat": "A",
+          "dica": "Suporte na grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Antibiótico",
+          "cat": "B",
+          "dica": "Piora clínica, sepse ou gás em coleção na TC.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Drenagem percutânea ou endoscópica",
+          "cat": "B",
+          "dica": "Primeira linha se deterioração clínica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Necrosectomia minimamente invasiva",
+          "cat": "B",
+          "dica": "Após falha da drenagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Antibiótico profilático",
+          "cat": "C",
+          "dica": "Não fazer.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Intervenção precoce na necrose",
+          "cat": "C",
+          "dica": "Regra de ouro: esperar organizar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a ordem do step-up approach?",
+          "opcoes": [
+            "ATB + suporte, drenagem percutânea/endoscópica, necrosectomia minimamente invasiva, cirurgia aberta",
+            "Cirurgia aberta, drenagem, ATB",
+            "Necrosectomia, ATB, drenagem",
+            "Drenagem, cirurgia aberta, ATB"
+          ],
+          "correta": 0,
+          "explicacao": "Cirurgia aberta só para casos selecionados.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Qual a regra de ouro da necrose pancreática?",
+          "opcoes": [
+            "Operar cedo",
+            "Evitar intervenção precoce e esperar organizar",
+            "Drenar toda coleção",
+            "Antibiótico profilático"
+          ],
+          "correta": 1,
+          "explicacao": "Esperar organizar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Na pancreatite biliar grave com necrose, quando operar a vesícula?",
+          "opcoes": [
+            "Na mesma internação, sempre",
+            "Nunca",
+            "Após resolução/organização",
+            "Antes da reposição volêmica"
+          ],
+          "correta": 2,
+          "explicacao": "Colecistectomia na internação se leve; se necrose grave, após resolução/organização.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Complicações locais da pancreatite (Atlanta)",
+      "categorias": {
+        "A": "Coleção fluida aguda",
+        "B": "Coleção necrótica aguda",
+        "C": "Pseudocisto",
+        "D": "Necrose encapsulada (WON)"
+      },
+      "itens": [
+        {
+          "texto": "Menos de 4 semanas, fluido homogêneo sem parede",
+          "cat": "A",
+          "dica": "Peripancreática.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "A maioria regride espontaneamente: observação",
+          "cat": "A",
+          "dica": "Coleção fluida aguda.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Menos de 4 semanas, conteúdo heterogêneo (líquido + necrose) sem parede",
+          "cat": "B",
+          "dica": "Coleção necrótica aguda.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Suporte e antibiótico se infectada; evitar drenagem precoce",
+          "cat": "B",
+          "dica": "Intervir só se infecção com piora.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Mais de 4 semanas, fluido homogêneo com cápsula espessa e realçada",
+          "cat": "C",
+          "dica": "Pseudocisto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Drenagem endoscópica ou cirúrgica só se sintomático ou complicado",
+          "cat": "C",
+          "dica": "Pseudocisto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Mais de 4 semanas, conteúdo heterogêneo (debris) com parede realçada",
+          "cat": "D",
+          "dica": "WON.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Drenagem ou necrosectomia step-up só se infectada ou sintomática",
+          "cat": "D",
+          "dica": "WON.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o tempo que separa as coleções agudas das tardias na Atlanta?",
+          "opcoes": [
+            "1 semana",
+            "2 semanas",
+            "12 semanas",
+            "4 semanas"
+          ],
+          "correta": 3,
+          "explicacao": "< 4 semanas: agudas; > 4 semanas: pseudocisto e WON.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "O que diferencia pseudocisto de necrose encapsulada?",
+          "opcoes": [
+            "O conteúdo: homogêneo no pseudocisto, heterogêneo (debris) na WON",
+            "O tempo",
+            "A parede",
+            "A localização"
+          ],
+          "correta": 0,
+          "explicacao": "Ambos > 4 semanas e com parede.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Pseudocisto assintomático de 6 cm. Qual a conduta?",
+          "opcoes": [
+            "Drenagem imediata",
+            "Observação: drena só se sintomático ou complicado",
+            "Cirurgia aberta",
+            "Antibiótico"
+          ],
+          "correta": 1,
+          "explicacao": "Drenagem só se sintomático ou complicado.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig11.jpg",
+          "pergunta": "TC de paciente 6 semanas após pancreatite aguda. As setas mostram coleção homogênea com parede bem definida. Qual o diagnóstico?",
+          "opcoes": [
+            "Coleção fluida aguda",
+            "Coleção necrótica aguda",
+            "Pseudocisto pancreático",
+            "Abscesso hepático"
+          ],
+          "correta": 2,
+          "explicacao": "Mais de 4 semanas, fluido homogêneo com cápsula.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 8 e 9",
+          "legenda": "Pseudocisto pancreático"
+        }
+      ]
+    },
+    {
+      "titulo": "Pancreatite crônica: fator de risco, manifestação ou achado?",
+      "categorias": {
+        "A": "Fator de risco",
+        "B": "Insuficiência exócrina",
+        "C": "Achado diagnóstico"
+      },
+      "itens": [
+        {
+          "texto": "Etanol (70-80% dos casos)",
+          "cat": "A",
+          "dica": "Principal etiologia, dose-dependente.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Pancreatite aguda recorrente",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Tabagismo",
+          "cat": "A",
+          "dica": "Fator independente e sinérgico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Mutações PRSS1, SPINK1 e CFTR",
+          "cat": "A",
+          "dica": "Genéticos.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Doença autoimune por IgG4",
+          "cat": "A",
+          "dica": "Fator de risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Esteatorreia",
+          "cat": "B",
+          "dica": "Má absorção de gordura.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Osteoporose ou osteomalácia",
+          "cat": "B",
+          "dica": "Má absorção de vitaminas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Anemia megaloblástica",
+          "cat": "B",
+          "dica": "Insuficiência exócrina.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Supercrescimento bacteriano",
+          "cat": "B",
+          "dica": "Insuficiência exócrina.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Calcificações, atrofia e ducto dilatado na TC",
+          "cat": "C",
+          "dica": "Dilatação ductal e calcificação são os grandes achados.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Elastase fecal < 200 µg/g",
+          "cat": "C",
+          "dica": "Teste funcional exócrino.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a tríade da pancreatite crônica?",
+          "opcoes": [
+            "Febre, icterícia e dor",
+            "Ascite, icterícia e encefalopatia",
+            "Vômitos, distensão e parada de gases",
+            "Dor pós-prandial, diabetes e esteatorreia"
+          ],
+          "correta": 3,
+          "explicacao": "Fibrose + insuficiência pancreática + dor crônica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Que tipo de diabetes a pancreatite crônica causa?",
+          "opcoes": [
+            "Pancreatogênico (tipo 3c)",
+            "Tipo 2",
+            "Tipo 1",
+            "MODY"
+          ],
+          "correta": 0,
+          "explicacao": "Insuficiência endócrina: DM tipo 3c.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Que neoplasia é risco na pancreatite crônica?",
+          "opcoes": [
+            "Linfoma",
+            "Adenocarcinoma de pâncreas",
+            "GIST",
+            "Insulinoma"
+          ],
+          "correta": 1,
+          "explicacao": "Transformação maligna.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Qual o tratamento clínico da pancreatite crônica?",
+          "opcoes": [
+            "Antibiótico",
+            "Corticoide para todos",
+            "Reposição de enzimas, insulina e controle da dor",
+            "Jejum prolongado"
+          ],
+          "correta": 2,
+          "explicacao": "Cirurgia se dor refratária.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Como a dor da pancreatite crônica costuma aliviar?",
+          "opcoes": [
+            "Deitado de costas",
+            "Com antiácido",
+            "Com alimentação",
+            "Parcialmente com flexão do tronco"
+          ],
+          "correta": 3,
+          "explicacao": "Piora pós-prandial, alívio parcial com flexão do tronco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Pancreatite crônica: qual a cirurgia?",
+      "categorias": {
+        "A": "Puestow modificada (Partington-Rochelle)",
+        "B": "Frey",
+        "C": "Berger",
+        "D": "Whipple",
+        "E": "Pancreatectomia total com autotransplante de ilhotas"
+      },
+      "itens": [
+        {
+          "texto": "Dor por hipertensão ductal difusa, sem massa inflamatória na cabeça",
+          "cat": "A",
+          "dica": "Indicação clássica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Ducto dilatado (> 6-7 mm) aberto longitudinalmente e anastomosado ao jejuno",
+          "cat": "A",
+          "dica": "Pancreatojejunostomia lateral.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Massa inflamatória na cabeça com ducto dilatado",
+          "cat": "B",
+          "dica": "Indicação clássica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Ressecção limitada da cabeça + pancreatojejunostomia longitudinal",
+          "cat": "B",
+          "dica": "Decorticação da cabeça.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Doença predominante na cabeça, dor refratária, preservando o duodeno",
+          "cat": "C",
+          "dica": "Sem necessidade de Whipple.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Pancreatectomia cefálica deixando um filete da cabeça",
+          "cat": "C",
+          "dica": "Preservação duodenal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Suspeita de malignidade",
+          "cat": "D",
+          "dica": "Ressecção da cabeça + duodeno ± via biliar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Icterícia obstrutiva",
+          "cat": "D",
+          "dica": "Indicação clássica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Dor intratável refratária a tudo, com doença difusa",
+          "cat": "E",
+          "dica": "TPIAT.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quais as indicações de cirurgia na pancreatite crônica?",
+          "opcoes": [
+            "Dor refratária (sobretudo com ducto dilatado), complicações e suspeita oncológica",
+            "Toda dor",
+            "Esteatorreia",
+            "Diabetes"
+          ],
+          "correta": 0,
+          "explicacao": "Complicações: obstrução biliar, duodenal, fístulas, pseudocistos complexos.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "pergunta": "O que inclui a TPIAT?",
+          "opcoes": [
+            "Só a cauda",
+            "Pancreatectomia total + autotransplante de ilhotas, com esplenectomia e reconstruções",
+            "Derivação biliar",
+            "Pancreatojejunostomia"
+          ],
+          "correta": 1,
+          "explicacao": "Também duodenectomia parcial, duodenojejunostomia em Y de Roux e coledocojejunostomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        },
+        {
+          "pergunta": "A partir de que diâmetro do ducto se indica a Puestow?",
+          "opcoes": [
+            "> 2-3 mm",
+            "> 15 mm",
+            "> 6-7 mm",
+            "Qualquer"
+          ],
+          "correta": 2,
+          "explicacao": "Dilatação ductal extensa > 6-7 mm.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig12.jpg",
+          "pergunta": "Observe a técnica: ducto aberto em toda a extensão e anastomosado ao jejuno em Y de Roux. Qual a cirurgia?",
+          "opcoes": [
+            "Whipple",
+            "Berger",
+            "Frey",
+            "Puestow modificada (Partington-Rochelle)"
+          ],
+          "correta": 3,
+          "explicacao": "Pancreatojejunostomia lateral para hipertensão ductal difusa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10",
+          "legenda": "Cirurgia de Puestow modificada (Partington-Rochelle)"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig13.jpg",
+          "pergunta": "A cabeça do pâncreas é escavada e o ducto aberto é drenado no jejuno. Qual a cirurgia?",
+          "opcoes": [
+            "Frey",
+            "Puestow",
+            "Whipple",
+            "TPIAT"
+          ],
+          "correta": 0,
+          "explicacao": "Decorticação da cabeça com pancreatojejunostomia lateral: massa na cabeça + ducto dilatado.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10",
+          "legenda": "Cirurgia de Frey"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte2/fig14.jpg",
+          "pergunta": "Ressecção da cabeça do pâncreas preservando o duodeno e o colédoco. Qual a cirurgia?",
+          "opcoes": [
+            "Whipple",
+            "Berger",
+            "Puestow",
+            "Frey"
+          ],
+          "correta": 1,
+          "explicacao": "Pancreatectomia cefálica com preservação duodenal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 2' · pág. 10",
+          "legenda": "Cirurgia de Berger"
+        }
+      ]
+    }
+  ]
+}

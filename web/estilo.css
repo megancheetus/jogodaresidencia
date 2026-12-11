@@ -369,6 +369,69 @@ button > kbd:last-child { margin-left: 10px; }
   margin: -8px 0 22px;
 }
 
+/* figura clicável (questões de imagem) */
+.figura {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: -8px 0 22px;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  box-shadow: none;
+}
+.figura .quiz-imagem { margin: 0; max-height: 42vh; }
+.figura-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(15, 15, 25, .72);
+  color: #fff;
+  font-size: .78rem;
+  pointer-events: none;
+}
+.figura-zoom .ic { width: 14px; height: 14px; }
+.figura-cheia {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  background: rgba(8, 8, 14, .92);
+  cursor: zoom-out;
+}
+.figura-cheia img { width: 100%; height: calc(100vh - 70px); object-fit: contain; }
+.figura-cheia p { color: #ddd; font-size: .85rem; margin: 0; }
+
+.galeria-titulo { font-size: 1.05rem; margin: 26px 0 12px; }
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+.galeria-item {
+  margin: 0;
+  background: var(--painel);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 12px;
+  box-shadow: var(--sombra);
+}
+.galeria-item .figura { margin: 0 0 10px; }
+.galeria-item .quiz-imagem { max-height: 240px; }
+.galeria-item figcaption b { display: block; }
+.galeria-item figcaption small { display: block; color: var(--suave); font-size: .82rem; line-height: 1.45; margin-top: 4px; }
+
 .origem { color: var(--roxo-claro); font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 -8px; }
 
 .opcoes {

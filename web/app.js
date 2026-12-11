@@ -6,10 +6,11 @@ import classificar from "./modos/classificar.js";
 import quiz from "./modos/quiz.js";
 import sobrevivencia from "./modos/sobrevivencia.js";
 import forca from "./modos/forca.js";
+import imagens from "./modos/imagens.js";
 import treino from "./modos/treino.js";
 
 // Para criar um jogo novo: crie um arquivo em modos/ e adicione aqui.
-const MODOS = [resumo, classificar, quiz, sobrevivencia, forca];
+const MODOS = [resumo, classificar, quiz, sobrevivencia, forca, imagens];
 
 const TECLAS = "123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 /**
@@ -112,7 +113,10 @@ function montarTema(arquivo, t, colecao) {
     b.itens ??= [];
     b.quiz ??= [];
     b.forca = (b.forca || []).filter((f) => f?.palavra && f?.dica);
-    for (const o of [...b.itens, ...b.quiz, ...b.forca]) o._bloco = b._chave;
+    // "imagens": questões com figura (modo Identifique na imagem e Sessão iconográfica)
+    b.imagens = (b.imagens || []).filter((q) => q?.imagem && q?.pergunta && Array.isArray(q.opcoes));
+    for (const q of b.imagens) q._tipo = "imagem";
+    for (const o of [...b.itens, ...b.quiz, ...b.forca, ...b.imagens]) o._bloco = b._chave;
   });
   // "modos" (opcional): quais jogos aparecem no menu de cada bloco, ex. ["resumo", "classificar"].
   // Sem o campo, aparecem todos os que o bloco tiver dados. O Quiz geral do tema não depende disso.
@@ -381,7 +385,7 @@ function cardNovidades() {
   return { el: card, opcoes: [] };
 }
 
-const contarQuestoes = (t) => t.blocos.reduce((s, b) => s + b.itens.length + b.quiz.length + b.forca.length, 0);
+const contarQuestoes = (t) => t.blocos.reduce((s, b) => s + b.itens.length + b.quiz.length + b.forca.length + b.imagens.length, 0);
 
 /** Página de onde a coleção começa: inicial (temas), caderno de erros ou simulados. */
 const inicioDa = (colecao) => (colecao.hash ? () => menuColecao(colecao) : menuTemas);
@@ -477,7 +481,7 @@ function menuTema(tema) {
   }));
   const todas = blocos.flatMap((b) => b.quiz);
   if (todas.length) {
-    const geral = { titulo: `${tema.curto} › Quiz geral`, _chave: `${blocos[0]._chave}:geral`, quiz: todas, itens: [], forca: [], categorias: {} };
+    const geral = { titulo: `${tema.curto} › Quiz geral`, _chave: `${blocos[0]._chave}:geral`, quiz: todas, itens: [], forca: [], imagens: [], categorias: {} };
     itens.push({
       nome: "Quiz geral",
       icone: "embaralhar",
@@ -487,6 +491,18 @@ function menuTema(tema) {
       acao: () => jogar(quiz, { bloco: geral, voltar: voltarAqui }),
     });
   }
+  const figuras = blocos.flatMap((b) => b.imagens);
+  if (figuras.length) {
+    const sessao = { titulo: `${tema.curto} › Sessão iconográfica`, _chave: `${blocos[0]._chave}:iconografia`, imagens: figuras, quiz: [], itens: [], forca: [], categorias: {} };
+    itens.push({
+      nome: "Sessão iconográfica",
+      icone: "imagem",
+      desc: `Todas as ${figuras.length} imagens do tema misturadas`,
+      meta: metaRecorde(`${sessao._chave}:imagens`),
+      classe: "especial",
+      acao: () => jogar(imagens, { bloco: sessao, voltar: voltarAqui }),
+    });
+  }
   itens.push(itemTreino(blocos, voltarAqui, tema.curto));
   menu({ rotulo: tema.area.nome, titulo: tema.curto, sub: `${blocos.length} blocos · escolha por onde começar`, voltar: voltarArea, itens });
 }
@@ -494,9 +510,9 @@ function menuTema(tema) {
 /** Estrelas de Classificar (C) e Quiz (Q) ao lado do nome do bloco. */
 function resumoBloco(b) {
   const partes = [];
-  for (const [letra, sufixo] of [["C", "classificar"], ["Q", "quiz"]]) {
+  for (const [letra, sufixo, nome] of [["C", "classificar", "Classificar"], ["Q", "quiz", "Quiz"], ["I", "imagens", "Identifique na imagem"]]) {
     const r = lerRecorde(`${b._chave}:${sufixo}`);
-    if (r?.pct != null) partes.push(h("span", { class: "rec", title: letra === "C" ? "Classificar" : "Quiz" }, letra, " ", estrelas(r.pct)));
+    if (r?.pct != null) partes.push(h("span", { class: "rec", title: nome }, letra, " ", estrelas(r.pct)));
   }
   return partes.length ? h("span", { class: "recs" }, ...partes) : null;
 }

@@ -1,0 +1,2785 @@
+{
+  "titulo": "Abdome Agudo (Parte 1) - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Tipos de dor abdominal: visceral x somática x referida",
+      "categorias": {
+        "A": "Dor visceral",
+        "B": "Dor somática (parietal)",
+        "C": "Dor referida"
+      },
+      "itens": [
+        {
+          "texto": "Desencadeada principalmente por estiramento: distensão, contração, tração",
+          "cat": "A",
+          "dica": "Estímulo mecânico é o principal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Desencadeada por inflamação ou isquemia",
+          "cat": "A",
+          "dica": "Estímulo químico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Insensível a corte, esmagamento ou queimadura",
+          "cat": "A",
+          "dica": "Dor visceral.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Localização imprecisa, na linha média",
+          "cat": "A",
+          "dica": "Dor visceral.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Transmissão lenta por nervos simpáticos aferentes",
+          "cat": "A",
+          "dica": "Dor visceral.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Irritação do peritônio parietal",
+          "cat": "B",
+          "dica": "Dor somática.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Dor precisa e lateralizada",
+          "cat": "B",
+          "dica": "Bem localizada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Transmissão rápida por nervos somáticos",
+          "cat": "B",
+          "dica": "Dor somática.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Dor longe do estímulo de origem",
+          "cat": "C",
+          "dica": "Dor referida.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Dor no ombro esquerdo na ruptura do baço (sinal de Kehr)",
+          "cat": "C",
+          "dica": "O sangue irrita o diafragma e o nervo frênico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Dor no ombro direito por sangue irritando o frênico direito (sinal de LaFont)",
+          "cat": "C",
+          "dica": "Dor referida.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que a dor inicial da apendicite é periumbilical e mal localizada?",
+          "opcoes": [
+            "A inflamação atinge o peritônio visceral",
+            "Há perfuração precoce",
+            "O apêndice fica na linha média",
+            "É dor referida ao ombro"
+          ],
+          "correta": 0,
+          "explicacao": "Depois a inflamação chega ao peritônio parietal e a dor migra para a FID, bem localizada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "O sinal de Kehr é dor em qual local?",
+          "opcoes": [
+            "Ombro direito",
+            "Ombro esquerdo / região subescapular esquerda",
+            "Região lombar",
+            "Fossa ilíaca esquerda"
+          ],
+          "correta": 1,
+          "explicacao": "Sangramento por ruptura do baço irrita o diafragma esquerdo (nervo frênico).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Abdome agudo é sinônimo de abdome cirúrgico?",
+          "opcoes": [
+            "Sim, sempre",
+            "Só no idoso",
+            "Não",
+            "Só quando há febre"
+          ],
+          "correta": 2,
+          "explicacao": "Abdome agudo é dor intensa de início súbito que exige avaliação rápida; só parte dos casos é cirúrgica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o principal estímulo da dor visceral?",
+          "opcoes": [
+            "Corte",
+            "Queimadura",
+            "Esmagamento",
+            "Estiramento"
+          ],
+          "correta": 3,
+          "explicacao": "A víscera é insensível a corte, esmagamento ou queimadura; o principal estímulo é mecânico (estiramento).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Abdome agudo: qual o subtipo?",
+      "categorias": {
+        "A": "Inflamatório",
+        "B": "Obstrutivo",
+        "C": "Vascular",
+        "D": "Perfurativo",
+        "E": "Hemorrágico"
+      },
+      "itens": [
+        {
+          "texto": "Dor localizada e febre",
+          "cat": "A",
+          "dica": "Inflamatório.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1 e 5"
+        },
+        {
+          "texto": "Colecistite, apendicite, diverticulite, pancreatite e DIP",
+          "cat": "A",
+          "dica": "Exemplos de inflamatório.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Distensão, vômitos e parada de eliminação de flatos e fezes",
+          "cat": "B",
+          "dica": "Obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1 e 5"
+        },
+        {
+          "texto": "Volvo de sigmoide, hérnia estrangulada e síndrome de Ogilvie",
+          "cat": "B",
+          "dica": "Exemplos de obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Dor intensa com lactato alto e fibrilação atrial",
+          "cat": "C",
+          "dica": "Vascular.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Gás venoso portal e pneumatose intestinal",
+          "cat": "C",
+          "dica": "Vascular.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Dor maior que o exame físico",
+          "cat": "C",
+          "dica": "Dor desproporcional é isquêmica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Dor súbita, de instante preciso, com abdome em tábua",
+          "cat": "D",
+          "dica": "Perfurativo: irritação química imediata do peritônio.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Úlcera péptica perfurada",
+          "cat": "D",
+          "dica": "Causa mais comum no adulto jovem.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Anemia e choque",
+          "cat": "E",
+          "dica": "Hemorrágico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2 e 5"
+        },
+        {
+          "texto": "Palidez marcante com peritonismo leve",
+          "cat": "E",
+          "dica": "Hemorrágico.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Gestação ectópica rota, trauma hepático e torção de cisto ovariano",
+          "cat": "E",
+          "dica": "Exemplos de hemorrágico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o exame inicial na suspeita de abdome agudo perfurativo (SES-PE 2022 Q30)?",
+          "opcoes": [
+            "Radiografia em ortostatismo à procura de pneumoperitônio",
+            "TC com contraste oral",
+            "USG",
+            "Endoscopia"
+          ],
+          "correta": 0,
+          "explicacao": "A investigação começa pela radiografia em ortostatismo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Na úlcera péptica perfurada, quando o tratamento não operatório é aceitável?",
+          "opcoes": [
+            "Nunca",
+            "Paciente estável, pouco sintomático, sem peritonite difusa, com perfuração bloqueada por omento",
+            "Sempre que houver pneumoperitônio pequeno",
+            "No idoso com sepse"
+          ],
+          "correta": 1,
+          "explicacao": "Jejum, sonda, IBP, antibiótico e estudo contrastado sem extravasamento. Piorou, opera. Na úlcera gástrica, biópsia das bordas.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Pela classificação de Johnson, quais úlceras são de hipercloridria?",
+          "opcoes": [
+            "Tipos I e IV",
+            "Só o tipo I",
+            "Tipos II e III",
+            "Tipos III e IV"
+          ],
+          "correta": 2,
+          "explicacao": "Tipo II (gástrica com duodenal) e III (pré-pilórica): hipercloridria. I e IV: acidez normal ou baixa.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "O que significam os sinais de Cullen e Grey-Turner na pancreatite grave (SES-PE 2024 Q24)?",
+          "opcoes": [
+            "Obstrução biliar",
+            "Colangite",
+            "Pseudocisto",
+            "Hemorragia retroperitoneal, forma necro-hemorrágica"
+          ],
+          "correta": 3,
+          "explicacao": "Cullen periumbilical, Grey-Turner nos flancos; também aparecem no trauma, aneurisma roto e ectópica rota.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Abdome agudo com lactato alto, fibrilação atrial e pneumatose intestinal sugere qual subtipo?",
+          "opcoes": [
+            "Vascular",
+            "Obstrutivo",
+            "Inflamatório",
+            "Hemorrágico"
+          ],
+          "correta": 0,
+          "explicacao": "Exemplos: isquemia mesentérica e colite isquêmica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Causas não cirúrgicas que podem parecer abdome agudo",
+      "categorias": {
+        "A": "Metabólica ou endócrina",
+        "B": "Cardiopulmonar",
+        "C": "Hematológica",
+        "D": "Genética ou imunológica",
+        "E": "Em imunossuprimido"
+      },
+      "itens": [
+        {
+          "texto": "Cetoacidose diabética",
+          "cat": "A",
+          "dica": "Causa metabólica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Crise adrenal / insuficiência adrenal",
+          "cat": "A",
+          "dica": "Causa endócrina.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Hipercalcemia",
+          "cat": "A",
+          "dica": "Causa metabólica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Pneumonia basal",
+          "cat": "B",
+          "dica": "Causa cardiopulmonar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Tromboembolismo pulmonar",
+          "cat": "B",
+          "dica": "Causa cardiopulmonar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Infarto agudo do miocárdio",
+          "cat": "B",
+          "dica": "Causa cardiopulmonar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Sequestro hepático na doença falciforme",
+          "cat": "C",
+          "dica": "Causa hematológica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Angioedema hereditário",
+          "cat": "D",
+          "dica": "Causa genética/imunológica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Porfiria aguda intermitente",
+          "cat": "D",
+          "dica": "Causa genética.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Infecções oportunistas",
+          "cat": "E",
+          "dica": "Imunossuprimidos.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Neoplasias associadas ao HIV",
+          "cat": "E",
+          "dica": "Imunossuprimidos.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual destas NÃO está entre as causas não cirúrgicas que podem parecer abdome agudo?",
+          "opcoes": [
+            "Cetoacidose diabética",
+            "Úlcera péptica perfurada",
+            "Porfiria aguda intermitente",
+            "Pneumonia basal"
+          ],
+          "correta": 1,
+          "explicacao": "Úlcera perfurada é abdome agudo perfurativo, cirúrgico por regra.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Por que o imunossuprimido é um desafio no abdome agudo?",
+          "opcoes": [
+            "Nunca tem febre",
+            "Não pode fazer TC",
+            "Infecções oportunistas, neoplasias associadas e apresentações atípicas de causas comuns",
+            "Não opera"
+          ],
+          "correta": 2,
+          "explicacao": "Causas em imunossuprimidos: oportunistas, neoplasias do HIV, apresentações atípicas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "Qual exame laboratorial é de rotina na mulher em idade fértil com dor abdominal?",
+          "opcoes": [
+            "CA-125",
+            "TSH",
+            "Amilase",
+            "Beta-HCG"
+          ],
+          "correta": 3,
+          "explicacao": "Beta-HCG de rotina na mulher em fase fértil.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "Qual a causa hematológica citada de dor que simula abdome agudo?",
+          "opcoes": [
+            "Sequestro hepático na doença falciforme",
+            "Hemofilia A",
+            "Púrpura trombocitopênica",
+            "Anemia ferropriva"
+          ],
+          "correta": 0,
+          "explicacao": "Causa hematológica: sequestro hepático (doença falciforme).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Hiperparatireoidismo e abdome agudo (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Leva à pancreatite",
+        "B": "Leva à úlcera péptica",
+        "C": "Não causa pancreatite (distrator)"
+      },
+      "itens": [
+        {
+          "texto": "Ativação precoce do tripsinogênio dentro do pâncreas",
+          "cat": "A",
+          "dica": "Efeito do cálcio alto.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Precipitação de cálcio nos ductos pancreáticos",
+          "cat": "A",
+          "dica": "Efeito do cálcio alto.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Estímulo à secreção de gastrina",
+          "cat": "B",
+          "dica": "Mais ácido: úlcera, que pode perfurar.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Aumento da secreção ácida gástrica",
+          "cat": "B",
+          "dica": "Úlcera péptica (2022 Q35).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Gastrinoma da NEM 1 (Zollinger-Ellison)",
+          "cat": "B",
+          "dica": "Úlceras múltiplas e refratárias.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Hiperaldosteronismo primário",
+          "cat": "C",
+          "dica": "Hipertensão e hipocalemia; não causa pancreatite.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Doença de Graves",
+          "cat": "C",
+          "dica": "Hipertireoidismo; não causa pancreatite.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Hiperprolactinemia",
+          "cat": "C",
+          "dica": "Galactorreia; não causa pancreatite.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Doença de Cushing",
+          "cat": "C",
+          "dica": "Hipercortisolismo: causa não clássica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual abdome agudo o excesso de paratormônio produz (SES-PE 2022 Q35)?",
+          "opcoes": [
+            "Apendicite e diverticulite",
+            "Pancreatite e úlcera péptica",
+            "Colecistite e colangite",
+            "Isquemia mesentérica"
+          ],
+          "correta": 1,
+          "explicacao": "Dois nomes: pancreatite e úlcera péptica. Um item sem relação com o cálcio derruba a alternativa.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "A pancreatite instalada costuma causar qual alteração do cálcio?",
+          "opcoes": [
+            "Hipercalcemia",
+            "Cálcio normal sempre",
+            "Hipocalcemia, por saponificação da gordura",
+            "Hipercalciúria isolada"
+          ],
+          "correta": 2,
+          "explicacao": "O paradoxo: a hipercalcemia causa pancreatite, mas a pancreatite instalada dá hipocalcemia, marcador de gravidade.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "Pancreatite sem causa biliar ou alcoólica: o que pedir (SES-PE 2023.2 Q34)?",
+          "opcoes": [
+            "Colonoscopia",
+            "CA 19-9",
+            "Amilase urinária",
+            "Triglicerídeos e cálcio"
+          ],
+          "correta": 3,
+          "explicacao": "Triglicerídeos e cálcio; hipercalcemia leva ao PTH.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "O que previne novos episódios de pancreatite no hiperparatireoidismo?",
+          "opcoes": [
+            "Correção cirúrgica da paratireoide",
+            "IBP contínuo",
+            "Dieta sem gordura",
+            "Corticoide"
+          ],
+          "correta": 0,
+          "explicacao": "Paratireoidectomia previne novos episódios (2023.2 Q34).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ]
+    },
+    {
+      "titulo": "Avaliação inicial: o que a história sugere?",
+      "categorias": {
+        "A": "Apendicite aguda",
+        "B": "Doença das vias biliares",
+        "C": "Diverticulite aguda",
+        "D": "Pancreatite aguda",
+        "E": "Obstrução intestinal"
+      },
+      "itens": [
+        {
+          "texto": "Dor bem localizada em fossa ilíaca direita",
+          "cat": "A",
+          "dica": "Provável apendicite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Abdome agudo inflamatório no paciente jovem",
+          "cat": "A",
+          "dica": "Apendicite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Dor em hipocôndrio direito",
+          "cat": "B",
+          "dica": "Colecistite ou colangite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Icterícia associada à dor",
+          "cat": "B",
+          "dica": "Obstrução das vias biliares.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Dor em fossa ilíaca esquerda",
+          "cat": "C",
+          "dica": "Sugere diverticulite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Abdome agudo inflamatório no idoso, excluída a apendicite",
+          "cat": "C",
+          "dica": "Diverticulite passa à frente.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Dor epigástrica em barra, irradiada para o dorso",
+          "cat": "D",
+          "dica": "Pancreatite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Amilase e lipase aumentadas",
+          "cat": "D",
+          "dica": "Característicos de pancreatite.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Dor em cólica",
+          "cat": "E",
+          "dica": "Abdome obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Vômitos de repetição ou fecaloides",
+          "cat": "E",
+          "dica": "Obstrução intestinal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Cicatriz de cirurgia abdominal prévia",
+          "cat": "E",
+          "dica": "Brida: principal causa de abdome obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Gestante com dor abdominal: qual cuidado na investigação?",
+          "opcoes": [
+            "Evitar USG",
+            "Evitar TC de abdome",
+            "Não pedir exames",
+            "Fazer radiografia de rotina"
+          ],
+          "correta": 1,
+          "explicacao": "Saber a história gestacional: se há risco de gravidez, não realizar TC de abdome.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "Qual a principal causa de abdome obstrutivo?",
+          "opcoes": [
+            "Neoplasia",
+            "Hérnia",
+            "Brida",
+            "Volvo"
+          ],
+          "correta": 2,
+          "explicacao": "Passado cirúrgico abdominal: brida, a principal causa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "No idoso com dor em fossa ilíaca esquerda, febre e leucocitose (SES-PE 2024.2 Q36), qual o diagnóstico mais provável?",
+          "opcoes": [
+            "Apendicite",
+            "Úlcera perfurada",
+            "Colecistite",
+            "Diverticulite aguda"
+          ],
+          "correta": 3,
+          "explicacao": "Apendicite no idoso é distrator, a não ser que a dor seja claramente à direita.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Eosinopenia no abdome agudo indica o quê?",
+          "opcoes": [
+            "Estresse orgânico agudo",
+            "Parasitose",
+            "Alergia",
+            "Insuficiência adrenal"
+          ],
+          "correta": 0,
+          "explicacao": "Eosinopenia = estresse orgânico agudo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Laboratório no abdome agudo: o que o achado sugere?",
+      "categorias": {
+        "A": "Hemorragia abdominal",
+        "B": "Processo inflamatório / estresse agudo",
+        "C": "Síndrome vascular ou choque",
+        "D": "Obstrução das vias biliares",
+        "E": "Obstrução intestinal"
+      },
+      "itens": [
+        {
+          "texto": "Queda de hematócrito e de hemoglobina",
+          "cat": "A",
+          "dica": "Hemorragia abdominal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Leucocitose",
+          "cat": "B",
+          "dica": "Abdome agudo inflamatório.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Eosinopenia",
+          "cat": "B",
+          "dica": "Estresse orgânico agudo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Lactato aumentado",
+          "cat": "C",
+          "dica": "Síndromes vasculares abdominais ou choque.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Acidose metabólica com lactato alto em idoso com FA",
+          "cat": "C",
+          "dica": "Aumenta a suspeita de isquemia; valores normais não descartam.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Aumento da bilirrubina direta",
+          "cat": "D",
+          "dica": "Obstrução de vias biliares.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Distúrbios hidroeletrolíticos",
+          "cat": "E",
+          "dica": "Em geral presentes nas síndromes obstrutivas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Alcalose metabólica com hipocloremia e hipocalemia após vômitos repetidos",
+          "cat": "E",
+          "dica": "Corrigida durante a observação (2026.2 Q40).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Para que serve o sumário de urina no abdome agudo?",
+          "opcoes": [
+            "Diagnosticar apendicite",
+            "Diferencial com doenças das vias urinárias, como pielonefrite",
+            "Avaliar pancreatite",
+            "Estadiar sepse"
+          ],
+          "correta": 1,
+          "explicacao": "Diagnóstico diferencial com doenças urinárias.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "Lactato normal afasta isquemia mesentérica?",
+          "opcoes": [
+            "Sim",
+            "Só no jovem",
+            "Não: acidose e lactato aumentam a suspeita, mas valores normais não descartam",
+            "Sim, se o pH for normal"
+          ],
+          "correta": 2,
+          "explicacao": "Valores normais não descartam.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Leucocitose muito alta na apendicite faz pensar em quê?",
+          "opcoes": [
+            "Apendicite inicial",
+            "Erro laboratorial",
+            "Outra doença, sempre",
+            "Complicações"
+          ],
+          "correta": 3,
+          "explicacao": "Leucocitose muito grande: pensar em complicações.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Qual exame é característico da pancreatite aguda?",
+          "opcoes": [
+            "Amilase e lipase aumentadas",
+            "Bilirrubina indireta",
+            "Lactato",
+            "Beta-HCG"
+          ],
+          "correta": 0,
+          "explicacao": "Amilase e lipase aumentadas caracteristicamente.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Qual o exame de imagem?",
+      "categorias": {
+        "A": "Radiografia de tórax e abdome",
+        "B": "Ultrassonografia",
+        "C": "Tomografia",
+        "D": "Ressonância sem contraste",
+        "E": "Videolaparoscopia"
+      },
+      "itens": [
+        {
+          "texto": "Investigação inicial do abdome agudo perfurativo",
+          "cat": "A",
+          "dica": "Essencial no perfurativo e no obstrutivo; tórax em pé para pneumoperitônio.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Avaliar dilatação de alças no obstrutivo",
+          "cat": "A",
+          "dica": "Radiografia de abdome em pé e deitado.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Melhor exame inicial na colecistite aguda",
+          "cat": "B",
+          "dica": "USG.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Primeiro exame na suspeita de apendicite na criança e na gestante",
+          "cat": "B",
+          "dica": "USG; no adulto, a TC.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Coleções intra-abdominais e líquido livre",
+          "cat": "B",
+          "dica": "USG avalia bem.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Melhor exame para pneumoperitônio e etiologia do abdome agudo em geral",
+          "cat": "C",
+          "dica": "TC; exige estabilidade hemodinâmica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Avaliação do retroperitônio no paciente estável",
+          "cat": "C",
+          "dica": "A USG perde acurácia no retroperitônio.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Confirmar apendicite em idosos e obesos antes da cirurgia (Jerusalem 2025)",
+          "cat": "C",
+          "dica": "Mandatória nesses grupos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Gestante com USG não diagnóstica e dúvida persistente",
+          "cat": "D",
+          "dica": "Segunda linha; TC fica como terceira.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Método diagnóstico e terapêutico, porém invasivo",
+          "cat": "E",
+          "dica": "Exige anestesia geral.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na gestante com abdome agudo, qual a sequência de exames mais aceita?",
+          "opcoes": [
+            "TC, RNM, USG",
+            "USG, RNM sem contraste, TC",
+            "RNM, USG, TC",
+            "Radiografia, TC, USG"
+          ],
+          "correta": 1,
+          "explicacao": "USG primeira linha; RNM sem contraste se a USG não for diagnóstica; TC terceira linha.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a dose fetal limite citada no resumo?",
+          "opcoes": [
+            "< 5 mGy",
+            "< 500 mGy",
+            "< 50 mGy",
+            "< 1 Gy"
+          ],
+          "correta": 2,
+          "explicacao": "Dose fetal < 50 mGy.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o efeito do pneumoperitônio com CO2 na videolaparoscopia?",
+          "opcoes": [
+            "Alcalose respiratória",
+            "Bradicardia isolada",
+            "Hipocalemia",
+            "Acidose respiratória, taquicardia e instabilidade hemodinâmica"
+          ],
+          "correta": 3,
+          "explicacao": "CO2 é barato, inerte e biocompatível, mas pode causar acidose respiratória.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 5"
+        },
+        {
+          "pergunta": "Em que situação a USG perde acurácia?",
+          "opcoes": [
+            "Distensão abdominal importante e retroperitônio",
+            "Vesícula",
+            "Coleções",
+            "Útero e ovários"
+          ],
+          "correta": 0,
+          "explicacao": "Perde acurácia no retroperitônio e na distensão importante.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a exigência para realizar TC no abdome agudo?",
+          "opcoes": [
+            "Jejum de 12 h",
+            "Estabilidade hemodinâmica",
+            "Função renal normal sempre",
+            "Radiografia prévia"
+          ],
+          "correta": 1,
+          "explicacao": "Somente em pacientes hemodinamicamente estáveis.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Sinais radiológicos: pneumoperitônio x obstrução (radiografia caiu na SES-PE 2024 Q26)",
+      "categorias": {
+        "A": "Pneumoperitônio (perfuração)",
+        "B": "Não é perfuração",
+        "C": "Obstrução de delgado (alta)",
+        "D": "Obstrução colônica (baixa)"
+      },
+      "itens": [
+        {
+          "texto": "Sinal de Kudelec: ar entre o fígado e o diafragma",
+          "cat": "A",
+          "dica": "Ar infradiafragmático.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Sinal de Jobert: timpanismo à percussão do hipocôndrio direito",
+          "cat": "A",
+          "dica": "Perda da macicez hepática; correspondente clínico do Kudelec.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Sinal de Riegler: ar dissecando os dois lados da parede de alças de delgado",
+          "cat": "A",
+          "dica": "Representa perfuração.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Sinal de Chilaiditi: alça colônica entre o diafragma e o fígado",
+          "cat": "B",
+          "dica": "Diferencia-se pelas haustrações.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Gás sob o diafragma com haustrações colônicas visíveis",
+          "cat": "B",
+          "dica": "Chilaiditi não tem relação com perfuração.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Empilhamento de moedas com distensão central",
+          "cat": "C",
+          "dica": "Pregas coniventes.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Níveis hidroaéreos em região central com distensão central",
+          "cat": "C",
+          "dica": "Delgado.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Pregas que cruzam a alça inteira",
+          "cat": "C",
+          "dica": "Pregas coniventes (2024 Q26).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Haustrações colônicas com distensão periférica",
+          "cat": "D",
+          "dica": "Cólon.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Distensão em moldura, com septos incompletos",
+          "cat": "D",
+          "dica": "Haustrações incompletas.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Causa mais comum no adulto: neoplasia e volvo",
+          "cat": "D",
+          "dica": "No delgado, bridas.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Causa mais comum no adulto: bridas",
+          "cat": "C",
+          "dica": "Cirurgia abdominal prévia é o maior fator de risco.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual incidência radiográfica é a mais importante no abdome agudo perfurativo?",
+          "opcoes": [
+            "Abdome deitado",
+            "Perfil de abdome",
+            "Tórax em pé",
+            "Decúbito ventral"
+          ],
+          "correta": 2,
+          "explicacao": "Tórax: incidência mais importante no perfurativo (pneumoperitônio).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "pergunta": "Como diferenciar o sinal de Chilaiditi do pneumoperitônio?",
+          "opcoes": [
+            "Pela febre",
+            "Não é possível",
+            "Pelo nível hidroaéreo",
+            "Pela presença de haustrações colônicas"
+          ],
+          "correta": 3,
+          "explicacao": "A alça colônica interposta mostra haustrações.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "pergunta": "Obstrução alta é aquela situada:",
+          "opcoes": [
+            "Antes da válvula ileocecal",
+            "Depois da válvula ileocecal",
+            "No reto",
+            "No sigmoide"
+          ],
+          "correta": 0,
+          "explicacao": "Alta: antes da válvula ileocecal; baixa: depois.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3"
+        },
+        {
+          "pergunta": "O que indica vômito fecaloide na obstrução (SES-PE 2024 Q26)?",
+          "opcoes": [
+            "Obstrução alta e recente",
+            "Evolução longa ou obstrução mais baixa",
+            "Íleo paralítico",
+            "Perfuração"
+          ],
+          "correta": 1,
+          "explicacao": "Obstrução alta dá vômitos precoces.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig01.jpg",
+          "pergunta": "Homem de 30 anos com dor epigástrica súbita e abdome em tábua. Radiografia de tórax em pé. Qual o achado?",
+          "opcoes": [
+            "Derrame pleural à direita",
+            "Sinal de Chilaiditi",
+            "Pneumoperitônio (sinal de Kudelec)",
+            "Elevação diafragmática por ascite"
+          ],
+          "correta": 2,
+          "explicacao": "Faixa de ar entre o fígado e o diafragma direito.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3",
+          "legenda": "Pneumoperitônio na radiografia de tórax (sinal de Kudelec)"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig02.jpg",
+          "pergunta": "As setas apontam ar sob as duas cúpulas diafragmáticas. No adulto jovem, qual a causa mais comum desse quadro?",
+          "opcoes": [
+            "Diverticulite perfurada",
+            "Trauma hepático",
+            "Apendicite",
+            "Úlcera péptica perfurada"
+          ],
+          "correta": 3,
+          "explicacao": "Pneumoperitônio; no adulto jovem, úlcera péptica perfurada (2022 Q30).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)",
+          "legenda": "Pneumoperitônio: ar sob as duas cúpulas diafragmáticas"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig03.jpg",
+          "pergunta": "Paciente assintomático, radiografia de tórax de rotina. Qual o achado sob a hemicúpula direita?",
+          "opcoes": [
+            "Sinal de Chilaiditi: alça colônica interposta",
+            "Pneumoperitônio",
+            "Abscesso subfrênico",
+            "Hérnia de hiato"
+          ],
+          "correta": 0,
+          "explicacao": "Alça de cólon entre fígado e diafragma, com haustrações; sem relação com perfuração.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3",
+          "legenda": "Sinal de Chilaiditi"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig04.jpg",
+          "pergunta": "Radiografia de abdome. O que as setas mostram?",
+          "opcoes": [
+            "Empilhamento de moedas",
+            "Sinal de Riegler: ar dos dois lados da parede da alça",
+            "Pneumatose intestinal",
+            "Níveis hidroaéreos"
+          ],
+          "correta": 1,
+          "explicacao": "Ar dissecando as alças, delineando as duas faces da parede: perfuração.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3",
+          "legenda": "Sinal de Riegler"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig05.jpg",
+          "pergunta": "Radiografia de abdome em paciente com vômitos e distensão. Qual o diagnóstico?",
+          "opcoes": [
+            "Obstrução colônica",
+            "Pneumoperitônio",
+            "Obstrução de intestino delgado",
+            "Íleo biliar resolvido"
+          ],
+          "correta": 2,
+          "explicacao": "Empilhamento de moedas (pregas coniventes) e distensão central.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 3",
+          "legenda": "Obstrução de delgado: empilhamento de moedas"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig06.jpg",
+          "pergunta": "Radiografia de abdome em pé com níveis hidroaéreos centrais. Em adulto com laparotomia prévia, qual a causa mais provável?",
+          "opcoes": [
+            "Neoplasia de cólon",
+            "Ogilvie",
+            "Volvo de sigmoide",
+            "Bridas"
+          ],
+          "correta": 3,
+          "explicacao": "Obstrução de delgado; bridas são a principal causa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)",
+          "legenda": "Obstrução de delgado: níveis hidroaéreos centrais"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig07.jpg",
+          "pergunta": "Radiografia de abdome em idoso com distensão e parada de eliminação de gases. Qual o diagnóstico?",
+          "opcoes": [
+            "Obstrução colônica",
+            "Obstrução de delgado",
+            "Pneumoperitônio",
+            "Colite isquêmica"
+          ],
+          "correta": 0,
+          "explicacao": "Haustrações colônicas e distensão periférica: obstrução baixa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4",
+          "legenda": "Obstrução colônica: haustrações e distensão periférica"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig08.jpg",
+          "pergunta": "TC de paciente estável com suspeita de úlcera perfurada. Qual o achado principal?",
+          "opcoes": [
+            "Pancreatite necrosante",
+            "Pneumoperitônio com líquido livre",
+            "Abscesso hepático",
+            "Distensão gástrica sem perfuração"
+          ],
+          "correta": 1,
+          "explicacao": "Ar livre anterior e líquido; a TC é o melhor exame para pneumoperitônio.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 4",
+          "legenda": "Pneumoperitônio na TC"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Obstrução intestinal por bridas: conduta (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Tratamento conservador com observação",
+        "B": "Cirurgia imediata",
+        "C": "Cirurgia após falha da observação"
+      },
+      "itens": [
+        {
+          "texto": "Obstrução sem sinal de sofrimento de alça",
+          "cat": "A",
+          "dica": "Jejum, sonda nasogástrica, hidratação e correção eletrolítica, 24-48 h.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Duas laparotomias prévias, sem isquemia na TC (SES-PE 2026.2 Q40)",
+          "cat": "A",
+          "dica": "A chance clínica vem primeiro.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Ruídos hidroaéreos aumentados",
+          "cat": "A",
+          "dica": "Luta peristáltica, não íleo paralítico.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Ponto de transição único na TC, sem espessamento, pneumatose ou líquido livre",
+          "cat": "A",
+          "dica": "Sugere brida e afasta isquemia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Contraste hidrossolúvel que chega ao cólon",
+          "cat": "A",
+          "dica": "Prediz resolução.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Peritonite",
+          "cat": "B",
+          "dica": "Cirurgia imediata.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Febre com dor contínua",
+          "cat": "B",
+          "dica": "Sinal de sofrimento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Instabilidade hemodinâmica",
+          "cat": "B",
+          "dica": "Cirurgia imediata.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Isquemia na TC",
+          "cat": "B",
+          "dica": "Cirurgia imediata.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Sem melhora após 24 a 48 horas de observação",
+          "cat": "C",
+          "dica": "Sem melhora, cirurgia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que evitar laparotomia na obstrução por brida não complicada?",
+          "opcoes": [
+            "Porque a anestesia é contraindicada",
+            "Porque não há bridas",
+            "Porque cada laparotomia cria novas aderências",
+            "Porque a TC é suficiente"
+          ],
+          "correta": 2,
+          "explicacao": "Cada laparotomia cria novas aderências.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "Estenose por Crohn no cólon transverso (SES-PE 2025 Q26): como se classifica a obstrução?",
+          "opcoes": [
+            "Alta, funcional",
+            "Pseudo-obstrução",
+            "Alta, mecânica, extrínseca",
+            "Baixa, mecânica, com causa na parede"
+          ],
+          "correta": 3,
+          "explicacao": "Classificar é responder altura (delgado ou cólon) e sede (luz, parede ou fora da alça).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Volvo e hérnia obstruem a alça a partir de onde?",
+          "opcoes": [
+            "De fora da alça",
+            "Da parede",
+            "Da luz",
+            "Da mucosa"
+          ],
+          "correta": 0,
+          "explicacao": "Volvo e hérnia agem de fora; o tumor de ovário invade o reto de fora para dentro.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "Qual o maior fator de risco para bridas?",
+          "opcoes": [
+            "Idade",
+            "Cirurgia abdominal prévia",
+            "Constipação",
+            "Obesidade"
+          ],
+          "correta": 1,
+          "explicacao": "Bridas: principal causa de obstrução do delgado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ]
+    },
+    {
+      "titulo": "Síndrome de Ogilvie (pseudo-obstrução colônica)",
+      "categorias": {
+        "A": "Faz parte do tratamento",
+        "B": "Contraindicado",
+        "C": "Fisiopatologia"
+      },
+      "itens": [
+        {
+          "texto": "Suporte e correção de eletrólitos",
+          "cat": "A",
+          "dica": "Primeiro passo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Sonda para descompressão",
+          "cat": "A",
+          "dica": "Tratamento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Neostigmina",
+          "cat": "A",
+          "dica": "Reforça o parassimpático; alerta de bradicardia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Colonoscopia descompressiva",
+          "cat": "A",
+          "dica": "Tratamento.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Cecostomia, raramente",
+          "cat": "A",
+          "dica": "Tratamento de exceção.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Opioides",
+          "cat": "B",
+          "dica": "Contraindicados (2023.2 Q33).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Anticolinérgicos",
+          "cat": "B",
+          "dica": "Contraindicados.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "texto": "Desequilíbrio autonômico com predomínio simpático sobre o cólon",
+          "cat": "C",
+          "dica": "Por isso se reforça o parassimpático.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o principal efeito adverso a vigiar com a neostigmina?",
+          "opcoes": [
+            "Taquicardia",
+            "Hipertensão",
+            "Bradicardia",
+            "Hiperglicemia"
+          ],
+          "correta": 2,
+          "explicacao": "Neostigmina: alerta de bradicardia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        },
+        {
+          "pergunta": "A síndrome de Ogilvie é classificada como abdome agudo:",
+          "opcoes": [
+            "Vascular",
+            "Hemorrágico",
+            "Perfurativo",
+            "Obstrutivo (pseudo-obstrução)"
+          ],
+          "correta": 3,
+          "explicacao": "Listada entre os obstrutivos, como pseudo-obstrução.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o racional do tratamento da síndrome de Ogilvie?",
+          "opcoes": [
+            "Reforçar o parassimpático e descomprimir",
+            "Bloquear o parassimpático",
+            "Ressecar o cólon",
+            "Antibiótico de amplo espectro"
+          ],
+          "correta": 0,
+          "explicacao": "Predomínio simpático: reforça-se o parassimpático e descomprime.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 3 (rodapé 36)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Síndrome compartimental abdominal (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Mecanismo da disfunção",
+        "B": "Medida clínica inicial",
+        "C": "Descompressão cirúrgica"
+      },
+      "itens": [
+        {
+          "texto": "Compressão da veia cava com queda do retorno venoso",
+          "cat": "A",
+          "dica": "Instabilidade.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Compressão dos rins com oligúria",
+          "cat": "A",
+          "dica": "Disfunção renal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Diafragma empurrado para cima, com piora ventilatória",
+          "cat": "A",
+          "dica": "Disfunção respiratória.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Sedação e analgesia",
+          "cat": "B",
+          "dica": "Medida clínica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Sondas gástrica e retal",
+          "cat": "B",
+          "dica": "Medida clínica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Balanço hídrico controlado",
+          "cat": "B",
+          "dica": "Medida clínica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Drenagem de coleções",
+          "cat": "B",
+          "dica": "Medida clínica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Disfunção persistente apesar das medidas clínicas",
+          "cat": "C",
+          "dica": "Laparotomia descompressiva com peritoneostomia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "25 mmHg pela bexiga com oligúria e acidose (SES-PE 2023 Q39)",
+          "cat": "C",
+          "dica": "Sustentavam a descompressão.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Abdome que não pode ser fechado sob tensão",
+          "cat": "C",
+          "dica": "Bolsa de Bogotá ou curativo a vácuo (hoje preferido).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a via padrão de medida da pressão intra-abdominal?",
+          "opcoes": [
+            "Punção abdominal",
+            "Sonda vesical",
+            "Laparoscopia",
+            "Cateter venoso central"
+          ],
+          "correta": 1,
+          "explicacao": "Sonda vesical: padrão, simples e reprodutível; gástrica é alternativa; laparoscopia aumenta a pressão, não mede.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "O que define a síndrome compartimental abdominal?",
+          "opcoes": [
+            "Pressão intra-abdominal alta isolada",
+            "Distensão abdominal",
+            "Pressão elevada e sustentada somada a disfunção orgânica nova",
+            "Íleo paralítico"
+          ],
+          "correta": 2,
+          "explicacao": "Pressão sem disfunção não é síndrome (2023 Q39).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "Na SES-PE 2024.2 Q39, qual era a indicação da bolsa de Bogotá?",
+          "opcoes": [
+            "Empacotamento hepático",
+            "Hérnia incisional",
+            "Peritonite fecal",
+            "Síndrome compartimental"
+          ],
+          "correta": 3,
+          "explicacao": "O empacotamento era o contexto em que a pressão sobe; a indicação era a síndrome.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "Qual condição reduz a confiabilidade da medida vesical?",
+          "opcoes": [
+            "Bexiga neurogênica ou hematoma pélvico",
+            "Sonda nasogástrica",
+            "Sedação",
+            "Ventilação mecânica"
+          ],
+          "correta": 0,
+          "explicacao": "Situações que mudam a complacência da bexiga.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ]
+    },
+    {
+      "titulo": "Sinais da apendicite (1): qual o nome do sinal?",
+      "categorias": {
+        "A": "Blumberg",
+        "B": "Rovsing",
+        "C": "Dunphy",
+        "D": "Aaron",
+        "E": "Markle"
+      },
+      "itens": [
+        {
+          "texto": "Dor à descompressão no ponto de McBurney",
+          "cat": "A",
+          "dica": "Blumberg.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Descompressão brusca dolorosa na fossa ilíaca direita",
+          "cat": "A",
+          "dica": "Blumberg.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Dor na FID ao comprimir a fossa ilíaca esquerda",
+          "cat": "B",
+          "dica": "Rovsing.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Pressão do lado esquerdo que dói do lado direito",
+          "cat": "B",
+          "dica": "Rovsing.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Dor na FID que piora com a tosse",
+          "cat": "C",
+          "dica": "Dunphy.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Dor epigástrica ao comprimir o ponto de McBurney",
+          "cat": "D",
+          "dica": "Aaron.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Dor na FID ao deixar cair os calcanhares",
+          "cat": "E",
+          "dica": "Markle.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a sequência de fases da apendicite?",
+          "opcoes": [
+            "Gangrenosa, edematosa, flegmonosa",
+            "Edematosa, flegmonosa, gangrenosa, perfurativa",
+            "Flegmonosa, edematosa, perfurativa",
+            "Perfurativa, gangrenosa"
+          ],
+          "correta": 1,
+          "explicacao": "Ordem alfabética EFG, depois perfura.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Qual a principal causa de obstrução do apêndice?",
+          "opcoes": [
+            "Hiperplasia linfoide",
+            "Tumor",
+            "Apendicolito (fecalito)",
+            "Parasitas"
+          ],
+          "correta": 2,
+          "explicacao": "Fecalito é a principal causa; hiperplasia linfoide pode ser a mais comum em crianças.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 5"
+        },
+        {
+          "pergunta": "Qual o padrão da febre na apendicite?",
+          "opcoes": [
+            "Alta com calafrios",
+            "Vespertina",
+            "Ausente sempre",
+            "Normalmente baixa e sem calafrios"
+          ],
+          "correta": 3,
+          "explicacao": "Febre normalmente baixa, sem calafrios.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Qual a faixa etária mais acometida?",
+          "opcoes": [
+            "10 a 30/40 anos",
+            "< 5 anos",
+            "50 a 70 anos",
+            "> 70 anos"
+          ],
+          "correta": 0,
+          "explicacao": "Faixa de 10 a 30/40 anos; risco cumulativo de 7-10%.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 5"
+        },
+        {
+          "pergunta": "Qual destes NÃO é agente principal da apendicite?",
+          "opcoes": [
+            "Escherichia coli",
+            "Staphylococcus aureus",
+            "Bacteroides fragilis",
+            "Peptostreptococcus"
+          ],
+          "correta": 1,
+          "explicacao": "Principais: E. coli, Peptostreptococcus, B. fragilis e Pseudomonas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Sinais da apendicite (2): qual o nome do sinal?",
+      "categorias": {
+        "A": "Obturador",
+        "B": "Iliopsoas",
+        "C": "Lapinsky",
+        "D": "Lenander",
+        "E": "Ten Horn"
+      },
+      "itens": [
+        {
+          "texto": "Dor à flexão da coxa com rotação interna do quadril",
+          "cat": "A",
+          "dica": "Obturador.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Manobra que sugere apendicite pélvica",
+          "cat": "A",
+          "dica": "Obturador.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Dor à extensão e abdução da coxa direita",
+          "cat": "B",
+          "dica": "Iliopsoas.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Dor na FID à compressão com o membro inferior direito esticado",
+          "cat": "C",
+          "dica": "Lapinsky (retrocecal).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Temperatura retal 1 °C maior que a axilar",
+          "cat": "D",
+          "dica": "Lenander.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Dor na FID à tração do testículo direito",
+          "cat": "E",
+          "dica": "Ten Horn.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O sinal do obturador sugere apendicite em qual posição?",
+          "opcoes": [
+            "Retrocecal",
+            "Subhepática",
+            "Pélvica",
+            "Pré-ileal"
+          ],
+          "correta": 2,
+          "explicacao": "Flexão da coxa + rotação interna do quadril: apendicite pélvica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "O sinal do iliopsoas sugere apendicite em qual posição?",
+          "opcoes": [
+            "Pélvica",
+            "Subserosa",
+            "Mesocelíaca",
+            "Retrocecal"
+          ],
+          "correta": 3,
+          "explicacao": "Extensão + abdução da coxa direita: retrocecal.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Dor fora do quadrante inferior direito numa apendicite pode ocorrer por quê?",
+          "opcoes": [
+            "Variação anatômica do apêndice",
+            "Erro diagnóstico sempre",
+            "Perfuração",
+            "Febre alta"
+          ],
+          "correta": 0,
+          "explicacao": "Dor fora do QID: variação anatômica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Por que os idosos são um desafio no diagnóstico de apendicite?",
+          "opcoes": [
+            "Não têm apêndice",
+            "Podem ter quadro menos clássico",
+            "Sempre têm febre alta",
+            "Não fazem leucocitose nunca"
+          ],
+          "correta": 1,
+          "explicacao": "Idosos podem ter quadro menos clássico; TC mandatória (Jerusalem 2025).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Escore de Alvarado: quanto vale cada item? (apendicite caiu 4x SES-PE)",
+      "categorias": {
+        "A": "1 ponto",
+        "B": "2 pontos",
+        "C": "Não pontua no Alvarado"
+      },
+      "itens": [
+        {
+          "texto": "Dor migratória para o quadrante inferior direito",
+          "cat": "A",
+          "dica": "1 ponto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Náuseas e vômitos",
+          "cat": "A",
+          "dica": "1 ponto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Anorexia",
+          "cat": "A",
+          "dica": "1 ponto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Dor à palpação no quadrante inferior direito",
+          "cat": "B",
+          "dica": "Um dos dois itens que valem 2.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Dor à descompressão brusca no quadrante inferior direito",
+          "cat": "A",
+          "dica": "Armadilha de 2023.2 Q26: parece grave, mas vale 1.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Febre > 37,5 °C",
+          "cat": "A",
+          "dica": "1 ponto (o valor pode variar conforme a literatura).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Leucocitose",
+          "cat": "B",
+          "dica": "O outro item que vale 2.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Desvio para a esquerda",
+          "cat": "A",
+          "dica": "1 ponto; sai no Alvarado modificado.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Proteína C reativa",
+          "cat": "C",
+          "dica": "Entra no AIR, não no Alvarado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Exame de imagem",
+          "cat": "C",
+          "dica": "Não pontua em nenhum escore (2025 Q21).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) e 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a interpretação do Alvarado de 7 a 10 pontos?",
+          "opcoes": [
+            "Baixo risco",
+            "Risco intermediário",
+            "Alto risco para apendicite",
+            "Exclui apendicite"
+          ],
+          "correta": 2,
+          "explicacao": "7-10: alto risco; 0-4: baixo risco, prosseguir investigação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a pontuação máxima do Alvarado modificado?",
+          "opcoes": [
+            "7",
+            "9",
+            "10",
+            "12"
+          ],
+          "correta": 1,
+          "explicacao": "Sem o desvio à esquerda, vai até 9: 0-3 improvável; 4 ou mais, investigar.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "Pelo Jerusalem Guideline 2025, o que mudou no diagnóstico?",
+          "opcoes": [
+            "Alvarado virou obrigatório",
+            "PCR deixou de ser útil",
+            "A USG foi abandonada",
+            "A TC ganhou recomendação forte para confirmar antes da cirurgia"
+          ],
+          "correta": 3,
+          "explicacao": "Estratificação individual; o Alvarado perde força; TC mandatória em idosos e obesos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "pergunta": "Quantos itens valem 2 pontos no Alvarado?",
+          "opcoes": [
+            "Dois: dor à palpação na FID e leucocitose",
+            "Nenhum",
+            "Três",
+            "Todos os sinais"
+          ],
+          "correta": 0,
+          "explicacao": "Todos os outros valem 1, inclusive a descompressão e o desvio.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "pergunta": "O diagnóstico da apendicite aguda é essencialmente:",
+          "opcoes": [
+            "Tomográfico",
+            "Clínico",
+            "Laboratorial",
+            "Ultrassonográfico"
+          ],
+          "correta": 1,
+          "explicacao": "Conceito fundamental: diagnóstico clínico. (O Jerusalem 2025 reforça a TC para confirmar.)",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Alvarado x AIR: em qual escore o item entra? (caiu na SES-PE 2025 Q21)",
+      "categorias": {
+        "A": "Só no Alvarado",
+        "B": "Só no AIR",
+        "C": "Nos dois",
+        "D": "Em nenhum"
+      },
+      "itens": [
+        {
+          "texto": "Migração da dor",
+          "cat": "A",
+          "dica": "Só Alvarado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Anorexia",
+          "cat": "A",
+          "dica": "Só Alvarado.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Náusea sem vômito",
+          "cat": "A",
+          "dica": "O AIR pontua só vômitos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Vômitos",
+          "cat": "C",
+          "dica": "Alvarado (náuseas ou vômitos) e AIR (só vômitos).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Dor na fossa ilíaca direita",
+          "cat": "C",
+          "dica": "2 pontos no Alvarado; 1 no AIR.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Defesa graduada em leve, moderada e intensa",
+          "cat": "B",
+          "dica": "AIR: 1, 2 ou 3 pontos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Leucocitose",
+          "cat": "C",
+          "dica": "2 no Alvarado; graduada no AIR.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Desvio à esquerda",
+          "cat": "A",
+          "dica": "No AIR entra como proporção de neutrófilos.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Percentual de segmentados (70-84% ou > 85%)",
+          "cat": "B",
+          "dica": "AIR.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Proteína C reativa graduada",
+          "cat": "B",
+          "dica": "AIR.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Temperatura > 38,5 °C",
+          "cat": "B",
+          "dica": "Corte do AIR; o Alvarado usa > 37,5 °C.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Tomografia ou ultrassonografia",
+          "cat": "D",
+          "dica": "Nenhum exame de imagem pontua.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) e 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que o AIR acrescenta ao Alvarado (SES-PE 2025 Q21)?",
+          "opcoes": [
+            "Exame de imagem",
+            "Idade e sexo",
+            "PCR e proporção de polimorfonucleares",
+            "Lactato"
+          ],
+          "correta": 2,
+          "explicacao": "Escore desconhecido: risque o que é do Alvarado e veja o que sobra.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "pergunta": "No AIR, qual a faixa de alta probabilidade?",
+          "opcoes": [
+            "5-8",
+            "7-10",
+            "4 ou mais",
+            "9-12"
+          ],
+          "correta": 3,
+          "explicacao": "0-4 baixa; 5-8 média; 9-12 alta.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "No AIR, de 5 a 8 pontos, qual a conduta geral?",
+          "opcoes": [
+            "Reavaliar ou pedir imagem",
+            "Alta hospitalar",
+            "Cirurgia imediata",
+            "Antibiótico ambulatorial"
+          ],
+          "correta": 0,
+          "explicacao": "Baixa observa, intermediária reavalia ou pede imagem, alta sustenta a cirurgia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "Quanto vale a PCR > 50 g/l no AIR?",
+          "opcoes": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correta": 2,
+          "explicacao": "PCR 10-49: 1 ponto; > 50: 2 pontos.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Apendicite: achados de USG e TC",
+      "categorias": {
+        "A": "Critério na USG",
+        "B": "Critério na TC",
+        "C": "Sinal de complicação"
+      },
+      "itens": [
+        {
+          "texto": "Apêndice não compressível",
+          "cat": "A",
+          "dica": "USG.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Dor focal à compressão com o transdutor",
+          "cat": "A",
+          "dica": "USG.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Aumento da ecogenicidade da gordura periapendicular",
+          "cat": "A",
+          "dica": "USG.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Líquido livre localizado na FID",
+          "cat": "A",
+          "dica": "USG.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Espessamento da parede > 5-6 mm",
+          "cat": "A",
+          "dica": "USG (na TC o corte é 2-3 mm).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Espessamento da parede de 2-3 mm",
+          "cat": "B",
+          "dica": "TC.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Realce da parede pós-contraste",
+          "cat": "B",
+          "dica": "TC.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Apêndice em fundo cego sem contraste enquanto o cólon se cora",
+          "cat": "B",
+          "dica": "Pela obstrução do lúmen.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 e 7"
+        },
+        {
+          "texto": "Abscesso",
+          "cat": "C",
+          "dica": "Complicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Flegmão",
+          "cat": "C",
+          "dica": "Complicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Perfuração",
+          "cat": "C",
+          "dica": "Complicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o diâmetro do apêndice que sugere apendicite na USG e na TC, pelo resumo?",
+          "opcoes": [
+            "> 3 mm",
+            "> 6 mm",
+            "> 10 mm",
+            "> 15 mm"
+          ],
+          "correta": 1,
+          "explicacao": "Diâmetro externo maior que 6 mm. O Sprint cita acima de 7 mm na USG de crianças e gestantes.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "O que a radiografia simples mostra, no máximo, na apendicite?",
+          "opcoes": [
+            "Pneumoperitônio",
+            "O apêndice espessado",
+            "Apendicolito",
+            "Líquido livre"
+          ],
+          "correta": 2,
+          "explicacao": "Não traz muitas informações; no máximo, o apendicolito.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o melhor método de imagem se o diagnóstico clínico não for obtido?",
+          "opcoes": [
+            "Radiografia",
+            "Cintilografia",
+            "Enema opaco",
+            "Tomografia"
+          ],
+          "correta": 3,
+          "explicacao": "TC: melhor método; também mostra abscesso e apendicolito.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "O Jerusalem 2025 endossa qual exame em pediatria?",
+          "opcoes": [
+            "TC de baixa dose",
+            "RNM com contraste",
+            "Radiografia",
+            "Enema opaco"
+          ],
+          "correta": 0,
+          "explicacao": "Na criança e na gestante o primeiro exame é a USG; o Jerusalem endossa a TC de baixa dose em pediatria.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig09.jpg",
+          "pergunta": "Adolescente com dor migratória para a FID. O que a USG mostra?",
+          "opcoes": [
+            "Cisto ovariano",
+            "Alça em fundo cego espessada, com borramento ao redor: apendicite aguda",
+            "Linfonodo mesentérico normal",
+            "Intussuscepção"
+          ],
+          "correta": 1,
+          "explicacao": "À direita, alça em fundo cego espessada com borramento perialça; à esquerda, borramento do mesoapêndice.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6",
+          "legenda": "Apendicite aguda na USG"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig10.jpg",
+          "pergunta": "TC de abdome em paciente com dor na FID. Por que o apêndice não se cora como o cólon?",
+          "opcoes": [
+            "Por perfuração",
+            "Por erro técnico",
+            "Pela obstrução do lúmen",
+            "Porque é retroperitoneal"
+          ],
+          "correta": 2,
+          "explicacao": "A: alça dilatada na FID. B: alça em fundo cego após o cólon; o contraste não entra por causa da obstrução.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 6 e 7",
+          "legenda": "Apendicite aguda na TC"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Apendicite: conduta pelo Jerusalem 2025 (caiu 4x SES-PE)",
+      "categorias": {
+        "A": "Apendicectomia laparoscópica precoce",
+        "B": "Antibiótico, internação e observação",
+        "C": "Antibiótico e drenagem percutânea",
+        "D": "Pode receber tratamento não operatório",
+        "E": "Contraindica o tratamento não operatório"
+      },
+      "itens": [
+        {
+          "texto": "Apendicite não complicada em paciente estável",
+          "cat": "A",
+          "dica": "Padrão-ouro.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Perfuração livre ou instabilidade",
+          "cat": "A",
+          "dica": "Resumo: com antibiótico de 3 a 5 dias.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Abscesso em paciente com menos de 35 anos",
+          "cat": "A",
+          "dica": "Apêndice e drenagem da coleção na mesma laparoscopia. O resumo traz punção + ATB + apendicectomia em 6-8 semanas.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Fleimão (plastrão) em paciente estável, sem abscesso (SES-PE 2026.2 Q21)",
+          "cat": "B",
+          "dica": "Operar o plastrão encontra tecido friável e risco de colectomia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Abscesso em paciente com 35 anos ou mais",
+          "cat": "C",
+          "dica": "Cirurgia aguda desaconselhada: risco de neoplasia oculta.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "texto": "Jovem saudável com apendicite não complicada confirmada por TC (SES-PE 2023 Q40)",
+          "cat": "D",
+          "dica": "Alternativa segura, não superior.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Apendicolito na TC",
+          "cat": "E",
+          "dica": "Aumenta a falha: afasta o candidato.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34)"
+        },
+        {
+          "texto": "Peritonite difusa",
+          "cat": "E",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Gravidez",
+          "cat": "E",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Imunocomprometimento",
+          "cat": "E",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Doença inflamatória intestinal",
+          "cat": "E",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "texto": "Sepse ou instabilidade hemodinâmica",
+          "cat": "E",
+          "dica": "Contraindicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "No tratamento não operatório pelo Jerusalem 2025, qual o esquema?",
+          "opcoes": [
+            "Antibiótico por 3 dias VO",
+            "Antibiótico por 30 dias",
+            "Dose única",
+            "Antibiótico por 10 dias, as primeiras 24 h por via venosa"
+          ],
+          "correta": 3,
+          "explicacao": "Recorrência de 25 a 29%: decisão compartilhada. O resumo cita ceftriaxona ou ciprofloxacino + metronidazol.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a duração máxima do antibiótico após a cirurgia da apendicite complicada?",
+          "opcoes": [
+            "2 a 4 dias",
+            "7 a 10 dias",
+            "14 dias",
+            "21 dias"
+          ],
+          "correta": 0,
+          "explicacao": "2 a 4 dias no máximo (Jerusalem 2025).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "Paciente de 35 anos ou mais tratado sem cirurgia: o que fazer depois?",
+          "opcoes": [
+            "Nada",
+            "Colonoscopia e TC com contraste",
+            "Apendicectomia de intervalo obrigatória",
+            "PET-CT"
+          ],
+          "correta": 1,
+          "explicacao": "O corte de 35 anos nasce do risco de neoplasia oculta (até 14,3% nas complicadas).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35)"
+        },
+        {
+          "pergunta": "A apendicectomia de intervalo ainda é rotina?",
+          "opcoes": [
+            "Sim, sempre em 6-8 semanas",
+            "Só em crianças",
+            "Não: fica para episódios recorrentes ou apendicolito na TC",
+            "Só no idoso"
+          ],
+          "correta": 2,
+          "explicacao": "Deixou de ser rotina (2026.2 Q21). O resumo ainda cita 6-8 semanas.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 35) | PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "A laparoscopia pode ser feita na peritonite purulenta difusa?",
+          "opcoes": [
+            "Não",
+            "Só com dreno",
+            "Só em crianças",
+            "Sim, a laparoscopia é superior à laparotomia"
+          ],
+          "correta": 3,
+          "explicacao": "Pode ser feita inclusive na peritonite purulenta difusa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "Na SES-PE 2023 Q40, o antibiótico na apendicite não complicada era:",
+          "opcoes": [
+            "Alternativa segura, não superior",
+            "Superior à cirurgia",
+            "Contraindicado",
+            "Obrigatório antes da cirurgia"
+          ],
+          "correta": 0,
+          "explicacao": "Nos selecionados, não aumentou a perfuração; amplo espectro sem vantagem.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 34) e 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Isquemia mesentérica aguda: qual a causa?",
+      "categorias": {
+        "A": "Embolia arterial",
+        "B": "Trombose arterial",
+        "C": "Isquemia não oclusiva (NOMI)",
+        "D": "Trombose venosa mesentérica"
+      },
+      "itens": [
+        {
+          "texto": "Idoso com fibrilação atrial e dor intensa, desproporcional ao exame físico",
+          "cat": "A",
+          "dica": "Protótipo da embolia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Início abrupto, de origem cardiogênica",
+          "cat": "A",
+          "dica": "Embolia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Causa mais comum (40-50%)",
+          "cat": "A",
+          "dica": "Embolia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Dor prévia pós-prandial (pródromo)",
+          "cat": "B",
+          "dica": "Aterosclerose mesentérica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Coronariopata com IAM prévio e claudicação",
+          "cat": "B",
+          "dica": "Doença aterosclerótica sugere trombose.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Hipoperfusão e vasoconstrição esplâncnica com baixo débito",
+          "cat": "C",
+          "dica": "NOMI (~20%).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Paciente em uso de vasopressores",
+          "cat": "C",
+          "dica": "NOMI.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Estado de hipercoagulabilidade",
+          "cat": "D",
+          "dica": "Trombose venosa (5-15%).",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Redução da perfusão capilar por obstrução do retorno venoso",
+          "cat": "D",
+          "dica": "TVM.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A isquemia mesentérica aguda é doença de qual artéria?",
+          "opcoes": [
+            "Tronco celíaco",
+            "Artéria mesentérica superior",
+            "Artéria mesentérica inferior",
+            "Ilíaca interna"
+          ],
+          "correta": 1,
+          "explicacao": "A AMS irriga do duodeno até a metade do cólon transverso.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Quais os pontos mais suscetíveis à isquemia colônica?",
+          "opcoes": [
+            "Ceco e apêndice",
+            "Flexura hepática e reto baixo",
+            "Griffith (flexura esplênica) e Sudeck (junção retossigmoide)",
+            "Íleo terminal"
+          ],
+          "correta": 2,
+          "explicacao": "Pontos de Griffith e Sudeck.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Quais critérios de gravidade na angiotomografia?",
+          "opcoes": [
+            "Linfonodomegalia",
+            "Cálculo biliar",
+            "Esteatose",
+            "Pneumatose, gás na veia porta, infarto de órgão sólido, líquido livre/perfuração"
+          ],
+          "correta": 3,
+          "explicacao": "Critérios de gravidade da angio-TC.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Qual a porcentagem aproximada da trombose arterial?",
+          "opcoes": [
+            "5-15%",
+            "20%",
+            "25-30%",
+            "40-50%"
+          ],
+          "correta": 2,
+          "explicacao": "Embolia 40-50%; trombose 25-30%; NOMI ~20%; TVM 5-15%.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Isquemia mesentérica aguda: tratamento",
+      "categorias": {
+        "A": "Embolia arterial",
+        "B": "Trombose arterial",
+        "C": "Isquemia não oclusiva (NOMI)",
+        "D": "Trombose venosa mesentérica",
+        "E": "Exploração cirúrgica imediata"
+      },
+      "itens": [
+        {
+          "texto": "Trombectomia mecânica ou trombólise local endovascular",
+          "cat": "A",
+          "dica": "Revascularização imediata; endovascular é 1ª escolha em centro especializado.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Embolectomia + enterectomia do segmento acometido",
+          "cat": "A",
+          "dica": "Cirurgia aberta.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Angioplastia com stent, preferida se viável",
+          "cat": "B",
+          "dica": "Trombose arterial.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Bypass mesentérico + enterectomia",
+          "cat": "B",
+          "dica": "Se falha endovascular ou doença extensa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Papaverina intra-arterial seletiva na AMS",
+          "cat": "C",
+          "dica": "Também prostaglandina E1 ou nitroglicerina.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Otimizar volemia e reduzir vasopressores",
+          "cat": "C",
+          "dica": "Corrigir a causa base.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Anticoagulação plena, cirurgia só se necrose ou peritonite",
+          "cat": "D",
+          "dica": "Heparina EV, depois anticoagulante oral.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Peritonite",
+          "cat": "E",
+          "dica": "Estratificação no primeiro minuto.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Perfuração evidente",
+          "cat": "E",
+          "dica": "Exploração imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Instabilidade hemodinâmica refratária",
+          "cat": "E",
+          "dica": "Exploração imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Sem peritonite e sem indicação de exploração imediata, qual o próximo passo?",
+          "opcoes": [
+            "Imagem avançada (angiotomografia)",
+            "Observação domiciliar",
+            "Colonoscopia",
+            "Laparotomia"
+          ],
+          "correta": 0,
+          "explicacao": "Seguir para imagem avançada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "O que acompanha a revascularização na embolia e na trombose arterial?",
+          "opcoes": [
+            "Corticoide",
+            "Anticoagulação plena e antibiótico",
+            "Vasopressor",
+            "Nada"
+          ],
+          "correta": 1,
+          "explicacao": "Anticoagulação plena + antibiótico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Na angiotomografia, qual o achado vascular da isquemia arterial?",
+          "opcoes": [
+            "Pneumobilia",
+            "Calcificação pancreática",
+            "Falha de opacificação / defeito de enchimento arterial",
+            "Hepatomegalia"
+          ],
+          "correta": 2,
+          "explicacao": "Também espessamento segmentar, hiporrealce da parede, edema mesentérico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Qual a 1ª escolha de revascularização na embolia em centros especializados?",
+          "opcoes": [
+            "Bypass aberto",
+            "Vasodilatador oral",
+            "Anticoagulação isolada",
+            "Endovascular"
+          ],
+          "correta": 3,
+          "explicacao": "Cirurgia aberta se não há recurso endovascular ou paciente instável.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig11.jpg",
+          "pergunta": "Achado intraoperatório em idoso com fibrilação atrial e dor desproporcional ao exame. Qual o diagnóstico?",
+          "opcoes": [
+            "Isquemia mesentérica com necrose de alças",
+            "Doença de Crohn",
+            "Obstrução por bridas sem sofrimento",
+            "Peritonite tuberculosa"
+          ],
+          "correta": 0,
+          "explicacao": "Alças escurecidas, inviáveis: enterectomia do segmento acometido.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9",
+          "legenda": "Isquemia mesentérica: necrose de alças"
+        }
+      ]
+    },
+    {
+      "titulo": "Vascularização intestinal: de onde sai o ramo?",
+      "categorias": {
+        "A": "Tronco celíaco",
+        "B": "Artéria mesentérica superior",
+        "C": "Artéria mesentérica inferior",
+        "D": "Artéria pudenda interna"
+      },
+      "itens": [
+        {
+          "texto": "Artéria hepática comum",
+          "cat": "A",
+          "dica": "Tronco celíaco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Artéria esplênica",
+          "cat": "A",
+          "dica": "Tronco celíaco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Artéria gástrica esquerda",
+          "cat": "A",
+          "dica": "Tronco celíaco.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Pancreatoduodenal inferior",
+          "cat": "B",
+          "dica": "AMS.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Ramos jejunais e ileais",
+          "cat": "B",
+          "dica": "AMS.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Ileocecocólica, que dá a artéria apendicular",
+          "cat": "B",
+          "dica": "AMS.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Cólica direita",
+          "cat": "B",
+          "dica": "AMS.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Cólica média",
+          "cat": "B",
+          "dica": "AMS.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Cólica esquerda",
+          "cat": "C",
+          "dica": "AMI: irriga o cólon esquerdo.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Artérias sigmoideanas",
+          "cat": "C",
+          "dica": "AMI.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Retal superior",
+          "cat": "C",
+          "dica": "AMI.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Retal inferior",
+          "cat": "D",
+          "dica": "Irriga o reto inferior.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que é o arco de Riolan?",
+          "opcoes": [
+            "Ramo do tronco celíaco",
+            "Comunicação entre a AMI e a artéria cólica média",
+            "Veia do reto",
+            "Arcada do delgado"
+          ],
+          "correta": 1,
+          "explicacao": "Tentativa de vascularizar melhor o ângulo esplênico.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "pergunta": "O que são as arcadas marginais de Drummond?",
+          "opcoes": [
+            "Ramos do tronco celíaco",
+            "Veias hemorroidárias",
+            "Arcadas que tentam irrigar melhor o cólon",
+            "Linfáticos"
+          ],
+          "correta": 2,
+          "explicacao": "Arcadas marginais de Drummond: tentativa de irrigar mais a região.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        },
+        {
+          "pergunta": "A artéria apendicular é ramo de qual artéria?",
+          "opcoes": [
+            "Cólica direita",
+            "Retal superior",
+            "Cólica média",
+            "Ileocecocólica"
+          ],
+          "correta": 3,
+          "explicacao": "Ileocecocólica, ramo da AMS.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Colite isquêmica x isquemia mesentérica aguda",
+      "categorias": {
+        "A": "Isquemia mesentérica aguda",
+        "B": "Colite isquêmica"
+      },
+      "itens": [
+        {
+          "texto": "Forma mais comum das síndromes vasculares abdominais",
+          "cat": "B",
+          "dica": "E menos grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Oclusão mais distal, ligada à aterosclerose",
+          "cat": "B",
+          "dica": "Colite isquêmica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Hematoquezia ou diarreia com sangue",
+          "cat": "B",
+          "dica": "A oclusão distal afeta a mucosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Sinal de thumbprint no enema opaco",
+          "cat": "B",
+          "dica": "Impressão digital.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Maioria autolimitada, com repouso intestinal e hidratação",
+          "cat": "B",
+          "dica": "Antibiótico na doença moderada a grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Idoso após choque ou hipotensão, com baixo fluxo na microvasculatura da parede colônica",
+          "cat": "B",
+          "dica": "Colite isquêmica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Doença da artéria mesentérica superior",
+          "cat": "A",
+          "dica": "Isquemia mesentérica aguda.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Dor intensa e desproporcional ao exame físico",
+          "cat": "A",
+          "dica": "Protótipo da embolia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Revascularização imediata",
+          "cat": "A",
+          "dica": "Embolia e trombose arterial.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Falha de enchimento arterial na angiotomografia",
+          "cat": "A",
+          "dica": "Isquemia mesentérica aguda.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quando a colite isquêmica exige cirurgia?",
+          "opcoes": [
+            "Peritonite, sangramento intenso, pneumatose/gás portal ou colite fulminante",
+            "Sempre",
+            "Thumbprint no enema",
+            "Diarreia com sangue"
+          ],
+          "correta": 0,
+          "explicacao": "A maioria é autolimitada.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "pergunta": "Qual exame endoscópico evidencia a mucosa isquemiada?",
+          "opcoes": [
+            "EDA",
+            "Retossigmoidoscopia",
+            "CPRE",
+            "Cápsula"
+          ],
+          "correta": 1,
+          "explicacao": "Retossigmoidoscopia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        },
+        {
+          "pergunta": "Qual a tríade clínica típica da colite isquêmica?",
+          "opcoes": [
+            "Icterícia, febre e dor",
+            "Vômitos fecaloides e distensão",
+            "Dor abdominal, febre e hematoquezia, podendo haver hipotensão e taquicardia",
+            "Dor em barra"
+          ],
+          "correta": 2,
+          "explicacao": "Dor + febre + hematoquezia ou diarreia com sangue + hipotensão + taquicardia.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig12.jpg",
+          "pergunta": "Enema opaco em idoso com hematoquezia após episódio de hipotensão. O que as setas mostram?",
+          "opcoes": [
+            "Divertículos",
+            "Empilhamento de moedas",
+            "Pólipos",
+            "Impressões digitais (thumbprinting): colite isquêmica"
+          ],
+          "correta": 3,
+          "explicacao": "Sinal de thumbprint: edema e hemorragia da submucosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10",
+          "legenda": "Colite isquêmica: thumbprinting no enema opaco"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/abdome_agudo_parte1/fig13.jpg",
+          "pergunta": "Colonoscopias do mesmo paciente na fase aguda, subaguda e crônica. Qual a doença?",
+          "opcoes": [
+            "Colite isquêmica",
+            "Retocolite ulcerativa",
+            "Colite pseudomembranosa",
+            "Câncer colorretal"
+          ],
+          "correta": 0,
+          "explicacao": "Mucosa isquemiada na fase aguda, com recuperação na fase crônica.",
+          "fonte": "PDF 1 'Resumo Unificado - Abdome Agudo Parte 1' · pág. 10",
+          "legenda": "Colite isquêmica na colonoscopia (aguda, subaguda e crônica)"
+        }
+      ]
+    }
+  ]
+}
