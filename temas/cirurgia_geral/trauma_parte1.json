@@ -1,0 +1,2146 @@
+{
+  "titulo": "Trauma (Parte 1) - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Índices de gravidade no trauma: qual escore?",
+      "categorias": {
+        "A": "Trauma score (TS)",
+        "B": "Revised trauma score (RTS)",
+        "C": "Injury severity score (ISS)",
+        "D": "TRISS"
+      },
+      "itens": [
+        {
+          "texto": "Inclui esforço respiratório e tempo de enchimento capilar",
+          "cat": "A",
+          "dica": "TS: FR, esforço, PAS, TEC e Glasgow.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Usa só PAS, FR e Glasgow",
+          "cat": "B",
+          "dica": "RTS: fisiológico, mais usado atualmente.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Mais utilizado atualmente, bom para a triagem",
+          "cat": "B",
+          "dica": "RTS é fisiológico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Avalia a mortalidade precoce",
+          "cat": "B",
+          "dica": "RTS: mortalidade precoce; ISS: tardia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Avalia a mortalidade tardia",
+          "cat": "C",
+          "dica": "ISS: baseado no grau da lesão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Baseado no grau da lesão (exame físico, achado cirúrgico e radiológico)",
+          "cat": "C",
+          "dica": "Por isso é o escore mais completo e complexo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Escore mais completo e complexo",
+          "cat": "C",
+          "dica": "ISS.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Combina RTS, ISS e o mecanismo do trauma",
+          "cat": "D",
+          "dica": "TRISS = Trauma and Injury Severity Score.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Estima a probabilidade de sobrevivência",
+          "cat": "D",
+          "dica": "TRISS: RTS + ISS + mecanismo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O que o ATLS recomenda na abordagem inicial, em relação aos escores de gravidade?",
+          "opcoes": [
+            "Abordagem sistematizada pelo X-ABCDE, e não escores formais iniciais",
+            "Calcular o RTS antes da avaliação primária",
+            "Usar o ISS para decidir a transferência",
+            "Calcular o TRISS na sala de trauma"
+          ],
+          "correta": 0,
+          "explicacao": "O ATLS recomenda a abordagem clínica sistematizada baseada no X-ABCDE.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a principal causa de morte entre 1 e 44 anos?",
+          "opcoes": [
+            "Doença cardiovascular",
+            "Neoplasia",
+            "Trauma",
+            "Infecção"
+          ],
+          "correta": 2,
+          "explicacao": "As principais causas de trauma são violência e acidente de trânsito.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Na triagem de um desastre, qual o foco do atendimento?",
+          "opcoes": [
+            "O paciente mais grave",
+            "A ordem de chegada",
+            "Os pacientes pediátricos",
+            "O maior número de sobreviventes"
+          ],
+          "correta": 3,
+          "explicacao": "No atendimento individual, o foco é o paciente mais grave; no desastre, o maior número de sobreviventes.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a edição atual do ATLS?",
+          "opcoes": [
+            "9ª edição (2012)",
+            "10ª edição (2018)",
+            "11ª edição (2025)",
+            "12ª edição (2026)"
+          ],
+          "correta": 2,
+          "explicacao": "A 11ª edição foi lançada em 2025; nas provas, ainda pode ser cobrada a 10ª (2018).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Distribuição trimodal das mortes: qual pico?",
+      "categorias": {
+        "A": "Primeiro pico",
+        "B": "Segundo pico",
+        "C": "Terceiro pico"
+      },
+      "itens": [
+        {
+          "texto": "50% das mortes do politraumatizado",
+          "cat": "A",
+          "dica": "Ocorrem no momento do trauma.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "30% das mortes",
+          "cat": "B",
+          "dica": "Minutos a horas após a lesão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "20% das mortes",
+          "cat": "C",
+          "dica": "Horas, semanas, meses ou anos depois.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Morte no momento do trauma",
+          "cat": "A",
+          "dica": "50% dos politraumatizados.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Morte minutos a horas após a lesão",
+          "cat": "B",
+          "dica": "É onde está a golden hour.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Morte semanas, meses ou anos após o trauma",
+          "cat": "C",
+          "dica": "Decorre das sequelas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Lesão de grandes vasos, TCE ou trauma medular incompatíveis com a vida",
+          "cat": "A",
+          "dica": "Difícil salvar mesmo com equipe preparada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Mortes basicamente por hipovolemia",
+          "cat": "B",
+          "dica": "Segundo pico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Mortes decorrentes das sequelas do trauma",
+          "cat": "C",
+          "dica": "Terceiro pico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "A melhor estratégia é a prevenção, com políticas públicas de educação",
+          "cat": "A",
+          "dica": "Não há como salvar a maioria desses pacientes depois do trauma.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "A atuação de qualidade da equipe de trauma reduz a mortalidade",
+          "cat": "B",
+          "dica": "Golden hour: atraso mata.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "texto": "Depende da qualidade do sistema de saúde e da medicina das fases anteriores",
+          "cat": "C",
+          "dica": "Terceiro pico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Sobre a golden hour, qual afirmação está correta?",
+          "opcoes": [
+            "É uma janela rígida de 60 minutos",
+            "É um alerta conceitual: atraso mata, e cada minuto importa",
+            "Vale só para o trauma penetrante",
+            "Começa na chegada ao hospital"
+          ],
+          "correta": 1,
+          "explicacao": "Não é uma janela rígida: avaliação não é espera, diagnóstico não é atraso.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "Qual pico de mortalidade é mais influenciado pela atuação da equipe na sala de trauma?",
+          "opcoes": [
+            "Primeiro",
+            "Terceiro",
+            "Segundo",
+            "Nenhum"
+          ],
+          "correta": 2,
+          "explicacao": "Segundo pico (30%): minutos a horas, por hipovolemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Qual destes NÃO faz parte de um sistema de trauma?",
+          "opcoes": [
+            "Escolha do hospital pela família",
+            "Atendimento pré-hospitalar",
+            "Reabilitação",
+            "Prevenção"
+          ],
+          "correta": 0,
+          "explicacao": "Sistema de trauma: prevenção, pré-hospitalar, hospital de referência, transferência intra-hospitalar, reabilitação, auditoria e melhoria continuada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o acrônimo de comunicação na transferência citado no material?",
+          "opcoes": [
+            "SBAR",
+            "MIST",
+            "AMPLE",
+            "S-xABCDE-BAR"
+          ],
+          "correta": 3,
+          "explicacao": "Transferência precoce e bem comunicada: S-xABCDE-BAR.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Avaliação primária XABCDE: em que etapa entra? (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "X - Hemorragia exsanguinante",
+        "B": "A - Via aérea e coluna cervical",
+        "C": "B - Respiração",
+        "D": "C - Circulação",
+        "E": "D - Neurológico"
+      },
+      "itens": [
+        {
+          "texto": "Sangramento pulsátil de grande ferimento de coxa",
+          "cat": "A",
+          "dica": "Controla-se antes da via aérea (SES-PE 2026 Q35).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Hemorragia externa ativa, de grande volume e contínua",
+          "cat": "A",
+          "dica": "Compressão direta, curativo compressivo, torniquete.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Glasgow de 8 ou menos, sem proteger a via aérea",
+          "cat": "B",
+          "dica": "Intubação orotraqueal (SES-PE 2024 Q36 e 2025 Q38).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Restrição do movimento da coluna cervical",
+          "cat": "B",
+          "dica": "No ATLS 11, a via aérea tem prioridade explícita sobre a estabilização cervical.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Murmúrio abolido com hipotensão após ferimento torácico",
+          "cat": "C",
+          "dica": "Hemotórax maciço: drenagem torácica. A radiografia não muda a decisão de drenar (2024 Q36).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "O2 suplementar e oxímetro para todos os traumatizados",
+          "cat": "C",
+          "dica": "Avaliação sistemática do tórax.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "PA 80x60 mmHg e FC 120 bpm",
+          "cat": "D",
+          "dica": "Choque hemorrágico: dois acessos calibrosos e hemocomponentes.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Fratura de pelve sangrando",
+          "cat": "D",
+          "dica": "Fratura de pelve não entra no X: fica no C.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Dois jelcos calibrosos em veia antecubital bilateral",
+          "cat": "D",
+          "dica": "Acesso central não é primeira linha.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Hipotensão permissiva com PAS de 90 mmHg",
+          "cat": "D",
+          "dica": "Ou PAM de aproximadamente 60 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Postura em extensão (descerebração)",
+          "cat": "E",
+          "dica": "TCE grave: TC depois de estabilizar.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Reatividade pupilar",
+          "cat": "E",
+          "dica": "Inexistente tira 2 pontos do Glasgow; unilateral, 1.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Politraumatizado com Glasgow 7 e hemotórax evidente. Qual a ordem (SES-PE 2025 Q38)?",
+          "opcoes": [
+            "Drenar o tórax e depois intubar",
+            "Intubar e depois drenar, nos minutos seguintes",
+            "TC de crânio e depois intubar",
+            "Radiografia de tórax antes de qualquer conduta"
+          ],
+          "correta": 1,
+          "explicacao": "A antes de B: quem não protege a via aérea é intubado primeiro. O hemotórax evidente era a armadilha.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "Ferimento à direita, murmúrio abolido e hipotensão. O que NÃO se faz de imediato (SES-PE 2024 Q36)?",
+          "opcoes": [
+            "Pedir radiografia de tórax antes de drenar",
+            "Drenagem torácica",
+            "Acessos calibrosos",
+            "Oxigênio suplementar"
+          ],
+          "correta": 0,
+          "explicacao": "O exame físico decide; a radiografia é adjunta e não atrasa conduta salvadora.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "Qual a principal atualização da 11ª edição do ATLS na avaliação primária?",
+          "opcoes": [
+            "Retirada do E",
+            "Inclusão do RTS",
+            "Incorporação do X ao ABCDE",
+            "C antes do A em todos os casos"
+          ],
+          "correta": 2,
+          "explicacao": "x: eXsanguinação e hemorragias eXternas. Antes, só no pré-hospitalar.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "O que o ATLS 11 acrescentou às indicações de via aérea definitiva?",
+          "opcoes": [
+            "Glasgow de 12",
+            "Idade acima de 65 anos",
+            "Todo trauma de face",
+            "Oxigenação inadequada depois de excluído o pneumotórax"
+          ],
+          "correta": 3,
+          "explicacao": "No TCE grave, hipóxia e hipotensão multiplicam a lesão cerebral.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "Qual destes NÃO faz parte dos elementos da avaliação inicial?",
+          "opcoes": [
+            "Adjuntos",
+            "Cálculo do ISS",
+            "Necessidade de transferência",
+            "Reavaliação"
+          ],
+          "correta": 1,
+          "explicacao": "Elementos: avaliação primária, adjuntos, reavaliação, avaliação secundária com adjuntos, necessidade de transferência e tratamento definitivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Torniquete no X: certo ou errado? (caiu na SES-PE 2026 Q35)",
+      "categorias": {
+        "A": "Certo",
+        "B": "Errado"
+      },
+      "itens": [
+        {
+          "texto": "Colocar de 5 a 8 cm proximal à lesão",
+          "cat": "A",
+          "dica": "Sobre a pele, fora de articulação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Colocar sobre a articulação",
+          "cat": "B",
+          "dica": "Não colocar sobre articulação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Manter pulso distal palpável",
+          "cat": "B",
+          "dica": "O pulso não deve ser palpável distalmente.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Colocar um segundo torniquete se necessário",
+          "cat": "A",
+          "dica": "Permitido pelo material.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Até 2 horas de torniquete",
+          "cat": "A",
+          "dica": "< 2 h é seguro.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Converter o torniquete em paciente chocado",
+          "cat": "B",
+          "dica": "Paciente em choque não é candidato à conversão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Usar o torniquete como primeira escolha, sem tentar compressão antes",
+          "cat": "A",
+          "dica": "Pelo Sprint (ATLS 11), pode ser a primeira escolha. O resumo descreve compressão direta e packing antes do torniquete.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34) | PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Anotar o horário de colocação",
+          "cat": "A",
+          "dica": "Apertar até cessar o sangramento e o pulso distal.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Tratar a fratura de pelve no X",
+          "cat": "B",
+          "dica": "Pelve fica no C.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Torniquete após 6 horas sem risco adicional",
+          "cat": "B",
+          "dica": "Após 6 h: síndrome de reperfusão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Sangramento pulsátil de grande ferimento de coxa, sem compressão entre as alternativas. Qual a conduta (SES-PE 2026 Q35)?",
+          "opcoes": [
+            "Intubação orotraqueal",
+            "Acesso venoso central",
+            "Torniquete proximal",
+            "Clampeamento às cegas"
+          ],
+          "correta": 2,
+          "explicacao": "É o X do XABCDE: controla-se antes da via aérea.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Quais riscos crescem com o torniquete além de 2 horas?",
+          "opcoes": [
+            "Amputação, alterações metabólicas, arritmias e IRA",
+            "Só dor local",
+            "Trombose venosa profunda isolada",
+            "Nenhum risco relevante"
+          ],
+          "correta": 0,
+          "explicacao": "< 2 h é seguro; após 6 h, síndrome de reperfusão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "Que região exige cuidado especial na hemorragia exsanguinante, segundo o material?",
+          "opcoes": [
+            "Orelha",
+            "Mão",
+            "Pé",
+            "Couro cabeludo"
+          ],
+          "correta": 3,
+          "explicacao": "Cuidado com o couro cabeludo!",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Via aérea no trauma: qual dispositivo ou acesso?",
+      "categorias": {
+        "A": "Tubo orotraqueal",
+        "B": "Máscara laríngea (supraglótico)",
+        "C": "Cricotireoidostomia cirúrgica",
+        "D": "Cricotireoidostomia por punção",
+        "E": "Traqueostomia"
+      },
+      "itens": [
+        {
+          "texto": "Primeira tentativa na lesão de via aérea cervical, guiada por broncoscopia, com balonete abaixo da lesão",
+          "cat": "A",
+          "dica": "SES-PE 2023 Q38. Se falhar, traqueostomia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Três tentativas de intubação sem sucesso",
+          "cat": "B",
+          "dica": "Resgate: ML. Ventila? Mantém até o destino.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Mantida até chegar ao destino se o paciente ventila",
+          "cat": "B",
+          "dica": "Fluxograma: IOT > ML > crico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Máscara laríngea que não ventila",
+          "cat": "C",
+          "dica": "Fluxograma de via aérea.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Não intubo, não ventilo, não oxigeno",
+          "cat": "C",
+          "dica": "Indicação clássica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Feita no ligamento cricotireoidiano, entre a cartilagem tireóidea e a cricoide",
+          "cat": "C",
+          "dica": "Rápida, prática, sem hiperextensão cervical.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Permitida por até uma semana, idealmente 48 horas",
+          "cat": "C",
+          "dica": "Para evitar problema no aparelho fonador.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Método transitório, por até 30-45 minutos, pela retenção de CO2",
+          "cat": "D",
+          "dica": "O CO2 é vasodilatador.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Feita entre os anéis traqueais, perto de grandes vasos",
+          "cat": "E",
+          "dica": "Procedimento mais complexo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Via cirúrgica preferível em menores de 12 anos",
+          "cat": "E",
+          "dica": "Não fazer crico cirúrgica em criança (aparelho fonador imaturo).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Via cirúrgica na suspeita de trauma de laringe",
+          "cat": "E",
+          "dica": "A cricotireoidostomia atravessaria a região lesada (SES-PE 2023 Q38).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Lesão de laringe com falha da intubação. Qual a via cirúrgica preferida (SES-PE 2023 Q38)?",
+          "opcoes": [
+            "Cricotireoidostomia cirúrgica",
+            "Traqueostomia",
+            "Cricotireoidostomia por punção",
+            "Ventilação não invasiva"
+          ],
+          "correta": 1,
+          "explicacao": "A cricotireoidostomia atravessa a região lesada. VNI é contraindicada.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Quantas tentativas de intubação por operador antes do resgate?",
+          "opcoes": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "correta": 2,
+          "explicacao": "3 tentativas por operador: depois, resgate com supraglótico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "Por que não fazer cricotireoidostomia cirúrgica em criança?",
+          "opcoes": [
+            "Aparelho fonador imaturo",
+            "Laringe mais posterior",
+            "Risco de pneumotórax",
+            "Não há ligamento cricotireoidiano"
+          ],
+          "correta": 0,
+          "explicacao": "Também não fazer com suspeita de trauma de laringe. Crianças: língua e epiglote maiores, laringe mais anterior e angulada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "pergunta": "O que caracteriza uma via aérea definitiva?",
+          "opcoes": [
+            "Qualquer dispositivo que ventile",
+            "Máscara com reservatório",
+            "Cuff insuflado na via aérea, fixado e conectado a oxigênio",
+            "Cânula de Guedel"
+          ],
+          "correta": 2,
+          "explicacao": "Há 4 dispositivos considerados via aérea definitiva.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "Via aérea: indicação de via definitiva ou contraindicação de tubo?",
+      "categorias": {
+        "A": "Indica via aérea definitiva",
+        "B": "Contraindica o tubo nasotraqueal",
+        "C": "Contraindica o tubo orotraqueal"
+      },
+      "itens": [
+        {
+          "texto": "Obstrução parcial ou completa da via aérea",
+          "cat": "A",
+          "dica": "Também lesões diretas da via aérea.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "TCE grave com Glasgow de 8 ou menos",
+          "cat": "A",
+          "dica": "Não protege a via aérea.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Hipoxemia ou hipercapnia graves",
+          "cat": "A",
+          "dica": "Comprometimento iminente da via aérea/ventilação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "texto": "Incapacidade de manter a oxigenação",
+          "cat": "A",
+          "dica": "ATLS 11: depois de excluído o pneumotórax.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Equimose periorbital (sinal do guaxinim)",
+          "cat": "B",
+          "dica": "Suspeita de fratura de base de crânio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Equimose retroauricular (sinal de Battle)",
+          "cat": "B",
+          "dica": "Suspeita de fratura de base de crânio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Otorragia",
+          "cat": "B",
+          "dica": "Suspeita de fratura de base de crânio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Rinorreia após trauma de crânio",
+          "cat": "B",
+          "dica": "Suspeita de fratura de base de crânio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Sinais de lesão do VII e VIII pares cranianos",
+          "cat": "B",
+          "dica": "Facial e vestibulococlear: fratura de base de crânio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Deformidade maxilofacial extensa",
+          "cat": "C",
+          "dica": "Também a incapacidade de visualizar a via aérea.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "texto": "Incapacidade de visualizar a via aérea",
+          "cat": "C",
+          "dica": "Contraindica o tubo orotraqueal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o alvo de SpO2 no trauma?",
+          "opcoes": [
+            "88-92%",
+            "90-94%",
+            "94-98%",
+            "100%"
+          ],
+          "correta": 2,
+          "explicacao": "O2 dirigido se SpO2 < 94%, obstrução ou dúvida. Máscara com reservatório a 15 L/min.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        },
+        {
+          "pergunta": "O que confirma a intubação traqueal na capnografia?",
+          "opcoes": [
+            "CO2 que cai a cada respiração",
+            "Um único pico de CO2",
+            "Ausência de curva",
+            "CO2 sustentado por mais de 7 respirações"
+          ],
+          "correta": 3,
+          "explicacao": "Capnografia: CO2 sustentado por mais de 7 respirações.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "pergunta": "Além da suspeita de fratura de base de crânio, o que contraindica o tubo nasotraqueal?",
+          "opcoes": [
+            "Glasgow 12",
+            "Apneia",
+            "Fratura de clavícula",
+            "Hemotórax"
+          ],
+          "correta": 1,
+          "explicacao": "Tubo nasotraqueal: não usar se houver apneia ou suspeita de fratura de base de crânio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3"
+        },
+        {
+          "pergunta": "Quais manobras básicas abrem a via aérea no trauma?",
+          "opcoes": [
+            "Hiperextensão cervical",
+            "Rotação lateral da cabeça",
+            "Propulsão da mandíbula e elevação do queixo",
+            "Flexão do pescoço"
+          ],
+          "correta": 2,
+          "explicacao": "Propulsão da mandíbula, 'preensão em morsa' e elevação do queixo, com restrição do movimento da coluna.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 2"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig01.jpg",
+          "pergunta": "Vítima de trauma de crânio com este achado. Qual via aérea deve ser evitada?",
+          "opcoes": [
+            "Tubo nasotraqueal",
+            "Tubo orotraqueal",
+            "Máscara laríngea",
+            "Cricotireoidostomia cirúrgica"
+          ],
+          "correta": 0,
+          "explicacao": "Sinal do guaxinim (equimose periorbital): suspeita de fratura de base de crânio, que contraindica o tubo nasotraqueal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3",
+          "legenda": "Sinal do guaxinim"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig02.jpg",
+          "pergunta": "Capnografia logo após a intubação, com o CO2 caindo a cada respiração. O que indica?",
+          "opcoes": [
+            "Intubação traqueal correta",
+            "Pneumotórax hipertensivo",
+            "Hiperventilação adequada",
+            "Intubação esofágica"
+          ],
+          "correta": 3,
+          "explicacao": "Na intubação correta, o CO2 fica sustentado por mais de 7 respirações; aqui ele cai até sumir.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 3",
+          "legenda": "Capnografia na intubação esofágica"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Intubação em sequência rápida no trauma: qual droga? (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Etomidato",
+        "B": "Propofol",
+        "C": "Cetamina",
+        "D": "Succinilcolina",
+        "E": "Rocurônio"
+      },
+      "itens": [
+        {
+          "texto": "Hipnótico de escolha no trauma e no paciente chocado",
+          "cat": "A",
+          "dica": "Estável, não eleva a PIC (SES-PE 2025 Q23).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Induz sem derrubar a pressão no TCE",
+          "cat": "A",
+          "dica": "Preserva a perfusão cerebral (PAM - PIC).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Supressão adrenal transitória",
+          "cat": "A",
+          "dica": "Não impede o uso no trauma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Hipnótico que reduz a PA, reservado ao paciente estável",
+          "cat": "B",
+          "dica": "Pegadinha da SES-PE 2025 Q23.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Reduz a PIC, mas a hipotensão anula o ganho no TCE",
+          "cat": "B",
+          "dica": "A perfusão cerebral depende da PAM.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Hipnótico dissociativo que mantém o tônus simpático",
+          "cat": "C",
+          "dica": "Alternativa no instável.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Bloqueador despolarizante que abre canais nicotínicos e libera potássio",
+          "cat": "D",
+          "dica": "Hipercalemia grave em receptores extrajuncionais.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Proibida na queimadura extensa, esmagamento ou desnervação",
+          "cat": "D",
+          "dica": "Risco de hipercalemia e parada (SES-PE 2022 Q18).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Bloqueador não despolarizante usado quando há risco de hipercalemia",
+          "cat": "E",
+          "dica": "Alternativa à succinilcolina.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Bloqueador de escolha em paciente com imobilização prolongada",
+          "cat": "E",
+          "dica": "Imobilização prolongada multiplica receptores extrajuncionais.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que bloqueador neuromuscular e opioide não bastam para intubar (SES-PE 2025 Q23)?",
+          "opcoes": [
+            "Porque causam hipertensão",
+            "Porque não são sedativos: o paciente seria intubado acordado e paralisado",
+            "Porque elevam a PIC",
+            "Porque não relaxam a musculatura"
+          ],
+          "correta": 1,
+          "explicacao": "Separe as classes antes de pensar em hemodinâmica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "Qual o efeito da sequência rápida sobre a broncoaspiração?",
+          "opcoes": [
+            "Reduz, porque não se ventila o estômago",
+            "Aumenta, porque o paciente fica paralisado",
+            "Não muda",
+            "Só reduz com succinilcolina"
+          ],
+          "correta": 0,
+          "explicacao": "'Sequência rápida aumentando aspiração' foi uma das inversões de 2022 Q18.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "No TCE, a perfusão cerebral depende de quê?",
+          "opcoes": [
+            "PIC menos PAM",
+            "Só da PIC",
+            "PAM menos PIC",
+            "Só da FC"
+          ],
+          "correta": 2,
+          "explicacao": "Por isso o etomidato, que não derruba a PA, vence o propofol.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "Paciente chocado no trauma. Qual hipnótico NÃO é a melhor escolha?",
+          "opcoes": [
+            "Etomidato",
+            "Cetamina",
+            "Nenhum, todos servem igual",
+            "Propofol"
+          ],
+          "correta": 3,
+          "explicacao": "Propofol reduz a PA; fica para o estável. Etomidato é a escolha; cetamina, alternativa no instável.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        }
+      ]
+    },
+    {
+      "titulo": "Choque hemorrágico (tabela do ATLS 10ª edição): qual classe?",
+      "categorias": {
+        "A": "Classe I",
+        "B": "Classe II",
+        "C": "Classe III",
+        "D": "Classe IV"
+      },
+      "itens": [
+        {
+          "texto": "Perda de até 750 mL (até 15% da volemia)",
+          "cat": "A",
+          "dica": "FC < 100, PA e PP normais.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Perda de 750 a 1.500 mL (15-30%)",
+          "cat": "B",
+          "dica": "FC 100-120, PA normal, PP diminuída.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Perda de 1.500 a 2.000 mL (30-40%)",
+          "cat": "C",
+          "dica": "FC 120-140, PA diminuída.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Perda acima de 2.000 mL (> 40%)",
+          "cat": "D",
+          "dica": "FC > 140.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "FC abaixo de 100 bpm, levemente ansioso",
+          "cat": "A",
+          "dica": "Reposição com cristaloides.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "FC 100-120 com PA sistólica normal e pressão de pulso diminuída",
+          "cat": "B",
+          "dica": "A PP cai antes da PAS.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Primeira classe com PA sistólica diminuída",
+          "cat": "C",
+          "dica": "Perda de 30-40%.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Primeira classe que recebe cristaloides e sangue",
+          "cat": "C",
+          "dica": "I e II: só cristaloides.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Diurese acima de 30 mL/h",
+          "cat": "A",
+          "dica": "FR 14-20.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Diurese de 20 a 30 mL/h",
+          "cat": "B",
+          "dica": "FR 20-30.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Diurese de 5 a 15 mL/h, ansioso e confuso",
+          "cat": "C",
+          "dica": "FR 30-40.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Diurese desprezível, confuso e letárgico",
+          "cat": "D",
+          "dica": "FR > 35.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Pressão de pulso normal ou aumentada",
+          "cat": "A",
+          "dica": "Nas demais classes, a PP está diminuída.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Na tabela de gravidade da hemorragia do ATLS 11, qual o déficit de base da hemorragia 'moderada'?",
+          "opcoes": [
+            "0 a -2",
+            "-6 a -10",
+            "-2 a -6",
+            "-10 ou menos"
+          ],
+          "correta": 1,
+          "explicacao": "Moderado: FC > 100, PAS inalterada a diminuída, resposta transitória à ressuscitação. A coluna 'principal' tem DB -10 ou menos e protocolo de transfusão maciça.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "pergunta": "O que mudou na classificação do choque hemorrágico no ATLS 11?",
+          "opcoes": [
+            "Passou a usar só a FC",
+            "Eliminou o déficit de base",
+            "Trocou as classes por números crus por uma tabela de gravidade que valoriza a clínica",
+            "Voltou a usar 2 L de cristaloide"
+          ],
+          "correta": 2,
+          "explicacao": "A clássica tabela de choque foi substituída por uma que valoriza mais a clínica do paciente.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a definição de transfusão maciça citada no material?",
+          "opcoes": [
+            "10 U de CH em 24 h, > 4 U em 1 hora ou 50% da volemia em até 3 horas",
+            "4 U de CH em 24 h",
+            "2 U de CH em 1 hora",
+            "Qualquer transfusão de plasma"
+          ],
+          "correta": 0,
+          "explicacao": "Protocolo de transfusão maciça: sangue total ou 1:1:1 (CH:plaquetas:plasma).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a reposição inicial de cristaloide no trauma pelo material?",
+          "opcoes": [
+            "2 L de Ringer em bolus",
+            "1 L de soro a temperatura ambiente",
+            "30 mL/kg em 3 horas",
+            "Até 500 mL ou 10 mL/kg, aquecido a 39°C"
+          ],
+          "correta": 3,
+          "explicacao": "Depois, sangue total ou proporção 1:1:1 no protocolo de transfusão maciça.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a meta de diurese no adulto traumatizado?",
+          "opcoes": [
+            "0,5 mL/kg/h",
+            "1-2 mL/kg/h",
+            "3 mL/kg/h",
+            "100 mL/h"
+          ],
+          "correta": 0,
+          "explicacao": "Adulto 0,5 mL/kg/h; criança 1-2 mL/kg/h. Outras metas: sinais vitais, lactato e déficit de base.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Tríade letal e coagulopatia do trauma: qual componente? (caíram na SES-PE 2024.2 Q27 e Q28)",
+      "categorias": {
+        "A": "Hipotermia",
+        "B": "Acidose",
+        "C": "Coagulopatia",
+        "D": "Hipocalcemia"
+      },
+      "itens": [
+        {
+          "texto": "O frio lentifica as enzimas da coagulação",
+          "cat": "A",
+          "dica": "SES-PE 2024.2 Q27.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "O pH baixo reduz a atividade dos fatores",
+          "cat": "B",
+          "dica": "SES-PE 2024.2 Q27.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Diluição e consumo completam o ciclo",
+          "cat": "C",
+          "dica": "SES-PE 2024.2 Q27.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Consumo e depleção de fibrinogênio",
+          "cat": "C",
+          "dica": "Choque + lesão tecidual: disfunção endotelial e fibrinólise desregulada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Ativação plaquetária desorganizada e fibrinólise desregulada",
+          "cat": "C",
+          "dica": "Pode haver sangramento ou trombose.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Quarto elemento do quadrilátero letal (lethal diamond)",
+          "cat": "D",
+          "dica": "Quadrilátero = tríade + hipocalcemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "texto": "Metabolismo anaeróbio com lactato na hipotensão",
+          "cat": "B",
+          "dica": "Acidose metabólica.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Idosos e crianças são mais suscetíveis",
+          "cat": "A",
+          "dica": "Prevenir no E.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Fluidos aquecidos a 39°C e oxigênio aquecido e umidificado",
+          "cat": "A",
+          "dica": "Também cobertores secos e ambiente aquecido.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Evitar opioides e propofol",
+          "cat": "A",
+          "dica": "Medida contra a hipotermia citada no material.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Diante da tríade letal, qual a conduta cirúrgica?",
+          "opcoes": [
+            "Cirurgia definitiva completa de uma vez",
+            "Laparotomia abreviada: controlar sangramento e contaminação, fechar temporariamente e reaquecer na UTI",
+            "Aguardar a correção do pH no centro cirúrgico",
+            "Só tratamento conservador"
+          ],
+          "correta": 1,
+          "explicacao": "Controle de danos: a cirurgia definitiva vem depois (SES-PE 2024.2 Q27).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Qual o mecanismo do ácido tranexâmico (SES-PE 2024.2 Q28)?",
+          "opcoes": [
+            "Análogo da lisina que ocupa os sítios de ligação do plasminogênio à fibrina: antifibrinolítico",
+            "Ativa o plasminogênio",
+            "Repõe fatores de coagulação",
+            "Inibe a agregação plaquetária"
+          ],
+          "correta": 0,
+          "explicacao": "Protege o coágulo que já existe; o benefício é maior quando é dado cedo.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Qual a dose de ácido tranexâmico no trauma pelo ATLS 11, segundo o resumo?",
+          "opcoes": [
+            "1 g em dose única após 6 h",
+            "2 g EV em bolus (ou 1 g + 1 g), idealmente < 3 h",
+            "500 mg a cada 8 h",
+            "4 g em infusão contínua"
+          ],
+          "correta": 1,
+          "explicacao": "Na 10ª edição: 1 g nas primeiras 3 h e 1 g nas 8 h seguintes. Usar nas hemorragias moderadas e graves.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Pelo ATLS 11, quando o ácido tranexâmico ganhou indicação no TCE?",
+          "opcoes": [
+            "Sempre, em qualquer TCE",
+            "Só no TCE leve",
+            "Trauma há menos de 3 h e Glasgow até 12, ou sangramento intracraniano ativo",
+            "Glasgow 15 com cefaleia"
+          ],
+          "correta": 2,
+          "explicacao": "Dose citada no Sprint para o TCE: 1 g EV em 10 minutos e 1 g EV em 8 horas.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "O que o tromboelastograma (TEG/ROTEM) avalia?",
+          "opcoes": [
+            "Só a contagem de plaquetas",
+            "O fibrinogênio isolado",
+            "O TP e o TTPa",
+            "Formação, força e estabilidade do coágulo em tempo real"
+          ],
+          "correta": 3,
+          "explicacao": "Útil na coagulopatia do politraumatizado.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Glasgow: quantos pontos na resposta motora?",
+      "categorias": {
+        "A": "6 pontos",
+        "B": "5 pontos",
+        "C": "4 pontos",
+        "D": "3 pontos",
+        "E": "2 pontos"
+      },
+      "itens": [
+        {
+          "texto": "Obedece a comandos",
+          "cat": "A",
+          "dica": "OLFFE: Obedece, Localiza, Flexão normal, Flexão anormal, Extensão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        },
+        {
+          "texto": "Localiza o estímulo (aponta onde é a dor)",
+          "cat": "B",
+          "dica": "Localiza.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        },
+        {
+          "texto": "Flexão normal (retirada inespecífica)",
+          "cat": "C",
+          "dica": "Flexão normal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        },
+        {
+          "texto": "Flexão anormal",
+          "cat": "D",
+          "dica": "Decorticação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        },
+        {
+          "texto": "Decorticação",
+          "cat": "D",
+          "dica": "'Dois cerebra, três cortica': decorticação = 3.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Extensão anormal",
+          "cat": "E",
+          "dica": "Descerebração.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        },
+        {
+          "texto": "Descerebração",
+          "cat": "E",
+          "dica": "'Dois cerebra, três cortica': descerebração = 2.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Postura em extensão após TCE",
+          "cat": "E",
+          "dica": "Descerebração: TCE grave (SES-PE, Sprint).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quantos pontos tem a resposta verbal 'palavras soltas'?",
+          "opcoes": [
+            "5",
+            "4",
+            "3",
+            "2"
+          ],
+          "correta": 2,
+          "explicacao": "OCVV: Orientada 5, Confusa 4, Verbaliza palavras soltas 3, Verbaliza sons 2, Nenhuma 1.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        },
+        {
+          "pergunta": "Abertura ocular ao estímulo de pressão vale quantos pontos?",
+          "opcoes": [
+            "4",
+            "3",
+            "2",
+            "1"
+          ],
+          "correta": 2,
+          "explicacao": "Espontânea 4, ao estímulo sonoro 3, à pressão 2, nenhuma 1.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        },
+        {
+          "pergunta": "Paciente sem reatividade pupilar bilateral. O que muda no Glasgow?",
+          "opcoes": [
+            "Nada",
+            "Perde 2 pontos",
+            "Perde 1 ponto",
+            "Perde 3 pontos"
+          ],
+          "correta": 1,
+          "explicacao": "Inexistente: -2; unilateral: -1; bilateral presente: 0.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5 e 6"
+        },
+        {
+          "pergunta": "Glasgow 10 corresponde a que gravidade de trauma?",
+          "opcoes": [
+            "Leve",
+            "Grave",
+            "Moderado",
+            "Morte encefálica"
+          ],
+          "correta": 2,
+          "explicacao": "Leve 13-15, moderado 9-12, grave 3-8.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "E - Exposição: qual o grau de hipotermia?",
+      "categorias": {
+        "A": "Leve (32-35°C)",
+        "B": "Moderada (28-32°C)",
+        "C": "Grave (< 28°C)"
+      },
+      "itens": [
+        {
+          "texto": "Tremores e confusão",
+          "cat": "A",
+          "dica": "Leve.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Os tremores cessam",
+          "cat": "B",
+          "dica": "Moderada: confusão e depressão neurológica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Depressão neurológica com confusão, já sem tremores",
+          "cat": "B",
+          "dica": "Moderada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Inconsciência",
+          "cat": "C",
+          "dica": "Grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Risco de arritmias e parada cardiorrespiratória",
+          "cat": "C",
+          "dica": "Grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Temperatura central de 34°C",
+          "cat": "A",
+          "dica": "32-35°C.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Temperatura central de 30°C",
+          "cat": "B",
+          "dica": "28-32°C.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Temperatura central de 26°C",
+          "cat": "C",
+          "dica": "< 28°C.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Temperatura central de 33°C",
+          "cat": "A",
+          "dica": "32-35°C.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Temperatura central de 29°C",
+          "cat": "B",
+          "dica": "28-32°C.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quando se faz a avaliação secundária?",
+          "opcoes": [
+            "Somente após a estabilização do xABCDE",
+            "Junto com o X",
+            "Antes da via aérea",
+            "Só no centro cirúrgico"
+          ],
+          "correta": 0,
+          "explicacao": "Inclui história AMPLE, exames dirigidos e adjuntos.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "No AMPLE, o que significa o 'L'?",
+          "opcoes": [
+            "Lesões",
+            "Local do trauma",
+            "Lucidez",
+            "Last meal (última refeição)"
+          ],
+          "correta": 3,
+          "explicacao": "Alergias, Medicações, Passado médico, Last meal e Eventos (mecanismo).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Qual destes achados NÃO sugere lesão de uretra antes da sondagem vesical?",
+          "opcoes": [
+            "Sangue no meato uretral",
+            "Hematúria microscópica isolada",
+            "Fratura de pelve",
+            "Equimose perineal"
+          ],
+          "correta": 1,
+          "explicacao": "Sangue na uretra, equimose perineal, sangue na bolsa escrotal e fratura de pelve: investigar antes (uretrografia retrógrada).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "Qual medida NÃO faz parte da prevenção da hipotermia no trauma?",
+          "opcoes": [
+            "Deixar o paciente exposto após o exame",
+            "Oxigênio aquecido e umidificado",
+            "Medir a temperatura central",
+            "Fluidos aquecidos a 39°C"
+          ],
+          "correta": 0,
+          "explicacao": "Exposição total, mas em ambiente aquecido, com cobertores secos e aquecidos. Avaliar dorso e períneo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Coluna cervical: critério NEXUS ou regra canadense? (NEXUS caiu na SES-PE 2026.2 Q33)",
+      "categorias": {
+        "A": "Critério NEXUS",
+        "B": "Regra canadense (C-spine rule)"
+      },
+      "itens": [
+        {
+          "texto": "Dor à palpação na linha média cervical",
+          "cat": "A",
+          "dica": "Qualquer critério presente: manter colar e pedir imagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Déficit neurológico focal",
+          "cat": "A",
+          "dica": "NEXUS.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Alteração do nível de consciência",
+          "cat": "A",
+          "dica": "NEXUS.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Intoxicação por álcool ou drogas",
+          "cat": "A",
+          "dica": "NEXUS.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Lesão dolorosa distrativa",
+          "cat": "A",
+          "dica": "NEXUS.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Idade abaixo de 65 anos",
+          "cat": "B",
+          "dica": "Se qualquer resposta for 'não': manter colar e pedir imagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Mecanismo de alto risco",
+          "cat": "B",
+          "dica": "O mecanismo não é critério do NEXUS (SES-PE 2026.2 Q33).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Parestesias em extremidades",
+          "cat": "B",
+          "dica": "Regra canadense.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "texto": "Consegue rodar o pescoço 45° para a direita e para a esquerda",
+          "cat": "B",
+          "dica": "Regra canadense.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente cumpre as cinco negativas do NEXUS após colisão de alta velocidade. Qual a conduta (SES-PE 2026.2 Q33)?",
+          "opcoes": [
+            "TC de coluna pelo mecanismo",
+            "Manter colar por 24 h",
+            "Liberar a coluna cervical sem imagem",
+            "Radiografia em 3 incidências"
+          ],
+          "correta": 2,
+          "explicacao": "Cumpridas as cinco, a imagem não acrescenta segurança. O mecanismo pesa na regra canadense, não no NEXUS.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Na regra canadense, o que leva a manter o colar e pedir imagem?",
+          "opcoes": [
+            "Só a dor",
+            "Todas as respostas 'sim'",
+            "Só a idade",
+            "Qualquer resposta 'não'"
+          ],
+          "correta": 3,
+          "explicacao": "Idade < 65, sem mecanismo de alto risco, sem parestesias, roda o pescoço 45°: qualquer 'não', imagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Como se faz a restrição do movimento da coluna?",
+          "opcoes": [
+            "Hiperextensão cervical",
+            "Colar cervical e prancha rígida, rolamento em bloco e posição neutra",
+            "Só colar, sem prancha",
+            "Cabeça lateralizada"
+          ],
+          "correta": 1,
+          "explicacao": "Alinhamento cabeça-pescoço-tronco.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        },
+        {
+          "pergunta": "Qual destes, em resumo, indica imagem da coluna cervical?",
+          "opcoes": [
+            "Dor só no ombro",
+            "Idade de 40 anos",
+            "Não consegue rodar o pescoço a 45° sem dor",
+            "Escoriação em membro"
+          ],
+          "correta": 2,
+          "explicacao": "Qualquer déficit neurológico, dor cervical ou incapacidade de rodar a 45° sem dor: imagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Trauma torácico: qual a lesão? (caiu na SES-PE 2022 Q38 e 2025 Q39)",
+      "categorias": {
+        "A": "Pneumotórax hipertensivo",
+        "B": "Pneumotórax aberto",
+        "C": "Tórax instável",
+        "D": "Hemotórax maciço",
+        "E": "Tamponamento cardíaco"
+      },
+      "itens": [
+        {
+          "texto": "Turgência jugular com murmúrio vesicular diminuído",
+          "cat": "A",
+          "dica": "Com hipofonese de bulhas seria tamponamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Hipertimpanismo à percussão com instabilidade",
+          "cat": "A",
+          "dica": "Macicez seria hemotórax.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "texto": "Turgência jugular com hipofonese de bulhas",
+          "cat": "E",
+          "dica": "Com MV diminuído seria pneumotórax hipertensivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Ferida penetrante maior que 2/3 do diâmetro da traqueia",
+          "cat": "B",
+          "dica": "O ar entra pela ferida (aspirativa), e não pela via aérea.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Ferida 'soprante' na parede torácica",
+          "cat": "B",
+          "dica": "Ferida aspirativa.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6 e 8"
+        },
+        {
+          "texto": "Respiração paradoxal",
+          "cat": "C",
+          "dica": "Na inspiração o segmento colaba; na expiração se expande.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Fratura de 2 ou mais arcos costais consecutivos, cada um em 2 pontos",
+          "cat": "C",
+          "dica": "Ou separação costocondral.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Choque com hemitórax silencioso (macicez e murmúrio abolido)",
+          "cat": "D",
+          "dica": "Sangue até prova em contrário (SES-PE 2025 Q39).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Hemotórax com hipotensão",
+          "cat": "D",
+          "dica": "ATLS 11: deixou de depender dos 1.500 mL.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Drenagem imediata de mais de 1.500 mL",
+          "cat": "D",
+          "dica": "Critério clássico; o ATLS 11 valoriza o contexto clínico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9 e 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o tratamento inicial do tórax instável (SES-PE 2022 Q38)?",
+          "opcoes": [
+            "Analgesia eficaz e suporte ventilatório, com reposição cuidadosa de volume",
+            "Fixação cirúrgica das costelas",
+            "Drenagem torácica bilateral",
+            "Hidratação vigorosa"
+          ],
+          "correta": 0,
+          "explicacao": "O que ameaça é a contusão pulmonar e a dor. Pelo ATLS 11, a fixação cirúrgica é permitida em casos selecionados, não como primeira conduta.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33) | PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8"
+        },
+        {
+          "pergunta": "Qual o distúrbio ácido-básico do trauma torácico com tórax instável e hipotensão (SES-PE 2022 Q39)?",
+          "opcoes": [
+            "Alcalose respiratória",
+            "Acidose metabólica pura",
+            "Alcalose metabólica",
+            "Acidose mista (respiratória e metabólica)"
+          ],
+          "correta": 3,
+          "explicacao": "Respiração rápida e superficial acumula CO2; a hipotensão gera lactato. Taquipneia com baixa amplitude não é hiperventilação efetiva.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "Qual destas é uma lesão POTENCIALMENTE ameaçadora, vista na avaliação secundária?",
+          "opcoes": [
+            "Tamponamento cardíaco",
+            "Pneumotórax simples",
+            "Pneumotórax aberto",
+            "Hemotórax maciço"
+          ],
+          "correta": 1,
+          "explicacao": "Potencialmente ameaçadoras: pneumotórax simples, hemotórax e fraturas costais.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 7"
+        },
+        {
+          "pergunta": "Qual a percentagem de óbitos em politraumatizados atribuída ao trauma torácico?",
+          "opcoes": [
+            "5%",
+            "10%",
+            "25%",
+            "60%"
+          ],
+          "correta": 2,
+          "explicacao": "Responsável por 25% dos óbitos em politraumatizados.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 6"
+        },
+        {
+          "pergunta": "O hemotórax é mais comum em que tipo de trauma?",
+          "opcoes": [
+            "Trauma penetrante com lesão vascular",
+            "Trauma fechado sem fraturas",
+            "Queimadura",
+            "Afogamento"
+          ],
+          "correta": 0,
+          "explicacao": "Diagnóstico: E-FAST, radiografia e TC de tórax.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig03.jpg",
+          "pergunta": "Radiografia de tórax no trauma. Qual o achado?",
+          "opcoes": [
+            "Contusão pulmonar",
+            "Hemotórax",
+            "Pneumotórax",
+            "Normal"
+          ],
+          "correta": 2,
+          "explicacao": "Ausência de trama vascular e pulmão colabado.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 7",
+          "legenda": "Pneumotórax"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig04.jpg",
+          "pergunta": "Radiografia de tórax no trauma, com velamento da base. Qual o achado mais provável?",
+          "opcoes": [
+            "Pneumotórax",
+            "Lesão de aorta",
+            "Tórax instável",
+            "Hemotórax (derrame pleural)"
+          ],
+          "correta": 3,
+          "explicacao": "No trauma, o derrame pleural é o hemotórax. Clínica: macicez e murmúrio reduzido.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 7 e 9",
+          "legenda": "Derrame pleural (hemotórax)"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig05.jpg",
+          "pergunta": "Radiografia de tórax no trauma: o que se destaca na área marcada?",
+          "opcoes": [
+            "Pneumotórax",
+            "Fratura de arco costal",
+            "Alargamento de mediastino",
+            "Hemotórax"
+          ],
+          "correta": 1,
+          "explicacao": "Perda de continuidade das costelas. Os 3 achados a procurar: pneumotórax, hemotórax e fratura de arcos costais.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 7",
+          "legenda": "Fratura de costela"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig06.jpg",
+          "pergunta": "Tomografias de tórax de vítimas de trauma. Qual o achado?",
+          "opcoes": [
+            "Hemotórax",
+            "Contusão miocárdica",
+            "Pneumotórax",
+            "Hérnia diafragmática"
+          ],
+          "correta": 2,
+          "explicacao": "Coleção de ar entre as pleuras, com colapso do pulmão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8",
+          "legenda": "Pneumotórax na TC"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig08.jpg",
+          "pergunta": "Esquema da parede torácica na inspiração e na expiração. Qual a lesão?",
+          "opcoes": [
+            "Tórax instável",
+            "Pneumotórax aberto",
+            "Hemotórax maciço",
+            "Contusão miocárdica"
+          ],
+          "correta": 0,
+          "explicacao": "Respiração paradoxal: o segmento solto colaba na inspiração e se expande na expiração.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8",
+          "legenda": "Tórax instável: respiração paradoxal"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig09.jpg",
+          "pergunta": "Achado no pescoço de vítima de trauma torácico com murmúrio vesicular diminuído de um lado. Qual a hipótese?",
+          "opcoes": [
+            "Tamponamento cardíaco",
+            "Contusão miocárdica",
+            "Hemotórax maciço",
+            "Pneumotórax hipertensivo"
+          ],
+          "correta": 3,
+          "explicacao": "Turgência jugular + MV diminuído: pneumotórax hipertensivo. Com hipofonese de bulhas: tamponamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9",
+          "legenda": "Turgência jugular"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Trauma torácico: qual conduta? (pneumotórax caiu na SES-PE 2026 Q27)",
+      "categorias": {
+        "A": "Descompressão imediata (agulha ou digital)",
+        "B": "Curativo de 3 pontas",
+        "C": "Drenagem torácica em selo d'água",
+        "D": "Observar e reavaliar",
+        "E": "Toracotomia"
+      },
+      "itens": [
+        {
+          "texto": "Pneumotórax hipertensivo em paciente instável, sem tempo para radiografia",
+          "cat": "A",
+          "dica": "2º EIC na linha hemiclavicular ou 5º EIC entre as axilares anterior e média; depois, drenagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Ferida aspirativa durante o transporte",
+          "cat": "B",
+          "dica": "Mecanismo valvular: impede a entrada e permite a saída do ar. Depois, drenagem fechada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8"
+        },
+        {
+          "texto": "Choque com hemitórax silencioso",
+          "cat": "C",
+          "dica": "5º EIC, borda superior da costela de baixo, dreno calibroso (SES-PE 2025 Q39).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Pneumotórax pequeno que aumenta na reavaliação",
+          "cat": "C",
+          "dica": "Drena-se com sintoma, aumento ou ventilação com pressão positiva.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Pneumotórax pequeno em paciente que vai para ventilação com pressão positiva",
+          "cat": "C",
+          "dica": "Indicação de drenar.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Pneumotórax pequeno, assintomático, visto só na tomografia",
+          "cat": "D",
+          "dica": "Pneumotórax oculto: não exige drenagem de rotina (SES-PE 2026 Q27).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Sangramento pelo dreno de 200-300 mL/h por 2-4 horas",
+          "cat": "E",
+          "dica": "Critério clássico de toracotomia no hemotórax.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Instabilidade hemodinâmica refratária apesar de drenagem adequada",
+          "cat": "E",
+          "dica": "Choque persistente.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9 e 10"
+        },
+        {
+          "texto": "Vazamento aéreo maciço persistente",
+          "cat": "E",
+          "dica": "Lesão pulmonar grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Laceração pulmonar com sangramento contínuo",
+          "cat": "E",
+          "dica": "Lesão pulmonar grave.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual dreno se usa no hemotórax maciço pelo ATLS 11?",
+          "opcoes": [
+            "Pigtail",
+            "24 F (calibroso)",
+            "14 F",
+            "Dreno de Penrose"
+          ],
+          "correta": 1,
+          "explicacao": "O de 14 F pode ser usado nos não maciços e passou a ser aceito no pneumotórax simples. Pigtail e dreno fino servem ao pneumotórax.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Hemotórax retido após o segundo dreno. Qual a conduta?",
+          "opcoes": [
+            "Videotoracoscopia (VATS) precoce ou fibrinolíticos intrapleurais",
+            "Terceiro dreno",
+            "Toracotomia de reanimação",
+            "Observação"
+          ],
+          "correta": 0,
+          "explicacao": "Hemotórax retido/coagulado.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Onde se faz a descompressão digital do pneumotórax hipertensivo pelo ATLS 11?",
+          "opcoes": [
+            "2º EIC na linha hemiclavicular",
+            "7º EIC posterior",
+            "5º EIC",
+            "Fúrcula esternal"
+          ],
+          "correta": 2,
+          "explicacao": "A toracocentese pode ser no 5º ou no 2º espaço hemiclavicular; a digital entra no 5º.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Como se diagnostica o pneumotórax hipertensivo no paciente instável?",
+          "opcoes": [
+            "Radiografia de tórax",
+            "Tomografia",
+            "Gasometria",
+            "Clinicamente"
+          ],
+          "correta": 3,
+          "explicacao": "Não há tempo para radiografia: o diagnóstico é clínico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig07.jpg",
+          "pergunta": "Sequência de um curativo na parede torácica. Para qual lesão ele é usado?",
+          "opcoes": [
+            "Pneumotórax hipertensivo",
+            "Pneumotórax aberto",
+            "Tórax instável",
+            "Hemotórax maciço"
+          ],
+          "correta": 1,
+          "explicacao": "Curativo de 3 pontas: mecanismo valvular durante o transporte, seguido de drenagem torácica fechada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 8",
+          "legenda": "Curativo de 3 pontas"
+        }
+      ]
+    },
+    {
+      "titulo": "Toracotomia: de reanimação (sala de trauma), contraindicada ou de urgência (bloco)?",
+      "categorias": {
+        "A": "Toracotomia de reanimação indicada",
+        "B": "Toracotomia de reanimação contraindicada",
+        "C": "Toracotomia de urgência no bloco"
+      },
+      "itens": [
+        {
+          "texto": "Trauma torácico penetrante com PCR presenciada",
+          "cat": "A",
+          "dica": "Ou hipotensão profunda; tempo sem sinais vitais ≤ 15 min (ATLS 11).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Trauma penetrante, 10 minutos sem sinais vitais",
+          "cat": "A",
+          "dica": "Tempo sem sinais vitais ≤ 15 min.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Trauma fechado com perda recente de sinais vitais",
+          "cat": "A",
+          "dica": "Benefício mais restrito no trauma fechado.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Paciente em AESP com PA de 50x30 mmHg na sala de trauma",
+          "cat": "A",
+          "dica": "Em PCR ou em vias de PCR.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Trauma fechado com parada não presenciada",
+          "cat": "B",
+          "dica": "Contraindicação (ATLS 11).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Trauma fechado com mais de 15 minutos sem sinais vitais",
+          "cat": "B",
+          "dica": "Contraindicação (ATLS 11).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Trauma fechado com ausência prolongada de sinais vitais",
+          "cat": "B",
+          "dica": "Contraindicação (ATLS 11).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Laceração pulmonar com sangramento contínuo",
+          "cat": "C",
+          "dica": "Planejada, com exames de imagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Lesão cardíaca com tamponamento no trauma penetrante",
+          "cat": "C",
+          "dica": "Quando há tamponamento ou sangramento controlável.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "texto": "Suspeita de lesão vascular intratorácica com choque persistente",
+          "cat": "C",
+          "dica": "Instabilidade apesar de drenagem adequada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o acesso da toracotomia no trauma?",
+          "opcoes": [
+            "Esternotomia mediana",
+            "Posterolateral direita",
+            "Anterolateral esquerda no 4º ou 5º EIC",
+            "Clamshell no 2º EIC"
+          ],
+          "correta": 2,
+          "explicacao": "Acesso rápido ao coração, pulmão esquerdo, aorta descendente e pericárdio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "pergunta": "Por quanto tempo, idealmente, se clampeia a aorta descendente na toracotomia de reanimação?",
+          "opcoes": [
+            "5 minutos",
+            "30 minutos",
+            "2 horas",
+            "6 horas"
+          ],
+          "correta": 1,
+          "explicacao": "Redistribui o fluxo para coração e cérebro. Outros objetivos: aliviar tamponamento, controlar hemorragia cardíaca e massagem interna.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "pergunta": "Quais os limites da caixa cardíaca (cardiac box)?",
+          "opcoes": [
+            "Clavículas, margens costais e mamilos (tórax anterior e posterior)",
+            "Esterno e linhas axilares",
+            "Fúrcula e apêndice xifoide",
+            "Mamilos e cicatriz umbilical"
+          ],
+          "correta": 0,
+          "explicacao": "Alto risco de lesão cardíaca e de grandes vasos.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        },
+        {
+          "pergunta": "Ferida penetrante toracoabdominal em paciente estável. Como avaliar o diafragma (SES-PE 2024 Q37)?",
+          "opcoes": [
+            "TC exclui a lesão",
+            "FAST exclui a lesão",
+            "Observação clínica",
+            "Laparoscopia, que vê e trata"
+          ],
+          "correta": 3,
+          "explicacao": "Lesão pequena é silenciosa e evolui com herniação. Instável ou com peritonite: laparotomia. Feridas abaixo dos mamilos (anterior) ou do ângulo da escápula (posterior) ameaçam o diafragma.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34) | PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig10.jpg",
+          "pergunta": "Procedimento feito na sala de trauma em paciente que perdeu os sinais vitais após ferimento torácico penetrante. Qual é?",
+          "opcoes": [
+            "Drenagem torácica",
+            "Toracotomia de reanimação",
+            "Pericardiocentese",
+            "Esternotomia eletiva"
+          ],
+          "correta": 1,
+          "explicacao": "Toracotomia anterolateral esquerda, abertura do pericárdio, clampeamento da aorta descendente e massagem interna.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 10",
+          "legenda": "Toracotomia de reanimação"
+        }
+      ]
+    },
+    {
+      "titulo": "Contusão miocárdica ou lesão traumática de aorta?",
+      "categorias": {
+        "A": "Contusão miocárdica",
+        "B": "Lesão traumática aguda de aorta"
+      },
+      "itens": [
+        {
+          "texto": "O ventrículo direito é a câmara mais atingida",
+          "cat": "A",
+          "dica": "Por ser mais anterior; trauma contuso esternal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "ECG com taquicardia sinusal, sem dessaturação ou dor",
+          "cat": "A",
+          "dica": "Geralmente é uma taquicardia e mais nada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Tratamento de suporte",
+          "cat": "A",
+          "dica": "Pode haver hipotensão e insuficiência cardíaca.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Istmo, logo distal à artéria subclávia esquerda",
+          "cat": "B",
+          "dica": "Local mais acometido.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Alargamento de mediastino na radiografia",
+          "cat": "B",
+          "dica": "Radiografia é o exame inicial.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Desvio da traqueia ou da SNG para a direita",
+          "cat": "B",
+          "dica": "Achado na radiografia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Hematoma apical esquerdo",
+          "cat": "B",
+          "dica": "Achado na radiografia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Apagamento da janela aortopulmonar",
+          "cat": "B",
+          "dica": "Achado na radiografia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Fratura da 1ª ou 2ª costela ou da escápula",
+          "cat": "B",
+          "dica": "Trauma de alta energia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "texto": "Controle rigoroso da PA e da FC para evitar progressão da ruptura",
+          "cat": "B",
+          "dica": "Tratamento definitivo cirúrgico/endovascular.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9 e 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o exame de escolha para o diagnóstico da lesão traumática de aorta?",
+          "opcoes": [
+            "AngioTC de tórax",
+            "Radiografia de tórax",
+            "Ecocardiograma transtorácico",
+            "Arteriografia"
+          ],
+          "correta": 0,
+          "explicacao": "Mostra pseudoaneurisma, interrupção da parede, extravasamento de contraste e hematoma. Radiografia é o exame inicial, e normal não exclui.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Sobre a lesão traumática de aorta, qual afirmação está correta?",
+          "opcoes": [
+            "A ausência de sinais clínicos a exclui",
+            "Radiografia normal a exclui",
+            "É uma das principais causas de morte imediata no trauma fechado de alta energia",
+            "É mais comum no trauma penetrante"
+          ],
+          "correta": 2,
+          "explicacao": "Ausência de sinais e radiografia normal não excluem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        },
+        {
+          "pergunta": "Qual a câmara mais atingida na contusão miocárdica?",
+          "opcoes": [
+            "Átrio esquerdo",
+            "Ventrículo esquerdo",
+            "Átrio direito",
+            "Ventrículo direito"
+          ],
+          "correta": 3,
+          "explicacao": "É a mais anterior.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 1' · pág. 9"
+        }
+      ]
+    }
+  ]
+}

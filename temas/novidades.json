@@ -1,5 +1,29 @@
 [
   {
+    "data": "2026-12-12",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Urologia",
+    "texto": "10 blocos: ureterolitíase (obstrução infectada, duplo J x nefrostomia, terapia expulsiva e tratamento definitivo), HPB x câncer de próstata, sintomas e conduta na HPB, conduta no câncer de próstata e escore de Gleason, câncer de bexiga e derivações urinárias, torção testicular x orquite, prostatite e priapismo. 1 questão de imagem."
+  },
+  {
+    "data": "2026-12-12",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Trauma (Parte 2)",
+    "texto": "14 blocos: trauma abdominal (órgãos por mecanismo, indicação de laparotomia, E-FAST x TC x lavado, conduta pelo ATLS 11), hipertensão intra-abdominal e síndrome compartimental, trauma de pelve e lesões geniturinárias, zonas do retroperitônio, TCE (concussão, LAD, extradural, subdural e neuroproteção), choque medular x neurogênico e trauma cervical penetrante. 12 questões de imagem."
+  },
+  {
+    "data": "2026-12-12",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Trauma (Parte 1)",
+    "texto": "16 blocos pelo ATLS 11ª edição: índices de gravidade e distribuição trimodal, avaliação primária XABCDE, torniquete, via aérea (dispositivos, via definitiva, sequência rápida), choque hemorrágico, tríade letal e ácido tranexâmico, Glasgow, hipotermia, NEXUS x regra canadense, trauma torácico (lesões e condutas), toracotomia, contusão miocárdica e lesão de aorta. 10 questões de imagem."
+  },
+  {
+    "data": "2026-12-12",
+    "area": "cirurgia_geral",
+    "titulo": "Novo tema: Sangramento Gastrointestinal",
+    "texto": "8 blocos: HDA x HDB e sonda nasogástrica, manejo inicial (ABCDE e ressuscitação), exames complementares, HDA não varicosa pela ESGE 2026 (Glasgow-Blatchford), classificação de Forrest, causas de HDA (Mallory-Weiss, Boerhaave, Dieulafoy, estômago em melancia, fístula aorto-entérica, hemobilia, hemosuccus, varizes) e de HDB (angiodisplasia, Meckel, sangramento obscuro e oculto). 5 questões de imagem."
+  },
+  {
     "data": "2026-12-11",
     "area": "cirurgia_geral",
     "titulo": "Novo tema: Perioperatório e REMIT (Parte 2)",

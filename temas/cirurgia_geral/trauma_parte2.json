@@ -1,0 +1,1821 @@
+{
+  "titulo": "Trauma (Parte 2) - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Trauma abdominal: qual o órgão mais lesado em cada mecanismo?",
+      "categorias": {
+        "A": "Baço",
+        "B": "Fígado",
+        "C": "Intestino delgado",
+        "D": "Cólon",
+        "E": "Diafragma"
+      },
+      "itens": [
+        {
+          "texto": "Trauma contuso: órgão mais lesado (40-55%)",
+          "cat": "A",
+          "dica": "Desaceleração com transmissão do choque.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Trauma contuso: segundo mais lesado (35-45%)",
+          "cat": "B",
+          "dica": "Baço 40-55%, fígado 35-45%, delgado 5-10%.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Trauma contuso: 5-10% dos casos",
+          "cat": "C",
+          "dica": "Também hematoma retroperitoneal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Arma de fogo: órgão mais lesado (~50%)",
+          "cat": "C",
+          "dica": "PAF: delgado ~50%, cólon ~40%.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Arma de fogo: segundo mais lesado (~40%)",
+          "cat": "D",
+          "dica": "PAF: delgado ~50%, cólon ~40%.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Arma branca: órgão mais lesado (40%)",
+          "cat": "B",
+          "dica": "FAB: fígado 40%, delgado ~30%, diafragma ~20%, cólon ~15%.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Arma branca: ~30% dos casos",
+          "cat": "C",
+          "dica": "Segundo mais lesado na arma branca.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Arma branca: ~20% dos casos",
+          "cat": "E",
+          "dica": "Terceiro mais lesado na arma branca.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Arma branca: ~15% dos casos",
+          "cat": "D",
+          "dica": "Quarto na arma branca.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual destes NÃO pontua no escore ABC (Assessment of Blood Consumption)?",
+          "opcoes": [
+            "Hemoglobina < 7 g/dL",
+            "FC ≥ 120 bpm",
+            "FAST positivo",
+            "PAS ≤ 90 mmHg"
+          ],
+          "correta": 0,
+          "explicacao": "ABC: PAS ≤ 90, FC ≥ 120, FAST positivo e trauma penetrante de tronco; 1 ponto cada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "A partir de quantos pontos no escore ABC se ativa o protocolo de transfusão maciça?",
+          "opcoes": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correta": 1,
+          "explicacao": "≥ 2 pontos: ativar o PTM.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o principal papel do cirurgião no trauma abdominal?",
+          "opcoes": [
+            "Reconstrução definitiva de todas as lesões",
+            "Diagnóstico por imagem",
+            "Controle da hemorragia e da contaminação/peritonite",
+            "Anastomose primária"
+          ],
+          "correta": 2,
+          "explicacao": "O trauma pode ser penetrante (solução de continuidade na pele) ou contuso (desaceleração).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Indicação de laparotomia: indica ou não por si só?",
+      "categorias": {
+        "A": "Indica laparotomia",
+        "B": "Não indica laparotomia por si só"
+      },
+      "itens": [
+        {
+          "texto": "Instabilidade hemodinâmica sem outra fonte de sangramento identificável",
+          "cat": "A",
+          "dica": "Critério absoluto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Peritonite",
+          "cat": "A",
+          "dica": "Critério absoluto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Ar livre na cavidade (pneumoperitônio)",
+          "cat": "A",
+          "dica": "Critério absoluto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Evisceração de vísceras abdominais",
+          "cat": "A",
+          "dica": "Critério absoluto. Contraindica o LPD.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4 | PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Ruptura de diafragma",
+          "cat": "A",
+          "dica": "Critério absoluto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Hematêmese, sangue pela SNG ou sangramento retal significativo",
+          "cat": "A",
+          "dica": "Critério absoluto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Empalamento",
+          "cat": "A",
+          "dica": "Critério absoluto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "FAST positivo em trauma penetrante",
+          "cat": "A",
+          "dica": "No penetrante, FAST positivo já indica laparotomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "FAST positivo em trauma contuso com paciente estável",
+          "cat": "B",
+          "dica": "No contuso, FAST positivo só manda operar se houver instabilidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão hepática de alto grau em paciente estável",
+          "cat": "B",
+          "dica": "ATLS 11: a conduta é guiada pelo estado hemodinâmico, não pelo grau anatômico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão esplênica em paciente estável",
+          "cat": "B",
+          "dica": "Manejo não operatório é padrão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "FAST negativo em paciente instável após trauma contuso",
+          "cat": "B",
+          "dica": "Procurar outra causa de instabilidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "PAF abdominal: qual a característica que pesa na decisão?",
+          "opcoes": [
+            "Baixa taxa de lesão significativa",
+            "Só opera se FAST positivo",
+            "Sempre tratada com observação",
+            "Alta taxa de lesão significativa e baixa tolerância ao manejo não operatório"
+          ],
+          "correta": 3,
+          "explicacao": "Dica de prova do material.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Pelo ATLS 11, o que guia a conduta no trauma abdominal?",
+          "opcoes": [
+            "O grau anatômico da lesão",
+            "O estado hemodinâmico",
+            "O mecanismo de trauma",
+            "O resultado do LPD"
+          ],
+          "correta": 1,
+          "explicacao": "Foco: estabilidade, resposta à ressuscitação, evidência de sangramento ativo e recursos disponíveis.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Trauma contuso, paciente estável. Qual o exame?",
+          "opcoes": [
+            "LPD",
+            "Laparotomia exploradora",
+            "TC de abdome e pelve",
+            "Radiografia simples"
+          ],
+          "correta": 2,
+          "explicacao": "Fluxograma: contuso estável, TC de abdome e pelve; contuso instável, FAST ou LPD.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig01.jpg",
+          "pergunta": "TC de abdome após trauma (as setas indicam o achado). Qual a conduta?",
+          "opcoes": [
+            "Laparotomia",
+            "Observação clínica",
+            "Angioembolização",
+            "Repetir a TC em 6 horas"
+          ],
+          "correta": 0,
+          "explicacao": "Pneumoperitônio (ar livre) é critério absoluto de laparotomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2 | PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4",
+          "legenda": "Pneumoperitônio na TC"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig07.jpg",
+          "pergunta": "Achado após ferimento abdominal. Qual a conduta?",
+          "opcoes": [
+            "Lavado peritoneal diagnóstico",
+            "TC com contraste",
+            "FAST seriado",
+            "Laparotomia"
+          ],
+          "correta": 3,
+          "explicacao": "Evisceração: critério absoluto de laparotomia; o LPD é contraindicado quando já há indicação de laparotomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4 | PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3",
+          "legenda": "Evisceração"
+        }
+      ]
+    },
+    {
+      "titulo": "Trauma abdominal: E-FAST, TC ou lavado peritoneal?",
+      "categorias": {
+        "A": "E-FAST",
+        "B": "TC com contraste",
+        "C": "Lavado peritoneal diagnóstico"
+      },
+      "itens": [
+        {
+          "texto": "Rápido, à beira do leito, útil no paciente instável",
+          "cat": "A",
+          "dica": "Repetível e sem transporte para fora da sala.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Detecta a partir de 150-200 mL de líquido livre",
+          "cat": "A",
+          "dica": "Avalia Morrison, subdiafragmático esquerdo, pelve, pericárdio e pleuras.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Avalia também os espaços pleurais",
+          "cat": "A",
+          "dica": "É o 'extended' do E-FAST.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 1"
+        },
+        {
+          "texto": "Dependente do operador; gás intestinal e enfisema subcutâneo atrapalham",
+          "cat": "A",
+          "dica": "Desvantagens do FAST.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Exige estabilidade hemodinâmica (condição sine qua non)",
+          "cat": "B",
+          "dica": "Requer transporte para fora da sala de ressuscitação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Avalia e gradua as lesões de cada órgão",
+          "cat": "B",
+          "dica": "Contraste oral e venoso.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2"
+        },
+        {
+          "texto": "Avalia bem o retroperitônio e identifica ar extraluminal",
+          "cat": "B",
+          "dica": "Também ossos e partes moles.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2 e 3"
+        },
+        {
+          "texto": "Maior custo e tempo, exposição à radiação e ao contraste",
+          "cat": "B",
+          "dica": "Desvantagens da TC.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Invasivo e não repetível",
+          "cat": "C",
+          "dica": "Risco de lesão e baixa especificidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Contraindicado se já há indicação de laparotomia, como evisceração",
+          "cat": "C",
+          "dica": "Vem perdendo espaço para o E-FAST.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Não avalia o retroperitônio e não indica a fonte do sangramento",
+          "cat": "C",
+          "dica": "Desvantagens do LPD.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Aspirado inicial de 10 mL de sangue já é positivo",
+          "cat": "C",
+          "dica": "Se negativo, infunde-se 1.000 mL de SF e analisa-se o retorno.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "texto": "Determinação precoce da necessidade operatória; pode detectar lesão intestinal",
+          "cat": "C",
+          "dica": "Vantagens do LPD.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "FAST negativo exclui lesão de víscera oca?",
+          "opcoes": [
+            "Sim, sempre",
+            "Não: diafragma, intestino e pâncreas podem passar despercebidos",
+            "Sim, se repetido",
+            "Só no trauma penetrante"
+          ],
+          "correta": 1,
+          "explicacao": "FAST negativo não exclui lesão de víscera oca.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "No trauma contuso, qual contagem de hemácias torna o LPD positivo?",
+          "opcoes": [
+            "> 10.000/mm³",
+            "> 50.000/mm³",
+            "> 100.000/mm³",
+            "> 500/mm³"
+          ],
+          "correta": 2,
+          "explicacao": "Contuso > 100.000; penetrante > 10.000; leucócitos > 500; amilase > 175 U/dL; bactérias no Gram; bile ou fibras.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        },
+        {
+          "pergunta": "Qual fase da TC com contraste é a melhor para avaliar lesão de víscera maciça?",
+          "opcoes": [
+            "Sem contraste",
+            "Arterial",
+            "Portal",
+            "Tardia"
+          ],
+          "correta": 2,
+          "explicacao": "Na fase portal as vísceras maciças captam melhor o contraste e a aorta é menos captante.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2"
+        },
+        {
+          "pergunta": "Qual destes é critério de LPD positivo?",
+          "opcoes": [
+            "Leucócitos > 500/mm³",
+            "Amilase > 50 U/dL",
+            "Hemácias > 1.000/mm³ no contuso",
+            "Glicose baixa"
+          ],
+          "correta": 0,
+          "explicacao": "Também presença de bactérias no Gram, bile ou fibras alimentares.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 3"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig03.jpg",
+          "pergunta": "TC de abdome. Em que fase foi feita?",
+          "opcoes": [
+            "Sem contraste",
+            "Fase arterial",
+            "Fase portal",
+            "Fase tardia"
+          ],
+          "correta": 0,
+          "explicacao": "Sem contraste endovenoso: nem a aorta nem as vísceras captam.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2",
+          "legenda": "TC de abdome sem contraste"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig04.jpg",
+          "pergunta": "TC de abdome com contraste (seta fina na aorta; seta grossa entre o baço e o líquido livre). Qual a fase?",
+          "opcoes": [
+            "Sem contraste",
+            "Fase arterial",
+            "Fase portal",
+            "Fase tardia"
+          ],
+          "correta": 1,
+          "explicacao": "Fase arterial: a aorta capta o contraste.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2",
+          "legenda": "TC de abdome em fase arterial"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig05.jpg",
+          "pergunta": "TC de abdome com contraste. Qual a fase?",
+          "opcoes": [
+            "Sem contraste",
+            "Fase arterial",
+            "Fase portal",
+            "Fase tardia"
+          ],
+          "correta": 2,
+          "explicacao": "Fase portal: a melhor para avaliar lesão de víscera maciça.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2",
+          "legenda": "TC de abdome em fase portal"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig06.jpg",
+          "pergunta": "TC de abdome com contraste (observe as setas finas). Qual a fase?",
+          "opcoes": [
+            "Sem contraste",
+            "Fase arterial",
+            "Fase portal",
+            "Fase tardia"
+          ],
+          "correta": 3,
+          "explicacao": "Fase tardia: contraste no sistema coletor, ureteres e bexiga.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2",
+          "legenda": "TC de abdome em fase tardia"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Lesão de víscera: qual a conduta pelo ATLS 11? (toracoabdominal caiu na SES-PE 2024 Q37)",
+      "categorias": {
+        "A": "Laparotomia",
+        "B": "Esplenectomia",
+        "C": "Manejo não operatório",
+        "D": "Videolaparoscopia",
+        "E": "Buscar outra causa de instabilidade"
+      },
+      "itens": [
+        {
+          "texto": "Lesão hepática em paciente instável",
+          "cat": "A",
+          "dica": "Fígado: instável, laparotomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão hepática em paciente estável, qualquer grau",
+          "cat": "C",
+          "dica": "Observação, TC seriada, angioembolização se sangramento arterial.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão esplênica em paciente instável",
+          "cat": "B",
+          "dica": "Baço: instável, esplenectomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Lesão esplênica em paciente estável",
+          "cat": "C",
+          "dica": "Observação e angioembolização seletiva.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "texto": "Trauma penetrante com paciente instável",
+          "cat": "A",
+          "dica": "Fluxograma: penetrante instável, laparotomia exploradora.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Trauma contuso instável com FAST ou LPD positivo",
+          "cat": "A",
+          "dica": "Positivo = laparotomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Trauma contuso instável com FAST e LPD negativos",
+          "cat": "E",
+          "dica": "Negativo = outra causa de instabilidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "Suspeita de lesão diafragmática em paciente estável",
+          "cat": "D",
+          "dica": "Lesão pequena é silenciosa e evolui com herniação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Ferimento penetrante toracoabdominal em paciente estável, sem peritonite",
+          "cat": "D",
+          "dica": "TC, FAST e lavado não excluem lesão de diafragma; a laparoscopia vê e trata (SES-PE 2024 Q37).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "texto": "Ferimento toracoabdominal com peritonite",
+          "cat": "A",
+          "dica": "Instável ou com peritonite: laparotomia, sem passar pela imagem.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a conduta na lesão de esôfago, mesmo pequena, pelo ATLS 11?",
+          "opcoes": [
+            "Observação e dieta zero",
+            "Só antibiótico",
+            "Abordagem agressiva: cirurgia, drenagem ou stent, e transferência precoce",
+            "Endoscopia em 72 h"
+          ],
+          "correta": 2,
+          "explicacao": "Mesmo lesões pequenas têm risco alto de mediastinite.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o mecanismo típico da lesão de duodeno?",
+          "opcoes": [
+            "Queda da própria altura",
+            "Trauma craniano",
+            "Ferimento de arma branca no flanco",
+            "Trauma contuso de alta energia: guidão de bicicleta, cinto de segurança, motorista sem cinto"
+          ],
+          "correta": 3,
+          "explicacao": "Lesão rara, retroperitoneal, de alta morbidade. Laparotomia pela estabilidade, clínica e achados indiretos de imagem.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4"
+        },
+        {
+          "pergunta": "Trauma contuso, paciente estável, TC com lesão hepática e pneumoperitônio. O que muda?",
+          "opcoes": [
+            "Nada: segue não operatório",
+            "O pneumoperitônio indica laparotomia",
+            "Só angioembolização",
+            "Repetir FAST"
+          ],
+          "correta": 1,
+          "explicacao": "O fluxograma alerta para o pneumoperitônio no paciente conservador; ar livre é critério absoluto de laparotomia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4 e 5"
+        },
+        {
+          "pergunta": "Ferida por arma branca no abdome, paciente estável. Qual o passo previsto no fluxograma?",
+          "opcoes": [
+            "Laparotomia imediata",
+            "Alta hospitalar",
+            "Exploração da ferida",
+            "Arteriografia"
+          ],
+          "correta": 2,
+          "explicacao": "FAB no estável: exploração da ferida, para ver se invadiu a cavidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig02.jpg",
+          "pergunta": "TC de paciente estável após trauma contuso: líquido livre peri-hepático (setas finas) e lesão esplênica (seta grossa). Qual a conduta?",
+          "opcoes": [
+            "Manejo não operatório",
+            "Esplenectomia",
+            "Laparotomia exploradora",
+            "Lavado peritoneal"
+          ],
+          "correta": 0,
+          "explicacao": "Baço, estável: manejo não operatório é padrão (observação e angioembolização seletiva).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 2 | PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 4",
+          "legenda": "Líquido livre e lesão esplênica na TC"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Hipertensão intra-abdominal: qual o grau? (síndrome compartimental caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Normal",
+        "B": "Grau I",
+        "C": "Grau II",
+        "D": "Grau III",
+        "E": "Grau IV"
+      },
+      "itens": [
+        {
+          "texto": "PIA de 5-7 mmHg",
+          "cat": "A",
+          "dica": "Valor normal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "PIA de 6 mmHg",
+          "cat": "A",
+          "dica": "Normal: 5-7 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "PIA de 12-15 mmHg",
+          "cat": "B",
+          "dica": "HIA começa em 12 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "PIA de 14 mmHg",
+          "cat": "B",
+          "dica": "12-15 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "PIA de 16-20 mmHg",
+          "cat": "C",
+          "dica": "Valor para memorizar.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "PIA de 18 mmHg",
+          "cat": "C",
+          "dica": "16-20 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "PIA de 21-25 mmHg",
+          "cat": "D",
+          "dica": "A SCA ocorre a partir do grau III, com disfunções sistêmicas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "25 mmHg pela bexiga, com oligúria e acidose",
+          "cat": "D",
+          "dica": "Sustentava a descompressão (SES-PE 2023 Q39).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5 | PDF 'Sprint Ultradirecionado SES-PE' (pasta Abdome Agudo parte 1)"
+        },
+        {
+          "texto": "PIA acima de 25 mmHg",
+          "cat": "E",
+          "dica": "Grau IV.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "texto": "PIA de 28 mmHg",
+          "cat": "E",
+          "dica": "> 25 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A partir de que grau de HIA ocorre a síndrome compartimental abdominal, segundo o material?",
+          "opcoes": [
+            "Grau I",
+            "Grau II",
+            "Só no grau IV",
+            "Grau III, com disfunções sistêmicas"
+          ],
+          "correta": 3,
+          "explicacao": "SCA: PIA elevada com manifestações sistêmicas novas, geralmente com pressão > 20 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Qual o tratamento definitivo da síndrome compartimental estabelecida?",
+          "opcoes": [
+            "Diurético",
+            "Laparotomia descompressiva",
+            "Sonda nasogástrica isolada",
+            "Restrição hídrica"
+          ],
+          "correta": 1,
+          "explicacao": "Antes: sedação e analgesia, evacuação gástrica/colônica e restrição de volume.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Como se mede, em geral, a pressão intra-abdominal?",
+          "opcoes": [
+            "Pela pressão intravesical",
+            "Por punção abdominal",
+            "Por laparoscopia",
+            "Pela PVC"
+          ],
+          "correta": 0,
+          "explicacao": "A pressão vesical reflete a pressão da cavidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        },
+        {
+          "pergunta": "Qual destas NÃO é causa de síndrome compartimental abdominal citada no material?",
+          "opcoes": [
+            "Ressuscitação volêmica maciça",
+            "Fechamento sob tensão no controle de danos",
+            "Apendicite não complicada",
+            "Queimaduras extensas"
+          ],
+          "correta": 2,
+          "explicacao": "Causas: trauma abdominal grave, ressuscitação maciça, controle de danos com fechamento sob tensão, sepse ou pancreatite grave e queimaduras extensas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 5"
+        }
+      ]
+    },
+    {
+      "titulo": "Síndrome compartimental abdominal: o parâmetro aumenta ou diminui?",
+      "categorias": {
+        "A": "Aumenta",
+        "B": "Diminui",
+        "C": "Normal ou elevada no início, cai tarde"
+      },
+      "itens": [
+        {
+          "texto": "Resistência vascular sistêmica",
+          "cat": "A",
+          "dica": "Compressão vascular + catecolaminas e RAAS.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Resistência vascular periférica",
+          "cat": "A",
+          "dica": "Vasoconstrição compensatória.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Pressão venosa central",
+          "cat": "A",
+          "dica": "Artificialmente elevada: não reflete a volemia real.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Pressão intracraniana",
+          "cat": "A",
+          "dica": "Maior pressão intratorácica reduz a drenagem venosa cerebral.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Pressão de vias aéreas",
+          "cat": "A",
+          "dica": "Diafragma elevado.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Débito cardíaco",
+          "cat": "B",
+          "dica": "Menos retorno venoso (compressão da cava) e mais pós-carga.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Taxa de filtração glomerular",
+          "cat": "B",
+          "dica": "Menor perfusão renal + compressão do parênquima.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Diurese",
+          "cat": "B",
+          "dica": "Oligúria até anúria.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Perfusão intestinal",
+          "cat": "B",
+          "dica": "Isquemia esplâncnica, risco de translocação bacteriana.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Complacência pulmonar",
+          "cat": "B",
+          "dica": "Elevação do diafragma e menor volume pulmonar.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "texto": "Pressão arterial",
+          "cat": "C",
+          "dica": "Fase compensada com vasoconstrição; colapso hemodinâmico tardio.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Por que a PVC engana na síndrome compartimental abdominal?",
+          "opcoes": [
+            "Porque cai muito",
+            "Porque não muda",
+            "Porque só mede a pressão arterial",
+            "Porque fica artificialmente elevada pela compressão toracoabdominal, sem refletir a volemia"
+          ],
+          "correta": 3,
+          "explicacao": "Compressão extrínseca toracoabdominal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Qual o mecanismo da queda do débito cardíaco na SCA?",
+          "opcoes": [
+            "Bradicardia vagal",
+            "Menos retorno venoso pela compressão da veia cava e aumento da pós-carga",
+            "Tamponamento cardíaco",
+            "Vasodilatação periférica"
+          ],
+          "correta": 1,
+          "explicacao": "A RVS aumenta.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        },
+        {
+          "pergunta": "Por que a SCA aumenta o risco de translocação bacteriana?",
+          "opcoes": [
+            "Pela hipertermia",
+            "Pelo uso de antibiótico",
+            "Pela isquemia esplâncnica",
+            "Pela sonda vesical"
+          ],
+          "correta": 2,
+          "explicacao": "A perfusão intestinal cai.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 6"
+        }
+      ]
+    },
+    {
+      "titulo": "Trauma de pelve: qual o tipo de fratura?",
+      "categorias": {
+        "A": "Compressão anterossuperior (livro aberto)",
+        "B": "Compressão lateral (fechada)",
+        "C": "Força cervical"
+      },
+      "itens": [
+        {
+          "texto": "Afastamento da sínfise púbica",
+          "cat": "A",
+          "dica": "15-20% das fraturas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "15-20% das fraturas de pelve",
+          "cat": "A",
+          "dica": "Livro aberto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Sangramento do plexo venoso posterior e de ramos da artéria ilíaca interna",
+          "cat": "A",
+          "dica": "Livro aberto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "A mais frequente (60-70%)",
+          "cat": "B",
+          "dica": "Fechada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Associada a lesão de bexiga e uretra",
+          "cat": "B",
+          "dica": "Compressão lateral.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "A menos frequente",
+          "cat": "C",
+          "dica": "15% no texto; 5-15% na figura do material.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Disrupção do sistema ilíaco arterial",
+          "cat": "C",
+          "dica": "Força cervical, segundo o material.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Até que disjunção pélvica a fratura é considerada estável?",
+          "opcoes": [
+            "< 2,5 cm",
+            "< 1 cm",
+            "< 5 cm",
+            "Qualquer disjunção é instável"
+          ],
+          "correta": 0,
+          "explicacao": "Estável (< 2,5 cm): em geral conservador. Instável (> 2,5 cm): cirúrgico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Quanto sangue pode ser perdido num trauma pélvico?",
+          "opcoes": [
+            "Até 500 mL",
+            "1 L",
+            "No máximo 2 litros",
+            "4 a 6 litros"
+          ],
+          "correta": 3,
+          "explicacao": "No fêmur, até 2 litros.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "FAST negativo, fratura pélvica e choque sugerem o quê?",
+          "opcoes": [
+            "Lesão de víscera oca",
+            "Hemorragia pélvica",
+            "Choque neurogênico",
+            "Tamponamento"
+          ],
+          "correta": 1,
+          "explicacao": "Forte sugestão de hemorragia pélvica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Qual o objetivo do fixador externo na fratura de pelve?",
+          "opcoes": [
+            "Reduzir a fratura e realinhar o anel pélvico para reduzir o sangramento",
+            "Analgesia",
+            "Permitir deambulação precoce",
+            "Prevenir infecção"
+          ],
+          "correta": 0,
+          "explicacao": "Fixação mecânica, em geral inicial.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        }
+      ]
+    },
+    {
+      "titulo": "Trauma de pelve: qual a conduta?",
+      "categorias": {
+        "A": "Binder nos trocânteres",
+        "B": "Pacotamento pré-peritoneal + fixação externa",
+        "C": "Angioembolização",
+        "D": "REBOA em zona III",
+        "E": "Uretrografia retrógrada, sem sondar"
+      },
+      "itens": [
+        {
+          "texto": "Primeira conduta na suspeita de fratura de pelve",
+          "cat": "A",
+          "dica": "Cinta ou lençol nos trocânteres, com ressuscitação hemostática.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Membros inferiores em rotação interna",
+          "cat": "A",
+          "dica": "Posição para colocar o binder; 85% do sangramento é venoso.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Choque ou sangramento contínuo apesar do binder",
+          "cat": "B",
+          "dica": "PPP + fixação mecânica (geralmente fixador externo).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Sangramento persistente que parece arterial",
+          "cat": "C",
+          "dica": "Depois do pacotamento e da fixação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Balão intra-aórtico para ganhar tempo até o tratamento definitivo",
+          "cat": "D",
+          "dica": "Insufla, faz a ressuscitação hemostática e leva ao definitivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Deve ficar idealmente até uma hora",
+          "cat": "D",
+          "dica": "Também serve para o sangramento distal por completo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Paciente que não deve ser transferido",
+          "cat": "D",
+          "dica": "Não transferir o paciente com REBOA.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Sangue no meato uretral com fratura de pelve",
+          "cat": "E",
+          "dica": "Não passar sonda vesical.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "texto": "Hematoma perineal com incapacidade de urinar",
+          "cat": "E",
+          "dica": "Suspeita de lesão de uretra.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a origem da maior parte do sangramento na fratura de pelve?",
+          "opcoes": [
+            "Arterial",
+            "Óssea medular apenas",
+            "Venosa (85%)",
+            "Visceral"
+          ],
+          "correta": 2,
+          "explicacao": "Por isso o binder e o pacotamento vêm antes da angioembolização.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Além do trato urinário, que lesões é obrigatório procurar na fratura de pelve?",
+          "opcoes": [
+            "Pulmão",
+            "Só o baço",
+            "Coluna cervical",
+            "Vagina, reto e lesões neurológicas de membros inferiores"
+          ],
+          "correta": 3,
+          "explicacao": "Fraturas abertas podem cursar com laceração vaginal ou retal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        },
+        {
+          "pergunta": "Em que zona se posiciona o REBOA para o sangramento pélvico?",
+          "opcoes": [
+            "Zona I",
+            "Zona III",
+            "Zona II",
+            "Arco aórtico"
+          ],
+          "correta": 1,
+          "explicacao": "REBOA em zona III retroperitoneal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig08.jpg",
+          "pergunta": "Dispositivo mostrado na figura. Quando ele é a primeira conduta?",
+          "opcoes": [
+            "Lesão de coluna lombar",
+            "Fratura de fêmur",
+            "Suspeita de fratura de pelve",
+            "Hérnia inguinal"
+          ],
+          "correta": 2,
+          "explicacao": "Binder (cinta ou lençol) no nível dos trocânteres, com membros em rotação interna.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7",
+          "legenda": "Binder pélvico"
+        }
+      ]
+    },
+    {
+      "titulo": "Lesões geniturinárias associadas: qual a lesão?",
+      "categorias": {
+        "A": "Uretra posterior",
+        "B": "Uretra anterior",
+        "C": "Bexiga extraperitoneal",
+        "D": "Bexiga intraperitoneal"
+      },
+      "itens": [
+        {
+          "texto": "Região membranosa ou prostática",
+          "cat": "A",
+          "dica": "Associada à fratura de pelve.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Fratura de pelve com sangue no meato e incapacidade de urinar",
+          "cat": "A",
+          "dica": "Uretrografia retrógrada; se necessário, drenagem suprapúbica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Região peniana ou bulbar",
+          "cat": "B",
+          "dica": "Trauma perineal direto.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Queda a cavaleiro",
+          "cat": "B",
+          "dica": "Menos comum na fratura de pelve.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Edema e hematoma peniano com dor perineal",
+          "cat": "B",
+          "dica": "Uretrografia retrógrada; evitar sonda até excluir lesão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Fratura de pelve com hematúria macroscópica e dor suprapúbica",
+          "cat": "C",
+          "dica": "É a lesão de bexiga mais associada à fratura de pelve.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Tratada com sonda vesical se a uretra estiver íntegra",
+          "cat": "C",
+          "dica": "Drenagem vesical.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Trauma abdominal com a bexiga cheia",
+          "cat": "D",
+          "dica": "Associação típica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Hematúria com dor abdominal difusa e irritação peritoneal",
+          "cat": "D",
+          "dica": "Cistografia por TC; estabilização e preparo cirúrgico.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Exige preparo cirúrgico",
+          "cat": "D",
+          "dica": "A extraperitoneal se trata com sonda.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o exame inicial na suspeita de lesão de uretra?",
+          "opcoes": [
+            "Uretrografia retrógrada",
+            "Cistografia",
+            "TC sem contraste",
+            "Sondagem vesical diagnóstica"
+          ],
+          "correta": 0,
+          "explicacao": "Não passar sonda antes de excluir a lesão.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Qual o exame da lesão de bexiga?",
+          "opcoes": [
+            "Uretrografia retrógrada",
+            "Urografia excretora",
+            "USG de vias urinárias",
+            "Cistografia, preferencialmente por TC"
+          ],
+          "correta": 3,
+          "explicacao": "Vale para a extraperitoneal e a intraperitoneal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Qual destes NÃO é sinal de alerta para lesão de uretra antes de sondar?",
+          "opcoes": [
+            "Sangue no meato uretral",
+            "Febre",
+            "Fratura de pelve",
+            "Hematoma perineal ou escrotal"
+          ],
+          "correta": 1,
+          "explicacao": "Na avaliação secundária: sangue na uretra, equimose perineal, sangue na bolsa escrotal e fratura de pelve.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 7 e 8"
+        }
+      ]
+    },
+    {
+      "titulo": "Hematoma retroperitoneal: qual a conduta?",
+      "categorias": {
+        "A": "Exploração cirúrgica",
+        "B": "Explorar se for trauma penetrante",
+        "C": "Conservador",
+        "D": "Não explorar"
+      },
+      "itens": [
+        {
+          "texto": "Lesão de veia cava",
+          "cat": "A",
+          "dica": "Zona 1 (central): abordagem cirúrgica imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Lesão de aorta",
+          "cat": "A",
+          "dica": "Zona 1.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Lesão do tronco celíaco ou da artéria mesentérica superior",
+          "cat": "A",
+          "dica": "Zona 1: ramos da aorta.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Hematoma central, junto aos grandes vasos",
+          "cat": "A",
+          "dica": "Zona 1.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Hematoma perirrenal por ferimento penetrante",
+          "cat": "B",
+          "dica": "Zona 2: o penetrante é explorado.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Hematoma perirrenal em trauma fechado, sem expansão nem sangramento ativo",
+          "cat": "C",
+          "dica": "Zona 2 no trauma fechado.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Hematoma perirrenal em trauma fechado que está em expansão",
+          "cat": "A",
+          "dica": "Exceção da zona 2: expansão ou sangramento ativo.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Hematoma pélvico de fratura de pelve",
+          "cat": "D",
+          "dica": "Zona 3: risco de destamponar o sangramento.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "texto": "Hematoma por lesão de vasos ilíacos na pelve",
+          "cat": "D",
+          "dica": "Zona 3 (pélvica).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Quantas zonas tem o retroperitônio?",
+          "opcoes": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correta": 1,
+          "explicacao": "Zona 1 central, zona 2 lateral, zona 3 pélvica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Por que não se explora a zona 3 do retroperitônio?",
+          "opcoes": [
+            "Pelo risco de destamponar o sangramento",
+            "Por ser estéril",
+            "Por não ter vasos",
+            "Por ser sempre venosa"
+          ],
+          "correta": 0,
+          "explicacao": "Hematomas de fraturas pélvicas ou de vasos ilíacos.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        },
+        {
+          "pergunta": "Qual estrutura fica na zona 2 do retroperitônio?",
+          "opcoes": [
+            "Aorta",
+            "Vasos ilíacos",
+            "Rins e vasos renais distais",
+            "Veia cava"
+          ],
+          "correta": 2,
+          "explicacao": "Zona 2 lateral: rins e vasos renais.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig09.jpg",
+          "pergunta": "Esquema das zonas do retroperitônio. Hematoma na zona 3, em trauma fechado com fratura de pelve. Qual a conduta?",
+          "opcoes": [
+            "Exploração cirúrgica imediata",
+            "Nefrectomia",
+            "Explorar só se for penetrante",
+            "Não explorar cirurgicamente"
+          ],
+          "correta": 3,
+          "explicacao": "Zona 3 (pélvica): não explorar, pelo risco de destamponar o sangramento.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 8",
+          "legenda": "Zonas do retroperitônio"
+        }
+      ]
+    },
+    {
+      "titulo": "TCE: qual a lesão?",
+      "categorias": {
+        "A": "Concussão",
+        "B": "Contusão cerebral",
+        "C": "Lesão axonal difusa",
+        "D": "Hematoma extradural",
+        "E": "Hematoma subdural"
+      },
+      "itens": [
+        {
+          "texto": "TC normal ou com mínimas alterações e alteração neurológica transitória < 6 h",
+          "cat": "A",
+          "dica": "TCE leve.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "'Nocaute' com confusão e amnésia após golpe/contragolpe",
+          "cat": "A",
+          "dica": "Pode haver breve perda de consciência.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Lesão parenquimatosa focal com edema ou hemorragia",
+          "cat": "B",
+          "dica": "Déficit focal pós-trauma.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Microhemorragias na substância branca e no tronco",
+          "cat": "C",
+          "dica": "Difusão alterada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Coma imediato > 6 h, desproporcional aos achados da TC",
+          "cat": "C",
+          "dica": "Lesão axonal difusa.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Lesão da artéria meníngea média, em geral por trauma temporal",
+          "cat": "D",
+          "dica": "Acima da dura-máter.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Intervalo lúcido",
+          "cat": "D",
+          "dica": "Perde a consciência, recupera, e o sangue vai se acumulando.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Lente biconvexa na TC",
+          "cat": "D",
+          "dica": "Extradural = epidural.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "texto": "0,5% dos TCE e 9% dos comatosos",
+          "cat": "D",
+          "dica": "Extradural.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Lesão das veias em ponte",
+          "cat": "E",
+          "dica": "Lesão venosa, abaixo da dura-máter.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Imagem em crescente",
+          "cat": "E",
+          "dica": "Subdural.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "texto": "Idoso, alcoolista ou anticoagulado com quadro neurológico após trauma",
+          "cat": "E",
+          "dica": "Subdural.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "texto": "30% dos TCE",
+          "cat": "E",
+          "dica": "Subdural.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual indicação de cirurgia no hematoma extradural?",
+          "opcoes": [
+            "≥ 10 mL de sangue",
+            "≥ 25 mL, ≥ 15 mm de espessura e/ou desvio da linha média > 5 mm, ou Glasgow ≤ 8",
+            "Qualquer volume",
+            "Só com tríade de Cushing"
+          ],
+          "correta": 1,
+          "explicacao": "Subdural: ≥ 10 mm de espessura ou desvio ≥ 5 mm, herniação, anisocoria ou deterioração.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "pergunta": "Qual destes NÃO é critério para considerar TC de crânio no TCE?",
+          "opcoes": [
+            "Glasgow < 15",
+            "Idade > 65 anos",
+            "Escoriação em couro cabeludo isolada, Glasgow 15",
+            "Queda > 1 m ou > 5 degraus"
+          ],
+          "correta": 2,
+          "explicacao": "Também sinal de fratura de base de crânio, vômitos, cefaleia severa, mecanismo perigoso e déficit focal.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Que proporção das mortes do politraumatizado decorre do TCE?",
+          "opcoes": [
+            "Cerca de 50%",
+            "25%",
+            "10%",
+            "80%"
+          ],
+          "correta": 0,
+          "explicacao": "Em torno de 50%.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Gestante com hipertensão, bradicardia e respiração irregular após trauma. O que isso aponta (SES-PE 2023.2 Q36)?",
+          "opcoes": [
+            "Eclâmpsia",
+            "Embolia amniótica",
+            "Choque hemorrágico",
+            "Hipertensão intracraniana (tríade de Cushing)"
+          ],
+          "correta": 3,
+          "explicacao": "Eclâmpsia é convulsão com hipertensão, proteinúria e hiperreflexia; o ponto comum é só a hipertensão. Bradicardia com pressão alta aponta para o crânio.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig10.jpg",
+          "pergunta": "TC de crânio após trauma temporal, com intervalo lúcido. Qual o diagnóstico?",
+          "opcoes": [
+            "Hematoma subdural",
+            "Hematoma extradural",
+            "Hemorragia subaracnóidea",
+            "Lesão axonal difusa"
+          ],
+          "correta": 1,
+          "explicacao": "Lesão em lente biconvexa: extradural, por lesão da artéria meníngea média.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10",
+          "legenda": "Hematoma extradural (biconvexo)"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig11.jpg",
+          "pergunta": "TC de crânio de idoso anticoagulado após queda. Qual o diagnóstico?",
+          "opcoes": [
+            "Hematoma subdural",
+            "Hematoma extradural",
+            "Contusão cerebral",
+            "Concussão"
+          ],
+          "correta": 0,
+          "explicacao": "Lesão em crescente: subdural, por lesão das veias em ponte.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10",
+          "legenda": "Hematoma subdural (crescente)"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig12.jpg",
+          "pergunta": "TC de crânio após trauma (as setas indicam as lesões). Qual o achado?",
+          "opcoes": [
+            "Hematoma extradural",
+            "Hematoma subdural",
+            "Hemorragia intraparenquimatosa",
+            "TC normal"
+          ],
+          "correta": 2,
+          "explicacao": "Focos hemorrágicos dentro do parênquima.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10",
+          "legenda": "Hemorragia intraparenquimatosa"
+        }
+      ]
+    },
+    {
+      "titulo": "Neuroproteção no TCE: fazer ou evitar?",
+      "categorias": {
+        "A": "Fazer",
+        "B": "Evitar"
+      },
+      "itens": [
+        {
+          "texto": "Intubar com Glasgow ≤ 8",
+          "cat": "A",
+          "dica": "Neuroproteção: oxigenação e pressão adequadas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Cabeceira a 30-45 graus, com a cabeça centralizada",
+          "cat": "A",
+          "dica": "Medidas de neuroproteção.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Hiperventilação transitória, com alvo de PaCO2/ETCO2 de 30-35 mmHg",
+          "cat": "A",
+          "dica": "Só de forma transitória.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Hipercapnia",
+          "cat": "B",
+          "dica": "Causa vasodilatação cerebral e aumenta a PIC.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Manitol em paciente hipotenso",
+          "cat": "B",
+          "dica": "No hipotenso, preferir salina hipertônica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Salina hipertônica como terapia hiperosmolar",
+          "cat": "A",
+          "dica": "Alternativa ao manitol, com monitor de PIC.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "PAS abaixo de 100 mmHg",
+          "cat": "B",
+          "dica": "Manter PAS ≥ 100 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Temperatura de 38,5°C",
+          "cat": "B",
+          "dica": "Normotermia: 36-37,4°C.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Descompressão imediata diante da tríade de Cushing",
+          "cat": "A",
+          "dica": "Hipertensão, bradicardia e bradipneia.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "texto": "Sedação e analgesia adequadas",
+          "cat": "A",
+          "dica": "Medidas de neuroproteção.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o alvo de PIC no TCE?",
+          "opcoes": [
+            "< 15 mmHg",
+            "< 22 mmHg",
+            "< 30 mmHg",
+            "< 40 mmHg"
+          ],
+          "correta": 1,
+          "explicacao": "Com PAS ≥ 100 mmHg, SpO2 ≥ 94%, ETCO2 35-40 e PaO2 > 60 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Qual o alvo de ETCO2 fora da hiperventilação transitória?",
+          "opcoes": [
+            "25-30 mmHg",
+            "30-35 mmHg",
+            "35-40 mmHg",
+            "45-50 mmHg"
+          ],
+          "correta": 2,
+          "explicacao": "Na hiperventilação transitória, o alvo cai para 30-35 mmHg.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        },
+        {
+          "pergunta": "Qual a tríade de Cushing, segundo o resumo?",
+          "opcoes": [
+            "Hipotensão, taquicardia e taquipneia",
+            "Hipotensão, bradicardia e pele quente",
+            "Hipertensão, taquicardia e febre",
+            "Hipertensão, bradicardia e bradipneia"
+          ],
+          "correta": 3,
+          "explicacao": "Indica descompressão imediata. O Sprint descreve a respiração como irregular.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Qual a lesão do TCE que se pode evitar?",
+          "opcoes": [
+            "A lesão primária",
+            "A lesão secundária",
+            "As duas igualmente",
+            "Nenhuma"
+          ],
+          "correta": 1,
+          "explicacao": "O TCE é a lesão primária; evitam-se as secundárias com oxigenação e pressão adequadas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Trauma raquimedular: choque medular ou choque neurogênico? (medular central caiu na SES-PE 2025 Q24)",
+      "categorias": {
+        "A": "Choque medular",
+        "B": "Choque neurogênico"
+      },
+      "itens": [
+        {
+          "texto": "Entidade neurológica",
+          "cat": "A",
+          "dica": "Disfunção transitória com perda de reflexos e tônus.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Entidade hemodinâmica",
+          "cat": "B",
+          "dica": "Perda do tônus vasomotor e da inervação simpática do coração.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Dura 24-48 horas",
+          "cat": "A",
+          "dica": "Choque medular.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Perda transitória do reflexo anal superficial e do bulbocavernoso",
+          "cat": "A",
+          "dica": "O retorno do bulbocavernoso marca o fim.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Patelar e aquileu ausentes",
+          "cat": "A",
+          "dica": "Reflexos profundos ausentes.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Hipotensão com bradicardia ou FC normal",
+          "cat": "B",
+          "dica": "Vasodilatação inapropriada.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Pele rosada, quente e seca, com enchimento capilar normal",
+          "cat": "B",
+          "dica": "Consciência mantida.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Tratado com vasopressores",
+          "cat": "B",
+          "dica": "Para bloquear a vasodilatação.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Pode ocorrer por dor súbita ou anestesia regional",
+          "cat": "B",
+          "dica": "Etiologias além das lesões medulares cervicais ou torácicas altas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Idoso com espondilose cai, bate a face e hiperestende o pescoço. TC sem fratura, fraqueza maior nos braços que nas pernas. Qual a síndrome (SES-PE 2025 Q24)?",
+          "opcoes": [
+            "Síndrome medular anterior",
+            "Brown-Séquard",
+            "Síndrome medular central",
+            "Síndrome medular posterior"
+          ],
+          "correta": 2,
+          "explicacao": "Lesão da substância cinzenta central. TC sem fratura não afasta lesão medular. Anterior: força, dor e temperatura; posterior: propriocepção; Brown-Séquard divide o déficit entre os lados.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 2 (rodapé 34)"
+        },
+        {
+          "pergunta": "Qual o papel do corticoide no trauma raquimedular hoje?",
+          "opcoes": [
+            "Não é mais recomendado de rotina",
+            "Pulsoterapia de rotina",
+            "Só nas lesões torácicas",
+            "Obrigatório nas primeiras 8 h"
+          ],
+          "correta": 0,
+          "explicacao": "Antes se fazia pulsoterapia; hoje não é rotina.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "pergunta": "Qual o exame inicial no trauma raquimedular?",
+          "opcoes": [
+            "Radiografia simples",
+            "Mielografia",
+            "RM de coluna",
+            "TC da coluna"
+          ],
+          "correta": 3,
+          "explicacao": "Medidas iniciais: imobilização rigorosa, oxigenação adequada e perfusão medular.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 10"
+        },
+        {
+          "pergunta": "O que marca o fim do choque medular?",
+          "opcoes": [
+            "Volta do reflexo patelar",
+            "Retorno do reflexo bulbocavernoso",
+            "Normalização da PA",
+            "Recuperação da sensibilidade"
+          ],
+          "correta": 1,
+          "explicacao": "O choque medular dura 24-48 h.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Trauma cervical penetrante: qual a conduta? (caiu na SES-PE 2023 Q24)",
+      "categorias": {
+        "A": "Exploração cirúrgica imediata",
+        "B": "AngioTC de pescoço (e tórax)",
+        "C": "Avaliação aerodigestiva (laringo, bronco, esofagoscopia)"
+      },
+      "itens": [
+        {
+          "texto": "Hemorragia pulsátil ou hematoma expansivo",
+          "cat": "A",
+          "dica": "Hard sign.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Sopro ou frêmito carotídeo",
+          "cat": "A",
+          "dica": "Hard sign.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Enfisema subcutâneo volumoso com estridor",
+          "cat": "A",
+          "dica": "Hard sign.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Hemoptise ou hematêmese significativa",
+          "cat": "A",
+          "dica": "Hard sign.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Choque não explicado após ferimento cervical",
+          "cat": "A",
+          "dica": "Hard sign.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Ar saindo pela ferida",
+          "cat": "A",
+          "dica": "Sinal maior (Sprint).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Paciente estável, sem sinais maiores",
+          "cat": "B",
+          "dica": "Avalia trajeto, vasos e sinais indiretos de lesão de traqueia e esôfago (2023 Q24).",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11 | PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "texto": "Estável, para avaliar trajeto e vasos",
+          "cat": "B",
+          "dica": "Abordagem seletiva.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Estável com disfonia após ferimento cervical",
+          "cat": "C",
+          "dica": "Usar com trajetória suspeita ou sintomas.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "texto": "Estável com disfagia após ferimento cervical",
+          "cat": "C",
+          "dica": "Esofagoscopia + contraste.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a abordagem atual do trauma cervical penetrante?",
+          "opcoes": [
+            "'No zone approach': conduta pela clínica",
+            "Pela zona anatômica (I, II e III)",
+            "Exploração de todos",
+            "Observação de todos"
+          ],
+          "correta": 0,
+          "explicacao": "A classificação por zonas é anatômica; a conduta se baseia na clínica.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "pergunta": "Qual a zona cervical mais letal, segundo o Sprint?",
+          "opcoes": [
+            "Zona 3",
+            "Zona 2",
+            "Zona 1",
+            "Todas iguais"
+          ],
+          "correta": 2,
+          "explicacao": "Com sinais maiores, sala de cirurgia.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' · pág. 1 (rodapé 33)"
+        },
+        {
+          "pergunta": "Qual o tratamento da perfuração esofágica cervical?",
+          "opcoes": [
+            "Dieta zero e observação",
+            "Stent sempre",
+            "Só antibiótico",
+            "Reparo cirúrgico precoce + drenagem"
+          ],
+          "correta": 3,
+          "explicacao": "Reparo precoce é essencial.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        },
+        {
+          "pergunta": "Qual o tratamento da lesão traqueal ou de laringe no trauma cervical?",
+          "opcoes": [
+            "Ventilação não invasiva",
+            "Via aérea avançada + reparo cirúrgico",
+            "Observação",
+            "Cricotireoidostomia de rotina"
+          ],
+          "correta": 1,
+          "explicacao": "Lesão vascular: cirurgia aberta ou endovascular.",
+          "fonte": "PDF 1 'Resumo Unificado - Trauma Parte 2' · pág. 11"
+        }
+      ]
+    }
+  ]
+}

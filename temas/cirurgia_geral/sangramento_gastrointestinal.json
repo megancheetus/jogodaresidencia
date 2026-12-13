@@ -1,0 +1,1190 @@
+{
+  "titulo": "Sangramento Gastrointestinal - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "HDA ou HDB? Ligamento de Treitz, apresentação e sonda nasogástrica",
+      "categorias": {
+        "A": "Hemorragia digestiva alta (HDA)",
+        "B": "Hemorragia digestiva baixa (HDB)",
+        "C": "Não afasta HDA (sítio indefinido)"
+      },
+      "itens": [
+        {
+          "texto": "Sangramento acima do ligamento de Treitz",
+          "cat": "A",
+          "dica": "Treitz = ligamento suspensor do duodeno; acima dele é HDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Sangramento abaixo do ligamento de Treitz",
+          "cat": "B",
+          "dica": "Abaixo do ligamento suspensor do duodeno é HDB.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Responde por mais de 60% dos casos de hemorragia digestiva",
+          "cat": "A",
+          "dica": "HDA > 60%; HDB 30-40%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Responde por 30-40% dos casos de hemorragia digestiva",
+          "cat": "B",
+          "dica": "HDB 30-40%; HDA > 60%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Hematêmese",
+          "cat": "A",
+          "dica": "A HDA tende a se manifestar como hematêmese ou melena.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Melena (sangue digerido)",
+          "cat": "A",
+          "dica": "Tende a ser HDA, mas melena não exclui um sangramento baixo.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Enterorragia (sangramento vivo)",
+          "cat": "B",
+          "dica": "A HDB tende a se manifestar como enterorragia ou hematoquezia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Hematoquezia (raios de sangue nas fezes)",
+          "cat": "B",
+          "dica": "Tende a ser HDB, mas hematoquezia pode ser um sangramento alto.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "SNG: aspirado com sangue",
+          "cat": "A",
+          "dica": "Com sangue: confirma HDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "SNG: aspirado com bile e sem sangue",
+          "cat": "B",
+          "dica": "Com bile: provavelmente não é HDA (o duodeno reflui para o estômago e não veio sangue).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1 e 2"
+        },
+        {
+          "texto": "SNG: aspirado sem sangue e sem bile",
+          "cat": "C",
+          "dica": "Sem bile, o piloro pode estar fechado: o sangue do duodeno não chega ao estômago. Não afasta HDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1 e 2"
+        },
+        {
+          "texto": "Origem no cólon em 95% dos casos",
+          "cat": "B",
+          "dica": "A maior parte da HDB vem do cólon (95%).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Tende a ser menos grave, intermitente e a parar sozinha",
+          "cat": "B",
+          "dica": "HDB: geralmente resolvida espontaneamente.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual estrutura anatômica separa a hemorragia digestiva alta da baixa?",
+          "opcoes": [
+            "Piloro",
+            "Válvula ileocecal",
+            "Ligamento de Treitz",
+            "Papila duodenal"
+          ],
+          "correta": 2,
+          "explicacao": "O ligamento de Treitz (ligamento suspensor do duodeno): acima dele é HDA, abaixo é HDB.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "pergunta": "Paciente com hemorragia digestiva passa SNG, e o aspirado vem sem sangue e sem bile. O que isso significa?",
+          "opcoes": [
+            "Não afasta HDA: o piloro pode estar fechado",
+            "Confirma HDB",
+            "Confirma HDA",
+            "Afasta sangramento ativo"
+          ],
+          "correta": 0,
+          "explicacao": "Sem bile, não há refluxo duodenal para o estômago; o sangue duodenal também pode não chegar. Com sangue confirma HDA; com bile e sem sangue, provavelmente não é HDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1 e 2"
+        },
+        {
+          "pergunta": "Sobre melena e hematoquezia, qual afirmação está correta?",
+          "opcoes": [
+            "Melena confirma sangramento alto",
+            "Hematoquezia exclui sangramento alto",
+            "Melena não exclui sangramento baixo, e hematoquezia pode ser sangramento alto",
+            "As duas só ocorrem em sangramento baixo"
+          ],
+          "correta": 2,
+          "explicacao": "Dica do material: a apresentação orienta, mas não define o sítio. A SNG ajuda a distinguir.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a proporção aproximada de HDA entre as hemorragias digestivas?",
+          "opcoes": [
+            "10-20%",
+            "30-40%",
+            "Mais de 60%",
+            "95%"
+          ],
+          "correta": 2,
+          "explicacao": "HDA > 60%; HDB 30-40%. Os 95% são a fração da HDB que vem do cólon.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Manejo inicial: em que etapa do ABCDE entra cada conduta?",
+      "categorias": {
+        "A": "A - Via aérea",
+        "B": "B - Respiração",
+        "C": "C - Circulação",
+        "D": "D - Neurológico",
+        "E": "E - Exposição"
+      },
+      "itens": [
+        {
+          "texto": "Hematêmese volumosa com rebaixamento de consciência e risco de broncoaspiração",
+          "cat": "A",
+          "dica": "Considerar proteção da via aérea em rebaixamento, hematêmese volumosa ou insuficiência respiratória.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Insuficiência respiratória em paciente com hematêmese",
+          "cat": "A",
+          "dica": "Um dos motivos para considerar proteger a via aérea.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Monitorar saturação e padrão respiratório",
+          "cat": "B",
+          "dica": "Breathing: iniciar oxigênio se necessário para otimizar a oferta tecidual.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Iniciar oxigênio para otimizar a oferta tecidual",
+          "cat": "B",
+          "dica": "Breathing.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Dois acessos venosos calibrosos (14-16G)",
+          "cat": "C",
+          "dica": "Circulation, a etapa principal na hemorragia digestiva.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Hemograma, coagulograma, tipagem e gasometria com lactato",
+          "cat": "C",
+          "dica": "Exames iniciais da etapa Circulation.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Sondagem vesical para medir débito urinário (casos moderados ou graves)",
+          "cat": "C",
+          "dica": "Circulation: monitorar perfusão.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Avaliar FC, PA, perfusão periférica e enchimento capilar",
+          "cat": "C",
+          "dica": "Circulation é o foco central quando via aérea e ventilação estão preservadas.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Reavaliar o nível de consciência por hipoperfusão ou hipóxia",
+          "cat": "D",
+          "dica": "Disability.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "texto": "Exame global e prevenção de hipotermia",
+          "cat": "E",
+          "dica": "Exposure: a hipotermia piora a coagulopatia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A partir de que perda volêmica a hipotensão costuma aparecer na hemorragia digestiva?",
+          "opcoes": [
+            "5-10%",
+            "15%",
+            "30-40%",
+            "Mais de 60%"
+          ],
+          "correta": 2,
+          "explicacao": "A hipotensão é achado tardio (geralmente após perda de 30-40% da volemia): PA normal não exclui hipovolemia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a estratégia atual de cristaloide na ressuscitação da hemorragia digestiva?",
+          "opcoes": [
+            "Bolus de cerca de 1 L e, se necessário, avançar para hemotransfusão",
+            "3 L de cristaloide antes de transfundir",
+            "Coloide como primeira escolha",
+            "Cristaloide até normalizar a PA, sem limite"
+          ],
+          "correta": 0,
+          "explicacao": "Evitar volumes excessivos (hemodiluição, coagulopatia e ressangramento). Alguns ainda usam 2 L iniciais.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "pergunta": "Qual a proporção do protocolo de transfusão maciça citada no material?",
+          "opcoes": [
+            "2:1:1 (CH:plasma:plaquetas)",
+            "1:1:1 (CH:plasma:plaquetas)",
+            "1:2:1 (CH:plasma:plaquetas)",
+            "Só concentrado de hemácias"
+          ],
+          "correta": 1,
+          "explicacao": "Em sangramento maciço: protocolo de transfusão maciça 1:1:1.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "pergunta": "Por que se usa hipotensão permissiva na ressuscitação?",
+          "opcoes": [
+            "Para reduzir o uso de cristaloide na sala",
+            "Para facilitar a endoscopia",
+            "Porque pressões altas perpetuam o sangramento",
+            "Para prevenir hipotermia"
+          ],
+          "correta": 2,
+          "explicacao": "Meta: perfusão adequada sem pressões altas. A resposta se monitora por PA/FC, estado mental, débito urinário e queda do lactato.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o primeiro passo diante de uma hemorragia digestiva aguda?",
+          "opcoes": [
+            "Endoscopia imediata, antes de qualquer outra medida",
+            "Estabilizar o paciente (ABCDE), antes de investigar a causa",
+            "AngioTC de abdome",
+            "Passar SNG para definir o sítio"
+          ],
+          "correta": 1,
+          "explicacao": "O manejo é prioritariamente clínico e hemodinâmico, independentemente do sítio. Depois da estabilização, a investigação começa em geral pela EDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 1"
+        }
+      ]
+    },
+    {
+      "titulo": "Exames complementares: qual exame?",
+      "categorias": {
+        "A": "Endoscopia digestiva alta",
+        "B": "Colonoscopia",
+        "C": "Cintilografia",
+        "D": "Arteriografia",
+        "E": "Cápsula endoscópica"
+      },
+      "itens": [
+        {
+          "texto": "Primeiro exame, em 12-24 h, após a estabilização, mesmo com suspeita de sangramento baixo",
+          "cat": "A",
+          "dica": "A EDA só é dispensada se houver fonte baixa muito evidente. Diagnóstica e terapêutica.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "A sedação para o exame pode piorar o estado hemodinâmico",
+          "cat": "A",
+          "dica": "Por isso a EDA vem depois da estabilização inicial.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Exame inicial de escolha na suspeita de HDB, depois de excluída a HDA",
+          "cat": "B",
+          "dica": "Feita assim que o paciente estiver estável; diagnóstica e terapêutica.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "O preparo intestinal não é obrigatório, mas melhora a acurácia",
+          "cat": "B",
+          "dica": "Observação do material sobre a colonoscopia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Detecta sangramento a partir de 0,1 mL/min",
+          "cat": "C",
+          "dica": "É o teste radiográfico mais sensível para sangramento gastrointestinal.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Mais sensível que a angiografia, mas não define bem o foco",
+          "cat": "C",
+          "dica": "Não é terapêutica e é pouco utilizada.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Exige sangramento ativo de pelo menos 0,5 a 1 mL/min",
+          "cat": "D",
+          "dica": "Diagnóstica e terapêutica: permite embolização.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Permite embolização do vaso sangrante",
+          "cat": "D",
+          "dica": "É a vantagem sobre a cintilografia, que não é terapêutica.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Começa, em geral, pela artéria mesentérica superior",
+          "cat": "D",
+          "dica": "A AMS dá origem a grande parte dos ramos da região onde ocorre a maior parte dos sangramentos.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Sangramento volumoso que impede EDA ou colonoscopia",
+          "cat": "D",
+          "dica": "Indicada após cintilografia ou quando o sangramento impede a endoscopia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Principal indicação: sangramento de origem obscura, com avaliação do delgado",
+          "cat": "E",
+          "dica": "Excelente rastreio do delgado, região de difícil acesso.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Contraindicada se houver suspeita de obstrução do TGI, mecânica ou funcional",
+          "cat": "E",
+          "dica": "Também não permite terapia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente com suspeita de HDB, sem fonte baixa evidente, já estabilizado. Qual o primeiro exame?",
+          "opcoes": [
+            "Colonoscopia",
+            "Endoscopia digestiva alta",
+            "Cintilografia",
+            "Cápsula endoscópica"
+          ],
+          "correta": 1,
+          "explicacao": "A EDA é o primeiro exame mesmo na suspeita de HDB, a não ser que exista uma fonte baixa muito evidente.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "pergunta": "Qual o exame radiográfico mais sensível para sangramento gastrointestinal?",
+          "opcoes": [
+            "Cintilografia",
+            "Arteriografia",
+            "AngioTC",
+            "Cápsula endoscópica"
+          ],
+          "correta": 0,
+          "explicacao": "Cintilografia: detecta sangramento a partir de 0,1 mL/min; a arteriografia precisa de 0,5 a 1 mL/min.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "pergunta": "Qual destes exames é diagnóstico e terapêutico?",
+          "opcoes": [
+            "Cintilografia",
+            "Cápsula endoscópica",
+            "Arteriografia",
+            "Pesquisa de sangue oculto"
+          ],
+          "correta": 2,
+          "explicacao": "Arteriografia permite embolização. EDA e colonoscopia também são terapêuticas; cintilografia e cápsula não.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "pergunta": "Por qual artéria se começa, em geral, a arteriografia?",
+          "opcoes": [
+            "Tronco celíaco",
+            "Mesentérica superior",
+            "Mesentérica inferior",
+            "Gastroduodenal"
+          ],
+          "correta": 1,
+          "explicacao": "A maior parte dos sangramentos é de origem alta, e a AMS dá origem a grande parte dos ramos que irrigam essa região.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "pergunta": "Qual a principal contraindicação da cápsula endoscópica?",
+          "opcoes": [
+            "Sangramento de origem obscura",
+            "Anemia ferropriva",
+            "Suspeita de obstrução do TGI",
+            "Idade acima de 60 anos"
+          ],
+          "correta": 2,
+          "explicacao": "Não deve ser feita com suspeita de obstrução, mecânica ou funcional. O sangramento obscuro é a principal indicação.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "★ HDA não varicosa: estratificação e conduta (caiu 2x SES-PE)",
+      "categorias": {
+        "A": "Alta com IBP e endoscopia ambulatorial",
+        "B": "Endoscopia emergente (até 6 h)",
+        "C": "Endoscopia em até 24 h após ressuscitação",
+        "D": "Terapia combinada ou clipe OTS",
+        "E": "Não fazer"
+      },
+      "itens": [
+        {
+          "texto": "Escore de Glasgow-Blatchford ≤ 1, paciente estável",
+          "cat": "A",
+          "dica": "Manejo ambulatorial seguro (ESGE 2026 manteve o pilar), SES-PE 2024 Q32.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "texto": "Sangue em raios após vômitos repetidos, estável, hemoglobina preservada, sem melena e sem comorbidade",
+          "cat": "A",
+          "dica": "Mallory-Weiss, que em geral para sozinha. A endoscopia não é dispensada, só não é de urgência (2024 Q32).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "texto": "Paciente que segue instável apesar da ressuscitação",
+          "cat": "B",
+          "dica": "ESGE 2026: endoscopia emergente, em até 6 horas, só nesse caso.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "texto": "HDA não varicosa sem critério de baixo risco e estável após ressuscitação",
+          "cat": "C",
+          "dica": "Demais casos: endoscopia em até 24 horas após a ressuscitação. O resumo unificado fala em EDA em 12-24 h após a estabilização.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9 | PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "texto": "Úlcera Forrest Ia",
+          "cat": "D",
+          "dica": "Sangramento ativo (Ia e Ib): terapia combinada ou clipe OTS.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "texto": "Úlcera Forrest Ib",
+          "cat": "D",
+          "dica": "Sangramento ativo (Ia e Ib): terapia combinada ou clipe OTS.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "texto": "Ácido tranexâmico",
+          "cat": "E",
+          "dica": "ESGE 2026: não usar.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "texto": "Terlipressina sem história que aponte varizes",
+          "cat": "E",
+          "dica": "Armadilha da SES-PE (2024 Q32): só entraria se a história apontasse varizes.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "texto": "Internar o paciente de baixo risco para endoscopia de urgência",
+          "cat": "E",
+          "dica": "Armadilha da SES-PE (2024 Q32): não mudava o desfecho.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a principal causa de hemorragia digestiva alta não varicosa?",
+          "opcoes": [
+            "Laceração de Mallory-Weiss",
+            "Úlcera péptica",
+            "Lesão de Dieulafoy",
+            "Neoplasia gástrica"
+          ],
+          "correta": 1,
+          "explicacao": "A úlcera péptica segue no topo, apesar do IBP e da erradicação do H. pylori. AINE, AAS em baixa dose e anticoagulação a mantêm ali; a cirurgia ficou para casos refratários à endoscopia (SES-PE 2023.2 Q25).",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9 | PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "pergunta": "Qual destas variáveis NÃO faz parte do escore de Glasgow-Blatchford?",
+          "opcoes": [
+            "Ureia",
+            "Síncope",
+            "Idade",
+            "Hemoglobina"
+          ],
+          "correta": 2,
+          "explicacao": "GBS: ureia, hemoglobina, pressão sistólica, frequência cardíaca, melena, síncope, hepatopatia e insuficiência cardíaca.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "pergunta": "Paciente estável, sem doença cardiovascular, com HDA não varicosa. Abaixo de qual hemoglobina transfundir (ESGE 2026)?",
+          "opcoes": [
+            "10 g/dL",
+            "9 g/dL",
+            "8 g/dL",
+            "7 g/dL"
+          ],
+          "correta": 3,
+          "explicacao": "Transfusão restritiva: abaixo de 7 g/dL.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "pergunta": "Jovem estável, hemoglobina normal, sem melena e sem comorbidade, com raios de sangue no vômito após vários episódios de vômito. Qual a conduta (SES-PE 2024 Q32)?",
+          "opcoes": [
+            "Internar e fazer EDA de urgência",
+            "Terlipressina e EDA em 12 h",
+            "IBP, alta e endoscopia ambulatorial",
+            "Dispensar a endoscopia"
+          ],
+          "correta": 2,
+          "explicacao": "Mallory-Weiss de baixo risco (GBS ≤ 1). Internar não muda o desfecho; terlipressina só com suspeita de varizes; a EDA não é dispensada, só não é urgente.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        },
+        {
+          "pergunta": "O que mudou na diretriz ESGE de maio de 2026?",
+          "opcoes": [
+            "Passou a recomendar ácido tranexâmico",
+            "Passou a tratar só da úlcera péptica; endoscopia emergente só no instável após ressuscitação",
+            "Abandonou o escore de Glasgow-Blatchford",
+            "Liberou transfusão com hemoglobina abaixo de 10"
+          ],
+          "correta": 1,
+          "explicacao": "Mallory-Weiss, Dieulafoy e as outras causas não varicosas ficaram com uma diretriz canadense que ela endossa. O GBS ≤ 1 foi mantido.",
+          "fonte": "PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 9"
+        }
+      ]
+    },
+    {
+      "titulo": "Classificação de Forrest: qual o tipo?",
+      "categorias": {
+        "A": "Forrest IA",
+        "B": "Forrest IB",
+        "C": "Forrest IIA",
+        "D": "Forrest IIB",
+        "E": "Forrest IIC"
+      },
+      "itens": [
+        {
+          "texto": "Sangramento em jato",
+          "cat": "A",
+          "dica": "Sangramento ativo. Ressangramento de 100%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Úlcera com ressangramento de 100%",
+          "cat": "A",
+          "dica": "IA: sangramento em jato.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Sangramento em porejamento",
+          "cat": "B",
+          "dica": "Sangramento ativo. Ressangramento de 55%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Úlcera com ressangramento de 55%",
+          "cat": "B",
+          "dica": "IB: sangramento em porejamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Vaso visível no fundo da úlcera",
+          "cat": "C",
+          "dica": "Sangramento recente. Ressangramento de 43%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Úlcera com ressangramento de 43%",
+          "cat": "C",
+          "dica": "IIA: vaso visível.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Coágulo aderido",
+          "cat": "D",
+          "dica": "Sangramento recente. Ressangramento de 22%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Úlcera com ressangramento de 22%",
+          "cat": "D",
+          "dica": "IIB: coágulo aderido.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Mancha de hematina plana",
+          "cat": "E",
+          "dica": "Sangramento recente. Ressangramento de 10%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Úlcera com ressangramento de 10%",
+          "cat": "E",
+          "dica": "IIC: mancha de hematina plana.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Úlcera de fundo limpo, sem sinais de sangramento, corresponde a qual Forrest?",
+          "opcoes": [
+            "IIB",
+            "IIC",
+            "III",
+            "IB"
+          ],
+          "correta": 2,
+          "explicacao": "Forrest III: úlcera com fundo limpo, ressangramento de 5%.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "pergunta": "Para que serve a classificação de Forrest?",
+          "opcoes": [
+            "Estimar, na endoscopia, a chance de ressangramento da úlcera",
+            "Graduar varizes esofágicas",
+            "Decidir alta pelo escore clínico",
+            "Estadiar a hemorragia digestiva baixa"
+          ],
+          "correta": 0,
+          "explicacao": "Feita na endoscopia em caso de sangramento ulceroso.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "pergunta": "Por que a úlcera da parede posterior do duodeno sangra mais?",
+          "opcoes": [
+            "Pela relação com a artéria gástrica esquerda",
+            "Pela relação íntima com a artéria gastroduodenal",
+            "Por ter mais tecido gástrico ectópico",
+            "Pela relação com a artéria esplênica"
+          ],
+          "correta": 1,
+          "explicacao": "A parede posterior duodenal sangra (artéria gastroduodenal); a anterior perfura. As úlceras duodenais sangram mais que as gástricas.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "pergunta": "Quais tipos de Forrest correspondem a sangramento ativo?",
+          "opcoes": [
+            "IA e IB",
+            "IIA e IIB",
+            "IIA, IIB e IIC",
+            "Só IA"
+          ],
+          "correta": 0,
+          "explicacao": "IA (jato) e IB (porejamento) são sangramento ativo; IIA, IIB e IIC são sangramento recente; III, sem sinais.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "HDA não varicosa: qual a lesão? (Mallory-Weiss, Boerhaave, Dieulafoy, melancia, LAMG)",
+      "categorias": {
+        "A": "Laceração de Mallory-Weiss",
+        "B": "Síndrome de Boerhaave",
+        "C": "Lesão de Dieulafoy",
+        "D": "Ectasia vascular antral",
+        "E": "Lesão aguda da mucosa gástrica"
+      },
+      "itens": [
+        {
+          "texto": "HDA em alcoolista com vômitos refratários, lesão de mucosa e submucosa na junção esofagogástrica",
+          "cat": "A",
+          "dica": "Autolimitada; 90% resolvem com supressão ácida (IBP) e tratamento da causa do vômito.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Lesão linear no esôfago distal ou estômago proximal, que para sozinha",
+          "cat": "A",
+          "dica": "Diagnóstico clínico, confirmado pela EDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Perfuração esofágica espontânea após vômitos de repetição",
+          "cat": "B",
+          "dica": "Alta mortalidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Vômitos de repetição, dor torácica inferior e enfisema subcutâneo",
+          "cat": "B",
+          "dica": "Tríade de Mackler (o enfisema aparece em metade dos pacientes).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Prótese endoscópica, laparotomia e drenagem mediastinal nos casos graves",
+          "cat": "B",
+          "dica": "O conteúdo extravasado causa mediastinite, com alta mortalidade.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Vaso anormalmente largo na submucosa da pequena curvatura gástrica, que sangra quando a mucosa erode",
+          "cat": "C",
+          "dica": "Sangramento arterial. Tratamento endoscópico; angioembolização ou cirurgia na falha.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Grande sangramento com EDA que não identifica o local sangrante",
+          "cat": "C",
+          "dica": "A lesão pode ser difícil de ver na EDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "texto": "Dilatação de vênulas com aspecto de estômago em melancia",
+          "cat": "D",
+          "dica": "Tratamento endoscópico; cirurgia nos refratários.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3 e 4"
+        },
+        {
+          "texto": "Esclerose sistêmica ou cirrose com anemia ferropriva e sangue oculto positivo, sem hemorragia maciça",
+          "cat": "D",
+          "dica": "O sangramento é contínuo, não agudo.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Erosões superficiais múltiplas e difusas, mais no corpo gástrico, em paciente de UTI",
+          "cat": "E",
+          "dica": "Gastrite de estresse (gastrite hemorrágica).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Pepsina e acidez gástrica com isquemia em paciente hipoperfundido",
+          "cat": "E",
+          "dica": "Mecanismo da LAMG. Típico em coagulopatia ou ventilação mecânica (> 48 h).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o tratamento da maioria dos casos de laceração de Mallory-Weiss?",
+          "opcoes": [
+            "Ligadura elástica",
+            "Balão de Sengstaken-Blakemore",
+            "Cirurgia de urgência",
+            "Tratar a causa do vômito e supressão ácida com IBP"
+          ],
+          "correta": 3,
+          "explicacao": "É autolimitada: 90% dos casos se resolvem com IBP.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3"
+        },
+        {
+          "pergunta": "Qual a tríade de Mackler?",
+          "opcoes": [
+            "Vômito de repetição, dor torácica inferior e enfisema subcutâneo",
+            "Dor em HCD, HDA e icterícia",
+            "Febre, icterícia e dor abdominal",
+            "Hematêmese, melena e choque"
+          ],
+          "correta": 0,
+          "explicacao": "Síndrome de Boerhaave. Dor em HCD + HDA + icterícia é a tríade de Sandblom (hemobilia).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3 e 4"
+        },
+        {
+          "pergunta": "Onde se localiza principalmente a lesão de Dieulafoy?",
+          "opcoes": [
+            "Antro gástrico",
+            "Bulbo duodenal",
+            "Pequena curvatura gástrica",
+            "Esôfago distal"
+          ],
+          "correta": 2,
+          "explicacao": "Malformação vascular na pequena curvatura: vaso largo na submucosa, sangramento arterial. O Sprint SES-PE (2025 Q34) a descreve como vaso exposto, sem massa, tratado com sutura ou ressecção do vaso; o resumo indica tratamento endoscópico, com angioembolização ou cirurgia na falha.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3 | PDF 2 'Sprint Ultradirecionado SES-PE' (pasta Neoplasia GI Parte 1) · pág. 6"
+        },
+        {
+          "pergunta": "Em quais pacientes avaliar IBP para prevenir a lesão aguda da mucosa gástrica?",
+          "opcoes": [
+            "Todos os internados em enfermaria",
+            "Ventilação mecânica, coagulopatia, trauma e queimadura, IRA, insuficiência hepática e pós-operatório de grande porte",
+            "Só os que usam AINE",
+            "Só quem já teve úlcera péptica"
+          ],
+          "correta": 1,
+          "explicacao": "Tratamento da LAMG: tratar o choque e avaliar IBP nesses grupos.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "pergunta": "Como costuma se apresentar a ectasia vascular antral?",
+          "opcoes": [
+            "Hemorragia maciça com choque",
+            "Dor em HCD e icterícia",
+            "Hematêmese após vômitos",
+            "Sangramento contínuo, com anemia ferropriva ou sangue oculto positivo"
+          ],
+          "correta": 3,
+          "explicacao": "Não há hemorragia aguda ou maciça. Associa-se a esclerose sistêmica e/ou cirrose, com ou sem hipertensão portal.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/sangramento_gastrointestinal/fig01.jpg",
+          "pergunta": "Imagem de EDA do esôfago distal (a seta aponta a lesão). Qual o diagnóstico?",
+          "opcoes": [
+            "Esôfago de Barrett",
+            "Laceração de Mallory-Weiss",
+            "Varizes esofágicas",
+            "Lesão de Dieulafoy"
+          ],
+          "correta": 1,
+          "explicacao": "Lesão linear sugestiva de Mallory-Weiss: HDA em alcoolista com vômitos refratários.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3",
+          "legenda": "Laceração de Mallory-Weiss"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/sangramento_gastrointestinal/fig02.jpg",
+          "pergunta": "Imagem endoscópica gástrica com sangramento ativo, em paciente com grande HDA e EDA anterior sem local sangrante identificado. Qual a lesão?",
+          "opcoes": [
+            "Úlcera Forrest IIB",
+            "Ectasia vascular antral",
+            "Lesão de Dieulafoy",
+            "Lesão aguda da mucosa gástrica"
+          ],
+          "correta": 2,
+          "explicacao": "Vaso anormalmente largo na submucosa que sangra quando a mucosa erode.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 3",
+          "legenda": "Lesão de Dieulafoy com sangramento ativo"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/sangramento_gastrointestinal/fig03.jpg",
+          "pergunta": "Imagem endoscópica do estômago. Qual o diagnóstico?",
+          "opcoes": [
+            "Ectasia vascular antral",
+            "Gastrite de estresse",
+            "Angiodisplasia",
+            "Lesão de Dieulafoy"
+          ],
+          "correta": 0,
+          "explicacao": "Estômago em melancia: dilatação de vênulas, associada a esclerose sistêmica e/ou cirrose.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4",
+          "legenda": "Estômago em melancia (ectasia vascular antral)"
+        }
+      ]
+    },
+    {
+      "titulo": "HDA: fístula aorto-entérica, hemobilia, hemosuccus pancreaticus ou varizes?",
+      "categorias": {
+        "A": "Fístula aorto-entérica",
+        "B": "Hemobilia",
+        "C": "Hemosuccus pancreaticus",
+        "D": "Hemorragia varicosa"
+      },
+      "itens": [
+        {
+          "texto": "Cirurgia de aneurisma de aorta há menos de 3 anos, com infecção e fistulização para o duodeno",
+          "cat": "A",
+          "dica": "Pode ocorrer também em aneurisma não operado.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Pequeno sangramento autolimitado que anuncia hemorragia massiva, muitas vezes fatal",
+          "cat": "A",
+          "dica": "HDA sentinela.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Tomografia com enfisema peri-prótese",
+          "cat": "A",
+          "dica": "Com alta suspeição, a TC passa a ser primeira linha; no estável, EDA na suspeita.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Ligadura da aorta proximal ao enxerto, retirada da prótese e by-pass extra-anatômico",
+          "cat": "A",
+          "dica": "Tratamento da fístula aorto-entérica.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Dor em hipocôndrio direito, HDA e icterícia",
+          "cat": "B",
+          "dica": "Tríade de Sandblom/Quincke.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Trauma hepático tratado de forma conservadora, seguido de sangue misturado com bile",
+          "cat": "B",
+          "dica": "Etiologias: trauma hepático conservador, manipulação ou tumor de vias biliares.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Pós-pancreatite com pseudocisto que erodiu a artéria esplênica",
+          "cat": "C",
+          "dica": "O sangue drena pelo ducto de Wirsung até a papila (pseudo-hemobilia).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Sangramento pelo ducto de Wirsung",
+          "cat": "C",
+          "dica": "Hemosuccus pancreaticus. Tumor também pode causar.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Pancreatectomia nos casos tumorais ou de recidiva",
+          "cat": "C",
+          "dica": "Em geral, a embolização na arteriografia é eficaz.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "Hepatopata com sangramento grave",
+          "cat": "D",
+          "dica": "Varizes: 20% das HDA; causa é a hipertensão portal.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2 e 4"
+        },
+        {
+          "texto": "Balão de Sengstaken-Blakemore após falha da 2ª EDA",
+          "cat": "D",
+          "dica": "Opções no sangramento refratário: balão, TIPS ou cirurgia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "texto": "TIPS no sangramento refratário à endoscopia",
+          "cat": "D",
+          "dica": "Após estabilização, EDA; ressangrou, nova EDA; sem controle, balão, TIPS ou cirurgia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o exame padrão-ouro e a conduta na hemobilia?",
+          "opcoes": [
+            "CPRE",
+            "Colangiorressonância",
+            "Arteriografia, com embolização",
+            "Laparotomia exploradora"
+          ],
+          "correta": 2,
+          "explicacao": "Arteriografia é diagnóstica e terapêutica. Na EDA, vê-se saída de sangue pela papila duodenal.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "pergunta": "Paciente operado de aneurisma de aorta há 2 anos tem pequena HDA que parou sozinha. Qual a principal preocupação?",
+          "opcoes": [
+            "Mallory-Weiss",
+            "Fístula aorto-entérica com sangramento sentinela",
+            "Úlcera de estresse",
+            "Hemobilia"
+          ],
+          "correta": 1,
+          "explicacao": "A HDA sentinela anuncia o sangramento massivo. Com alta suspeição, TC (enfisema peri-prótese).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "pergunta": "O hemosuccus pancreaticus é também chamado de:",
+          "opcoes": [
+            "Sangramento sentinela",
+            "Hemobilia verdadeira",
+            "Fístula pancreatoentérica",
+            "Pseudo-hemobilia"
+          ],
+          "correta": 3,
+          "explicacao": "Sangramento do ducto pancreático, que sai pela papila, como na hemobilia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        },
+        {
+          "pergunta": "Qual a proporção da HDA varicosa entre as HDA?",
+          "opcoes": [
+            "5%",
+            "20%",
+            "50%",
+            "80%"
+          ],
+          "correta": 1,
+          "explicacao": "Não varicosa 80%; varicosa 20% (hipertensão portal). Mnemônico das principais causas de HDA: UVLA (úlceras, varizes, laceração).",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 2"
+        },
+        {
+          "pergunta": "Hepatopata ressangra após a 2ª EDA. Qual NÃO é uma das 3 opções citadas para o sangramento refratário?",
+          "opcoes": [
+            "Cápsula endoscópica",
+            "TIPS",
+            "Cirurgia",
+            "Balão de Sengstaken-Blakemore"
+          ],
+          "correta": 0,
+          "explicacao": "Sem controle após nova EDA: balão, TIPS ou cirurgia. A cápsula não permite terapia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "HDB: angiodisplasia, Meckel, sangramento obscuro ou oculto?",
+      "categorias": {
+        "A": "Angiodisplasia",
+        "B": "Divertículo de Meckel",
+        "C": "Sangramento obscuro",
+        "D": "Sangramento oculto"
+      },
+      "itens": [
+        {
+          "texto": "Malformação arteriovenosa da submucosa, degenerativa, em idoso",
+          "cat": "A",
+          "dica": "Aspecto aracneiforme.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Mais comum no ceco que no sigmoide",
+          "cat": "A",
+          "dica": "Angiodisplasia: ceco > sigmoide.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Hematoquezia indolor, autolimitada e intermitente em idoso",
+          "cat": "A",
+          "dica": "Tratar só as sangrantes: coagulação, ligadura, esclerose ou embolização; cirurgia nos refratários.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Lesões estreladas avermelhadas na colonoscopia",
+          "cat": "A",
+          "dica": "Na angiografia: veias dilatadas com esvaziamento lento e, às vezes, enchimento venoso precoce.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Anomalia congênita mais frequente do TGI",
+          "cat": "B",
+          "dica": "Obliteração incompleta do ducto onfalomesentérico.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Divertículo verdadeiro, com todas as camadas da parede",
+          "cat": "B",
+          "dica": "Diferente dos pseudodivertículos.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Tecido gástrico ectópico produz HCl e ulcera a mucosa intestinal",
+          "cat": "B",
+          "dica": "Presente em 50% dos pacientes.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Sangramento em criança até 2 anos de idade",
+          "cat": "B",
+          "dica": "Segundo algumas fontes, até 5 anos. Também inflamação e obstrução.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Hérnia de Littré",
+          "cat": "B",
+          "dica": "Complicação, assim como a obstrução.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Sangue visível, persistente ou recorrente, com EDA e colonoscopia repetidas negativas",
+          "cat": "C",
+          "dica": "Você vê o sangue, mas não sabe de onde vem.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Avaliar o delgado com cintilografia, angiografia, cápsula ou endoscopia intraoperatória",
+          "cat": "C",
+          "dica": "Sangramento obscuro: principal causa é a angiodisplasia, normalmente de jejuno. Repetir EDA e colonoscopia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Pesquisa de sangue nas fezes positiva, sem perda visível",
+          "cat": "D",
+          "dica": "Você nem sabia que estava sangrando. Pode haver anemia ferropriva.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "texto": "Cerca de 25% ficam sem diagnóstico apesar de toda a investigação",
+          "cat": "D",
+          "dica": "Investigar com colonoscopia ou EDA para excluir neoplasia.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Paciente com pesquisa de sangue oculto nas fezes positiva. Qual a conduta?",
+          "opcoes": [
+            "Repetir o sangue oculto",
+            "Observar se não houver anemia",
+            "Cápsula endoscópica como primeiro exame",
+            "Colonoscopia ou EDA para excluir neoplasia"
+          ],
+          "correta": 3,
+          "explicacao": "Não repetir o sangue oculto. Outros exames possíveis: angiografia, enterografia por TC, enteroscopia, cápsula e enteroscopia de duplo balão.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "pergunta": "Por que o divertículo de Meckel sangra?",
+          "opcoes": [
+            "Tecido gástrico ectópico produz ácido e ulcera a mucosa intestinal",
+            "Erosão de vaso da submucosa",
+            "Isquemia da parede",
+            "Inflamação por fecalito"
+          ],
+          "correta": 0,
+          "explicacao": "Em 50% dos pacientes há tecido gástrico ectópico na base do divertículo.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "pergunta": "Qual o tratamento da maioria dos casos de divertículo de Meckel?",
+          "opcoes": [
+            "Embolização",
+            "Coagulação endoscópica",
+            "Ressecção cirúrgica",
+            "IBP"
+          ],
+          "correta": 2,
+          "explicacao": "Outra opção é a embolização. Diagnóstico: cintilografia, angiografia, videolaparoscopia e cápsula.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "pergunta": "Qual destes NÃO faz parte do mnemônico 5D das causas de HDB?",
+          "opcoes": [
+            "Doença diverticular",
+            "Divertículo de Meckel",
+            "Dieulafoy",
+            "Displasia"
+          ],
+          "correta": 2,
+          "explicacao": "5D: Doença diverticular, \"Denocarcinoma\", Displasia, Divertículo de Meckel e Doença orificial. Dieulafoy é causa de HDA.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        },
+        {
+          "pergunta": "Qual a principal causa de sangramento obscuro?",
+          "opcoes": [
+            "Divertículo de Meckel",
+            "Neoplasia de cólon",
+            "Angiodisplasia, em geral de jejuno",
+            "Doença diverticular"
+          ],
+          "correta": 2,
+          "explicacao": "Sangramento obscuro: persiste após EDA e colonoscopia repetidas negativas.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/sangramento_gastrointestinal/fig04.jpg",
+          "pergunta": "Imagem de colonoscopia em idoso com hematoquezia indolor e intermitente. Qual o diagnóstico?",
+          "opcoes": [
+            "Doença diverticular",
+            "Angiodisplasia",
+            "Colite isquêmica",
+            "Pólipo hiperplásico"
+          ],
+          "correta": 1,
+          "explicacao": "Dilatação de vasos colônicos, lesões estreladas avermelhadas. Mais comum no ceco.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5",
+          "legenda": "Angiodisplasia colônica"
+        },
+        {
+          "imagem": "temas/cirurgia_geral/imagens/sangramento_gastrointestinal/fig05.jpg",
+          "pergunta": "Peça cirúrgica de íleo distal. Qual a alteração?",
+          "opcoes": [
+            "Divertículo de Meckel",
+            "Intussuscepção",
+            "Tumor carcinoide",
+            "Duplicação intestinal"
+          ],
+          "correta": 0,
+          "explicacao": "Local mais comum: íleo distal, geralmente de 30 a 150 cm da válvula ileocecal.",
+          "fonte": "PDF 1 'Resumo Unificado - Sangramento Gastrointestinal' · pág. 5",
+          "legenda": "Divertículo de Meckel em íleo distal"
+        }
+      ]
+    }
+  ]
+}

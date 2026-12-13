@@ -1,0 +1,1149 @@
+{
+  "titulo": "Urologia - Cirurgia Geral (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz",
+    "imagens"
+  ],
+  "blocos": [
+    {
+      "titulo": "Ureterolitíase: há infecção? Qual a conduta inicial?",
+      "categorias": {
+        "A": "Desobstruir com cateter duplo J",
+        "B": "Desobstruir com nefrostomia percutânea",
+        "C": "Hidratação e analgesia",
+        "D": "Associar alfabloqueador (tansulosina)"
+      },
+      "itens": [
+        {
+          "texto": "Febre e cálculo obstrutivo no terço médio do ureter",
+          "cat": "A",
+          "dica": "Obstrução infectada: drenar a via urinária, não retirar a pedra.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "Sepse urinária com cálculo no terço inferior do ureter",
+          "cat": "A",
+          "dica": "Duplo J: cálculos no terço inferior ou médio.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "Obstrução infectada com cálculo na pelve renal",
+          "cat": "B",
+          "dica": "Nefrostomia: cálculo no rim ou na pelve renal.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "IRA pós-renal por obstrução grave, com cálculo no rim",
+          "cat": "B",
+          "dica": "Nefrostomia percutânea.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "Piúria, leucocitose importante e obstrução com cálculo no ureter médio",
+          "cat": "A",
+          "dica": "Urgência urológica: drenar.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "Dor lombar súbita e intensa, sem febre, cálculo de 3 mm",
+          "cat": "C",
+          "dica": "Hidratação e controle álgico (AINE, opioide).",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "Cólica renal sem sinais de infecção, cálculo de 4 mm",
+          "cat": "C",
+          "dica": "Tratamento clínico.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "Cálculo de 7 mm, sem infecção",
+          "cat": "D",
+          "dica": "Entre 5 e 10 mm: tansulosina 0,4 mg 1x/dia para ajudar a expulsão.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "texto": "Cálculo de 9 mm, sem infecção",
+          "cat": "D",
+          "dica": "Terapia expulsiva entre 5 e 10 mm.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a primeira pergunta diante de uma ureterolitíase, segundo o material?",
+          "opcoes": [
+            "Há infecção associada?",
+            "Qual o tamanho da pedra?",
+            "Qual a densidade em UH?",
+            "O cálculo é radiopaco?"
+          ],
+          "correta": 0,
+          "explicacao": "Febre, sinais sistêmicos, leucocitose importante, piúria, obstrução com repercussão ou sepse transformam o quadro em urgência urológica.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o padrão-ouro para diagnosticar cálculo urinário?",
+          "opcoes": [
+            "USG de abdome",
+            "Urografia excretora",
+            "TC de abdome sem contraste",
+            "Radiografia simples"
+          ],
+          "correta": 2,
+          "explicacao": "A USG costuma ser o 1º exame e é excelente para gestantes e crianças.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "pergunta": "Qual destes NÃO é ponto de constrição fisiológica do ureter?",
+          "opcoes": [
+            "Junção ureteropélvica",
+            "Cruzamento com os vasos ilíacos",
+            "Junção ureterovesical",
+            "Cruzamento com a artéria renal"
+          ],
+          "correta": 3,
+          "explicacao": "JUP, cruzamento com os vasos ilíacos e JUV favorecem a impactação.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "pergunta": "Na obstrução infectada, qual a prioridade?",
+          "opcoes": [
+            "Retirar a pedra definitivamente",
+            "Drenar a via urinária obstruída",
+            "LECO de urgência",
+            "Só antibiótico oral"
+          ],
+          "correta": 1,
+          "explicacao": "Cateter duplo J ou nefrostomia percutânea.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        }
+      ],
+      "imagens": [
+        {
+          "imagem": "temas/cirurgia_geral/imagens/urologia/fig01.jpg",
+          "pergunta": "TC de pelve e abdome em paciente com dor lombar súbita (as setas indicam os achados). Qual o diagnóstico?",
+          "opcoes": [
+            "Tumor renal",
+            "Apendicite aguda",
+            "Cálculo ureteral à direita com hidronefrose",
+            "Pielonefrite enfisematosa"
+          ],
+          "correta": 2,
+          "explicacao": "Imagem calcificada no ureter direito e hidronefrose à direita. A TC sem contraste é o padrão-ouro.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1",
+          "legenda": "Cálculo ureteral e hidronefrose à direita"
+        }
+      ]
+    },
+    {
+      "titulo": "Urolitíase: qual o tratamento definitivo?",
+      "categorias": {
+        "A": "LECO",
+        "B": "Nefrolitotomia percutânea",
+        "C": "Ureteroscopia flexível",
+        "D": "Ureteroscopia rígida"
+      },
+      "itens": [
+        {
+          "texto": "Cálculo proximal de 1,5 cm, densidade baixa, paciente não obeso",
+          "cat": "A",
+          "dica": "Proximal < 2 cm: LECO.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Cálculo proximal de 1 cm, com 600 UH",
+          "cat": "A",
+          "dica": "LECO é contraindicada em obesos ou com densidade > 1000 UH.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Cálculo proximal de 2,5 cm",
+          "cat": "B",
+          "dica": "Proximal > 2 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Cálculo proximal de 3 cm",
+          "cat": "B",
+          "dica": "Proximal > 2 cm.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Cálculo no terço médio do ureter",
+          "cat": "C",
+          "dica": "Terço médio.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Cálculo impactado no cruzamento com os vasos ilíacos (terço médio)",
+          "cat": "C",
+          "dica": "Terço médio.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1 e 2"
+        },
+        {
+          "texto": "Cálculo no terço distal do ureter",
+          "cat": "D",
+          "dica": "Terço distal.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Cálculo junto à junção ureterovesical",
+          "cat": "D",
+          "dica": "Terço distal.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1 e 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Em que situações a LECO é contraindicada, segundo o material?",
+          "opcoes": [
+            "Obesos ou cálculo com densidade > 1000 UH",
+            "Cálculo < 2 cm",
+            "Cálculo no rim",
+            "Paciente jovem"
+          ],
+          "correta": 0,
+          "explicacao": "Proximal < 2 cm: LECO; > 2 cm: nefrolitotomia percutânea.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "pergunta": "Quando se deve intervir cirurgicamente na urolitíase?",
+          "opcoes": [
+            "Sempre que houver dor",
+            "Hematúria microscópica",
+            "Cálculo de 4 mm",
+            "Infecção com obstrução grave (IRA pós-renal)"
+          ],
+          "correta": 3,
+          "explicacao": "Obstrução grave: duplo J (ureter inferior ou médio) ou nefrostomia (rim ou pelve).",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 1"
+        },
+        {
+          "pergunta": "Qual o tratamento definitivo do cálculo no terço distal do ureter?",
+          "opcoes": [
+            "LECO",
+            "Ureteroscopia rígida",
+            "Ureteroscopia flexível",
+            "Nefrolitotomia percutânea"
+          ],
+          "correta": 1,
+          "explicacao": "Terço médio: flexível; terço distal: rígida.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Próstata: HPB ou câncer de próstata?",
+      "categorias": {
+        "A": "Hiperplasia prostática benigna",
+        "B": "Câncer de próstata"
+      },
+      "itens": [
+        {
+          "texto": "Surge na zona de transição, que envolve a uretra prostática",
+          "cat": "A",
+          "dica": "Por isso dá sintomas urinários precoces.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Surge, na maior parte das vezes, na zona periférica",
+          "cat": "B",
+          "dica": "Por isso costuma ser pouco sintomático no início.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Sintomas urinários precoces, de esvaziamento e armazenamento",
+          "cat": "A",
+          "dica": "Jato fraco, hesitação, noctúria, urgência.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Cresce silenciosamente nas fases iniciais",
+          "cat": "B",
+          "dica": "Detectado por toque retal, PSA e biópsia.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Nodulação palpável no toque retal",
+          "cat": "B",
+          "dica": "A zona periférica é a que se palpa.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Aumento à custa de elementos estromais e epiteliais",
+          "cat": "A",
+          "dica": "Definição de HPB.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Avaliado pelo IPSS",
+          "cat": "A",
+          "dica": "7 perguntas com notas de 0 a 5.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Tratado com finasterida ou tansulosina",
+          "cat": "A",
+          "dica": "Terapia farmacológica com IPSS baixo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Fatores de risco: idade avançada, história familiar e raça negra",
+          "cat": "B",
+          "dica": "Fatores de risco do adenocarcinoma de próstata.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Avaliado pelo escore de Gleason",
+          "cat": "B",
+          "dica": "Grau de diferenciação.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Privação androgênica na doença metastática",
+          "cat": "B",
+          "dica": "Cirúrgica ou medicamentosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Ressecção transuretral (RTU) como procedimento clássico",
+          "cat": "A",
+          "dica": "Próstata não muito volumosa e sintomática.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a maior zona da próstata?",
+          "opcoes": [
+            "Zona periférica",
+            "Zona de transição",
+            "Zona central",
+            "Estroma fibromuscular"
+          ],
+          "correta": 0,
+          "explicacao": "Periférica 75%, central 20%, transição 5%.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "pergunta": "Em que zonas ocorre o aumento da HPB, segundo o material?",
+          "opcoes": [
+            "Só na periférica",
+            "Periférica e central",
+            "Central e de transição",
+            "Só no estroma anterior"
+          ],
+          "correta": 2,
+          "explicacao": "Predominantemente na zona de transição.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "pergunta": "Que proporção da próstata é a zona de transição?",
+          "opcoes": [
+            "5%",
+            "20%",
+            "50%",
+            "75%"
+          ],
+          "correta": 0,
+          "explicacao": "Periférica 75%, central 20%, transição 5%.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "pergunta": "Qual a dica de prova para diferenciar HPB de câncer?",
+          "opcoes": [
+            "Câncer dá sintomas obstrutivos precoces",
+            "PSA alto é sempre câncer",
+            "HPB é sempre na zona periférica",
+            "Sintomas precoces + próstata periuretral: HPB; lesão periférica pouco sintomática: câncer"
+          ],
+          "correta": 3,
+          "explicacao": "Na HPB também há aumento do PSA.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2 e 3"
+        }
+      ]
+    },
+    {
+      "titulo": "HPB: sintoma obstrutivo ou irritativo?",
+      "categorias": {
+        "A": "Obstrutivo",
+        "B": "Irritativo"
+      },
+      "itens": [
+        {
+          "texto": "Esforço miccional",
+          "cat": "A",
+          "dica": "Obstrutivos: esforço, gotejamento, jato fraco, esvaziamento incompleto.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Gotejamento",
+          "cat": "A",
+          "dica": "Obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Jato fraco",
+          "cat": "A",
+          "dica": "Obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Esvaziamento incompleto",
+          "cat": "A",
+          "dica": "Obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Incontinência por transbordamento",
+          "cat": "A",
+          "dica": "Obstrutivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Retenção urinária aguda",
+          "cat": "A",
+          "dica": "Obstrutivo (e indicação de cirurgia).",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Nictúria",
+          "cat": "B",
+          "dica": "Bizu: 'Nossa, Preciso Urinar' (nictúria, polaciúria, urgência).",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Polaciúria",
+          "cat": "B",
+          "dica": "'Nossa, Preciso Urinar'.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Urgência miccional",
+          "cat": "B",
+          "dica": "'Nossa, Preciso Urinar'.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Segundo o material, qual droga é boa para os sintomas obstrutivos, por reduzir o tamanho da próstata?",
+          "opcoes": [
+            "Tansulosina",
+            "Finasterida",
+            "Prazosin",
+            "Oxibutinina"
+          ],
+          "correta": 1,
+          "explicacao": "Inibidores da 5-alfa-redutase (finasterida, dutasterida) reduzem o tamanho; alfabloqueadores reduzem o tônus (bons para irritativos, segundo o material).",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "Quantas perguntas tem o IPSS?",
+          "opcoes": [
+            "5",
+            "7",
+            "10",
+            "12"
+          ],
+          "correta": 1,
+          "explicacao": "7 perguntas com notas de 0 a 5; classifica em leve, moderado ou severo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "O que inclui o diagnóstico da HPB?",
+          "opcoes": [
+            "Só USG",
+            "Biópsia de rotina",
+            "História, exame físico com toque retal, sumário de urina e PSA",
+            "Cistoscopia de rotina"
+          ],
+          "correta": 2,
+          "explicacao": "O PSA serve para excluir neoplasia.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        }
+      ]
+    },
+    {
+      "titulo": "HPB: qual a conduta?",
+      "categorias": {
+        "A": "Tratamento farmacológico",
+        "B": "Ressecção transuretral (RTU)",
+        "C": "Prostatectomia",
+        "D": "Cirurgia indicada pela complicação"
+      },
+      "itens": [
+        {
+          "texto": "IPSS baixo",
+          "cat": "A",
+          "dica": "Inibidor da 5-alfa-redutase e/ou alfabloqueador.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Sintomas leves ou moderados, sem complicações",
+          "cat": "A",
+          "dica": "Medidas comportamentais e/ou medicamentos.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "IPSS alto, com próstata pequena",
+          "cat": "B",
+          "dica": "RTU: próstata pequena (80-100 g, segundo o material).",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Falha do tratamento clínico, próstata não muito volumosa",
+          "cat": "B",
+          "dica": "Procedimento clássico.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "IPSS alto, com próstata muito volumosa",
+          "cat": "C",
+          "dica": "Enucleação ou cirurgia simples do adenoma.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2 e 3"
+        },
+        {
+          "texto": "Retenção urinária aguda",
+          "cat": "D",
+          "dica": "Indicação de cirurgia imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Divertículos vesicais",
+          "cat": "D",
+          "dica": "Indicação de cirurgia imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "ITU de repetição",
+          "cat": "D",
+          "dica": "Indicação de cirurgia imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Hematúria persistente",
+          "cat": "D",
+          "dica": "Indicação de cirurgia imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Litíase vesical",
+          "cat": "D",
+          "dica": "Indicação de cirurgia imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "IRA pós-renal",
+          "cat": "D",
+          "dica": "Indicação de cirurgia imediata.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual destas NÃO é indicação de cirurgia imediata na HPB?",
+          "opcoes": [
+            "Noctúria isolada",
+            "Litíase vesical",
+            "Retenção urinária aguda",
+            "IRA pós-renal"
+          ],
+          "correta": 0,
+          "explicacao": "Indicações: retenção aguda, divertículos, ITU de repetição, hematúria persistente, litíase vesical e IRA pós-renal.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "Qual a classe da tansulosina?",
+          "opcoes": [
+            "Inibidor da 5-alfa-redutase",
+            "Análogo do GnRH",
+            "Antimuscarínico",
+            "Bloqueador alfa-1-adrenérgico"
+          ],
+          "correta": 3,
+          "explicacao": "Alfabloqueadores: tansulosina, prazosin. Inibidores da 5-alfa-redutase: finasterida, dutasterida.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "O que indica tratamento cirúrgico na HPB, de modo geral?",
+          "opcoes": [
+            "Qualquer PSA alterado",
+            "Falha terapêutica, grande carga sintomática ou complicações",
+            "Idade acima de 50 anos",
+            "Próstata de 30 g assintomática"
+          ],
+          "correta": 1,
+          "explicacao": "O manejo depende da intensidade dos sintomas, do volume prostático e das complicações.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de próstata: qual a conduta?",
+      "categorias": {
+        "A": "Investigar com biópsia",
+        "B": "Vigilância ativa",
+        "C": "Prostatectomia radical (± RT ou bloqueio)",
+        "D": "Bloqueio hormonal",
+        "E": "Espera vigilante"
+      },
+      "itens": [
+        {
+          "texto": "Toque retal suspeito, sobrevida > 10 anos",
+          "cat": "A",
+          "dica": "Biópsia (pode-se usar USG transretal).",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "PSA acima de 4 ng/mL, sobrevida > 10 anos",
+          "cat": "A",
+          "dica": "Indicação de biópsia.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "texto": "Doença localizada de risco muito baixo",
+          "cat": "B",
+          "dica": "Sempre indicar vigilância ativa se risco baixo/muito baixo ou sobrevida < 10 anos.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Doença localizada de baixo risco",
+          "cat": "B",
+          "dica": "Vigilância ativa.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Jovem, boa performance, doença clinicamente significativa",
+          "cat": "C",
+          "dica": "Ou radioterapia, conforme o caso.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 2"
+        },
+        {
+          "texto": "Lesão agressiva em paciente com maior sobrevida",
+          "cat": "C",
+          "dica": "Prostatectomia radical associada a radioterapia ou bloqueio hormonal.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Doença metastática",
+          "cat": "D",
+          "dica": "O medicamentoso (análogo do GnRH) é o mais usado.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Privação androgênica com análogo do GnRH",
+          "cat": "D",
+          "dica": "Mais usado que o bloqueio cirúrgico.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Idoso com comorbidades avançadas e baixa expectativa de vida",
+          "cat": "E",
+          "dica": "Nem todo paciente se beneficia do tratamento definitivo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a diferença entre vigilância ativa e espera vigilante?",
+          "opcoes": [
+            "Na espera vigilante, o paciente não vai se beneficiar do tratamento definitivo (idoso, comorbidades, baixa expectativa de vida)",
+            "São sinônimos",
+            "A vigilância ativa é só para metastáticos",
+            "A espera vigilante inclui biópsias seriadas obrigatórias"
+          ],
+          "correta": 0,
+          "explicacao": "A vigilância ativa é para a doença de baixo ou muito baixo risco.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual destes refinamentos do PSA sugere malignidade?",
+          "opcoes": [
+            "Densidade do PSA < 0,10",
+            "Velocidade anual < 0,5",
+            "Fração livre do PSA < 25%",
+            "Fração livre > 40%"
+          ],
+          "correta": 2,
+          "explicacao": "Também densidade > 0,15 e velocidade de elevação anual > 0,75.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "Qual a posição do Ministério da Saúde sobre o rastreamento do câncer de próstata?",
+          "opcoes": [
+            "Rastrear dos 50 aos 69 anos",
+            "Rastrear só com PSA anual",
+            "Rastrear a partir dos 45 anos em todos",
+            "Não realizar"
+          ],
+          "correta": 3,
+          "explicacao": "SBU: 50-69(70) anos; negros ou com história familiar, a partir dos 45. Com sobrevida < 10 anos ou > 70 anos, não rastrear. A decisão é compartilhada.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "Qual destas é complicação da biópsia de próstata citada no material?",
+          "opcoes": [
+            "Incontinência definitiva",
+            "Sangramento, retenção urinária e infecção",
+            "Fístula retovesical",
+            "Disfunção erétil permanente"
+          ],
+          "correta": 1,
+          "explicacao": "Complicações: sangramento, retenção urinária e infecção.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "Como se estadia o câncer de próstata?",
+          "opcoes": [
+            "Só pelo PSA",
+            "Só pela biópsia",
+            "TNM: toque retal (T), RM de pelve/TC (N) e cintilografia óssea (M)",
+            "PET de rotina"
+          ],
+          "correta": 2,
+          "explicacao": "Estadiamento pelo TNM.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Escore de Gleason: qual a diferenciação?",
+      "categorias": {
+        "A": "Bem diferenciado (2-4)",
+        "B": "Intermediário (5-6)",
+        "C": "Pouco diferenciado (7)",
+        "D": "Indiferenciado, alto grau (8-10)"
+      },
+      "itens": [
+        {
+          "texto": "Gleason 2 + 2",
+          "cat": "A",
+          "dica": "Soma 4.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 1 + 2",
+          "cat": "A",
+          "dica": "Soma 3.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 3 + 3",
+          "cat": "B",
+          "dica": "Soma 6.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 2 + 3",
+          "cat": "B",
+          "dica": "Soma 5.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 3 + 4",
+          "cat": "C",
+          "dica": "Predominante 3, secundário 4: soma 7.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 4 + 3",
+          "cat": "C",
+          "dica": "Soma 7.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 4 + 4",
+          "cat": "D",
+          "dica": "Soma 8.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 4 + 5",
+          "cat": "D",
+          "dica": "Soma 9.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Gleason 5 + 5",
+          "cat": "D",
+          "dica": "Soma 10, o menos diferenciado.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Como se compõe o escore de Gleason?",
+          "opcoes": [
+            "Soma dos dois graus de diferenciação mais prevalentes",
+            "Pelo pior grau multiplicado por 2",
+            "Média de todos os graus",
+            "Pelo grau mais raro"
+          ],
+          "correta": 0,
+          "explicacao": "Predominante 3 e secundário 4: 3 + 4 = Gleason 7.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3 e 4"
+        },
+        {
+          "pergunta": "Qual a amplitude do escore de Gleason, segundo o material?",
+          "opcoes": [
+            "0 a 5",
+            "1 a 6",
+            "2 a 10",
+            "6 a 12"
+          ],
+          "correta": 2,
+          "explicacao": "2 é o mais diferenciado e 10, o menos diferenciado.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 3"
+        },
+        {
+          "pergunta": "Segundo o material, a partir de que Gleason o risco é alto?",
+          "opcoes": [
+            "> 5",
+            "> 6",
+            "> 7",
+            "> 8"
+          ],
+          "correta": 3,
+          "explicacao": "Alto risco: Gleason > 8; baixo risco: Gleason < 5.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Câncer de bexiga: tratamento e derivação urinária",
+      "categorias": {
+        "A": "RTU e/ou BCG intravesical",
+        "B": "Cistectomia radical + QT",
+        "C": "Quimioterapia",
+        "D": "Neobexiga ortotópica",
+        "E": "Ureteroileostomia (Bricker)"
+      },
+      "itens": [
+        {
+          "texto": "Tumor que não invade a camada muscular própria",
+          "cat": "A",
+          "dica": "Superficial.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Tumor superficial, com risco de recidiva de 40-80% após a ressecção",
+          "cat": "A",
+          "dica": "Ressecção transuretral; terapia intravesical com BCG.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Invasão da camada muscular (T2)",
+          "cat": "B",
+          "dica": "A invasão muscular muda o tratamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Tumor T2 sem metástases",
+          "cat": "B",
+          "dica": "Cistectomia radical + QT.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Doença metastática",
+          "cat": "C",
+          "dica": "Metastático: QT.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Paciente jovem, com poucas comorbidades, após cistectomia",
+          "cat": "D",
+          "dica": "Nova bexiga feita a partir do intestino.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Nova bexiga construída com intestino",
+          "cat": "D",
+          "dica": "Neobexiga ortotópica.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Segmento de íleo com os ureteres implantados e bolsa coletora",
+          "cat": "E",
+          "dica": "Bricker.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Estoma urinário de íleo com bolsa de ileostomia",
+          "cat": "E",
+          "dica": "Bricker.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual a apresentação típica do câncer de bexiga?",
+          "opcoes": [
+            "Dor lombar em cólica",
+            "Febre e disúria",
+            "Retenção urinária aguda",
+            "Hematúria macroscópica indolor (80-90%)"
+          ],
+          "correta": 3,
+          "explicacao": "Tipo histológico: carcinoma urotelial.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual destes NÃO é fator de risco para câncer de bexiga citado no material?",
+          "opcoes": [
+            "Tabagismo",
+            "Raça negra",
+            "Ciclofosfamida",
+            "Aminas aromáticas"
+          ],
+          "correta": 1,
+          "explicacao": "Idade avançada, tabagismo, cistite crônica, analgésicos, ciclofosfamida, aminas aromáticas e tintas artificiais.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "pergunta": "Qual o ponto mais importante na cistoscopia com biópsia?",
+          "opcoes": [
+            "Se há invasão da camada muscular (T2)",
+            "O tamanho do tumor",
+            "O número de lesões",
+            "A cor da mucosa"
+          ],
+          "correta": 0,
+          "explicacao": "A invasão muscular muda o tratamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "pergunta": "O que é a ureterossigmoidostomia?",
+          "opcoes": [
+            "Bexiga nova feita de íleo",
+            "Estoma de íleo com bolsa",
+            "Colocação do ureter numa alça intestinal",
+            "Nefrostomia definitiva"
+          ],
+          "correta": 2,
+          "explicacao": "É uma das derivações urinárias, junto com a neobexiga ortotópica e o Bricker.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Torção testicular ou orquite? (torção caiu na SES-PE 2026 Q02)",
+      "categorias": {
+        "A": "Torção testicular",
+        "B": "Orquite"
+      },
+      "itens": [
+        {
+          "texto": "Dor súbita, na maioria das vezes sem trauma",
+          "cat": "A",
+          "dica": "Mais comum em jovens.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Dor persistente",
+          "cat": "B",
+          "dica": "Orquite.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Dor que melhora com a elevação do testículo (Prehn positivo)",
+          "cat": "B",
+          "dica": "Sinal de Prehn.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Dor que não melhora ou piora com a elevação da bolsa (Prehn negativo)",
+          "cat": "A",
+          "dica": "Sinal de Prehn negativo.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Horizontalização do testículo (sinal de Angell)",
+          "cat": "A",
+          "dica": "Torção.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Testículo elevado dentro da bolsa (sinal de Brunzel)",
+          "cat": "A",
+          "dica": "Torção.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Reflexo cremastérico ausente (sinal de Rabinowitz)",
+          "cat": "A",
+          "dica": "Torção.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        },
+        {
+          "texto": "Antibiótico, AINE e analgésico",
+          "cat": "B",
+          "dica": "Tratamento de suporte.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Exploração da bolsa e orquidopexia bilateral",
+          "cat": "A",
+          "dica": "Tratamento cirúrgico.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Salvamento quase total se operado em menos de 6 horas",
+          "cat": "A",
+          "dica": "> 24 h: salvamento muito baixo, mas ainda possível.",
+          "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (SES-PE 2026 Q02)"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Adolescente com dor testicular súbita, testículo horizontalizado e sem reflexo cremastérico. Qual a conduta?",
+          "opcoes": [
+            "USG com Doppler e reavaliar em 12 h",
+            "Antibiótico e AINE",
+            "Orquidopexia só do lado afetado, eletiva",
+            "Cirurgia sem esperar exame, com orquidopexia bilateral"
+          ],
+          "correta": 3,
+          "explicacao": "Clínica típica: operar sem esperar exame. As 6 horas de ouro; fixa os dois lados.",
+          "fonte": "Caderno de erros 'Cirurgia' · pág. 1 (SES-PE 2026 Q02) | PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "pergunta": "Qual exame avalia o fluxo sanguíneo na suspeita de torção?",
+          "opcoes": [
+            "TC de pelve",
+            "USG Doppler da bolsa escrotal",
+            "Cintilografia",
+            "RM"
+          ],
+          "correta": 1,
+          "explicacao": "Diagnóstico: exame físico + USG Doppler.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "pergunta": "Qual sinal corresponde à ausência de reflexo cremastérico na torção, segundo o material?",
+          "opcoes": [
+            "Sinal de Angell",
+            "Sinal de Brunzel",
+            "Sinal de Rabinowitz",
+            "Sinal de Prehn"
+          ],
+          "correta": 2,
+          "explicacao": "Angell: horizontalização; Brunzel: elevação; Prehn negativo: a dor não melhora com a elevação.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 4"
+        }
+      ]
+    },
+    {
+      "titulo": "Prostatite ou priapismo: qual o quadro?",
+      "categorias": {
+        "A": "Prostatite bacteriana aguda",
+        "B": "Priapismo isquêmico",
+        "C": "Priapismo não isquêmico"
+      },
+      "itens": [
+        {
+          "texto": "Febre, disúria, dor perineal e próstata muito dolorosa",
+          "cat": "A",
+          "dica": "O que mais diferencia de ITU baixa: dor perineal com síndrome infecciosa.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Infecção geralmente por E. coli",
+          "cat": "A",
+          "dica": "Bactérias urinárias.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Fluoroquinolona por 2 a 4 semanas",
+          "cat": "A",
+          "dica": "Boa penetração prostática.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Ereção dolorosa, rígida e persistente",
+          "cat": "B",
+          "dica": "Urgência urológica.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "O tipo mais comum",
+          "cat": "B",
+          "dica": "Isquêmico.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Risco de isquemia e disfunção erétil",
+          "cat": "B",
+          "dica": "Urgência urológica.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Aspiração e lavagem dos corpos cavernosos com fenilefrina intracavernosa",
+          "cat": "B",
+          "dica": "Tratamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Alto fluxo arterial, geralmente após trauma",
+          "cat": "C",
+          "dica": "Menor urgência.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Menos doloroso e menos rígido",
+          "cat": "C",
+          "dica": "Pode resolver espontaneamente.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "texto": "Observação inicial; embolização seletiva se persistir",
+          "cat": "C",
+          "dica": "Tratamento.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual o antibiótico de primeira linha citado no material para a prostatite?",
+          "opcoes": [
+            "Fluoroquinolona (ciprofloxacino ou levofloxacino)",
+            "Amoxicilina",
+            "Nitrofurantoína",
+            "Fosfomicina"
+          ],
+          "correta": 0,
+          "explicacao": "Excelente penetração prostática, boa biodisponibilidade oral e eficácia contra os uropatógenos. O material cita a indicação para a forma crônica, no tópico da aguda.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "pergunta": "Como se faz o diagnóstico da prostatite aguda?",
+          "opcoes": [
+            "Biópsia",
+            "PSA",
+            "TC obrigatória",
+            "Principalmente clínico, com EAS, urocultura e hemograma quando necessário"
+          ],
+          "correta": 3,
+          "explicacao": "Vigiar retenção urinária e sepse.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        },
+        {
+          "pergunta": "O que é priapismo?",
+          "opcoes": [
+            "Ereção dolorosa durante a relação",
+            "Ereção persistente, involuntária e prolongada, sem relação com estímulo sexual",
+            "Curvatura peniana",
+            "Ejaculação precoce"
+          ],
+          "correta": 1,
+          "explicacao": "O mais importante é diferenciar isquêmico de não isquêmico.",
+          "fonte": "PDF 1 'Resumo Unificado - Urologia' · pág. 5"
+        }
+      ]
+    }
+  ]
+}
