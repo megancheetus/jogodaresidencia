@@ -1,6 +1,12 @@
 [
   {
     "data": "2026-12-13",
+    "area": "cirurgia_geral",
+    "titulo": "Quiz revisado: alternativas mais difíceis",
+    "texto": "Trauma (Partes 1 e 2), Urologia e Neoplasias GI (Parte 2): a resposta certa deixou de ser a alternativa mais longa e detalhada. As erradas agora trocam números, ordens e indicações, como as da prova."
+  },
+  {
+    "data": "2026-12-13",
     "titulo": "Marcar tema como estudado",
     "texto": "Cada card de tema tem agora o botão \"Marcar como estudado\" no canto de baixo. O card fica verde, a marcação fica salva na sua conta e o card da grande área mostra quantos temas você já estudou. Clique de novo para desmarcar."
   },

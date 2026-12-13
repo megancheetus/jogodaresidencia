@@ -116,10 +116,10 @@
         {
           "pergunta": "Qual a sequência mais habitual da carcinogênese colorretal?",
           "opcoes": [
-            "Pólipo hiperplásico → adenocarcinoma",
-            "Hamartoma → carcinoma",
-            "Pólipo adenomatoso → adenocarcinoma, com crescimento lento",
-            "Displasia → linfoma"
+            "Pólipo hiperplásico → adenocarcinoma, de crescimento rápido",
+            "Hamartoma juvenil → carcinoma, de crescimento lento",
+            "Pólipo adenomatoso → adenocarcinoma, de crescimento lento",
+            "Displasia de mucosa → linfoma, de crescimento lento"
           ],
           "correta": 2,
           "explicacao": "Pólipos adenomatosos → adenocarcinoma, com crescimento lento.",
@@ -128,10 +128,10 @@
         {
           "pergunta": "Qual pólipo é mais propenso à malignização?",
           "opcoes": [
-            "Inflamatório",
-            "Tubular pequeno",
-            "Hiperplásico",
-            "Viloso, grande (> 2-2,5 cm) e com displasia de alto grau"
+            "Inflamatório, grande e com ulceração",
+            "Tubular, pequeno (< 1 cm) e sem displasia",
+            "Hiperplásico, grande e com displasia de baixo grau",
+            "Viloso, > 2-2,5 cm e com displasia de alto grau"
           ],
           "correta": 3,
           "explicacao": "Em ordem decrescente: viloso (o \"vilão\"), grande (> 2-2,5 cm) e displasia de alto grau.",
@@ -208,10 +208,10 @@
         {
           "pergunta": "Pelas Diretrizes Brasileiras de Rastreamento de 2026, como se rastreia a população de risco habitual?",
           "opcoes": [
-            "FIT a cada 2 anos, dos 50 aos 75 anos, com colonoscopia se positivo",
-            "Colonoscopia a cada 10 anos dos 45 aos 75",
-            "Sangue oculto anual a partir dos 40",
-            "Colonoscopia virtual a cada 5 anos"
+            "FIT a cada 2 anos, dos 50 aos 75, e colonoscopia se positivo",
+            "Colonoscopia a cada 10 anos, dos 45 aos 75, sem teste fecal",
+            "Sangue oculto (guáiaco) anual, a partir dos 40 anos",
+            "Colonoscopia virtual a cada 5 anos, dos 50 aos 75"
           ],
           "correta": 0,
           "explicacao": "Portaria Conjunta SAES/SCTIE nº 104/2026: FIT dos 50 aos 75, a cada 2 anos; colonoscopia após FIT positivo.",
@@ -232,10 +232,10 @@
         {
           "pergunta": "Entre os testes fecais, qual é mais específico e sensível?",
           "opcoes": [
-            "Guáiaco",
-            "Coprocultura",
+            "Guáiaco (pesquisa de peroxidase)",
+            "Coprocultura com antibiograma",
             "FIT (teste imunológico fecal)",
-            "Parasitológico"
+            "Parasitológico em 3 amostras"
           ],
           "correta": 2,
           "explicacao": "Guáiaco: mais difundido, com mais limitações. FIT: mais específico e mais sensível.",
@@ -244,9 +244,9 @@
         {
           "pergunta": "Qual a limitação da sigmoidoscopia flexível?",
           "opcoes": [
-            "Exige sedação profunda",
-            "Usa radiação",
-            "Não permite biópsia",
+            "Exige sedação profunda e internação",
+            "Usa radiação ionizante",
+            "Não permite biópsia das lesões",
             "Não estuda o cólon direito"
           ],
           "correta": 3,
@@ -257,9 +257,9 @@
           "pergunta": "O CEA serve para quê no câncer colorretal?",
           "opcoes": [
             "Prognóstico e seguimento",
-            "Diagnóstico inicial",
-            "Rastreio",
-            "Indicar colonoscopia"
+            "Diagnóstico inicial da lesão",
+            "Rastreio populacional",
+            "Indicar a colonoscopia"
           ],
           "correta": 0,
           "explicacao": "CEA não serve para rastreio nem diagnóstico inicial; serve para prognóstico e seguimento.",
@@ -328,10 +328,10 @@
         {
           "pergunta": "Como se faz o diagnóstico do câncer colorretal?",
           "opcoes": [
-            "CEA elevado",
-            "Colonoscopia completa com biópsia, além de anamnese e toque retal",
-            "TC de abdome",
-            "Sangue oculto positivo"
+            "CEA elevado com TC de abdome",
+            "Colonoscopia completa com biópsia",
+            "TC de abdome e pelve com contraste",
+            "Sangue oculto positivo nas fezes"
           ],
           "correta": 1,
           "explicacao": "Anamnese, exame físico com toque retal e colonoscopia completa com biópsia.",
@@ -364,10 +364,10 @@
         {
           "pergunta": "Por que a radioterapia neoadjuvante não se usa no sigmoide (SES-PE 2022 Q32)?",
           "opcoes": [
-            "O sigmoide é móvel e cercado de delgado, que tolera mal a radiação",
-            "O sigmoide é radiorresistente",
-            "Porque o sigmoide não dá metástase",
-            "Porque é retroperitoneal"
+            "É móvel e cercado de delgado, que tolera mal a radiação",
+            "O adenocarcinoma de sigmoide é radiorresistente, ao contrário do reto",
+            "O sigmoide não dá metástase linfonodal regional",
+            "O sigmoide é retroperitoneal e fica fora do campo"
           ],
           "correta": 0,
           "explicacao": "Radioterapia neoadjuvante é do reto, fixo na pelve.",
@@ -465,10 +465,10 @@
         {
           "pergunta": "Por que o tumor MSI-H tem tanto infiltrado linfocitário?",
           "opcoes": [
-            "Por infecção associada",
+            "Por infecção bacteriana associada ao tumor",
             "O acúmulo de mutações gera neoantígenos",
-            "Por necrose tumoral",
-            "Por ser hereditário sempre"
+            "Por necrose tumoral extensa",
+            "Por ser sempre hereditário (Lynch)"
           ],
           "correta": 1,
           "explicacao": "Sem reparo de pareamento, erros se acumulam nos microssatélites, gerando neoantígenos e intensa infiltração linfocitária.",
@@ -489,9 +489,9 @@
         {
           "pergunta": "No estágio II MSI-H, qual a conduta preferencial após a cirurgia pelo PCDT 2026?",
           "opcoes": [
-            "5-FU isolado",
-            "Radioterapia",
-            "FOLFIRI",
+            "5-FU isolado por 6 meses",
+            "Radioterapia adjuvante",
+            "FOLFIRI por 6 meses",
             "Observação clínica"
           ],
           "correta": 3,
@@ -502,8 +502,8 @@
           "pergunta": "Na SES-PE 2023.2 Q24, qual característica era a exceção do retrato MSI?",
           "opcoes": [
             "Associação com tumores biliares",
-            "Infiltrado linfocitário",
-            "Cólon direito",
+            "Infiltrado linfocitário intenso",
+            "Predomínio no cólon direito",
             "Alta resposta à imunoterapia"
           ],
           "correta": 0,
@@ -513,10 +513,10 @@
         {
           "pergunta": "Todo tumor dMMR exige o quê?",
           "opcoes": [
-            "Colectomia total",
+            "Colectomia total profilática imediata",
             "Investigação de síndrome de Lynch",
-            "Radioterapia",
-            "PET-CT"
+            "Radioterapia adjuvante",
+            "PET-CT para estadiamento"
           ],
           "correta": 1,
           "explicacao": "Todo tumor dMMR exige investigação de Lynch; a resposta muda o rastreio da família.",
@@ -616,9 +616,9 @@
           "pergunta": "Quais genes estão alterados na síndrome de Lynch?",
           "opcoes": [
             "MLH1, MSH2, MSH6, PMS2 e EPCAM",
-            "APC e MUTYH",
-            "BRCA1 e BRCA2",
-            "STK11"
+            "APC, MUTYH, SMAD4 e BMPR1A",
+            "BRCA1, BRCA2, PALB2 e CHEK2",
+            "STK11, PTEN e TP53"
           ],
           "correta": 0,
           "explicacao": "Componente genético: MLH1, MSH2, MSH6, PMS2 e EPCAM.",
@@ -725,9 +725,9 @@
           "pergunta": "Como é o pólipo serrilhado?",
           "opcoes": [
             "Tecido adenomatoso + hiperplásico",
-            "Hamartoma puro",
-            "Inflamatório",
-            "Lipoma"
+            "Hamartoma puro com músculo liso arborizado",
+            "Inflamatório, pós-colite",
+            "Lipoma submucoso"
           ],
           "correta": 0,
           "explicacao": "Serrilhados: tecido adenomatoso + hiperplásico.",
@@ -736,10 +736,10 @@
         {
           "pergunta": "Quais pólipos são não neoplásicos?",
           "opcoes": [
-            "Tubular e viloso",
+            "Tubular, viloso e tubuloviloso",
             "Hiperplásicos, inflamatórios e hamartomas",
-            "Serrilhados",
-            "Adenocarcinoma in situ"
+            "Serrilhados sésseis e serrilhados tradicionais",
+            "Adenomas e adenocarcinoma in situ"
           ],
           "correta": 1,
           "explicacao": "Não neoplásicos: hiperplásicos, inflamatórios e hamartomas.",
@@ -974,10 +974,10 @@
         {
           "pergunta": "Quem recebe quimioterapia adjuvante no câncer de cólon?",
           "opcoes": [
-            "Estágio I",
+            "Estágio I (T1/T2) e estágio II (T3)",
             "Estágio II (T3/T4) e estágio III",
-            "Só estágio IV",
-            "Todos"
+            "Só estágio IV ressecado",
+            "Todos os estágios, de I a IV"
           ],
           "correta": 1,
           "explicacao": "QT adjuvante: estágio II (T3/T4) e estágio III; esquemas FOLFOX e CAPOX.",
@@ -1140,10 +1140,10 @@
           "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig12.jpg",
           "pergunta": "Tumor junto ao ângulo esplênico. Qual cirurgia está representada?",
           "opcoes": [
-            "Colectomia esquerda para lesão na flexura esplênica (ampliada)",
-            "Colectomia direita ampliada",
-            "Transversectomia",
-            "Sigmoidectomia"
+            "Colectomia esquerda ampliada (flexura esplênica)",
+            "Colectomia direita ampliada até o transverso",
+            "Transversectomia com ligadura da cólica média",
+            "Sigmoidectomia com ligadura da mesentérica inferior"
           ],
           "correta": 0,
           "explicacao": "Pode livrar a mesentérica inferior e ligar a cólica esquerda e o primeiro ramo sigmoide.",
@@ -1154,9 +1154,9 @@
           "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig13.jpg",
           "pergunta": "Tumor no meio do transverso. Quais vasos a figura mostra ligados?",
           "opcoes": [
-            "Ileocólica e cólica direita",
+            "Ileocólica e cólica direita na origem, com o ramo direito da média",
             "Cólica média na origem e parte distal da cólica esquerda",
-            "Mesentérica inferior na origem",
+            "Mesentérica inferior na origem e primeiro ramo sigmoide",
             "Retal superior"
           ],
           "correta": 1,
@@ -1254,10 +1254,10 @@
         {
           "pergunta": "O que é o mesorreto?",
           "opcoes": [
-            "Gordura que envolve o reto, com a vascularização e linfonodos",
-            "A serosa do reto",
-            "O músculo esfíncter",
-            "O peritônio pélvico"
+            "Gordura que envolve o reto, com vasos e linfonodos",
+            "A serosa que reveste todo o reto e o sigmoide distal",
+            "O músculo esfíncter interno do ânus",
+            "O peritônio pélvico que forma o fundo de saco"
           ],
           "correta": 0,
           "explicacao": "Gordura que envolve o reto, com toda a vascularização e alguns linfonodos.",
@@ -1266,10 +1266,10 @@
         {
           "pergunta": "O que é downstaging?",
           "opcoes": [
-            "Progressão do tumor",
-            "Regressão ou redução do tumor após neoadjuvância",
-            "Recidiva local",
-            "Metástase hepática"
+            "Progressão do tumor durante a neoadjuvância",
+            "Regressão do tumor após neoadjuvância",
+            "Recidiva local após a cirurgia",
+            "Metástase hepática que surge no seguimento"
           ],
           "correta": 1,
           "explicacao": "Regressão do tumor, permitindo cirurgia menos agressiva.",
@@ -1278,10 +1278,10 @@
         {
           "pergunta": "Por que se tenta deixar margem distal menor no reto?",
           "opcoes": [
-            "Para reduzir o tempo cirúrgico",
-            "Para evitar fístula",
-            "Para preservar ao máximo a função do esfíncter anal",
-            "Para não precisar de linfadenectomia"
+            "Para reduzir o tempo cirúrgico e a perda de sangue",
+            "Para evitar fístula da anastomose",
+            "Para preservar ao máximo o esfíncter anal",
+            "Para não precisar de linfadenectomia do mesorreto"
           ],
           "correta": 2,
           "explicacao": "Margem distal menor preserva ao máximo a função esfincteriana.",
@@ -1358,9 +1358,9 @@
         {
           "pergunta": "O que é a terapia neoadjuvante total (TNT)?",
           "opcoes": [
-            "Cirurgia seguida de QT",
-            "Imunoterapia isolada",
-            "Só radioterapia",
+            "Cirurgia seguida de quimio e rádio",
+            "Imunoterapia isolada antes da cirurgia",
+            "Só radioterapia de curso curto",
             "Quimio e rádio antes da cirurgia"
           ],
           "correta": 3,
@@ -1371,9 +1371,9 @@
           "pergunta": "Quem recebe QT + RT adjuvante no reto?",
           "opcoes": [
             "Quem tinha indicação de neoadjuvância e não fez",
-            "Todos",
-            "Só T1",
-            "Só quem fez neoadjuvância"
+            "Todos os operados, independentemente do estádio",
+            "Só os tumores T1 ressecados por excisão local",
+            "Só quem já fez QT + RT neoadjuvante"
           ],
           "correta": 0,
           "explicacao": "QT adjuvante: quem já fez QT + RT neoadjuvante. QT + RT: quem tinha indicação de neoadjuvância e não fez.",
@@ -1493,9 +1493,9 @@
           "pergunta": "Na SES-PE 2025 Q35, qual era a resposta sobre a sequência do tratamento?",
           "opcoes": [
             "Decisão de equipe multidisciplinar",
-            "Sempre o fígado primeiro",
-            "Sempre o primário primeiro",
-            "Cirurgia combinada sempre"
+            "Sempre o fígado primeiro (abordagem reversa)",
+            "Sempre o primário primeiro, depois o fígado",
+            "Cirurgia combinada sempre, no mesmo tempo"
           ],
           "correta": 0,
           "explicacao": "Alternativas com \"sempre\" ou \"independente\" estavam erradas; não existe sequência única.",
@@ -1504,10 +1504,10 @@
         {
           "pergunta": "Pelo PCDT 2026, qual o papel do PET-CT na metástase hepática?",
           "opcoes": [
-            "Rastreio de todos",
-            "Descartar doença extra-hepática na metástase potencialmente ressecável",
-            "Substituir a TC",
-            "Seguimento anual"
+            "Rastreio de metástase em todos os pacientes operados",
+            "Descartar doença extra-hepática se a metástase for ressecável",
+            "Substituir a TC de tórax e abdome no estadiamento inicial de todos",
+            "Seguimento anual após a ressecção hepática"
           ],
           "correta": 1,
           "explicacao": "O PET-CT fica restrito a descartar doença extra-hepática na metástase potencialmente ressecável.",
@@ -1516,10 +1516,10 @@
         {
           "pergunta": "Idade de 72 anos, hipertensão e diabetes contraindicam a proposta curativa?",
           "opcoes": [
-            "Sim, a idade sozinha contraindica",
-            "Sim, o diabetes contraindica",
+            "Sim, a idade acima de 70 anos sozinha contraindica",
+            "Sim, o diabetes contraindica a hepatectomia",
             "Não: entram no risco cirúrgico sem excluir a cura",
-            "Só se houver metástase pulmonar"
+            "Só se houver metástase pulmonar associada"
           ],
           "correta": 2,
           "explicacao": "A idade sozinha não contraindica (2022 Q32 e 2025 Q35).",
@@ -1620,10 +1620,10 @@
         {
           "pergunta": "Para que servem os critérios de Fong?",
           "opcoes": [
-            "Estimar o risco de recorrência após ressecção da metástase hepática",
-            "Contraindicar a cirurgia",
-            "Estadiar o primário",
-            "Indicar transplante"
+            "Estimar o risco de recorrência após a ressecção hepática",
+            "Contraindicar a cirurgia hepática quando a pontuação é alta",
+            "Estadiar o tumor primário antes da colectomia",
+            "Indicar transplante hepático na doença irressecável"
           ],
           "correta": 0,
           "explicacao": "Quanto maior a pontuação, maior o risco de recorrência; o escore gradua risco, não contraindica.",
@@ -1632,10 +1632,10 @@
         {
           "pergunta": "Quando não indicar ressecção de metástase pulmonar?",
           "opcoes": [
-            "Boa reserva pulmonar",
+            "Boa reserva pulmonar e lesão periférica",
             "Baixa reserva pulmonar ou metástase intra-abdominal",
-            "Primário controlado",
-            "Lesão única"
+            "Primário controlado e ressecção completa possível",
+            "Lesão única em paciente jovem"
           ],
           "correta": 1,
           "explicacao": "Não indicar: baixa reserva pulmonar, metástase intra-abdominal; pode ressecar com boa reserva, primário controlado e ressecção completa possível.",
@@ -1644,10 +1644,10 @@
         {
           "pergunta": "Quando a QT é neoadjuvante na metástase hepática?",
           "opcoes": [
-            "Sempre",
-            "Lesão única de 2 cm",
+            "Sempre, antes de qualquer ressecção hepática",
+            "Lesão única de 2 cm, facilmente ressecável",
             "Alto risco, lesões borderline ou irressecáveis",
-            "Nunca"
+            "Nunca: a QT é só adjuvante"
           ],
           "correta": 2,
           "explicacao": "QT neoadjuvante: alto risco, borderline ou irressecável, vendo se a regressão permite ressecar.",
@@ -1700,9 +1700,9 @@
         {
           "pergunta": "Quais segmentos formam a hepatectomia esquerda?",
           "opcoes": [
-            "V a VIII",
-            "II e III",
-            "IV e V",
+            "V, VI, VII e VIII",
+            "I, II e III",
+            "IV, V e VIII",
             "II, III e IV"
           ],
           "correta": 3,
@@ -1712,10 +1712,10 @@
         {
           "pergunta": "Na hepatectomia direita estendida, o que se acrescenta?",
           "opcoes": [
-            "A parte proximal do lobo esquerdo (IV)",
-            "Segmento I",
-            "Segmentos II e III",
-            "Nada"
+            "O segmento IV",
+            "O segmento I (caudado)",
+            "Os segmentos II e III",
+            "Nenhum segmento a mais"
           ],
           "correta": 0,
           "explicacao": "Hepatectomia direita + IV estendida.",
@@ -1726,8 +1726,8 @@
           "opcoes": [
             "III, IVb, V e VI",
             "II, IV, VIII e VII",
-            "I e IX",
-            "V e VI"
+            "III, IVb e VI",
+            "I, V, VI e VII"
           ],
           "correta": 1,
           "explicacao": "Hilo: III, IVb, V e VI. Veias hepáticas e cava: II, IV, VIII e VII.",
@@ -1753,9 +1753,9 @@
           "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig06.jpg",
           "pergunta": "Pela figura, quais segmentos se relacionam com o hilo hepático?",
           "opcoes": [
-            "VII e VIII",
-            "Só o I",
-            "II e IVa",
+            "II, IVa, VII e VIII",
+            "Só o I (caudado)",
+            "II, IVa e VIII",
             "III, IVb, V e VI"
           ],
           "correta": 3,
@@ -1843,10 +1843,10 @@
         {
           "pergunta": "Qual o tratamento padrão do câncer do canal anal localizado?",
           "opcoes": [
-            "Quimiorradioterapia: 5-FU + mitomicina + radioterapia",
-            "Amputação abdominoperineal",
-            "Excisão local ampla",
-            "FOLFOX"
+            "Quimiorradioterapia (5-FU + mitomicina + RT)",
+            "Amputação abdominoperineal com colostomia definitiva",
+            "Excisão local ampla com margem de 1 cm",
+            "Quimioterapia com FOLFOX e cirurgia"
           ],
           "correta": 0,
           "explicacao": "Esquema de Nigro; a SES-PE cobra o canal anal como a exceção da coloproctologia.",
@@ -1855,10 +1855,10 @@
         {
           "pergunta": "O que é a doença de Bowen?",
           "opcoes": [
-            "Adenocarcinoma do reto",
-            "Carcinoma espinocelular in situ restrito à margem anal",
-            "Melanoma anal",
-            "Condiloma gigante"
+            "Adenocarcinoma in situ do reto distal",
+            "CEC in situ restrito à margem anal",
+            "Melanoma anal de crescimento superficial",
+            "Condiloma gigante (Buschke-Löwenstein)"
           ],
           "correta": 1,
           "explicacao": "CEC in situ da margem anal; prurido ou queimação; relacionada a NIA II e III.",
@@ -1879,10 +1879,10 @@
         {
           "pergunta": "Na doença metastática do canal anal, qual o tratamento?",
           "opcoes": [
-            "Amputação",
-            "Observação",
-            "Nigro e cirurgia",
-            "Terapia sistêmica, com RT paliativa em casos selecionados"
+            "Amputação abdominoperineal de resgate",
+            "Observação clínica até surgir sintoma",
+            "Esquema de Nigro seguido de ressecção das metástases",
+            "Terapia sistêmica, com RT paliativa se selecionado"
           ],
           "correta": 3,
           "explicacao": "Na metástase: terapia sistêmica; radioterapia paliativa em casos selecionados.",
@@ -1891,10 +1891,10 @@
         {
           "pergunta": "Por que não operar todos após a quimiorradioterapia (SES-PE 2024.2 Q35)?",
           "opcoes": [
-            "A resposta é lenta e operar sacrificaria o esfíncter de pacientes já curados",
-            "Porque a cirurgia é proibida",
-            "Porque não há recidiva",
-            "Porque a RT cura 100%"
+            "Resposta lenta: operar mutilaria pacientes já curados",
+            "Porque a cirurgia é contraindicada após radioterapia",
+            "Porque o câncer anal não recidiva após o Nigro",
+            "Porque a radioterapia cura 100% dos casos"
           ],
           "correta": 0,
           "explicacao": "Reavaliação seriada; resgate cirúrgico só com doença residual comprovada.",
@@ -1987,10 +1987,10 @@
         {
           "pergunta": "Quais os três eixos do diagnóstico dos TNEs?",
           "opcoes": [
-            "5-HIAA urinário de 24 h, octreoscan e imuno-histoquímica",
-            "CEA, CA 19-9 e TC",
-            "Colonoscopia, PET e biópsia",
-            "AFP, US e RNM"
+            "5-HIAA urinário, octreoscan e imuno-histoquímica",
+            "CEA sérico, CA 19-9 e TC de abdome com contraste",
+            "Colonoscopia, PET-FDG e biópsia excisional",
+            "AFP, USG de abdome e RNM de fígado"
           ],
           "correta": 0,
           "explicacao": "5-HIAA urinário, octreoscan e imuno-histoquímica (cromogranina A, serotonina).",
@@ -2076,10 +2076,10 @@
         {
           "pergunta": "Por que a síndrome carcinoide indica metástase hepática?",
           "opcoes": [
-            "O fígado produz serotonina",
-            "Enquanto o tumor está no intestino, o fígado inativa as aminas; com metástase, elas caem na circulação sistêmica",
-            "Por obstrução biliar",
-            "Por hipoglicemia"
+            "O fígado passa a produzir serotonina quando invadido pelo tumor",
+            "As aminas das metástases escapam da inativação hepática",
+            "A metástase obstrui a via biliar e lança bile na circulação",
+            "A metástase hepática causa hipoglicemia que libera aminas"
           ],
           "correta": 1,
           "explicacao": "A síndrome é sinal de que o tumor escapou do fígado.",
@@ -2088,10 +2088,10 @@
         {
           "pergunta": "Qual o tratamento sintomático da síndrome carcinoide (SES-PE 2023.2 Q38)?",
           "opcoes": [
-            "Corticoide",
-            "Anti-histamínico",
+            "Corticoide em dose alta",
+            "Anti-histamínico H1 e H2",
             "Análogo da somatostatina",
-            "Ondansetrona"
+            "Ondansetrona (antagonista 5-HT3)"
           ],
           "correta": 2,
           "explicacao": "Nome fixo: análogo da somatostatina.",
@@ -2100,10 +2100,10 @@
         {
           "pergunta": "O que o TNE de íleo terminal costuma causar mesmo quando pequeno?",
           "opcoes": [
-            "Perfuração",
-            "Icterícia",
-            "Hemorragia maciça",
-            "Metástase linfonodal e fibrose mesentérica intensa"
+            "Perfuração precoce em peritônio livre",
+            "Icterícia obstrutiva por compressão biliar",
+            "Hemorragia digestiva maciça e anemia aguda",
+            "Metástase linfonodal e fibrose mesentérica"
           ],
           "correta": 3,
           "explicacao": "Mesmo pequeno, dá metástase linfonodal e fibrose mesentérica.",
@@ -2191,9 +2191,9 @@
         {
           "pergunta": "Qual o tumor mais comum do apêndice?",
           "opcoes": [
-            "Adenocarcinoma",
+            "Adenocarcinoma mucinoso",
             "Carcinoide / TNE",
-            "Linfoma",
+            "Linfoma não Hodgkin",
             "Mucocele"
           ],
           "correta": 1,
@@ -2215,9 +2215,9 @@
         {
           "pergunta": "No adenocarcinoma do íleo terminal, qual cirurgia pode ser necessária?",
           "opcoes": [
-            "Colectomia esquerda",
-            "Gastrectomia",
-            "Apendicectomia",
+            "Colectomia esquerda ampliada",
+            "Gastrectomia subtotal",
+            "Apendicectomia isolada",
             "Ileocolectomia direita"
           ],
           "correta": 3,
@@ -2329,10 +2329,10 @@
         {
           "pergunta": "Na SES-PE 2024 Q39, por que não era hemangioma?",
           "opcoes": [
-            "Hemangioma é maligno",
-            "Hemangioma raramente sangra espontaneamente",
-            "Hemangioma não existe em mulher",
-            "Hemangioma tem wash-out"
+            "Hemangioma é um tumor maligno",
+            "Hemangioma quase nunca sangra sozinho",
+            "Hemangioma não ocorre em mulher jovem",
+            "Hemangioma tem wash-out na fase tardia"
           ],
           "correta": 1,
           "explicacao": "O que rompe com hormônio é o adenoma.",
@@ -2341,10 +2341,10 @@
         {
           "pergunta": "Qual a conduta habitual na HNF?",
           "opcoes": [
-            "Ressecção sempre",
-            "Transplante",
-            "Conservadora; ressecção/embolização se sintomas",
-            "Quimioembolização"
+            "Ressecção sempre, pelo risco de malignização",
+            "Transplante hepático",
+            "Conservadora; intervir só se sintomática",
+            "Quimioembolização transarterial"
           ],
           "correta": 2,
           "explicacao": "Normalmente conservadora.",
@@ -2371,8 +2371,8 @@
           "pergunta": "Nesta TC de hemangioma, o que se vê na fase arterial?",
           "opcoes": [
             "Realce periférico, que depois avança para o centro",
-            "Realce homogêneo e intenso de toda a lesão",
-            "Lavagem (wash-out)",
+            "Realce homogêneo e intenso de toda a lesão, sem cicatriz",
+            "Lavagem (wash-out) precoce",
             "Calcificação central"
           ],
           "correta": 0,
@@ -2386,8 +2386,8 @@
           "opcoes": [
             "Adenoma hepático",
             "Hiperplasia nodular focal",
-            "Hemangioma",
-            "Metástase"
+            "Hemangioma cavernoso",
+            "Metástase hipervascular"
           ],
           "correta": 1,
           "explicacao": "HNF: impregna rápido na fase arterial, fica isodensa na venosa e, quando o contraste sai, sobra a cicatriz central.",
@@ -2398,10 +2398,10 @@
           "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig02.jpg",
           "pergunta": "Na TC desta hiperplasia nodular focal, o que é a área central que não realça no começo?",
           "opcoes": [
-            "Necrose",
-            "Calcificação",
+            "Necrose tumoral",
+            "Calcificação grosseira",
             "Cicatriz central",
-            "Hematoma"
+            "Hematoma intralesional"
           ],
           "correta": 2,
           "explicacao": "Hiperplasia de hepatócitos em torno de artéria aberrante: a cicatriz central.",
@@ -2511,10 +2511,10 @@
         {
           "pergunta": "A invasão da veia porta exclui o transplante mesmo com tumor pequeno?",
           "opcoes": [
-            "Não",
-            "Sim: é disseminação vascular, e o risco de recidiva no enxerto é proibitivo",
-            "Só se AFP alta",
-            "Só no Child C"
+            "Não, se o tumor estiver dentro dos critérios de Milão e com AFP baixa",
+            "Sim: é disseminação vascular, com alto risco de recidiva no enxerto",
+            "Só se a alfafetoproteína estiver elevada",
+            "Só nos pacientes Child-Pugh C, pela função hepática"
           ],
           "correta": 1,
           "explicacao": "Trombose neoplásica da porta ou invasão vascular afasta o transplante.",
@@ -2588,10 +2588,10 @@
           "imagem": "temas/cirurgia_geral/imagens/neoplasia_gi_parte2/fig05.jpg",
           "pergunta": "Paciente com hepatocarcinoma e dor lombar. O que a seta aponta na TC sagital da coluna?",
           "opcoes": [
-            "Hérnia de disco",
-            "Espondilodiscite",
+            "Hérnia de disco com compressão radicular",
+            "Espondilodiscite com abscesso paravertebral",
             "Fratura osteoporótica sem tumor",
-            "Lesão óssea lítica no corpo vertebral (disseminação)"
+            "Lesão lítica no corpo vertebral (metástase)"
           ],
           "correta": 3,
           "explicacao": "Disseminação do HCC: pulmão, linfonodo, ossos (líticas) e adrenal.",

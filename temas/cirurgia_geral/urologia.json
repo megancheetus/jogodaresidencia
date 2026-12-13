@@ -88,10 +88,10 @@
         {
           "pergunta": "Qual o padrão-ouro para diagnosticar cálculo urinário?",
           "opcoes": [
-            "USG de abdome",
-            "Urografia excretora",
+            "USG de rins e vias urinárias",
+            "Urografia excretora (IVU)",
             "TC de abdome sem contraste",
-            "Radiografia simples"
+            "Radiografia simples de abdome"
           ],
           "correta": 2,
           "explicacao": "A USG costuma ser o 1º exame e é excelente para gestantes e crianças.",
@@ -127,10 +127,10 @@
           "imagem": "temas/cirurgia_geral/imagens/urologia/fig01.jpg",
           "pergunta": "TC de pelve e abdome em paciente com dor lombar súbita (as setas indicam os achados). Qual o diagnóstico?",
           "opcoes": [
-            "Tumor renal",
-            "Apendicite aguda",
-            "Cálculo ureteral à direita com hidronefrose",
-            "Pielonefrite enfisematosa"
+            "Tumor renal direito com necrose central",
+            "Apendicite aguda retrocecal com apendicolito",
+            "Cálculo ureteral direito com hidronefrose",
+            "Pielonefrite enfisematosa à direita"
           ],
           "correta": 2,
           "explicacao": "Imagem calcificada no ureter direito e hidronefrose à direita. A TC sem contraste é o padrão-ouro.",
@@ -202,9 +202,9 @@
           "pergunta": "Em que situações a LECO é contraindicada, segundo o material?",
           "opcoes": [
             "Obesos ou cálculo com densidade > 1000 UH",
-            "Cálculo < 2 cm",
-            "Cálculo no rim",
-            "Paciente jovem"
+            "Cálculo < 2 cm no rim ou no ureter proximal",
+            "Cálculo renal com densidade < 500 UH",
+            "Pacientes jovens ou cálculo único < 1 cm"
           ],
           "correta": 0,
           "explicacao": "Proximal < 2 cm: LECO; > 2 cm: nefrolitotomia percutânea.",
@@ -213,9 +213,9 @@
         {
           "pergunta": "Quando se deve intervir cirurgicamente na urolitíase?",
           "opcoes": [
-            "Sempre que houver dor",
-            "Hematúria microscópica",
-            "Cálculo de 4 mm",
+            "Sempre que houver dor, mesmo controlada",
+            "Hematúria microscópica persistente no EAS de controle",
+            "Cálculo de 4 mm no ureter distal",
             "Infecção com obstrução grave (IRA pós-renal)"
           ],
           "correta": 3,
@@ -356,10 +356,10 @@
         {
           "pergunta": "Qual a dica de prova para diferenciar HPB de câncer?",
           "opcoes": [
-            "Câncer dá sintomas obstrutivos precoces",
-            "PSA alto é sempre câncer",
-            "HPB é sempre na zona periférica",
-            "Sintomas precoces + próstata periuretral: HPB; lesão periférica pouco sintomática: câncer"
+            "HPB nasce na zona periférica e o câncer na zona de transição",
+            "PSA alto indica câncer; PSA normal indica HPB",
+            "Sintomas precoces e zona periférica: HPB; periuretral e silenciosa: câncer",
+            "Sintomas precoces e zona periuretral: HPB; periférica e silenciosa: câncer"
           ],
           "correta": 3,
           "explicacao": "Na HPB também há aumento do PSA.",
@@ -457,10 +457,10 @@
         {
           "pergunta": "O que inclui o diagnóstico da HPB?",
           "opcoes": [
-            "Só USG",
-            "Biópsia de rotina",
-            "História, exame físico com toque retal, sumário de urina e PSA",
-            "Cistoscopia de rotina"
+            "USG de próstata isolada, sem toque retal",
+            "Biópsia prostática de rotina guiada por USG transretal",
+            "História, toque retal, sumário de urina e PSA",
+            "Cistoscopia e urodinâmica de rotina"
           ],
           "correta": 2,
           "explicacao": "O PSA serve para excluir neoplasia.",
@@ -561,8 +561,8 @@
           "pergunta": "Qual a classe da tansulosina?",
           "opcoes": [
             "Inibidor da 5-alfa-redutase",
-            "Análogo do GnRH",
-            "Antimuscarínico",
+            "Análogo do GnRH (agonista)",
+            "Antimuscarínico (anticolinérgico)",
             "Bloqueador alfa-1-adrenérgico"
           ],
           "correta": 3,
@@ -572,10 +572,10 @@
         {
           "pergunta": "O que indica tratamento cirúrgico na HPB, de modo geral?",
           "opcoes": [
-            "Qualquer PSA alterado",
-            "Falha terapêutica, grande carga sintomática ou complicações",
-            "Idade acima de 50 anos",
-            "Próstata de 30 g assintomática"
+            "Qualquer PSA alterado, mesmo sem sintomas",
+            "Falha terapêutica, muitos sintomas ou complicações",
+            "Idade acima de 50 anos com próstata aumentada ao toque",
+            "Próstata de 30 g assintomática ao toque retal"
           ],
           "correta": 1,
           "explicacao": "O manejo depende da intensidade dos sintomas, do volume prostático e das complicações.",
@@ -652,9 +652,9 @@
         {
           "pergunta": "Qual a diferença entre vigilância ativa e espera vigilante?",
           "opcoes": [
-            "Na espera vigilante, o paciente não vai se beneficiar do tratamento definitivo (idoso, comorbidades, baixa expectativa de vida)",
-            "São sinônimos",
-            "A vigilância ativa é só para metastáticos",
+            "Espera vigilante: quem não se beneficiará do tratamento definitivo",
+            "São sinônimos: ambas acompanham o PSA e adiam o tratamento definitivo",
+            "A vigilância ativa é reservada aos casos metastáticos",
             "A espera vigilante inclui biópsias seriadas obrigatórias"
           ],
           "correta": 0,
@@ -688,10 +688,10 @@
         {
           "pergunta": "Qual destas é complicação da biópsia de próstata citada no material?",
           "opcoes": [
-            "Incontinência definitiva",
+            "Incontinência urinária definitiva",
             "Sangramento, retenção urinária e infecção",
-            "Fístula retovesical",
-            "Disfunção erétil permanente"
+            "Fístula retovesical em grande parte dos casos",
+            "Disfunção erétil permanente e infertilidade"
           ],
           "correta": 1,
           "explicacao": "Complicações: sangramento, retenção urinária e infecção.",
@@ -700,10 +700,10 @@
         {
           "pergunta": "Como se estadia o câncer de próstata?",
           "opcoes": [
-            "Só pelo PSA",
-            "Só pela biópsia",
-            "TNM: toque retal (T), RM de pelve/TC (N) e cintilografia óssea (M)",
-            "PET de rotina"
+            "Só pelo PSA e pelo escore de Gleason",
+            "TNM: biópsia (T), TC de abdome (N) e PET de rotina (M)",
+            "TNM: toque retal (T), RM/TC de pelve (N) e cintilografia (M)",
+            "TNM: PSA (T), USG de abdome total (N) e radiografia de tórax (M)"
           ],
           "correta": 2,
           "explicacao": "Estadiamento pelo TNM.",
@@ -779,10 +779,10 @@
         {
           "pergunta": "Como se compõe o escore de Gleason?",
           "opcoes": [
-            "Soma dos dois graus de diferenciação mais prevalentes",
-            "Pelo pior grau multiplicado por 2",
-            "Média de todos os graus",
-            "Pelo grau mais raro"
+            "Soma dos dois graus mais prevalentes",
+            "Pior grau encontrado, multiplicado por 2",
+            "Média de todos os graus da amostra",
+            "Soma do grau mais prevalente e do mais raro"
           ],
           "correta": 0,
           "explicacao": "Predominante 3 e secundário 4: 3 + 4 = Gleason 7.",
@@ -883,10 +883,10 @@
         {
           "pergunta": "Qual a apresentação típica do câncer de bexiga?",
           "opcoes": [
-            "Dor lombar em cólica",
-            "Febre e disúria",
-            "Retenção urinária aguda",
-            "Hematúria macroscópica indolor (80-90%)"
+            "Dor lombar em cólica com hematúria",
+            "Febre e disúria de repetição",
+            "Retenção urinária aguda dolorosa",
+            "Hematúria macroscópica indolor"
           ],
           "correta": 3,
           "explicacao": "Tipo histológico: carcinoma urotelial.",
@@ -908,9 +908,9 @@
           "pergunta": "Qual o ponto mais importante na cistoscopia com biópsia?",
           "opcoes": [
             "Se há invasão da camada muscular (T2)",
-            "O tamanho do tumor",
-            "O número de lesões",
-            "A cor da mucosa"
+            "O tamanho do tumor (maior ou menor que 3 cm)",
+            "O número de lesões (única ou múltiplas)",
+            "A cor e o aspecto da mucosa ao redor"
           ],
           "correta": 0,
           "explicacao": "A invasão muscular muda o tratamento.",
@@ -919,10 +919,10 @@
         {
           "pergunta": "O que é a ureterossigmoidostomia?",
           "opcoes": [
-            "Bexiga nova feita de íleo",
-            "Estoma de íleo com bolsa",
+            "Bexiga nova feita com segmento de íleo",
+            "Estoma de íleo com bolsa coletora (Bricker)",
             "Colocação do ureter numa alça intestinal",
-            "Nefrostomia definitiva"
+            "Nefrostomia percutânea definitiva"
           ],
           "correta": 2,
           "explicacao": "É uma das derivações urinárias, junto com a neobexiga ortotópica e o Bricker.",
@@ -1002,10 +1002,10 @@
         {
           "pergunta": "Adolescente com dor testicular súbita, testículo horizontalizado e sem reflexo cremastérico. Qual a conduta?",
           "opcoes": [
-            "USG com Doppler e reavaliar em 12 h",
-            "Antibiótico e AINE",
-            "Orquidopexia só do lado afetado, eletiva",
-            "Cirurgia sem esperar exame, com orquidopexia bilateral"
+            "USG com Doppler antes de qualquer conduta e reavaliar em 12 h",
+            "Antibiótico, AINE e elevação escrotal",
+            "Orquidopexia eletiva só do lado afetado, após o Doppler",
+            "Cirurgia sem esperar exame e orquidopexia bilateral"
           ],
           "correta": 3,
           "explicacao": "Clínica típica: operar sem esperar exame. As 6 horas de ouro; fixa os dois lados.",
@@ -1014,10 +1014,10 @@
         {
           "pergunta": "Qual exame avalia o fluxo sanguíneo na suspeita de torção?",
           "opcoes": [
-            "TC de pelve",
+            "TC de pelve com contraste venoso",
             "USG Doppler da bolsa escrotal",
-            "Cintilografia",
-            "RM"
+            "Cintilografia testicular",
+            "RM de bolsa escrotal"
           ],
           "correta": 1,
           "explicacao": "Diagnóstico: exame físico + USG Doppler.",
@@ -1110,10 +1110,10 @@
         {
           "pergunta": "Qual o antibiótico de primeira linha citado no material para a prostatite?",
           "opcoes": [
-            "Fluoroquinolona (ciprofloxacino ou levofloxacino)",
-            "Amoxicilina",
-            "Nitrofurantoína",
-            "Fosfomicina"
+            "Fluoroquinolona (cipro ou levofloxacino)",
+            "Penicilina (amoxicilina ou ampicilina)",
+            "Nitrofurantoína (alta concentração urinária)",
+            "Cefalosporina de 1ª geração (cefalexina)"
           ],
           "correta": 0,
           "explicacao": "Excelente penetração prostática, boa biodisponibilidade oral e eficácia contra os uropatógenos. O material cita a indicação para a forma crônica, no tópico da aguda.",
@@ -1122,10 +1122,10 @@
         {
           "pergunta": "Como se faz o diagnóstico da prostatite aguda?",
           "opcoes": [
-            "Biópsia",
-            "PSA",
-            "TC obrigatória",
-            "Principalmente clínico, com EAS, urocultura e hemograma quando necessário"
+            "Biópsia prostática transretal na fase aguda",
+            "PSA elevado confirma o diagnóstico",
+            "Massagem prostática com cultura do secreto, obrigatória na fase aguda",
+            "Clínico, com EAS, urocultura e hemograma se necessário"
           ],
           "correta": 3,
           "explicacao": "Vigiar retenção urinária e sepse.",
@@ -1134,10 +1134,10 @@
         {
           "pergunta": "O que é priapismo?",
           "opcoes": [
-            "Ereção dolorosa durante a relação",
-            "Ereção persistente, involuntária e prolongada, sem relação com estímulo sexual",
-            "Curvatura peniana",
-            "Ejaculação precoce"
+            "Ereção dolorosa e curva durante a relação sexual",
+            "Ereção persistente e prolongada, sem estímulo sexual",
+            "Curvatura peniana adquirida por placa fibrosa",
+            "Ereção prolongada após estímulo, que cede com a ejaculação"
           ],
           "correta": 1,
           "explicacao": "O mais importante é diferenciar isquêmico de não isquêmico.",

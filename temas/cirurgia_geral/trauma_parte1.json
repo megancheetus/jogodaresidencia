@@ -76,10 +76,10 @@
         {
           "pergunta": "O que o ATLS recomenda na abordagem inicial, em relação aos escores de gravidade?",
           "opcoes": [
-            "Abordagem sistematizada pelo X-ABCDE, e não escores formais iniciais",
-            "Calcular o RTS antes da avaliação primária",
-            "Usar o ISS para decidir a transferência",
-            "Calcular o TRISS na sala de trauma"
+            "Abordagem sistematizada pelo X-ABCDE, sem escores formais",
+            "Calcular o RTS antes de iniciar a avaliação primária",
+            "Usar o ISS da cena para decidir a transferência",
+            "Calcular o TRISS na sala de trauma para definir a conduta"
           ],
           "correta": 0,
           "explicacao": "O ATLS recomenda a abordagem clínica sistematizada baseada no X-ABCDE.",
@@ -100,9 +100,9 @@
         {
           "pergunta": "Na triagem de um desastre, qual o foco do atendimento?",
           "opcoes": [
-            "O paciente mais grave",
-            "A ordem de chegada",
-            "Os pacientes pediátricos",
+            "O paciente mais grave, atendido primeiro",
+            "A ordem de chegada ao hospital de referência",
+            "Os pacientes pediátricos e as gestantes",
             "O maior número de sobreviventes"
           ],
           "correta": 3,
@@ -208,10 +208,10 @@
         {
           "pergunta": "Sobre a golden hour, qual afirmação está correta?",
           "opcoes": [
-            "É uma janela rígida de 60 minutos",
-            "É um alerta conceitual: atraso mata, e cada minuto importa",
-            "Vale só para o trauma penetrante",
-            "Começa na chegada ao hospital"
+            "É uma janela rígida de 60 minutos após o trauma",
+            "É um alerta conceitual de que o atraso mata",
+            "Vale só para o trauma penetrante com choque",
+            "Começa a contar na chegada ao hospital"
           ],
           "correta": 1,
           "explicacao": "Não é uma janela rígida: avaliação não é espera, diagnóstico não é atraso.",
@@ -234,8 +234,8 @@
           "opcoes": [
             "Escolha do hospital pela família",
             "Atendimento pré-hospitalar",
-            "Reabilitação",
-            "Prevenção"
+            "Reabilitação após a alta",
+            "Auditoria e melhoria continuada da qualidade"
           ],
           "correta": 0,
           "explicacao": "Sistema de trauma: prevenção, pré-hospitalar, hospital de referência, transferência intra-hospitalar, reabilitação, auditoria e melhoria continuada.",
@@ -342,9 +342,9 @@
         {
           "pergunta": "Politraumatizado com Glasgow 7 e hemotórax evidente. Qual a ordem (SES-PE 2025 Q38)?",
           "opcoes": [
-            "Drenar o tórax e depois intubar",
-            "Intubar e depois drenar, nos minutos seguintes",
-            "TC de crânio e depois intubar",
+            "Drenar o tórax primeiro e intubar em seguida",
+            "Intubar primeiro e drenar em seguida",
+            "TC de crânio primeiro e depois intubar",
             "Radiografia de tórax antes de qualquer conduta"
           ],
           "correta": 1,
@@ -354,10 +354,10 @@
         {
           "pergunta": "Ferimento à direita, murmúrio abolido e hipotensão. O que NÃO se faz de imediato (SES-PE 2024 Q36)?",
           "opcoes": [
-            "Pedir radiografia de tórax antes de drenar",
-            "Drenagem torácica",
-            "Acessos calibrosos",
-            "Oxigênio suplementar"
+            "Radiografia de tórax antes de drenar",
+            "Drenagem torácica do lado direito",
+            "Dois acessos venosos periféricos calibrosos",
+            "Oxigênio suplementar por máscara"
           ],
           "correta": 0,
           "explicacao": "O exame físico decide; a radiografia é adjunta e não atrasa conduta salvadora.",
@@ -366,8 +366,8 @@
         {
           "pergunta": "Qual a principal atualização da 11ª edição do ATLS na avaliação primária?",
           "opcoes": [
-            "Retirada do E",
-            "Inclusão do RTS",
+            "Retirada do E da sequência",
+            "Inclusão do RTS na avaliação",
             "Incorporação do X ao ABCDE",
             "C antes do A em todos os casos"
           ],
@@ -378,10 +378,10 @@
         {
           "pergunta": "O que o ATLS 11 acrescentou às indicações de via aérea definitiva?",
           "opcoes": [
-            "Glasgow de 12",
-            "Idade acima de 65 anos",
-            "Todo trauma de face",
-            "Oxigenação inadequada depois de excluído o pneumotórax"
+            "Glasgow de 12 após TCE moderado",
+            "Idade acima de 65 anos com trauma de alta energia",
+            "Todo trauma de face com sangramento",
+            "Oxigenação inadequada, excluído o pneumotórax"
           ],
           "correta": 3,
           "explicacao": "No TCE grave, hipóxia e hipotensão multiplicam a lesão cerebral.",
@@ -486,9 +486,9 @@
           "pergunta": "Quais riscos crescem com o torniquete além de 2 horas?",
           "opcoes": [
             "Amputação, alterações metabólicas, arritmias e IRA",
-            "Só dor local",
-            "Trombose venosa profunda isolada",
-            "Nenhum risco relevante"
+            "Apenas dor e parestesia transitórias no membro",
+            "Trombose venosa profunda isolada, sem outros riscos",
+            "Nenhum risco relevante até 6 horas de uso"
           ],
           "correta": 0,
           "explicacao": "< 2 h é seguro; após 6 h, síndrome de reperfusão.",
@@ -497,9 +497,9 @@
         {
           "pergunta": "Que região exige cuidado especial na hemorragia exsanguinante, segundo o material?",
           "opcoes": [
-            "Orelha",
-            "Mão",
-            "Pé",
+            "Orelha externa",
+            "Dorso da mão",
+            "Planta do pé",
             "Couro cabeludo"
           ],
           "correta": 3,
@@ -625,10 +625,10 @@
         {
           "pergunta": "O que caracteriza uma via aérea definitiva?",
           "opcoes": [
-            "Qualquer dispositivo que ventile",
-            "Máscara com reservatório",
+            "Qualquer dispositivo que permita ventilar o paciente",
+            "Máscara laríngea fixada e conectada a oxigênio a 15 L/min",
             "Cuff insuflado na via aérea, fixado e conectado a oxigênio",
-            "Cânula de Guedel"
+            "Cânula de Guedel com bolsa-válvula-máscara"
           ],
           "correta": 2,
           "explicacao": "Há 4 dispositivos considerados via aérea definitiva.",
@@ -727,9 +727,9 @@
         {
           "pergunta": "O que confirma a intubação traqueal na capnografia?",
           "opcoes": [
-            "CO2 que cai a cada respiração",
-            "Um único pico de CO2",
-            "Ausência de curva",
+            "CO2 que cai progressivamente a cada respiração",
+            "Um único pico de CO2 após a primeira ventilação",
+            "Ausência de curva com o tórax expandindo",
             "CO2 sustentado por mais de 7 respirações"
           ],
           "correta": 3,
@@ -751,10 +751,10 @@
         {
           "pergunta": "Quais manobras básicas abrem a via aérea no trauma?",
           "opcoes": [
-            "Hiperextensão cervical",
-            "Rotação lateral da cabeça",
+            "Hiperextensão cervical com coxim sob os ombros",
+            "Rotação lateral da cabeça para drenar secreções",
             "Propulsão da mandíbula e elevação do queixo",
-            "Flexão do pescoço"
+            "Flexão do pescoço com elevação da cabeceira"
           ],
           "correta": 2,
           "explicacao": "Propulsão da mandíbula, 'preensão em morsa' e elevação do queixo, com restrição do movimento da coluna.",
@@ -867,10 +867,10 @@
         {
           "pergunta": "Por que bloqueador neuromuscular e opioide não bastam para intubar (SES-PE 2025 Q23)?",
           "opcoes": [
-            "Porque causam hipertensão",
-            "Porque não são sedativos: o paciente seria intubado acordado e paralisado",
-            "Porque elevam a PIC",
-            "Porque não relaxam a musculatura"
+            "Porque causam hipertensão e taquicardia durante a laringoscopia",
+            "Porque não sedam: o paciente ficaria acordado e paralisado",
+            "Porque elevam a pressão intracraniana no TCE",
+            "Porque não promovem relaxamento muscular adequado"
           ],
           "correta": 1,
           "explicacao": "Separe as classes antes de pensar em hemodinâmica.",
@@ -1018,10 +1018,10 @@
         {
           "pergunta": "O que mudou na classificação do choque hemorrágico no ATLS 11?",
           "opcoes": [
-            "Passou a usar só a FC",
-            "Eliminou o déficit de base",
-            "Trocou as classes por números crus por uma tabela de gravidade que valoriza a clínica",
-            "Voltou a usar 2 L de cristaloide"
+            "Passou a classificar o choque só pela frequência cardíaca",
+            "Eliminou o déficit de base como parâmetro de gravidade",
+            "Trocou a tabela de números por uma que valoriza a clínica",
+            "Voltou a usar a resposta a 2 L de cristaloide"
           ],
           "correta": 2,
           "explicacao": "A clássica tabela de choque foi substituída por uma que valoriza mais a clínica do paciente.",
@@ -1030,10 +1030,10 @@
         {
           "pergunta": "Qual a definição de transfusão maciça citada no material?",
           "opcoes": [
-            "10 U de CH em 24 h, > 4 U em 1 hora ou 50% da volemia em até 3 horas",
-            "4 U de CH em 24 h",
-            "2 U de CH em 1 hora",
-            "Qualquer transfusão de plasma"
+            "10 U de CH em 24 h, > 4 U em 1 h ou 50% da volemia em 3 h",
+            "6 U de CH em 24 h, > 2 U em 1 h ou 30% da volemia em 6 h",
+            "4 U de CH em 24 h, > 2 U em 1 h ou 25% da volemia em 6 h",
+            "Qualquer transfusão de plasma e plaquetas na primeira hora de atendimento"
           ],
           "correta": 0,
           "explicacao": "Protocolo de transfusão maciça: sangue total ou 1:1:1 (CH:plaquetas:plasma).",
@@ -1042,9 +1042,9 @@
         {
           "pergunta": "Qual a reposição inicial de cristaloide no trauma pelo material?",
           "opcoes": [
-            "2 L de Ringer em bolus",
+            "2 L de Ringer lactato em bolus, aquecido a 39°C",
             "1 L de soro a temperatura ambiente",
-            "30 mL/kg em 3 horas",
+            "30 mL/kg de cristaloide em 3 horas",
             "Até 500 mL ou 10 mL/kg, aquecido a 39°C"
           ],
           "correta": 3,
@@ -1139,10 +1139,10 @@
         {
           "pergunta": "Diante da tríade letal, qual a conduta cirúrgica?",
           "opcoes": [
-            "Cirurgia definitiva completa de uma vez",
-            "Laparotomia abreviada: controlar sangramento e contaminação, fechar temporariamente e reaquecer na UTI",
-            "Aguardar a correção do pH no centro cirúrgico",
-            "Só tratamento conservador"
+            "Cirurgia definitiva completa no mesmo tempo cirúrgico",
+            "Laparotomia abreviada, fechamento temporário e reaquecimento na UTI",
+            "Corrigir o pH e a temperatura no centro cirúrgico antes de iniciar a operação",
+            "Tratamento conservador com transfusão e observação na UTI"
           ],
           "correta": 1,
           "explicacao": "Controle de danos: a cirurgia definitiva vem depois (SES-PE 2024.2 Q27).",
@@ -1151,10 +1151,10 @@
         {
           "pergunta": "Qual o mecanismo do ácido tranexâmico (SES-PE 2024.2 Q28)?",
           "opcoes": [
-            "Análogo da lisina que ocupa os sítios de ligação do plasminogênio à fibrina: antifibrinolítico",
-            "Ativa o plasminogênio",
-            "Repõe fatores de coagulação",
-            "Inibe a agregação plaquetária"
+            "Análogo da lisina que bloqueia a ligação do plasminogênio à fibrina",
+            "Ativador do plasminogênio tecidual que acelera a dissolução do coágulo",
+            "Concentrado que repõe os fatores de coagulação consumidos",
+            "Inibidor da agregação plaquetária pela via da ciclo-oxigenase"
           ],
           "correta": 0,
           "explicacao": "Protege o coágulo que já existe; o benefício é maior quando é dado cedo.",
@@ -1163,10 +1163,10 @@
         {
           "pergunta": "Qual a dose de ácido tranexâmico no trauma pelo ATLS 11, segundo o resumo?",
           "opcoes": [
-            "1 g em dose única após 6 h",
+            "1 g EV em dose única, só após 6 h do trauma",
             "2 g EV em bolus (ou 1 g + 1 g), idealmente < 3 h",
-            "500 mg a cada 8 h",
-            "4 g em infusão contínua"
+            "500 mg EV a cada 8 h, iniciado após 3 h",
+            "4 g EV em infusão contínua ao longo das primeiras 24 h"
           ],
           "correta": 1,
           "explicacao": "Na 10ª edição: 1 g nas primeiras 3 h e 1 g nas 8 h seguintes. Usar nas hemorragias moderadas e graves.",
@@ -1175,10 +1175,10 @@
         {
           "pergunta": "Pelo ATLS 11, quando o ácido tranexâmico ganhou indicação no TCE?",
           "opcoes": [
-            "Sempre, em qualquer TCE",
-            "Só no TCE leve",
-            "Trauma há menos de 3 h e Glasgow até 12, ou sangramento intracraniano ativo",
-            "Glasgow 15 com cefaleia"
+            "Em qualquer TCE, independentemente do Glasgow e do tempo desde o trauma",
+            "Só no TCE leve, com Glasgow 13 a 15, nas primeiras 8 h",
+            "Trauma há < 3 h e Glasgow ≤ 12, ou sangramento intracraniano ativo",
+            "Glasgow 15 com cefaleia, até 24 h após o trauma"
           ],
           "correta": 2,
           "explicacao": "Dose citada no Sprint para o TCE: 1 g EV em 10 minutos e 1 g EV em 8 horas.",
@@ -1187,10 +1187,10 @@
         {
           "pergunta": "O que o tromboelastograma (TEG/ROTEM) avalia?",
           "opcoes": [
-            "Só a contagem de plaquetas",
-            "O fibrinogênio isolado",
-            "O TP e o TTPa",
-            "Formação, força e estabilidade do coágulo em tempo real"
+            "Apenas a contagem e o volume das plaquetas, em tempo real",
+            "O fibrinogênio isolado, pelo método de Clauss",
+            "O TP e o TTPa, com resultado em minutos",
+            "Formação, força e estabilidade do coágulo"
           ],
           "correta": 3,
           "explicacao": "Útil na coagulopatia do politraumatizado.",
@@ -1285,7 +1285,7 @@
         {
           "pergunta": "Paciente sem reatividade pupilar bilateral. O que muda no Glasgow?",
           "opcoes": [
-            "Nada",
+            "Nada, as pupilas não entram na conta",
             "Perde 2 pontos",
             "Perde 1 ponto",
             "Perde 3 pontos"
@@ -1382,9 +1382,9 @@
           "pergunta": "Quando se faz a avaliação secundária?",
           "opcoes": [
             "Somente após a estabilização do xABCDE",
-            "Junto com o X",
-            "Antes da via aérea",
-            "Só no centro cirúrgico"
+            "Junto com o X, pela mesma equipe",
+            "Antes da via aérea, para não perder tempo",
+            "Só no centro cirúrgico, após a laparotomia"
           ],
           "correta": 0,
           "explicacao": "Inclui história AMPLE, exames dirigidos e adjuntos.",
@@ -1393,9 +1393,9 @@
         {
           "pergunta": "No AMPLE, o que significa o 'L'?",
           "opcoes": [
-            "Lesões",
-            "Local do trauma",
-            "Lucidez",
+            "Lesões prévias (passado cirúrgico)",
+            "Local do trauma (cena)",
+            "Lucidez (nível de consciência)",
             "Last meal (última refeição)"
           ],
           "correta": 3,
@@ -1407,8 +1407,8 @@
           "opcoes": [
             "Sangue no meato uretral",
             "Hematúria microscópica isolada",
-            "Fratura de pelve",
-            "Equimose perineal"
+            "Fratura de pelve instável",
+            "Equimose perineal em borboleta"
           ],
           "correta": 1,
           "explicacao": "Sangue na uretra, equimose perineal, sangue na bolsa escrotal e fratura de pelve: investigar antes (uretrografia retrógrada).",
@@ -1494,10 +1494,10 @@
         {
           "pergunta": "Paciente cumpre as cinco negativas do NEXUS após colisão de alta velocidade. Qual a conduta (SES-PE 2026.2 Q33)?",
           "opcoes": [
-            "TC de coluna pelo mecanismo",
-            "Manter colar por 24 h",
+            "TC de coluna cervical pelo mecanismo",
+            "Manter o colar por 24 h e reavaliar",
             "Liberar a coluna cervical sem imagem",
-            "Radiografia em 3 incidências"
+            "Radiografia de coluna em 3 incidências"
           ],
           "correta": 2,
           "explicacao": "Cumpridas as cinco, a imagem não acrescenta segurança. O mecanismo pesa na regra canadense, não no NEXUS.",
@@ -1518,10 +1518,10 @@
         {
           "pergunta": "Como se faz a restrição do movimento da coluna?",
           "opcoes": [
-            "Hiperextensão cervical",
-            "Colar cervical e prancha rígida, rolamento em bloco e posição neutra",
-            "Só colar, sem prancha",
-            "Cabeça lateralizada"
+            "Hiperextensão leve com colar cervical, para manter a via aérea pérvia",
+            "Colar, prancha rígida, rolamento em bloco e posição neutra",
+            "Colar cervical apenas, sem prancha nem rolamento em bloco",
+            "Cabeça lateralizada e fixada com coxins na prancha"
           ],
           "correta": 1,
           "explicacao": "Alinhamento cabeça-pescoço-tronco.",
@@ -1530,10 +1530,10 @@
         {
           "pergunta": "Qual destes, em resumo, indica imagem da coluna cervical?",
           "opcoes": [
-            "Dor só no ombro",
-            "Idade de 40 anos",
+            "Dor isolada no ombro, sem dor cervical",
+            "Idade de 40 anos com colisão em baixa velocidade",
             "Não consegue rodar o pescoço a 45° sem dor",
-            "Escoriação em membro"
+            "Escoriação em membro superior sem déficit"
           ],
           "correta": 2,
           "explicacao": "Qualquer déficit neurológico, dor cervical ou incapacidade de rodar a 45° sem dor: imagem.",
@@ -1616,10 +1616,10 @@
         {
           "pergunta": "Qual o tratamento inicial do tórax instável (SES-PE 2022 Q38)?",
           "opcoes": [
-            "Analgesia eficaz e suporte ventilatório, com reposição cuidadosa de volume",
-            "Fixação cirúrgica das costelas",
-            "Drenagem torácica bilateral",
-            "Hidratação vigorosa"
+            "Analgesia eficaz e suporte ventilatório, com cautela no volume",
+            "Fixação cirúrgica imediata das costelas como primeira conduta",
+            "Drenagem torácica bilateral profilática e observação",
+            "Hidratação vigorosa com 2 L de cristaloide aquecido"
           ],
           "correta": 0,
           "explicacao": "O que ameaça é a contusão pulmonar e a dor. Pelo ATLS 11, a fixação cirúrgica é permitida em casos selecionados, não como primeira conduta.",
@@ -1628,9 +1628,9 @@
         {
           "pergunta": "Qual o distúrbio ácido-básico do trauma torácico com tórax instável e hipotensão (SES-PE 2022 Q39)?",
           "opcoes": [
-            "Alcalose respiratória",
-            "Acidose metabólica pura",
-            "Alcalose metabólica",
+            "Alcalose respiratória por hiperventilação",
+            "Acidose metabólica pura por lactato",
+            "Alcalose metabólica por perda de volume",
             "Acidose mista (respiratória e metabólica)"
           ],
           "correta": 3,
@@ -1665,9 +1665,9 @@
           "pergunta": "O hemotórax é mais comum em que tipo de trauma?",
           "opcoes": [
             "Trauma penetrante com lesão vascular",
-            "Trauma fechado sem fraturas",
-            "Queimadura",
-            "Afogamento"
+            "Trauma fechado sem fraturas de costela",
+            "Queimadura circunferencial de tórax",
+            "Afogamento com aspiração de líquido"
           ],
           "correta": 0,
           "explicacao": "Diagnóstico: E-FAST, radiografia e TC de tórax.",
@@ -1693,9 +1693,9 @@
           "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig04.jpg",
           "pergunta": "Radiografia de tórax no trauma, com velamento da base. Qual o achado mais provável?",
           "opcoes": [
-            "Pneumotórax",
-            "Lesão de aorta",
-            "Tórax instável",
+            "Pneumotórax hipertensivo",
+            "Lesão traumática de aorta",
+            "Tórax instável (retalho costal)",
             "Hemotórax (derrame pleural)"
           ],
           "correta": 3,
@@ -1836,10 +1836,10 @@
         {
           "pergunta": "Qual dreno se usa no hemotórax maciço pelo ATLS 11?",
           "opcoes": [
-            "Pigtail",
+            "Pigtail (cateter fino)",
             "24 F (calibroso)",
-            "14 F",
-            "Dreno de Penrose"
+            "14 F (calibre fino)",
+            "Penrose (dreno laminar)"
           ],
           "correta": 1,
           "explicacao": "O de 14 F pode ser usado nos não maciços e passou a ser aceito no pneumotórax simples. Pigtail e dreno fino servem ao pneumotórax.",
@@ -1848,10 +1848,10 @@
         {
           "pergunta": "Hemotórax retido após o segundo dreno. Qual a conduta?",
           "opcoes": [
-            "Videotoracoscopia (VATS) precoce ou fibrinolíticos intrapleurais",
-            "Terceiro dreno",
-            "Toracotomia de reanimação",
-            "Observação"
+            "VATS precoce ou fibrinolíticos intrapleurais",
+            "Terceiro dreno torácico no mesmo hemitórax",
+            "Toracotomia de reanimação na sala de trauma",
+            "Observação clínica com radiografias seriadas"
           ],
           "correta": 0,
           "explicacao": "Hemotórax retido/coagulado.",
@@ -1972,10 +1972,10 @@
         {
           "pergunta": "Qual o acesso da toracotomia no trauma?",
           "opcoes": [
-            "Esternotomia mediana",
-            "Posterolateral direita",
+            "Esternotomia mediana a partir da fúrcula",
+            "Posterolateral direita no 5º EIC",
             "Anterolateral esquerda no 4º ou 5º EIC",
-            "Clamshell no 2º EIC"
+            "Clamshell bilateral no 2º EIC"
           ],
           "correta": 2,
           "explicacao": "Acesso rápido ao coração, pulmão esquerdo, aorta descendente e pericárdio.",
@@ -1996,10 +1996,10 @@
         {
           "pergunta": "Quais os limites da caixa cardíaca (cardiac box)?",
           "opcoes": [
-            "Clavículas, margens costais e mamilos (tórax anterior e posterior)",
-            "Esterno e linhas axilares",
-            "Fúrcula e apêndice xifoide",
-            "Mamilos e cicatriz umbilical"
+            "Clavículas, margens costais e mamilos",
+            "Esterno e linhas axilares anteriores",
+            "Fúrcula esternal e apêndice xifoide",
+            "Linhas mamilares e cicatriz umbilical"
           ],
           "correta": 0,
           "explicacao": "Alto risco de lesão cardíaca e de grandes vasos.",
@@ -2008,9 +2008,9 @@
         {
           "pergunta": "Ferida penetrante toracoabdominal em paciente estável. Como avaliar o diafragma (SES-PE 2024 Q37)?",
           "opcoes": [
-            "TC exclui a lesão",
-            "FAST exclui a lesão",
-            "Observação clínica",
+            "TC de tórax e abdome exclui a lesão",
+            "FAST negativo exclui a lesão",
+            "Observação clínica por 24 h",
             "Laparoscopia, que vê e trata"
           ],
           "correta": 3,
@@ -2023,9 +2023,9 @@
           "imagem": "temas/cirurgia_geral/imagens/trauma_parte1/fig10.jpg",
           "pergunta": "Procedimento feito na sala de trauma em paciente que perdeu os sinais vitais após ferimento torácico penetrante. Qual é?",
           "opcoes": [
-            "Drenagem torácica",
+            "Drenagem torácica em selo d'água",
             "Toracotomia de reanimação",
-            "Pericardiocentese",
+            "Pericardiocentese de alívio",
             "Esternotomia eletiva"
           ],
           "correta": 1,
@@ -2119,10 +2119,10 @@
         {
           "pergunta": "Sobre a lesão traumática de aorta, qual afirmação está correta?",
           "opcoes": [
-            "A ausência de sinais clínicos a exclui",
-            "Radiografia normal a exclui",
-            "É uma das principais causas de morte imediata no trauma fechado de alta energia",
-            "É mais comum no trauma penetrante"
+            "A ausência de sinais clínicos e de pulsos assimétricos praticamente a exclui",
+            "Uma radiografia de tórax normal é suficiente para excluí-la",
+            "É grande causa de morte imediata no trauma fechado de alta energia",
+            "É mais comum no trauma penetrante do que no fechado"
           ],
           "correta": 2,
           "explicacao": "Ausência de sinais e radiografia normal não excluem.",

@@ -78,9 +78,9 @@
           "pergunta": "Qual destes NÃO pontua no escore ABC (Assessment of Blood Consumption)?",
           "opcoes": [
             "Hemoglobina < 7 g/dL",
-            "FC ≥ 120 bpm",
-            "FAST positivo",
-            "PAS ≤ 90 mmHg"
+            "FC ≥ 120 bpm na chegada",
+            "FAST positivo na sala de trauma",
+            "PAS ≤ 90 mmHg na admissão"
           ],
           "correta": 0,
           "explicacao": "ABC: PAS ≤ 90, FC ≥ 120, FAST positivo e trauma penetrante de tronco; 1 ponto cada.",
@@ -102,9 +102,9 @@
           "pergunta": "Qual o principal papel do cirurgião no trauma abdominal?",
           "opcoes": [
             "Reconstrução definitiva de todas as lesões",
-            "Diagnóstico por imagem",
-            "Controle da hemorragia e da contaminação/peritonite",
-            "Anastomose primária"
+            "Interpretar a TC antes de qualquer conduta",
+            "Controle da hemorragia e da contaminação",
+            "Anastomose primária em todas as lesões de alça"
           ],
           "correta": 2,
           "explicacao": "O trauma pode ser penetrante (solução de continuidade na pele) ou contuso (desaceleração).",
@@ -196,10 +196,10 @@
         {
           "pergunta": "PAF abdominal: qual a característica que pesa na decisão?",
           "opcoes": [
-            "Baixa taxa de lesão significativa",
-            "Só opera se FAST positivo",
-            "Sempre tratada com observação",
-            "Alta taxa de lesão significativa e baixa tolerância ao manejo não operatório"
+            "Baixa taxa de lesão significativa, o que favorece o manejo não operatório",
+            "Só se opera se o FAST for positivo na admissão",
+            "Sempre tratada com observação e TC seriada",
+            "Alta taxa de lesão e baixa tolerância ao manejo não operatório"
           ],
           "correta": 3,
           "explicacao": "Dica de prova do material.",
@@ -352,10 +352,10 @@
         {
           "pergunta": "FAST negativo exclui lesão de víscera oca?",
           "opcoes": [
-            "Sim, sempre",
-            "Não: diafragma, intestino e pâncreas podem passar despercebidos",
-            "Sim, se repetido",
-            "Só no trauma penetrante"
+            "Sim, desde que o exame seja feito por operador experiente",
+            "Não, pois diafragma, alças e pâncreas escapam ao exame",
+            "Sim, se repetido após 30 minutos e ainda negativo",
+            "Só exclui no trauma penetrante, não no contuso"
           ],
           "correta": 1,
           "explicacao": "FAST negativo não exclui lesão de víscera oca.",
@@ -532,10 +532,10 @@
         {
           "pergunta": "Qual a conduta na lesão de esôfago, mesmo pequena, pelo ATLS 11?",
           "opcoes": [
-            "Observação e dieta zero",
-            "Só antibiótico",
-            "Abordagem agressiva: cirurgia, drenagem ou stent, e transferência precoce",
-            "Endoscopia em 72 h"
+            "Observação com dieta zero e antibiótico por 7 dias",
+            "Antibiótico isolado, já que lesões pequenas fecham sozinhas",
+            "Cirurgia, drenagem ou stent, com transferência precoce",
+            "Endoscopia de controle em 72 h antes de decidir"
           ],
           "correta": 2,
           "explicacao": "Mesmo lesões pequenas têm risco alto de mediastinite.",
@@ -544,10 +544,10 @@
         {
           "pergunta": "Qual o mecanismo típico da lesão de duodeno?",
           "opcoes": [
-            "Queda da própria altura",
-            "Trauma craniano",
-            "Ferimento de arma branca no flanco",
-            "Trauma contuso de alta energia: guidão de bicicleta, cinto de segurança, motorista sem cinto"
+            "Queda da própria altura em idoso, com impacto no quadril",
+            "Trauma penetrante de baixa energia na parede abdominal anterior",
+            "Ferimento por arma branca no flanco direito",
+            "Contuso de alta energia (guidão de bicicleta, cinto de segurança)"
           ],
           "correta": 3,
           "explicacao": "Lesão rara, retroperitoneal, de alta morbidade. Laparotomia pela estabilidade, clínica e achados indiretos de imagem.",
@@ -556,10 +556,10 @@
         {
           "pergunta": "Trauma contuso, paciente estável, TC com lesão hepática e pneumoperitônio. O que muda?",
           "opcoes": [
-            "Nada: segue não operatório",
+            "Nada: segue o tratamento não operatório",
             "O pneumoperitônio indica laparotomia",
-            "Só angioembolização",
-            "Repetir FAST"
+            "Indica só angioembolização da lesão hepática",
+            "Repetir o FAST e a TC em 6 horas"
           ],
           "correta": 1,
           "explicacao": "O fluxograma alerta para o pneumoperitônio no paciente conservador; ar livre é critério absoluto de laparotomia.",
@@ -670,9 +670,9 @@
         {
           "pergunta": "A partir de que grau de HIA ocorre a síndrome compartimental abdominal, segundo o material?",
           "opcoes": [
-            "Grau I",
-            "Grau II",
-            "Só no grau IV",
+            "Grau I, mesmo sem disfunção orgânica",
+            "Grau II, mesmo sem disfunção orgânica",
+            "Somente no grau IV, o mais elevado",
             "Grau III, com disfunções sistêmicas"
           ],
           "correta": 3,
@@ -695,9 +695,9 @@
           "pergunta": "Como se mede, em geral, a pressão intra-abdominal?",
           "opcoes": [
             "Pela pressão intravesical",
-            "Por punção abdominal",
-            "Por laparoscopia",
-            "Pela PVC"
+            "Por punção abdominal direta",
+            "Por laparoscopia diagnóstica",
+            "Pela PVC, como estimativa"
           ],
           "correta": 0,
           "explicacao": "A pressão vesical reflete a pressão da cavidade.",
@@ -796,10 +796,10 @@
         {
           "pergunta": "Por que a PVC engana na síndrome compartimental abdominal?",
           "opcoes": [
-            "Porque cai muito",
-            "Porque não muda",
-            "Porque só mede a pressão arterial",
-            "Porque fica artificialmente elevada pela compressão toracoabdominal, sem refletir a volemia"
+            "Cai muito com a compressão da cava e simula hipovolemia grave",
+            "Não se altera com o aumento da pressão intra-abdominal",
+            "Reflete só a pressão arterial sistêmica, não a venosa",
+            "Fica falsamente alta pela compressão e não reflete a volemia"
           ],
           "correta": 3,
           "explicacao": "Compressão extrínseca toracoabdominal.",
@@ -808,10 +808,10 @@
         {
           "pergunta": "Qual o mecanismo da queda do débito cardíaco na SCA?",
           "opcoes": [
-            "Bradicardia vagal",
-            "Menos retorno venoso pela compressão da veia cava e aumento da pós-carga",
-            "Tamponamento cardíaco",
-            "Vasodilatação periférica"
+            "Bradicardia vagal pela distensão do peritônio",
+            "Menor retorno venoso (compressão da cava) e maior pós-carga",
+            "Tamponamento cardíaco pela elevação do diafragma",
+            "Vasodilatação periférica com queda da resistência vascular"
           ],
           "correta": 1,
           "explicacao": "A RVS aumenta.",
@@ -922,10 +922,10 @@
         {
           "pergunta": "Qual o objetivo do fixador externo na fratura de pelve?",
           "opcoes": [
-            "Reduzir a fratura e realinhar o anel pélvico para reduzir o sangramento",
-            "Analgesia",
-            "Permitir deambulação precoce",
-            "Prevenir infecção"
+            "Realinhar o anel pélvico para reduzir o sangramento",
+            "Analgesia, sem efeito sobre o sangramento",
+            "Permitir deambulação precoce e reduzir o tempo de internação",
+            "Prevenir infecção nas fraturas abertas de pelve"
           ],
           "correta": 0,
           "explicacao": "Fixação mecânica, em geral inicial.",
@@ -1014,10 +1014,10 @@
         {
           "pergunta": "Além do trato urinário, que lesões é obrigatório procurar na fratura de pelve?",
           "opcoes": [
-            "Pulmão",
-            "Só o baço",
-            "Coluna cervical",
-            "Vagina, reto e lesões neurológicas de membros inferiores"
+            "Pulmão, pela contusão torácica associada",
+            "Só o baço, por ser o órgão mais lesado",
+            "Coluna cervical, sempre com TC de rotina antes da fixação",
+            "Vagina, reto e lesão neurológica de membros inferiores"
           ],
           "correta": 3,
           "explicacao": "Fraturas abertas podem cursar com laceração vaginal ou retal.",
@@ -1041,10 +1041,10 @@
           "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig08.jpg",
           "pergunta": "Dispositivo mostrado na figura. Quando ele é a primeira conduta?",
           "opcoes": [
-            "Lesão de coluna lombar",
-            "Fratura de fêmur",
+            "Lesão de coluna lombar instável",
+            "Fratura de fêmur com encurtamento",
             "Suspeita de fratura de pelve",
-            "Hérnia inguinal"
+            "Hérnia inguinal encarcerada"
           ],
           "correta": 2,
           "explicacao": "Binder (cinta ou lençol) no nível dos trocânteres, com membros em rotação interna.",
@@ -1139,9 +1139,9 @@
         {
           "pergunta": "Qual o exame da lesão de bexiga?",
           "opcoes": [
-            "Uretrografia retrógrada",
-            "Urografia excretora",
-            "USG de vias urinárias",
+            "Uretrografia retrógrada isolada",
+            "Urografia excretora com fase tardia",
+            "USG de vias urinárias à beira do leito",
             "Cistografia, preferencialmente por TC"
           ],
           "correta": 3,
@@ -1243,9 +1243,9 @@
           "pergunta": "Por que não se explora a zona 3 do retroperitônio?",
           "opcoes": [
             "Pelo risco de destamponar o sangramento",
-            "Por ser estéril",
-            "Por não ter vasos",
-            "Por ser sempre venosa"
+            "Por ser um espaço estéril e sem vísceras",
+            "Por não conter vasos de grande calibre",
+            "Por o sangramento ser sempre venoso e autolimitado"
           ],
           "correta": 0,
           "explicacao": "Hematomas de fraturas pélvicas ou de vasos ilíacos.",
@@ -1254,10 +1254,10 @@
         {
           "pergunta": "Qual estrutura fica na zona 2 do retroperitônio?",
           "opcoes": [
-            "Aorta",
-            "Vasos ilíacos",
+            "Aorta abdominal e tronco celíaco",
+            "Vasos ilíacos e hematoma pélvico",
             "Rins e vasos renais distais",
-            "Veia cava"
+            "Veia cava infra-hepática"
           ],
           "correta": 2,
           "explicacao": "Zona 2 lateral: rins e vasos renais.",
@@ -1374,10 +1374,10 @@
         {
           "pergunta": "Qual indicação de cirurgia no hematoma extradural?",
           "opcoes": [
-            "≥ 10 mL de sangue",
-            "≥ 25 mL, ≥ 15 mm de espessura e/ou desvio da linha média > 5 mm, ou Glasgow ≤ 8",
-            "Qualquer volume",
-            "Só com tríade de Cushing"
+            "≥ 10 mL, ≥ 5 mm de espessura e/ou desvio > 2 mm, ou Glasgow ≤ 12",
+            "≥ 25 mL, ≥ 15 mm de espessura e/ou desvio > 5 mm, ou Glasgow ≤ 8",
+            "Qualquer volume, se houver fratura de crânio associada",
+            "Só com tríade de Cushing, independentemente do volume"
           ],
           "correta": 1,
           "explicacao": "Subdural: ≥ 10 mm de espessura ou desvio ≥ 5 mm, herniação, anisocoria ou deterioração.",
@@ -1386,10 +1386,10 @@
         {
           "pergunta": "Qual destes NÃO é critério para considerar TC de crânio no TCE?",
           "opcoes": [
-            "Glasgow < 15",
-            "Idade > 65 anos",
-            "Escoriação em couro cabeludo isolada, Glasgow 15",
-            "Queda > 1 m ou > 5 degraus"
+            "Glasgow < 15 duas horas após o trauma",
+            "Idade > 65 anos, mesmo com Glasgow 15",
+            "Escoriação no couro cabeludo, Glasgow 15",
+            "Queda de altura > 1 m ou mais de 5 degraus"
           ],
           "correta": 2,
           "explicacao": "Também sinal de fratura de base de crânio, vômitos, cefaleia severa, mecanismo perigoso e déficit focal.",
@@ -1399,9 +1399,9 @@
           "pergunta": "Que proporção das mortes do politraumatizado decorre do TCE?",
           "opcoes": [
             "Cerca de 50%",
-            "25%",
-            "10%",
-            "80%"
+            "Cerca de 25%",
+            "Cerca de 10%",
+            "Cerca de 80%"
           ],
           "correta": 0,
           "explicacao": "Em torno de 50%.",
@@ -1411,9 +1411,9 @@
           "pergunta": "Gestante com hipertensão, bradicardia e respiração irregular após trauma. O que isso aponta (SES-PE 2023.2 Q36)?",
           "opcoes": [
             "Eclâmpsia",
-            "Embolia amniótica",
-            "Choque hemorrágico",
-            "Hipertensão intracraniana (tríade de Cushing)"
+            "Embolia de líquido amniótico",
+            "Choque hemorrágico oculto",
+            "Hipertensão intracraniana"
           ],
           "correta": 3,
           "explicacao": "Eclâmpsia é convulsão com hipertensão, proteinúria e hiperreflexia; o ponto comum é só a hipertensão. Bradicardia com pressão alta aponta para o crânio.",
@@ -1453,10 +1453,10 @@
           "imagem": "temas/cirurgia_geral/imagens/trauma_parte2/fig12.jpg",
           "pergunta": "TC de crânio após trauma (as setas indicam as lesões). Qual o achado?",
           "opcoes": [
-            "Hematoma extradural",
-            "Hematoma subdural",
+            "Hematoma extradural agudo",
+            "Hematoma subdural agudo laminar",
             "Hemorragia intraparenquimatosa",
-            "TC normal"
+            "TC sem lesão aguda"
           ],
           "correta": 2,
           "explicacao": "Focos hemorrágicos dentro do parênquima.",
@@ -1686,9 +1686,9 @@
         {
           "pergunta": "O que marca o fim do choque medular?",
           "opcoes": [
-            "Volta do reflexo patelar",
+            "Retorno do reflexo patelar",
             "Retorno do reflexo bulbocavernoso",
-            "Normalização da PA",
+            "Normalização da pressão arterial",
             "Recuperação da sensibilidade"
           ],
           "correta": 1,
@@ -1771,9 +1771,9 @@
           "pergunta": "Qual a abordagem atual do trauma cervical penetrante?",
           "opcoes": [
             "'No zone approach': conduta pela clínica",
-            "Pela zona anatômica (I, II e III)",
-            "Exploração de todos",
-            "Observação de todos"
+            "Conduta guiada pela zona anatômica (I, II e III)",
+            "Exploração cirúrgica de todos os ferimentos",
+            "Observação clínica de todos os pacientes"
           ],
           "correta": 0,
           "explicacao": "A classificação por zonas é anatômica; a conduta se baseia na clínica.",
@@ -1794,9 +1794,9 @@
         {
           "pergunta": "Qual o tratamento da perfuração esofágica cervical?",
           "opcoes": [
-            "Dieta zero e observação",
-            "Stent sempre",
-            "Só antibiótico",
+            "Dieta zero e observação com antibiótico",
+            "Stent esofágico em todos os casos",
+            "Antibiótico isolado e nutrição parenteral",
             "Reparo cirúrgico precoce + drenagem"
           ],
           "correta": 3,
@@ -1806,10 +1806,10 @@
         {
           "pergunta": "Qual o tratamento da lesão traqueal ou de laringe no trauma cervical?",
           "opcoes": [
-            "Ventilação não invasiva",
+            "Ventilação não invasiva e observação",
             "Via aérea avançada + reparo cirúrgico",
-            "Observação",
-            "Cricotireoidostomia de rotina"
+            "Observação com oxigênio e reavaliação",
+            "Cricotireoidostomia de rotina em todos"
           ],
           "correta": 1,
           "explicacao": "Lesão vascular: cirurgia aberta ou endovascular.",
