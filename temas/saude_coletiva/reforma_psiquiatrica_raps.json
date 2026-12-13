@@ -1,0 +1,423 @@
+{
+  "titulo": "Reforma Psiquiátrica e RAPS - Saúde Coletiva (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Reforma psiquiátrica: marcos históricos (a história é o que mais cai)",
+      "categorias": {
+        "A": "1978",
+        "B": "1987",
+        "C": "1990",
+        "D": "2001",
+        "E": "2011"
+      },
+      "itens": [
+        {
+          "texto": "Surge o MTSM",
+          "cat": "A",
+          "dica": "1978: Movimento dos Trabalhadores da Saúde Mental. A primeira data da reforma.",
+          "fonte": "Aula 2 (transcrição) · 00:50"
+        },
+        {
+          "texto": "Os próprios trabalhadores dos hospícios se organizam contra o tratamento dado nos manicômios",
+          "cat": "A",
+          "dica": "MTSM, 1978: era hospício, manicômio, cadeira de força; os trabalhadores disseram que aquilo não estava normal.",
+          "fonte": "Aula 2 (transcrição) · 01:13"
+        },
+        {
+          "texto": "Começo da história da reforma psiquiátrica no Brasil",
+          "cat": "A",
+          "dica": "Tudo começa em 1978, com o MTSM.",
+          "fonte": "Aula 2 (transcrição) · 01:49"
+        },
+        {
+          "texto": "1ª Conferência Nacional de Saúde Mental",
+          "cat": "B",
+          "dica": "1987: o ano do título do Sport. Mesma data da Carta de Bauru.",
+          "fonte": "Aula 2 (transcrição) · 02:43"
+        },
+        {
+          "texto": "Carta de Bauru",
+          "cat": "B",
+          "dica": "Macete do professor: \"Bauru, jogador do Sport\", campeão em 1987.",
+          "fonte": "Aula 2 (transcrição) · 02:49"
+        },
+        {
+          "texto": "Documento que instituiu o 18 de maio como Dia Nacional da Luta Antimanicomial",
+          "cat": "B",
+          "dica": "É a Carta de Bauru, de 1987 (questão autoral PDR 2025).",
+          "fonte": "Aula 2 (transcrição) · 11:15"
+        },
+        {
+          "texto": "Conferência de Caracas",
+          "cat": "C",
+          "dica": "\"Caraca, o Brasil está mal em saúde mental\": o olhar de fora, em 1990.",
+          "fonte": "Aula 2 (transcrição) · 03:15"
+        },
+        {
+          "texto": "Conferência internacional para debater saúde mental",
+          "cat": "C",
+          "dica": "Caracas, 1990: a força internacional da reforma.",
+          "fonte": "Aula 2 (transcrição) · 03:18"
+        },
+        {
+          "texto": "Lei 10.216",
+          "cat": "D",
+          "dica": "2001: Lei Paulo Delgado, o marco legal (cobrada na SES-PE 2024.1).",
+          "fonte": "Aula 2 (transcrição) · 04:05"
+        },
+        {
+          "texto": "Lei Paulo Delgado",
+          "cat": "D",
+          "dica": "Lei 10.216, de 2001: a primeira lei da reforma psiquiátrica.",
+          "fonte": "Aula 2 (transcrição) · 04:01"
+        },
+        {
+          "texto": "Marco legal da reforma psiquiátrica, a primeira lei sobre o tema",
+          "cat": "D",
+          "dica": "Veio depois de Caracas: a Lei 10.216, de 2001.",
+          "fonte": "Aula 2 (transcrição) · 03:47"
+        },
+        {
+          "texto": "Criação da Rede de Atenção Psicossocial (RAPS)",
+          "cat": "E",
+          "dica": "2011: chega a RAPS, o \"ecossistema\" da saúde mental.",
+          "fonte": "Aula 2 (transcrição) · 05:05"
+        },
+        {
+          "texto": "O último marco temporal da reforma psiquiátrica brasileira",
+          "cat": "E",
+          "dica": "A RAPS, em 2011. Pode ser perguntado facilmente.",
+          "fonte": "Aula 2 (transcrição) · 07:55"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2024.1) Um marco histórico da saúde pública ocorreu em 2001, quando foi sancionada a Lei 10.216, também conhecida como:",
+          "opcoes": [
+            "Lei Eloy Chaves",
+            "Lei Orgânica da Saúde",
+            "Lei Paulo Delgado",
+            "Lei Arouca"
+          ],
+          "correta": 2,
+          "explicacao": "Lei 10.216/2001, Lei Paulo Delgado: o marco legal da reforma psiquiátrica. Questão com acerto baixíssimo, fácil para quem estudou.",
+          "fonte": "Aula 2 (transcrição) · 10:44"
+        },
+        {
+          "pergunta": "(Autoral PDR 2025) Em 1987, um documento de protesto contra a forma de tratar as pessoas com transtornos mentais determinou que o 18 de maio fosse o Dia Nacional da Luta Antimanicomial. Qual documento?",
+          "opcoes": [
+            "Declaração de Caracas",
+            "Carta de Bauru",
+            "Lei 10.216",
+            "Carta de Ottawa"
+          ],
+          "correta": 1,
+          "explicacao": "Carta de Bauru, 1987, mesmo ano da 1ª Conferência Nacional de Saúde Mental. Caracas é de 1990 e a Lei 10.216, de 2001.",
+          "fonte": "Aula 2 (transcrição) · 11:15"
+        },
+        {
+          "pergunta": "Qual movimento, surgido em 1978, deu início à reforma psiquiátrica no Brasil?",
+          "opcoes": [
+            "Movimento da Reforma Sanitária",
+            "Movimento Popular de Saúde",
+            "Movimento Nacional da Luta Antimanicomial",
+            "Movimento dos Trabalhadores da Saúde Mental"
+          ],
+          "correta": 3,
+          "explicacao": "MTSM, 1978: os trabalhadores dos hospícios se organizaram contra o que viam nos manicômios.",
+          "fonte": "Aula 2 (transcrição) · 01:34"
+        },
+        {
+          "pergunta": "A Rede de Atenção Psicossocial (RAPS) foi instituída em:",
+          "opcoes": [
+            "2011",
+            "2001",
+            "2006",
+            "1990"
+          ],
+          "correta": 0,
+          "explicacao": "RAPS, 2011: o último marco temporal da reforma. 2001 é a Lei 10.216 e 1990, Caracas.",
+          "fonte": "Aula 2 (transcrição) · 07:55"
+        },
+        {
+          "pergunta": "Qual a ordem cronológica correta dos marcos da reforma psiquiátrica?",
+          "opcoes": [
+            "MTSM, Caracas, Carta de Bauru, Lei 10.216, RAPS",
+            "MTSM, Carta de Bauru, Caracas, Lei 10.216, RAPS",
+            "Carta de Bauru, MTSM, Caracas, RAPS, Lei 10.216",
+            "MTSM, Carta de Bauru, Lei 10.216, Caracas, RAPS"
+          ],
+          "correta": 1,
+          "explicacao": "MTSM 1978, Carta de Bauru 1987, Caracas 1990, Lei 10.216 em 2001 e RAPS em 2011.",
+          "fonte": "Aula 2 (transcrição) · 00:50 a 08:01"
+        }
+      ]
+    },
+    {
+      "titulo": "★ RAPS: componentes (CAPS e urgência e emergência são os mais cobrados)",
+      "categorias": {
+        "A": "Atenção psicossocial estratégica",
+        "B": "Atenção de urgência e emergência",
+        "C": "Estratégias de desinstitucionalização",
+        "D": "Atenção básica"
+      },
+      "itens": [
+        {
+          "texto": "CAPS",
+          "cat": "A",
+          "dica": "O CAPS é a atenção psicossocial estratégica. Com urgência e emergência, é o que a SES-PE mais cobra da RAPS.",
+          "fonte": "Aula 2 (transcrição) · 06:04"
+        },
+        {
+          "texto": "CAPS AD (álcool e drogas)",
+          "cat": "A",
+          "dica": "Todo tipo de CAPS está na atenção psicossocial estratégica.",
+          "fonte": "Aula 2 (transcrição) · 08:31"
+        },
+        {
+          "texto": "CAPS i (crianças e adolescentes)",
+          "cat": "A",
+          "dica": "Todo tipo de CAPS está na atenção psicossocial estratégica.",
+          "fonte": "Aula 2 (transcrição) · 08:55"
+        },
+        {
+          "texto": "SAMU 192",
+          "cat": "B",
+          "dica": "Faz parte da rede de atenção às urgências e emergências. Intuitivo.",
+          "fonte": "Aula 2 (transcrição) · 09:31"
+        },
+        {
+          "texto": "UPA 24 horas",
+          "cat": "B",
+          "dica": "Faz parte da rede de urgência e emergência.",
+          "fonte": "Aula 2 (transcrição) · 10:22"
+        },
+        {
+          "texto": "Sala de estabilização",
+          "cat": "B",
+          "dica": "Pouco intuitivo, mas faz parte da rede de urgência e emergência.",
+          "fonte": "Aula 2 (transcrição) · 09:38"
+        },
+        {
+          "texto": "Força Nacional do SUS",
+          "cat": "B",
+          "dica": "Quase ninguém ouviu falar, mas faz parte da rede de urgência e emergência.",
+          "fonte": "Aula 2 (transcrição) · 09:46"
+        },
+        {
+          "texto": "Acionada em grandes catástrofes, como as enchentes no Rio Grande do Sul, recrutando profissionais de saúde",
+          "cat": "B",
+          "dica": "É a Força Nacional do SUS, parte da rede de urgência e emergência.",
+          "fonte": "Aula 2 (transcrição) · 09:55"
+        },
+        {
+          "texto": "Unidades hospitalares, como o Ulysses Pernambucano, no Recife, na rede de urgências",
+          "cat": "B",
+          "dica": "Unidades hospitalares também compõem a rede de urgência e emergência da RAPS.",
+          "fonte": "Aula 2 (transcrição) · 10:24"
+        },
+        {
+          "texto": "Tirar do hospício quem está internado e devolver a pessoa para casa",
+          "cat": "C",
+          "dica": "É a estratégia de desinstitucionalização.",
+          "fonte": "Aula 2 (transcrição) · 06:17"
+        },
+        {
+          "texto": "UBS",
+          "cat": "D",
+          "dica": "A UBS faz parte da RAPS como atenção básica. A atenção básica também aparece na rede de urgência e emergência.",
+          "fonte": "Aula 2 (transcrição) · 06:02"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2023) Sobre a rede de atenção às urgências e emergências, analise os itens: I. Atenção básica; II. SAMU 192; III. UPA 24 horas; IV. Força Nacional do SUS; V. Atenção domiciliar. Fazem parte da rede:",
+          "opcoes": [
+            "Apenas II, III e IV",
+            "Apenas I, II e III",
+            "I, II, III, IV e V",
+            "Apenas II, III e V"
+          ],
+          "correta": 2,
+          "explicacao": "Todos fazem parte. Os que pegam: atenção básica, Força Nacional do SUS e atenção domiciliar.",
+          "fonte": "Aula 2 (transcrição) · 12:33"
+        },
+        {
+          "pergunta": "Quais componentes da RAPS a SES-PE mais cobra, segundo a aula?",
+          "opcoes": [
+            "CAPS e atenção hospitalar",
+            "CAPS e urgência e emergência",
+            "Atenção básica e desinstitucionalização",
+            "Urgência e emergência e atenção residencial"
+          ],
+          "correta": 1,
+          "explicacao": "CAPS (atenção psicossocial estratégica) e atenção de urgência e emergência. Os outros componentes ainda não foram cobrados.",
+          "fonte": "Aula 2 (transcrição) · 06:35"
+        },
+        {
+          "pergunta": "Na RAPS, o CAPS corresponde a qual componente?",
+          "opcoes": [
+            "Atenção residencial de caráter transitório",
+            "Estratégias de reabilitação psicossocial",
+            "Atenção hospitalar",
+            "Atenção psicossocial estratégica"
+          ],
+          "correta": 3,
+          "explicacao": "CAPS = atenção psicossocial estratégica.",
+          "fonte": "Aula 2 (transcrição) · 06:04"
+        },
+        {
+          "pergunta": "Tirar do hospital psiquiátrico quem está internado e devolver a pessoa para casa corresponde a qual componente da RAPS?",
+          "opcoes": [
+            "Estratégias de desinstitucionalização",
+            "Estratégias de reabilitação psicossocial",
+            "Atenção residencial de caráter transitório",
+            "Atenção psicossocial estratégica"
+          ],
+          "correta": 0,
+          "explicacao": "Desinstitucionalização: tirar o paciente do hospício e entregá-lo de volta para casa.",
+          "fonte": "Aula 2 (transcrição) · 06:17"
+        },
+        {
+          "pergunta": "Qual destes compõe a rede de urgência e emergência e costuma pegar quem nunca ouviu falar dele?",
+          "opcoes": [
+            "Consultório na Rua",
+            "Centro de Convivência",
+            "Força Nacional do SUS",
+            "Serviço Residencial Terapêutico"
+          ],
+          "correta": 2,
+          "explicacao": "A Força Nacional do SUS, acionada em grandes catástrofes (ex.: enchentes no Rio Grande do Sul), faz parte da rede de urgência e emergência.",
+          "fonte": "Aula 2 (transcrição) · 09:46"
+        }
+      ]
+    },
+    {
+      "titulo": "★ CAPS: porte populacional e funcionamento 24 horas",
+      "categorias": {
+        "A": "Acima de 15 mil habitantes",
+        "B": "Acima de 70 mil habitantes",
+        "C": "Acima de 150 mil habitantes",
+        "D": "Acima de 500 mil habitantes"
+      },
+      "itens": [
+        {
+          "texto": "CAPS I",
+          "cat": "A",
+          "dica": "CAPS I: mais de 15 mil habitantes. Não confunda com o CAPS i (crianças e adolescentes).",
+          "fonte": "Aula 2 (transcrição) · 08:14"
+        },
+        {
+          "texto": "CAPS II",
+          "cat": "B",
+          "dica": "CAPS II: mais de 70 mil habitantes.",
+          "fonte": "Aula 2 (transcrição) · 08:19"
+        },
+        {
+          "texto": "CAPS AD (álcool e drogas)",
+          "cat": "B",
+          "dica": "CAPS AD: mais de 70 mil habitantes.",
+          "fonte": "Aula 2 (transcrição) · 08:31"
+        },
+        {
+          "texto": "CAPS i (crianças e adolescentes)",
+          "cat": "B",
+          "dica": "CAPS i: mais de 70 mil, como o CAPS II e o CAPS AD. O CAPS I (algarismo romano) é que fica com 15 mil.",
+          "fonte": "Aula 2 (transcrição) · 08:55"
+        },
+        {
+          "texto": "CAPS III",
+          "cat": "C",
+          "dica": "CAPS III: mais de 150 mil habitantes e funciona 24 horas (\"3, 24 horas\").",
+          "fonte": "Aula 2 (transcrição) · 08:22"
+        },
+        {
+          "texto": "CAPS AD III",
+          "cat": "C",
+          "dica": "AD III: mais de 150 mil, porque é 3; e funciona 24 horas.",
+          "fonte": "Aula 2 (transcrição) · 08:34"
+        },
+        {
+          "texto": "CAPS de funcionamento 24 horas que não é de álcool e drogas nem o IV",
+          "cat": "C",
+          "dica": "É o CAPS III: mais de 150 mil habitantes.",
+          "fonte": "Aula 2 (transcrição) · 08:24"
+        },
+        {
+          "texto": "CAPS IV",
+          "cat": "D",
+          "dica": "CAPS IV: mais de 500 mil habitantes; o 4 lembra 24, também funciona 24 horas.",
+          "fonte": "Aula 2 (transcrição) · 08:39"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(Prova irmã, UPE 2024) Qual tipo de CAPS é destinado a crianças e adolescentes?",
+          "opcoes": [
+            "CAPS I",
+            "CAPS II",
+            "CAPS i",
+            "CAPS III"
+          ],
+          "correta": 2,
+          "explicacao": "Crianças e adolescentes: CAPS i (infantojuvenil), para mais de 70 mil habitantes. O CAPS I (romano) é o de mais de 15 mil.",
+          "fonte": "Aula 2 (transcrição) · 12:19"
+        },
+        {
+          "pergunta": "Segundo a aula, quais CAPS funcionam 24 horas?",
+          "opcoes": [
+            "CAPS II, CAPS III e CAPS AD",
+            "CAPS III, CAPS AD III e CAPS IV",
+            "CAPS I, CAPS III e CAPS i",
+            "CAPS III, CAPS AD e CAPS i"
+          ],
+          "correta": 1,
+          "explicacao": "\"3, 24 horas\": CAPS III e CAPS AD III. E o 4 lembra 24: CAPS IV.",
+          "fonte": "Aula 2 (transcrição) · 08:24 a 08:51"
+        },
+        {
+          "pergunta": "O CAPS I é previsto para municípios com:",
+          "opcoes": [
+            "Mais de 70 mil habitantes",
+            "Mais de 150 mil habitantes",
+            "Mais de 500 mil habitantes",
+            "Mais de 15 mil habitantes"
+          ],
+          "correta": 3,
+          "explicacao": "CAPS I: mais de 15 mil. CAPS II, AD e i: mais de 70 mil. CAPS III e AD III: mais de 150 mil. CAPS IV: mais de 500 mil.",
+          "fonte": "Aula 2 (transcrição) · 08:14"
+        },
+        {
+          "pergunta": "O CAPS AD III é previsto para municípios com:",
+          "opcoes": [
+            "Mais de 70 mil habitantes",
+            "Mais de 150 mil habitantes",
+            "Mais de 15 mil habitantes",
+            "Mais de 500 mil habitantes"
+          ],
+          "correta": 1,
+          "explicacao": "Falou em III, é mais de 150 mil e 24 horas. O CAPS AD sem o III fica com mais de 70 mil.",
+          "fonte": "Aula 2 (transcrição) · 08:34"
+        },
+        {
+          "pergunta": "O CAPS IV é previsto para municípios com:",
+          "opcoes": [
+            "Mais de 150 mil habitantes",
+            "Mais de 300 mil habitantes",
+            "Mais de 500 mil habitantes",
+            "Mais de 70 mil habitantes"
+          ],
+          "correta": 2,
+          "explicacao": "CAPS IV: mais de 500 mil habitantes, com funcionamento 24 horas.",
+          "fonte": "Aula 2 (transcrição) · 08:39"
+        }
+      ]
+    }
+  ]
+}

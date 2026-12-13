@@ -1,0 +1,694 @@
+{
+  "titulo": "Conferências de Saúde e Grandes Nomes - Saúde Coletiva (SES-PE)",
+  "modos": [
+    "resumo",
+    "classificar",
+    "sobrevivencia",
+    "quiz"
+  ],
+  "blocos": [
+    {
+      "titulo": "★ Conferências Nacionais de Saúde: da 1ª à 5ª (cai muito na SES-PE)",
+      "categorias": {
+        "A": "1ª Conferência",
+        "B": "2ª Conferência",
+        "C": "3ª Conferência",
+        "D": "4ª Conferência",
+        "E": "5ª Conferência"
+      },
+      "itens": [
+        {
+          "texto": "Tema: organização sanitária",
+          "cat": "A",
+          "dica": "1ª, 2ª e 3ª são as conferências \"da limpeza\" (temas sanitários). A 1ª é a da organização sanitária.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Realizada na década de 1940",
+          "cat": "A",
+          "dica": "As três \"da limpeza\" seguem a ordem das datas: décadas de 40, 50 e 60.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Tema: legislação referente à higiene",
+          "cat": "B",
+          "dica": "2ª conferência: higiene. Ainda é uma das três \"da limpeza\".",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Realizada na década de 1950",
+          "cat": "B",
+          "dica": "1ª na década de 40, 2ª na de 50, 3ª na de 60.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Tema: situação sanitária da população brasileira",
+          "cat": "C",
+          "dica": "3ª conferência: situação sanitária da população. Fecha o grupo \"da limpeza\".",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "A última das três conferências com temas sanitários (higiene, organização e situação sanitária)",
+          "cat": "C",
+          "dica": "1ª, 2ª e 3ª são \"da limpeza\"; a 3ª é a última delas.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Tema: recursos humanos para as atividades em saúde",
+          "cat": "D",
+          "dica": "O 4 parece um H, de Humanos: recursos humanos.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Realizada em 1967",
+          "cat": "D",
+          "dica": "4ª conferência, 1967: recursos humanos.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Implementação do Sistema Nacional de Saúde",
+          "cat": "E",
+          "dica": "Um dos temas da 5ª conferência (questão UPE Enfermagem 2024).",
+          "fonte": "Aula 1 (transcrição) · Questão UPE Enfermagem 2024"
+        },
+        {
+          "texto": "Programa de Saúde Materno-Infantil",
+          "cat": "E",
+          "dica": "Tema da 5ª conferência. Na questão, o \"exceto\" era recursos humanos, que é da 4ª.",
+          "fonte": "Aula 1 (transcrição) · Questão UPE Enfermagem 2024"
+        },
+        {
+          "texto": "Programa de Controle de Grandes Endemias",
+          "cat": "E",
+          "dica": "Tema da 5ª conferência.",
+          "fonte": "Aula 1 (transcrição) · Questão UPE Enfermagem 2024"
+        },
+        {
+          "texto": "Sistema Nacional de Vigilância Epidemiológica",
+          "cat": "E",
+          "dica": "Tema da 5ª conferência.",
+          "fonte": "Aula 1 (transcrição) · Questão UPE Enfermagem 2024"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(UPE Enfermagem 2024) A 5ª Conferência Nacional de Saúde promoveu o debate dos seguintes temas, EXCETO:",
+          "opcoes": [
+            "Programa de Controle de Grandes Endemias",
+            "Sistema Nacional de Vigilância Epidemiológica",
+            "Recursos humanos para as atividades em saúde",
+            "Implementação do Sistema Nacional de Saúde"
+          ],
+          "correta": 2,
+          "explicacao": "Recursos humanos é o tema da 4ª conferência (o 4 parece um H, de Humanos). Os demais foram debatidos na 5ª.",
+          "fonte": "Aula 1 (transcrição) · Questão UPE Enfermagem 2024"
+        },
+        {
+          "pergunta": "Qual Conferência Nacional de Saúde, realizada em 1967, teve como tema os recursos humanos?",
+          "opcoes": [
+            "3ª",
+            "4ª",
+            "5ª",
+            "8ª"
+          ],
+          "correta": 1,
+          "explicacao": "4ª conferência, 1967: recursos humanos. Mnemônico: o 4 parece um H, de Humanos.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "pergunta": "A 2ª Conferência Nacional de Saúde teve como tema:",
+          "opcoes": [
+            "Organização sanitária",
+            "Situação sanitária da população brasileira",
+            "Recursos humanos para a saúde",
+            "Legislação referente à higiene"
+          ],
+          "correta": 3,
+          "explicacao": "1ª: organização sanitária; 2ª: legislação referente à higiene; 3ª: situação sanitária da população brasileira.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "pergunta": "Qual Conferência Nacional de Saúde teve como tema a situação sanitária da população brasileira?",
+          "opcoes": [
+            "1ª",
+            "2ª",
+            "3ª",
+            "5ª"
+          ],
+          "correta": 2,
+          "explicacao": "A 3ª fecha o grupo \"da limpeza\" (1ª, 2ª e 3ª), com a situação sanitária da população brasileira.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "pergunta": "Segundo a aula, em que década foi realizada a 1ª Conferência Nacional de Saúde?",
+          "opcoes": [
+            "Década de 1950",
+            "Década de 1940",
+            "Década de 1960",
+            "Década de 1930"
+          ],
+          "correta": 1,
+          "explicacao": "As três \"da limpeza\" seguem a ordem: 1ª nos anos 40, 2ª nos 50 e 3ª nos 60.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Conferências Nacionais de Saúde: 8ª, 9ª e 14ª (cai muito na SES-PE)",
+      "categorias": {
+        "A": "8ª Conferência",
+        "B": "9ª Conferência",
+        "C": "14ª Conferência"
+      },
+      "itens": [
+        {
+          "texto": "Relatório serviu de base para a Constituição Federal de 1988",
+          "cat": "A",
+          "dica": "Falou em 1988, marque a 8ª: a conferência do SUS.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Primeira conferência com ampla participação social",
+          "cat": "A",
+          "dica": "Marco da 8ª conferência, cobrado junto com a base da Constituição de 1988.",
+          "fonte": "Aula 1 (transcrição) · Questão sobre a 8ª conferência"
+        },
+        {
+          "texto": "A conferência que deu origem ao que hoje é o SUS",
+          "cat": "A",
+          "dica": "A 8ª é \"a do SUS\": serviu de base para a Constituição de 1988.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Tema: \"municipalização é o caminho\"",
+          "cat": "B",
+          "dica": "9ª conferência: municipalização. O professor apostou nela para a prova deste ano.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Primeira conferência realizada após a criação do SUS",
+          "cat": "B",
+          "dica": "A 9ª é a primeira depois do surgimento do SUS.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Crítica à centralização: quanto mais segmentar, melhor o gerenciamento do SUS",
+          "cat": "B",
+          "dica": "Ideia central da 9ª: centralizar faz perder o controle; o caminho é municipalizar.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Pacto pela Saúde, assinado em 2006",
+          "cat": "C",
+          "dica": "Segundo a aula, o Pacto pela Saúde está ligado à 14ª conferência (cobrado na SES-PE 2025.1).",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2025.1"
+        },
+        {
+          "texto": "Acordo entre as esferas de gestão para melhorar a eficiência e a qualidade da resposta do SUS",
+          "cat": "C",
+          "dica": "É o Pacto pela Saúde, que a aula associa à 14ª conferência.",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2025.1"
+        },
+        {
+          "texto": "Pacto pela Vida",
+          "cat": "C",
+          "dica": "Uma das três dimensões da 14ª: Pacto pela Vida, em Defesa do SUS e de Gestão.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Pacto em Defesa do SUS",
+          "cat": "C",
+          "dica": "Uma das três dimensões da 14ª.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "texto": "Pacto de Gestão do SUS",
+          "cat": "C",
+          "dica": "Uma das três dimensões da 14ª.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual Conferência Nacional de Saúde foi a primeira com ampla participação social e teve o relatório usado como base para a Constituição Federal de 1988?",
+          "opcoes": [
+            "7ª",
+            "8ª",
+            "9ª",
+            "10ª"
+          ],
+          "correta": 1,
+          "explicacao": "Falou em Constituição de 1988, é a 8ª conferência, a do SUS. Questão com baixo índice de acerto, mas simples.",
+          "fonte": "Aula 1 (transcrição) · Questão sobre a 8ª conferência"
+        },
+        {
+          "pergunta": "(SES-PE 2025.1) O acordo entre as esferas de gestão, assinado em 2006, com o objetivo de melhorar a eficiência e a qualidade da resposta do SUS, corresponde a:",
+          "opcoes": [
+            "Norma Operacional Básica (NOB)",
+            "Contrato Organizativo da Ação Pública",
+            "Norma Operacional da Assistência à Saúde",
+            "Pacto pela Saúde"
+          ],
+          "correta": 3,
+          "explicacao": "É o Pacto pela Saúde, com três dimensões: Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão. A aula o associa à 14ª conferência.",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2025.1"
+        },
+        {
+          "pergunta": "O tema central da 9ª Conferência Nacional de Saúde foi:",
+          "opcoes": [
+            "Recursos humanos para a saúde",
+            "Situação sanitária da população",
+            "Municipalização é o caminho",
+            "Organização sanitária nacional"
+          ],
+          "correta": 2,
+          "explicacao": "A 9ª, primeira após o SUS, defendeu que centralizar faz perder o controle: municipalização é o caminho.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "pergunta": "Quais são as três dimensões do Pacto pela Saúde, citadas na aula como as da 14ª conferência?",
+          "opcoes": [
+            "Pacto pela Vida, de Gestão e da Atenção Básica",
+            "Pacto pela Vida, em Defesa do SUS e de Gestão",
+            "Pacto em Defesa do SUS, de Gestão e da Regionalização",
+            "Pacto pela Vida, em Defesa do SUS e da Vigilância"
+          ],
+          "correta": 1,
+          "explicacao": "Pacto pela Vida, Pacto em Defesa do SUS e Pacto de Gestão do SUS.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        },
+        {
+          "pergunta": "Qual foi a primeira Conferência Nacional de Saúde realizada após a criação do SUS?",
+          "opcoes": [
+            "10ª",
+            "8ª",
+            "11ª",
+            "9ª"
+          ],
+          "correta": 3,
+          "explicacao": "A 8ª deu base ao SUS; a 9ª foi a primeira depois dele, com o tema da municipalização.",
+          "fonte": "Aula 1 (transcrição) · Conferências nacionais"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Conferências internacionais pelas datas: Lalonde, Alma-Ata e Ottawa",
+      "categorias": {
+        "A": "Lalonde",
+        "B": "Alma-Ata",
+        "C": "Ottawa"
+      },
+      "itens": [
+        {
+          "texto": "1974",
+          "cat": "A",
+          "dica": "La Londe = \"lá longe\": a primeira, a mais antiga, 1974.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "A primeira e mais antiga das que caem na prova",
+          "cat": "A",
+          "dica": "\"Lá longe\", muito tempo atrás: Lalonde, 1974.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "1978",
+          "cat": "B",
+          "dica": "Alma-Ata = \"Alma 8\": o ano termina em 8, 1978.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "A da década de 1970 cujo ano termina em 8",
+          "cat": "B",
+          "dica": "\"Alma 8\": 1978.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "1986",
+          "cat": "C",
+          "dica": "Ottawa tem seis letras, então tem 6 no ano: 1986.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "Nome com seis letras, ano com 6",
+          "cat": "C",
+          "dica": "O-T-T-A-W-A: seis letras, 1986.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "Já caiu duas vezes na SES-PE",
+          "cat": "C",
+          "dica": "Ottawa (1986) é a internacional que mais caiu na SES-PE, segundo a aula.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(UPE Enfermagem 2024) Qual conferência internacional de saúde ocorreu em 1986?",
+          "opcoes": [
+            "Sundsvall",
+            "Adelaide",
+            "Alma-Ata",
+            "Ottawa"
+          ],
+          "correta": 3,
+          "explicacao": "Ottawa tem seis letras e tem 6 no ano: 1986. Sundsvall precisaria de um 9; Adelaide é 2010 (ou 1988); Alma-Ata é 1978.",
+          "fonte": "Aula 1 (transcrição) · Questão UPE Enfermagem 2024"
+        },
+        {
+          "pergunta": "A Conferência de Alma-Ata ocorreu em:",
+          "opcoes": [
+            "1974",
+            "1978",
+            "1986",
+            "1988"
+          ],
+          "correta": 1,
+          "explicacao": "Alma-Ata = \"Alma 8\": termina em 8, 1978. 1974 é Lalonde, 1986 é Ottawa e 1988 é a primeira data de Adelaide.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "pergunta": "Qual é a mais antiga das conferências internacionais cobradas, segundo a aula?",
+          "opcoes": [
+            "Lalonde",
+            "Alma-Ata",
+            "Ottawa",
+            "Jacarta"
+          ],
+          "correta": 0,
+          "explicacao": "La Londe = \"lá longe\": a primeira, 1974.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "pergunta": "Qual a ordem cronológica correta?",
+          "opcoes": [
+            "Alma-Ata, Lalonde, Ottawa",
+            "Lalonde, Ottawa, Alma-Ata",
+            "Lalonde, Alma-Ata, Ottawa",
+            "Alma-Ata, Ottawa, Lalonde"
+          ],
+          "correta": 2,
+          "explicacao": "Lalonde 1974, Alma-Ata 1978, Ottawa 1986.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Conferências internacionais pelas datas: Jacarta, Sundsvall, Adelaide e Astana",
+      "categorias": {
+        "A": "Jacarta",
+        "B": "Sundsvall",
+        "C": "Adelaide",
+        "D": "Astana"
+      },
+      "itens": [
+        {
+          "texto": "1997",
+          "cat": "A",
+          "dica": "Jacarta tem sete letras, então tem 7 no ano: 1997.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "Nome com sete letras, ano com 7",
+          "cat": "A",
+          "dica": "J-A-C-A-R-T-A: sete letras, 1997.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "Nome com nove letras, ano com 9",
+          "cat": "B",
+          "dica": "Sundsvall: nove letras, tem 9 no ano. Se a data não tem 9, não é Sundsvall.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "2010 (a data que a banca cobrou em Abreu e Lima 2023)",
+          "cat": "C",
+          "dica": "\"Adelaidez\": Adelaide 10, 2010. Foi a data cobrada pela mesma banca da SES-PE.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "1988 (primeira data, antes da consolidação)",
+          "cat": "C",
+          "dica": "Adelaide tem duas datas: discutida primeiro em 1988 e consolidada em 2010. Saiba as duas.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "A única com duas datas para decorar",
+          "cat": "C",
+          "dica": "Adelaide: 1988 e 2010.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "2018",
+          "cat": "D",
+          "dica": "Astana lembra Ana, nome de jovem: \"Aninha\", a mais nova, 2018.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "texto": "A mais recente de todas",
+          "cat": "D",
+          "dica": "\"Aninha\", 2018 (cobrada na SES-PE 2023).",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2023) Qual conferência internacional de saúde ocorreu em 2018?",
+          "opcoes": [
+            "Adelaide",
+            "Jacarta",
+            "Astana",
+            "Sundsvall"
+          ],
+          "correta": 2,
+          "explicacao": "Astana lembra \"Aninha\", nome de jovem: a mais nova, 2018. Decore pela data, não pelo lema.",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2023"
+        },
+        {
+          "pergunta": "(Abreu e Lima 2023, mesma banca da SES-PE) Qual ano a banca atribuiu à Conferência de Adelaide?",
+          "opcoes": [
+            "2010",
+            "1997",
+            "2018",
+            "1986"
+          ],
+          "correta": 0,
+          "explicacao": "\"Adelaidez\": 2010. A aula pede para saber também 1988, primeira data da conferência.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "pergunta": "A Conferência de Jacarta ocorreu em:",
+          "opcoes": [
+            "1978",
+            "1986",
+            "1997",
+            "2010"
+          ],
+          "correta": 2,
+          "explicacao": "Jacarta tem sete letras e tem 7 no ano: 1997.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        },
+        {
+          "pergunta": "Quais são as duas datas associadas à Conferência de Adelaide na aula?",
+          "opcoes": [
+            "1986 e 2010",
+            "1988 e 2018",
+            "1978 e 1997",
+            "1988 e 2010"
+          ],
+          "correta": 3,
+          "explicacao": "Discutida primeiro em 1988 e consolidada em 2010. A banca cobrou 2010.",
+          "fonte": "Aula 1 (transcrição) · Conferências internacionais"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Grandes nomes da preventiva: APS e prevenção (cai muito na SES-PE)",
+      "categorias": {
+        "A": "Barbara Starfield",
+        "B": "Geoffrey Rose",
+        "C": "Leavell e Clark",
+        "D": "Marc Jamoulle"
+      },
+      "itens": [
+        {
+          "texto": "Princípios da Atenção Primária à Saúde (APS)",
+          "cat": "A",
+          "dica": "Clássico da APS, muito cobrado na SES-PE.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "Estratégias de prevenção de doenças (sem falar em níveis nem em história natural)",
+          "cat": "B",
+          "dica": "\"Frey\" lembra frei, um padre que gosta de prevenir doenças. Falou só de estratégias de prevenção: Geoffrey Rose.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "História natural das doenças",
+          "cat": "C",
+          "dica": "Falou em história natural da doença, é Leavell e Clark (cobrado na SES-PE 2025).",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "Níveis de prevenção: primária, secundária e terciária",
+          "cat": "C",
+          "dica": "Os níveis de prevenção vêm da história natural das doenças: Leavell e Clark.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "Prevenção quaternária",
+          "cat": "D",
+          "dica": "Mnemônico do professor: Jamoulle lembra \"Jamile\", uma R4; R4 = quaternária.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2025) A história natural das doenças é associada a:",
+          "opcoes": [
+            "Geoffrey Rose",
+            "Leavell e Clark",
+            "Barbara Starfield",
+            "Marc Jamoulle"
+          ],
+          "correta": 1,
+          "explicacao": "Leavell e Clark: história natural das doenças e níveis de prevenção. Rose é estratégias de prevenção.",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2025"
+        },
+        {
+          "pergunta": "O conceito de prevenção quaternária é atribuído a:",
+          "opcoes": [
+            "Leavell e Clark",
+            "Geoffrey Rose",
+            "Marc Jamoulle",
+            "Dahlgren e Whitehead"
+          ],
+          "correta": 2,
+          "explicacao": "Marc Jamoulle: prevenção quaternária (mnemônico \"Jamile, a R4\").",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "pergunta": "Os princípios da Atenção Primária à Saúde são classicamente associados a:",
+          "opcoes": [
+            "Barbara Starfield",
+            "McWhinney",
+            "Geoffrey Rose",
+            "Cicely Saunders"
+          ],
+          "correta": 0,
+          "explicacao": "Barbara Starfield é o clássico da APS.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "pergunta": "A questão fala apenas em \"estratégias de prevenção\", sem citar história natural nem níveis de prevenção. Qual nome marcar?",
+          "opcoes": [
+            "Leavell e Clark",
+            "Marc Jamoulle",
+            "Bradford Hill",
+            "Geoffrey Rose"
+          ],
+          "correta": 3,
+          "explicacao": "Só estratégias de prevenção: Geoffrey Rose. Se falar em história natural ou nos níveis primário, secundário e terciário: Leavell e Clark.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        }
+      ]
+    },
+    {
+      "titulo": "★ Grandes nomes da preventiva: MCCP, causalidade, determinantes e paliativos",
+      "categorias": {
+        "A": "McWhinney (e Stewart)",
+        "B": "Bradford Hill",
+        "C": "Dahlgren e Whitehead",
+        "D": "Cicely Saunders"
+      },
+      "itens": [
+        {
+          "texto": "Método clínico centrado na pessoa (MCCP)",
+          "cat": "A",
+          "dica": "MC de MCCP: o único nome que começa com MC (cobrado na SES-PE 2023).",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "Princípios do método clínico centrado na pessoa",
+          "cat": "A",
+          "dica": "McWhinney e Stewart.",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2023"
+        },
+        {
+          "texto": "Critérios de causalidade",
+          "cat": "B",
+          "dica": "Bradford Hill: critérios de causalidade. Tem que decorar.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "Determinantes em saúde",
+          "cat": "C",
+          "dica": "Dahlgren começa com D, de Determinantes.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "Cuidados paliativos",
+          "cat": "D",
+          "dica": "Ouviu \"cuidados paliativos\", lembre de Saunders. Tema que está caindo muito na SES-PE.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "texto": "Pioneirismo em qualidade de vida e cuidados paliativos",
+          "cat": "D",
+          "dica": "Cicely Saunders (cobrado na SES-PE 2025.2).",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2025.2"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "(SES-PE 2023) O método clínico centrado na pessoa (MCCP) foi desenvolvido por:",
+          "opcoes": [
+            "Leavell e Clark",
+            "Dahlgren e Whitehead",
+            "McWhinney e Stewart",
+            "Bradford Hill"
+          ],
+          "correta": 2,
+          "explicacao": "MC de MCCP: McWhinney (com Stewart), o único que começa com MC.",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2023"
+        },
+        {
+          "pergunta": "(SES-PE 2025.2) O pioneirismo em qualidade de vida e cuidados paliativos é atribuído a:",
+          "opcoes": [
+            "Barbara Starfield",
+            "Cicely Saunders",
+            "Marc Jamoulle",
+            "Geoffrey Rose"
+          ],
+          "correta": 1,
+          "explicacao": "Cuidados paliativos: Cicely Saunders. A aula aposta que o tema continuará caindo.",
+          "fonte": "Aula 1 (transcrição) · Questão SES-PE 2025.2"
+        },
+        {
+          "pergunta": "Os critérios de causalidade são atribuídos a:",
+          "opcoes": [
+            "Leavell e Clark",
+            "Geoffrey Rose",
+            "Dahlgren e Whitehead",
+            "Bradford Hill"
+          ],
+          "correta": 3,
+          "explicacao": "Bradford Hill: critérios de causalidade.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        },
+        {
+          "pergunta": "O principal estudo dos determinantes em saúde é associado a:",
+          "opcoes": [
+            "Dahlgren e Whitehead",
+            "McWhinney e Stewart",
+            "Leavell e Clark",
+            "Bradford Hill"
+          ],
+          "correta": 0,
+          "explicacao": "Dahlgren começa com D, de Determinantes.",
+          "fonte": "Aula 1 (transcrição) · Grandes nomes"
+        }
+      ]
+    }
+  ]
+}

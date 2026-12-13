@@ -1,6 +1,18 @@
 [
   {
     "data": "2026-12-13",
+    "area": "saude_coletiva",
+    "titulo": "Novo tema: Reforma Psiquiátrica e RAPS",
+    "texto": "3 blocos: marcos históricos da reforma psiquiátrica (MTSM, Carta de Bauru, Caracas, Lei 10.216, RAPS), componentes da RAPS com a rede de urgência e emergência, e tipos de CAPS por porte populacional e funcionamento 24 horas."
+  },
+  {
+    "data": "2026-12-13",
+    "area": "saude_coletiva",
+    "titulo": "Novo tema: Conferências de Saúde e Grandes Nomes",
+    "texto": "Primeiro tema de Saúde Coletiva. 6 blocos: Conferências Nacionais (1ª a 5ª; 8ª, 9ª e 14ª), Conferências Internacionais pelas datas (com os macetes da aula) e grandes nomes da preventiva (Starfield, Rose, Leavell e Clark, Jamoulle, McWhinney, Bradford Hill, Dahlgren e Whitehead, Saunders)."
+  },
+  {
+    "data": "2026-12-13",
     "area": "cirurgia_geral",
     "titulo": "Quiz revisado: alternativas mais difíceis",
     "texto": "Trauma (Partes 1 e 2), Urologia e Neoplasias GI (Parte 2): a resposta certa deixou de ser a alternativa mais longa e detalhada. As erradas agora trocam números, ordens e indicações, como as da prova."
