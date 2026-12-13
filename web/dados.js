@@ -5,7 +5,7 @@
 
 const CHAVE_TOKEN = "jr:token";
 let usuario = null;
-let cache = { recordes: {}, erros: {}, lidas: new Set() };
+let cache = { recordes: {}, erros: {}, lidas: new Set(), estudados: new Set() };
 let fila = Promise.resolve();
 
 async function api(metodo, caminho, corpo) {
@@ -42,6 +42,7 @@ async function iniciarSessao({ token, usuario: u }) {
 async function carregar(u) {
   cache = await api("GET", "/eu/progresso");
   cache.lidas = new Set(cache.lidas || []);
+  cache.estudados = new Set(cache.estudados || []);
   usuario = u;
 }
 
@@ -68,7 +69,7 @@ export async function sair() {
   await api("POST", "/sair").catch(() => {});
   localStorage.removeItem(CHAVE_TOKEN);
   usuario = null;
-  cache = { recordes: {}, erros: {}, lidas: new Set() };
+  cache = { recordes: {}, erros: {}, lidas: new Set(), estudados: new Set() };
 }
 
 // ------------------------------------------------------------ leitura e gravação
@@ -100,6 +101,15 @@ export const novidadesLidas = () => cache.lidas;
 export function marcarNovidadesLidas(chaves) {
   for (const c of chaves) cache.lidas.add(c);
   enviar("/lidas", { chaves });
+}
+
+/** Temas que o usuário marcou como já estudados (Set de chaves). */
+export const estudados = () => cache.estudados;
+
+export function marcarEstudado(chave, estudado) {
+  if (estudado) cache.estudados.add(chave);
+  else cache.estudados.delete(chave);
+  enviar("/estudados", { chave, estudado });
 }
 
 function avisarFalha(e) {

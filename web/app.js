@@ -1,6 +1,7 @@
 // Menus e carregamento dos temas. Os jogos ficam em ./modos/
 import { h, tela, escolha, novaSessao, lerRecorde, estrelas, pendentes, icone } from "./nucleo.js";
-import { cadastrar, entrar, sair, retomarSessao, usuarioAtual, ultimoNome, novidadesLidas, marcarNovidadesLidas } from "./dados.js";
+import { cadastrar, entrar, sair, retomarSessao, usuarioAtual, ultimoNome, novidadesLidas, marcarNovidadesLidas,
+  estudados, marcarEstudado } from "./dados.js";
 import resumo from "./modos/resumo.js";
 import classificar from "./modos/classificar.js";
 import quiz from "./modos/quiz.js";
@@ -169,7 +170,8 @@ async function carregarTemas() {
 // ------------------------------------------------------------ menus
 
 /**
- * itens: [{nome, desc, meta, classe, acao}]
+ * itens: [{nome, desc, meta, classe, acao, estudado}]
+ * estudado (opcional): chave do tema; o card ganha o botão "Marcar como estudado".
  * extra: {el, opcoes} — bloco mostrado antes da lista, com teclas próprias (reservadas).
  */
 function menu({ titulo, sub, rotulo, voltar, rotuloVoltar, iconeVoltar, itens, rodape, extra, grade, tituloLista }) {
@@ -187,7 +189,7 @@ function menu({ titulo, sub, rotulo, voltar, rotuloVoltar, iconeVoltar, itens, r
         it.desc ? h("span", { class: "im-desc" }, it.desc) : null),
       it.meta ? h("span", { class: "im-meta" }, it.meta) : null,
       h("kbd", {}, teclas[i]));
-    lista.append(el);
+    lista.append(it.estudado ? cardComEstudado(el, it) : el);
     return { teclas: [teclas[i]], el, valor: it.acao };
   });
   if (extra) {
@@ -199,6 +201,34 @@ function menu({ titulo, sub, rotulo, voltar, rotuloVoltar, iconeVoltar, itens, r
   if (rodape) main.append(rodape);
   if (voltar) opcoes.push({ teclas: ["0"], el: h("span"), valor: voltar });
   escolha(opcoes).then((acao) => acao());
+}
+
+/** Chave de um tema na lista de "já estudados" (mesmo prefixo do progresso). */
+const chaveTema = (t) => `${t.colecao.prefixo}${t.stem}`;
+
+/**
+ * Envolve o card de um tema com o botão de marcar como estudado. O botão fica fora
+ * do card (botão dentro de botão não vale em HTML), posicionado no canto de baixo.
+ */
+function cardComEstudado(el, it) {
+  const chave = it.estudado;
+  const marca = h("button", { type: "button", class: "marca-estudado" });
+  const pintar = () => {
+    const sim = estudados().has(chave);
+    el.classList.toggle("estudado", sim);
+    marca.classList.toggle("ativo", sim);
+    marca.setAttribute("aria-pressed", String(sim));
+    marca.title = sim ? "Desmarcar: ainda não estudei" : "Marcar este tema como já estudado";
+    marca.setAttribute("aria-label", `${sim ? "Desmarcar" : "Marcar"} como estudado: ${it.nome}`);
+    marca.replaceChildren(icone(sim ? "certo" : "circulo"), sim ? "Estudado" : "Marcar como estudado");
+  };
+  marca.addEventListener("click", (e) => {
+    e.stopPropagation();
+    marcarEstudado(chave, !estudados().has(chave));
+    pintar();
+  });
+  pintar();
+  return h("div", { class: "item-com-estudado" }, el, marca);
 }
 
 function metaRecorde(chave) {
@@ -238,11 +268,13 @@ function itensAreas(colecao) {
   return colecao.areas.map((a) => {
     const nQuestoes = a.temas.reduce((s, t) => s + contarQuestoes(t), 0);
     const nErros = pendentes(a.temas.flatMap((t) => t.blocos)).length;
+    const nEstudados = a.temas.filter((t) => estudados().has(chaveTema(t))).length;
     return {
       nome: a.nome,
       icone: a.icone,
       desc: a.temas.length
         ? [`${a.temas.length} ${nomeTema[a.temas.length > 1 ? 1 : 0]} · ${nQuestoes} questões`,
+           nEstudados ? `${nEstudados} de ${a.temas.length} estudado${a.temas.length > 1 ? "s" : ""}` : null,
            nErros ? `${nErros} erro${nErros > 1 ? "s" : ""} pendente${nErros > 1 ? "s" : ""}` : null].filter(Boolean).join(" · ")
         : vazio,
       classe: a.temas.length ? "" : "vazia",
@@ -396,6 +428,7 @@ function menuArea(area) {
     nome: t.curto,
     icone: area.colecao.icone,
     desc: `${t.blocos.length} bloco${t.blocos.length > 1 ? "s" : ""} · ${contarQuestoes(t)} questões`,
+    estudado: chaveTema(t),
     acao: () => menuTema(t),
   }));
   if (area.temas.length) itens.push(itemTreino(area.temas.flatMap((t) => t.blocos), voltarAqui, area.nome));

@@ -1,5 +1,10 @@
 [
   {
+    "data": "2026-12-13",
+    "titulo": "Marcar tema como estudado",
+    "texto": "Cada card de tema tem agora o botão \"Marcar como estudado\" no canto de baixo. O card fica verde, a marcação fica salva na sua conta e o card da grande área mostra quantos temas você já estudou. Clique de novo para desmarcar."
+  },
+  {
     "data": "2026-12-12",
     "area": "cirurgia_geral",
     "titulo": "Novo tema: Urologia",

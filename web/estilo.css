@@ -287,6 +287,31 @@ button > kbd:last-child { margin-left: 10px; }
 .menu.grade .im-nome { font-size: 1.05rem; }
 .menu.grade .im-meta { margin-top: auto; }
 
+/* card de tema com o botão "Marcar como estudado" no canto de baixo */
+.item-com-estudado { position: relative; display: flex; }
+.menu .item-com-estudado > .item-menu { flex: 1; padding-bottom: 64px; }
+.item-menu.estudado { border-color: rgb(52 211 153 / .35); }
+.item-menu.estudado .im-icone { color: var(--ok); background: rgb(52 211 153 / .1); border-color: rgb(52 211 153 / .25); }
+.marca-estudado {
+  position: absolute;
+  left: 22px;
+  bottom: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px 6px 9px;
+  border-radius: 99px;
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--suave);
+  background: var(--painel2);
+  border: 1px solid var(--borda);
+  box-shadow: none;
+}
+.marca-estudado .ic { width: 16px; height: 16px; }
+.marca-estudado:hover:not(:disabled), .marca-estudado:focus-visible { color: var(--ok); border-color: rgb(52 211 153 / .5); transform: none; }
+.marca-estudado.ativo { color: var(--ok); background: rgb(52 211 153 / .1); border-color: rgb(52 211 153 / .35); }
+
 .estrelas { display: inline-flex; gap: 2px; color: var(--ouro); }
 .estrelas .ic { width: 14px; height: 14px; stroke-width: 1.5; }
 .estrelas .vazia { color: var(--painel3); }
